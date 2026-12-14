@@ -1,6 +1,6 @@
 # Continuidad del proyecto SCARA RRPR · Grupo A
 
-Trabajá en español rioplatense. La carpeta reúne el informe, los cálculos, el CAD, los planos y la presentación. Esta copia privada de GitHub está autorizada para el traspaso. Cualquier otra publicación o envío requiere autorización del usuario.
+Trabajá en español rioplatense. La carpeta reúne el informe, los cálculos, el CAD, los planos y la presentación. Esta copia pública de GitHub está autorizada para el traspaso. Cualquier otra publicación o envío requiere autorización del usuario.
 
 ## Primera sesión en otra PC
 

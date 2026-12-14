@@ -4,7 +4,7 @@ El repositorio reúne el informe, el CAD de Inventor, los planos editables y en 
 
 ## Abrir en otra PC con Windows
 
-Instalá Git para Windows con Git LFS. Usá una cuenta de GitHub con acceso a este repositorio privado. Si usás GitHub CLI para autenticarte, ejecutá `gh auth login` y `gh auth setup-git`.
+Instalá Git para Windows con Git LFS. El repositorio es público y se puede clonar sin iniciar sesión en GitHub.
 
 ```powershell
 git lfs install
