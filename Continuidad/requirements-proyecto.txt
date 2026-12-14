@@ -1,0 +1,16 @@
+gmsh
+imageio-ffmpeg
+matplotlib
+meshio
+numpy
+openpyxl
+Pillow
+pypdf
+PyMuPDF
+python-docx
+pywin32==312
+reportlab
+scikit-fem
+scipy
+XlsxWriter
+python-pptx

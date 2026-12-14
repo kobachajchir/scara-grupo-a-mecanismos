@@ -1,0 +1,50 @@
+{
+  "mcpServers": {
+    "scara-inventor": {
+      "type": "stdio",
+      "command": "${LOCALAPPDATA}\\MCP\\inventor-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "src.server"
+      ],
+      "env": {
+        "PYTHONPATH": "${LOCALAPPDATA}\\MCP\\inventor-mcp",
+        "PYTHONUTF8": "1"
+      }
+    },
+    "scara-blender": {
+      "type": "stdio",
+      "command": "uv.exe",
+      "args": [
+        "--directory",
+        "${LOCALAPPDATA}\\MCP\\scara-blender-comunitario",
+        "run",
+        "--no-sync",
+        "mcp-for-blender"
+      ],
+      "env": {
+        "BLENDER_HOST": "127.0.0.1",
+        "BLENDER_PORT": "9876"
+      }
+    },
+    "scara-blender-lab": {
+      "type": "stdio",
+      "command": "uv.exe",
+      "args": [
+        "--directory",
+        "${LOCALAPPDATA}\\MCP\\blender_mcp\\mcp",
+        "run",
+        "--no-sync",
+        "blender-mcp"
+      ],
+      "env": {
+        "BLENDER_MCP_HOST": "127.0.0.1",
+        "BLENDER_MCP_PORT": "9876"
+      }
+    },
+    "scara-fusion": {
+      "type": "http",
+      "url": "http://127.0.0.1:27182/mcp"
+    }
+  }
+}
