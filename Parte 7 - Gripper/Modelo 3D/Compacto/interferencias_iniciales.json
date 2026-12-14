@@ -1,0 +1,882 @@
+{
+  "0": [
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Contratuerca_apoyo",
+      "volumen_mm3": 55.794685527757295
+    },
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Tuerca_apoyo_diafragma",
+      "volumen_mm3": 100.43043394996299
+    },
+    {
+      "pieza1": "T_Festo_25_25",
+      "pieza2": "N_Festo_25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_25_-25",
+      "pieza2": "N_Festo_25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_25",
+      "pieza2": "N_Festo_-25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_-25",
+      "pieza2": "N_Festo_-25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Brida_0_-32",
+      "pieza2": "N_Brida_0_-32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_-32_0",
+      "pieza2": "N_Brida_-32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Brida_0_32",
+      "pieza2": "N_Brida_0_32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_32_0",
+      "pieza2": "N_Brida_32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Zapata_1_20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.186963786134138
+    },
+    {
+      "pieza1": "T_Zapata_1_-20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.166446153308026
+    },
+    {
+      "pieza1": "T_Lengueta_1_6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764677
+    },
+    {
+      "pieza1": "T_Lengueta_1_-6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764684
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.186964256033349
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.1955156944050143
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.174532163013184
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.195515694405012
+    },
+    {
+      "pieza1": "T_Lengueta_-1_6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "T_Lengueta_-1_-6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "Carga_GrupoA",
+      "pieza2": "T_Zapata_1_20",
+      "volumen_mm3": 0.01917524505905982
+    },
+    {
+      "pieza1": "Carga_GrupoA",
+      "pieza2": "T_Zapata_1_-20",
+      "volumen_mm3": 0.0191752450590598
+    },
+    {
+      "pieza1": "Carga_GrupoA",
+      "pieza2": "T_Zapata_-1_20",
+      "volumen_mm3": 0.019174738114721483
+    },
+    {
+      "pieza1": "Carga_GrupoA",
+      "pieza2": "T_Zapata_-1_-20",
+      "volumen_mm3": 0.019174738114721514
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_-32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_-32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_-32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_20",
+      "volumen_mm3": 2.1873842872535594
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_-20",
+      "volumen_mm3": 2.1876204328192768
+    }
+  ],
+  "1.5": [
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Contratuerca_apoyo",
+      "volumen_mm3": 55.794685527757295
+    },
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Tuerca_apoyo_diafragma",
+      "volumen_mm3": 100.43043394996299
+    },
+    {
+      "pieza1": "T_Festo_25_25",
+      "pieza2": "N_Festo_25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_25_-25",
+      "pieza2": "N_Festo_25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_25",
+      "pieza2": "N_Festo_-25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_-25",
+      "pieza2": "N_Festo_-25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Brida_0_-32",
+      "pieza2": "N_Brida_0_-32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_-32_0",
+      "pieza2": "N_Brida_-32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Brida_0_32",
+      "pieza2": "N_Brida_0_32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_32_0",
+      "pieza2": "N_Brida_32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Zapata_1_20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.18696378613417
+    },
+    {
+      "pieza1": "T_Zapata_1_-20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.166446153307797
+    },
+    {
+      "pieza1": "T_Lengueta_1_6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764677
+    },
+    {
+      "pieza1": "T_Lengueta_1_-6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764684
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.186964256033397
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.195515694405011
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.174532163013101
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.195515694405011
+    },
+    {
+      "pieza1": "T_Lengueta_-1_6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "T_Lengueta_-1_-6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_-32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_-32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_-32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_20",
+      "volumen_mm3": 2.1873842872535585
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_-20",
+      "volumen_mm3": 2.1876204328192768
+    }
+  ],
+  "3": [
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Contratuerca_apoyo",
+      "volumen_mm3": 55.794685527757295
+    },
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Tuerca_apoyo_diafragma",
+      "volumen_mm3": 100.43043394996299
+    },
+    {
+      "pieza1": "T_Festo_25_25",
+      "pieza2": "N_Festo_25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_25_-25",
+      "pieza2": "N_Festo_25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_25",
+      "pieza2": "N_Festo_-25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_-25",
+      "pieza2": "N_Festo_-25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Brida_0_-32",
+      "pieza2": "N_Brida_0_-32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_-32_0",
+      "pieza2": "N_Brida_-32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Brida_0_32",
+      "pieza2": "N_Brida_0_32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_32_0",
+      "pieza2": "N_Brida_32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Zapata_1_20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.186963786134145
+    },
+    {
+      "pieza1": "T_Zapata_1_-20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.166446153307762
+    },
+    {
+      "pieza1": "T_Lengueta_1_6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764677
+    },
+    {
+      "pieza1": "T_Lengueta_1_-6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764684
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.186964256033324
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.195515694405011
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.174532163013135
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.1955156944050125
+    },
+    {
+      "pieza1": "T_Lengueta_-1_6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "T_Lengueta_-1_-6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_-32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_-32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_-32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_20",
+      "volumen_mm3": 2.1873842872535585
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_-20",
+      "volumen_mm3": 2.1876204328192754
+    }
+  ],
+  "4.5": [
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Contratuerca_apoyo",
+      "volumen_mm3": 55.794685527757295
+    },
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Tuerca_apoyo_diafragma",
+      "volumen_mm3": 100.43043394996299
+    },
+    {
+      "pieza1": "T_Festo_25_25",
+      "pieza2": "N_Festo_25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_25_-25",
+      "pieza2": "N_Festo_25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_25",
+      "pieza2": "N_Festo_-25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_-25",
+      "pieza2": "N_Festo_-25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Brida_0_-32",
+      "pieza2": "N_Brida_0_-32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_-32_0",
+      "pieza2": "N_Brida_-32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Brida_0_32",
+      "pieza2": "N_Brida_0_32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_32_0",
+      "pieza2": "N_Brida_32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Zapata_1_20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.186963786134204
+    },
+    {
+      "pieza1": "T_Zapata_1_-20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.166446153307826
+    },
+    {
+      "pieza1": "T_Lengueta_1_6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764677
+    },
+    {
+      "pieza1": "T_Lengueta_1_-6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764684
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.186964256033303
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.1955156944050125
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.174532163013058
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.195515694405011
+    },
+    {
+      "pieza1": "T_Lengueta_-1_6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "T_Lengueta_-1_-6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_-32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_-32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_-32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_20",
+      "volumen_mm3": 2.1873842872535594
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_-20",
+      "volumen_mm3": 2.187620432819276
+    }
+  ],
+  "6": [
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Contratuerca_apoyo",
+      "volumen_mm3": 55.794685527757295
+    },
+    {
+      "pieza1": "Tirante_M8",
+      "pieza2": "Tuerca_apoyo_diafragma",
+      "volumen_mm3": 100.43043394996299
+    },
+    {
+      "pieza1": "T_Festo_25_25",
+      "pieza2": "N_Festo_25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_25_-25",
+      "pieza2": "N_Festo_25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_25",
+      "pieza2": "N_Festo_-25_25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Festo_-25_-25",
+      "pieza2": "N_Festo_-25_-25",
+      "volumen_mm3": 90.66636398260557
+    },
+    {
+      "pieza1": "T_Brida_0_-32",
+      "pieza2": "N_Brida_0_-32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_-32_0",
+      "pieza2": "N_Brida_-32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Brida_0_32",
+      "pieza2": "N_Brida_0_32",
+      "volumen_mm3": 20.451768174870363
+    },
+    {
+      "pieza1": "T_Brida_32_0",
+      "pieza2": "N_Brida_32_0",
+      "volumen_mm3": 20.45176817487035
+    },
+    {
+      "pieza1": "T_Zapata_1_20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.186963786134141
+    },
+    {
+      "pieza1": "T_Zapata_1_-20",
+      "pieza2": "Zapata_acero_derecho",
+      "volumen_mm3": 15.166446153307936
+    },
+    {
+      "pieza1": "T_Lengueta_1_6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764677
+    },
+    {
+      "pieza1": "T_Lengueta_1_-6",
+      "pieza2": "Lengueta_acero_derecho",
+      "volumen_mm3": 24.080307689764684
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.186964256033258
+    },
+    {
+      "pieza1": "T_Zapata_-1_20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.195515694405012
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Zapata_acero_izquierdo",
+      "volumen_mm3": 15.174532163013177
+    },
+    {
+      "pieza1": "T_Zapata_-1_-20",
+      "pieza2": "Dedo_aluminio_izquierdo",
+      "volumen_mm3": 2.195515694405011
+    },
+    {
+      "pieza1": "T_Lengueta_-1_6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "T_Lengueta_-1_-6",
+      "pieza2": "Lengueta_acero_izquierdo",
+      "volumen_mm3": 24.08030768976467
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_-32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_-32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_0_32",
+      "volumen_mm3": 9.306536077489879
+    },
+    {
+      "pieza1": "Festo_cuerpo",
+      "pieza2": "T_Brida_32_0",
+      "volumen_mm3": 9.3065360774899
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_34_-32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_32.7",
+      "volumen_mm3": 12.959069696057302
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-34_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Soporte_Aluminio",
+      "pieza2": "T_Guia_-46_-32.7",
+      "volumen_mm3": 12.95906969605733
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_20",
+      "volumen_mm3": 2.1873842872535594
+    },
+    {
+      "pieza1": "Dedo_aluminio_derecho",
+      "pieza2": "T_Zapata_1_-20",
+      "volumen_mm3": 2.187620432819276
+    }
+  ]
+}

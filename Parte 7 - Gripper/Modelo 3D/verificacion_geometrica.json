@@ -1,0 +1,914 @@
+{
+  "Carga_GrupoA": {
+    "masa_kg": 3.0,
+    "volumen_mm3": 383141.76245212374,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -43.75,
+        -43.75,
+        -63.7167
+      ],
+      [
+        43.75,
+        43.75,
+        -0.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Carga_cilindrica",
+        "estado": 51714
+      }
+    ],
+    "material": "Acero"
+  },
+  "Placa_Asiento_Resorte": {
+    "masa_kg": 0.18205095620273867,
+    "volumen_mm3": 67426.28007508839,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -52.0,
+        -49.0,
+        114.0929
+      ],
+      [
+        52.0,
+        49.0,
+        122.0929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Placa_inferior",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Paso_tirante",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Fijacion_laterales",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Alojamiento_guia_32",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Roscas_M4_guias",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Paso_dedo_-1",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Paso_dedo_1",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Juego_radio_codo_-1",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Juego_radio_codo_1",
+        "estado": 51713
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Arandela_Asiento_Precarga": {
+    "masa_kg": 0.0449352301666871,
+    "volumen_mm3": 5724.233142253133,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -25.0,
+        -25.0,
+        7.0
+      ],
+      [
+        25.0,
+        25.0,
+        10.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Asiento_resorte",
+        "estado": 51714
+      }
+    ],
+    "material": "Acero"
+  },
+  "Guia_Resorte": {
+    "masa_kg": 0.053231517362454434,
+    "volumen_mm3": 19715.37680090905,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -16.0,
+        -16.0,
+        32.0
+      ],
+      [
+        16.0,
+        16.0,
+        117.0929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Tubo_guia_fijo",
+        "estado": 51714
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Cono_Bloqueo": {
+    "masa_kg": 0.3085218372917095,
+    "volumen_mm3": 39302.14487792478,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -35.0,
+        -35.0,
+        134.2929
+      ],
+      [
+        35.0,
+        35.0,
+        174.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Copa_conica_aligerada",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Cono_Desbloqueo": {
+    "masa_kg": 0.16404846431889186,
+    "volumen_mm3": 20897.89354380788,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -27.0,
+        -27.0,
+        134.2929
+      ],
+      [
+        27.0,
+        27.0,
+        168.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Cono_hueco_aligerado",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tirante_Precarga_M8": {
+    "masa_kg": 0.07999201457009296,
+    "volumen_mm3": 10190.065550330313,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -8.0,
+        -8.0,
+        1.7
+      ],
+      [
+        8.0,
+        8.0,
+        182.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Tirante_M8",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Hombro_apoyo_cono",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Cabeza_hexagonal",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Acople_Vastago_M12_M8": {
+    "masa_kg": 0.04599863414718608,
+    "volumen_mm3": 5859.698617475934,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -12.0,
+        -12.0,
+        174.2929
+      ],
+      [
+        12.0,
+        12.0,
+        190.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Acople",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Taladro_roscado_M12x1_25",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Representacion_rosca_M12",
+        "estado": 51714
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tope_Apertura_12mm": {
+    "masa_kg": 0.06266487742226032,
+    "volumen_mm3": 7982.7869327720155,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -20.0,
+        -20.0,
+        186.2929
+      ],
+      [
+        20.0,
+        20.0,
+        197.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Tope_axial",
+        "estado": 51714
+      }
+    ],
+    "material": "Acero"
+  },
+  "Mordaza_GrupoA": {
+    "masa_kg": 1.0249868011945675,
+    "volumen_mm3": 130571.5670311551,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        20.6233,
+        -30.0,
+        -21.2389
+      ],
+      [
+        55.75,
+        30.0,
+        164.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Brazo_vertical",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Zapata_de_contacto",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Contacto_concavo",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Carro_radial",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Lengueta_conica_12deg",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Alivio_tangente_interior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Lateral_Soporte": {
+    "masa_kg": 0.12026638131800291,
+    "volumen_mm3": 44543.10419185292,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -52.0,
+        43.0,
+        122.0929
+      ],
+      [
+        52.0,
+        49.0,
+        284.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Lateral",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Ventana_aligerado",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Tornillos_horizontales",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Roscas_inferiores_M5",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Roscas_superiores_M5",
+        "estado": 51713
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Placa_Actuador": {
+    "masa_kg": 0.17449542755166947,
+    "volumen_mm3": 64627.936130247945,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -52.0,
+        -43.0018,
+        197.2929
+      ],
+      [
+        52.0,
+        43.0018,
+        205.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Placa_montaje_cilindro",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Paso_vastago",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Patron_Festo_50",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Fijacion_laterales",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Encaje_lateral_-1",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Roscas_fijacion_-1",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Encaje_lateral_1",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Roscas_fijacion_1",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Paso_acople_durante_apertura",
+        "estado": 51714
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Reten_Guia_Mordaza": {
+    "masa_kg": 0.018080067479317875,
+    "volumen_mm3": 6696.321288636249,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        26.0,
+        25.0,
+        122.0929
+      ],
+      [
+        63.0,
+        39.2,
+        140.4929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Lateral_guia",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Labio_antilevantamiento",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Tornillos_guia",
+        "estado": 51713
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Adaptador_Brida_Z": {
+    "masa_kg": 0.282520946031052,
+    "volumen_mm3": 104637.38741890815,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -52.0,
+        -49.0,
+        284.2929
+      ],
+      [
+        52.0,
+        49.0,
+        302.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Placa_interfaz",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Cazoleta_brida_50",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Fijacion_laterales",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Tirantes_tapa_PCD64_ejes",
+        "estado": 51713
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Tapa_Captura_Brida_Z": {
+    "masa_kg": 0.06861196886417392,
+    "volumen_mm3": 25411.84032006441,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -38.0,
+        -38.0,
+        302.2929
+      ],
+      [
+        38.0,
+        38.0,
+        308.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Tapa_retencion_brida",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Fijacion_tapa_PCD64_ejes",
+        "estado": 51713
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Actuador_AEVUZ_50_25_Cuerpo": {
+    "masa_kg": 0.588,
+    "volumen_mm3": 199392.47623676236,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -34.0,
+        -34.0,
+        205.2929
+      ],
+      [
+        34.0,
+        34.0,
+        275.7929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Envolvente_Festo_68x68",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Camara_interna",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Guia_vastago_16",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Paso_montaje_cilindro",
+        "estado": 51713
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Actuador_AEVUZ_50_25_Vastago": {
+    "masa_kg": 0.152,
+    "volumen_mm3": 20694.848906440213,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -24.75,
+        -24.75,
+        182.2929
+      ],
+      [
+        24.75,
+        24.75,
+        237.2929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Vastago_16",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Rosca_M12x1_25",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Piston_simplificado",
+        "estado": 51714
+      }
+    ],
+    "material": "Acero"
+  },
+  "Resorte_Bloqueo_Cerrado": {
+    "masa_kg": 0.4419059854063,
+    "volumen_mm3": 52123.84824325322,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -23.25,
+        -23.25,
+        10.0
+      ],
+      [
+        23.25,
+        23.25,
+        114.0929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Alambre_6_5",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rectificado_extremo_inferior",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rectificado_extremo_superior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Resorte_Bloqueo_Abierto": {
+    "masa_kg": 0.4419059854063,
+    "volumen_mm3": 52123.84824325323,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -23.25,
+        -23.25,
+        10.0
+      ],
+      [
+        23.25,
+        23.25,
+        102.0929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Alambre_6_5",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rectificado_extremo_inferior",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rectificado_extremo_superior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Resorte_Bloqueo_Libre": {
+    "masa_kg": 0.4419059854063,
+    "volumen_mm3": 52090.01030734771,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -23.25,
+        -23.25,
+        10.0
+      ],
+      [
+        23.25,
+        23.25,
+        140.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Alambre_6_5",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rectificado_extremo_inferior",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rectificado_extremo_superior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Reten_Guia_Mordaza_NegY": {
+    "masa_kg": 0.01808006747931787,
+    "volumen_mm3": 6696.321288636247,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        26.0,
+        -39.2,
+        122.0929
+      ],
+      [
+        63.0,
+        -25.0,
+        140.4929
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Lateral_guia",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Labio_antilevantamiento",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Tornillos_guia",
+        "estado": 51713
+      }
+    ],
+    "material": "Aluminio 6061"
+  },
+  "Tornillo_M4x25_ISO4762": {
+    "masa_kg": 0.003552194457716403,
+    "volumen_mm3": 452.5088481167392,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -3.5,
+        -3.5,
+        -25.0
+      ],
+      [
+        3.5,
+        3.5,
+        4.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Cuerpo_roscado_simplificado",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Cabeza_cilindrica",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Hexagono_interior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tornillo_M5x16_ISO4762": {
+    "masa_kg": 0.004421460185518998,
+    "volumen_mm3": 563.2433357349042,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -4.25,
+        -4.25,
+        -16.0
+      ],
+      [
+        4.25,
+        4.25,
+        5.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Cuerpo_roscado_simplificado",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Cabeza_cilindrica",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Hexagono_interior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tornillo_M5x14_ISO4762": {
+    "masa_kg": 0.004113191406385513,
+    "volumen_mm3": 523.9734275650335,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -4.25,
+        -4.25,
+        -14.0
+      ],
+      [
+        4.25,
+        4.25,
+        5.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Cuerpo_roscado_simplificado",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Cabeza_cilindrica",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Hexagono_interior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tornillo_M5x30_ISO4762": {
+    "masa_kg": 0.006579341639453395,
+    "volumen_mm3": 838.1326929239993,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -4.25,
+        -4.25,
+        -30.0
+      ],
+      [
+        4.25,
+        4.25,
+        5.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Cuerpo_roscado_simplificado",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Cabeza_cilindrica",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Hexagono_interior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tornillo_M8x90_ISO4762": {
+    "masa_kg": 0.042869196027509014,
+    "volumen_mm3": 5461.044079937455,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -6.5,
+        -6.5,
+        -90.0
+      ],
+      [
+        6.5,
+        6.5,
+        8.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Cuerpo_roscado_simplificado",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Cabeza_cilindrica",
+        "estado": 51714
+      },
+      {
+        "nombre": "sk_Hexagono_interior",
+        "estado": 51713
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tuerca_M5_ISO4032": {
+    "masa_kg": 0.001284373473350918,
+    "volumen_mm3": 163.6144552039386,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -4.6188,
+        -4.0,
+        0.0
+      ],
+      [
+        4.6188,
+        4.0,
+        4.0
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Hexagono_tuerca",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rosca_simplificada",
+        "estado": 51714
+      }
+    ],
+    "material": "Acero"
+  },
+  "Tuerca_M8_ISO4032": {
+    "masa_kg": 0.005614866627421702,
+    "volumen_mm3": 715.2696340664589,
+    "solidos": 1,
+    "bbox_mm": [
+      [
+        -7.5056,
+        -6.5,
+        0.0
+      ],
+      [
+        7.5056,
+        6.5,
+        6.5
+      ]
+    ],
+    "bocetos": [
+      {
+        "nombre": "sk_Hexagono_tuerca",
+        "estado": 51713
+      },
+      {
+        "nombre": "sk_Rosca_simplificada",
+        "estado": 51714
+      }
+    ],
+    "material": "Acero"
+  }
+}

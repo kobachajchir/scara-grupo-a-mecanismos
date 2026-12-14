@@ -1,0 +1,173 @@
+Generador de componentes de muelles de compresión (Versión: 2027 (Build 310192000, 192))
+11/11/2026
+￼
+Información de proyecto (iProperties)
+Guía
+Carga de fatiga
+Muelle granallado
+Cálculo de resistencia del muelle
+Cálculo de comprobación del muelle
+Método de corrección de la curvatura de tensión
+Corrección de Wahl
+Carga del muelle
+Carga mín.
+F1
+618,082 N
+Carga máx.
+F8
+836,228 N
+Carga de trabajo
+F
+836,228 N
+Cotas del muelle
+Longitud del muelle suelto
+L0
+62,000 mm
+Diámetro de conductor
+d
+7,000 mm
+Separación de muelle libre
+t
+16,000 mm
+Diámetro de muelle exterior
+D1
+67,000 mm
+Diámetro de muelle medio
+D
+60,000 mm
+Diámetro de muelle interior
+D2
+53,000 mm
+Índice del muelle
+c
+8,571 su
+Bobinas del muelle
+Bobinas activas
+n
+3,000 su
+Dirección de bobina
+derecha
+Extremos de muelle
+Parám.
+Inicio
+Fin
+Bobinas finales cerradas
+nz1
+1,000 su
+nz2
+1,000 su
+Bobinas de transición
+nt1
+0,500 su
+nt2
+0,500 su
+Bobinas fijas
+zo1
+0,500 su
+zo2
+0,500 su
+Cotas del ensamblaje
+Longitud mín. de carga
+L1
+45,000 mm
+Longitud máx. de carga
+L8
+39,000 mm
+Recorrido útil
+H
+6,000 mm
+Long. de carga de trabajo
+Lw
+39,000 mm
+Longitud instalada
+L
+45,000 mm
+Material del muelle
+User material
+Tensión de tracción máxima
+σult
+1624,964 MPa
+Tensión de torsión admitida
+τA
+812,482 MPa
+Módulo de elasticidad en corte
+G
+78500,000 MPa
+Densidad
+ρ
+7850 kg/m^3
+Factor de utilización del material del muelle
+us
+0,900 su
+Carga de fatiga
+Vida útil de muelle en miles de flexiones
+N
+100,000 su
+Coef. de seguridad
+kf
+1,200 su
+Diagrama de trabajo
+￼
+Resultados
+Espacio entre bobinas del muelle libre
+a
+9,000 mm
+Separación de muelle libre
+t
+16,000 mm
+Factor de concentración de tensión
+Kw
+1,171 su
+Constante de muelle
+k
+36,358 N/mm
+Flexión del muelle de carga mín.
+s1
+17,000 mm
+Flexión total del muelle
+s8
+23,000 mm
+Flexión límite del muelle
+s9
+27,000 mm
+Longitud límite de prueba del muelle
+Lminf
+38,600 mm
+Longitud límite teórica del muelle
+L9
+35,000 mm
+Fuerza límite del muelle
+F9
+981,659 N
+Resistencia en corte
+τe
+812,482 MPa
+Tensión de carga mín.
+τ1
+322,350 MPa
+Tensión de carga máx.
+τ8
+436,121 MPa
+Tensión de longitud comprimida
+τ9
+511,968 MPa
+Velocidad crítica del muelle
+v
+2,161 mps
+Frecuencia natural de oscilación del muelle
+f
+230,664 Hz
+Energía de deformación
+W8
+9,617 J
+Longitud del conductor
+l
+960,000 mm
+Masa del muelle
+m
+0,290 kg
+Resultado de comprobación del muelle
+Positivo
+Resumen de mensajes
+13:50:18 Cálculo: La separación del muelle libre t está fuera del rango recomendado (0,3 * D <= t <= 0,6 * D).
+13:50:18 : El cálculo indica la compatibilidad del diseño.

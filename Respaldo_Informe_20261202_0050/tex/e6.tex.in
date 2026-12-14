@@ -1,0 +1,118 @@
+\section{Etapa 6: Eje Z, eslabones, flechas y frecuencias}
+@INICIO6@
+
+\subsection{Selección y justificación del actuador del eje Z}
+\textbf{Qué tiene que hacer.} Subir y bajar (A3) y girar (A4) sobre un mismo eje, con un paso central para el aire del gripper. Las tres opciones de la Guía N.º~6 usan husillo de bolas + estriado (BSSP); cambia cómo se accionan.
+\begin{table}[H]\centering\caption{Comparación de las tres opciones de la Guía N.º~6, pp.~4--5.}\begin{tabular}{p{.17\linewidth}p{.36\linewidth}p{.36\linewidth}}\toprule Tipo&A favor&En contra\\\midrule A) Directo&Compacto, sin correas&Dos motores huecos especiales concentrados en la punta: máxima masa a 750 mm de A1\\B) Híbrido&Cuerpo corto&Un motor hueco especial en la punta\\\textbf{C) Por correa}&Motores comerciales corridos hacia A2, menos inercia en la punta; eje hueco libre para aire&Agrega dos correas\\\bottomrule\end{tabular}\end{table}
+Se elige el \textbf{tipo C}. La inercia de la punta es $I_P=<<Ip|3>>\si{kg\,m^2}$, el <<pctIp|1>>\,\% de $I_{A1}$, de modo que cada kilogramo que se saca de la punta es el que más reduce $M_{z,e}$.
+
+\textbf{Cargas sobre el eje.}
+@F6.1@
+Datos: $a_z$\nm{6.1}$=4\si{m/s^2}$\dt{6.2}; $a_h=<<gah|2>>\si{m/s^2}$ (Etapa 7, frenado con la velocidad máxima). El voladizo sale del CAD: 185 mm de la brida del gripper al centro de masa de gripper y carga\dt{6.16}, 50 mm de carrera\dt{6.1} y 15 mm de separación con la tuerca: $e_Z$\nm{6.15}$=250\mm$.
+\begin{align*}F_{a,Z}\text{\nm{6.2}}&=<<mp|2>>(9{,}81+4)=<<Faz|2>>\Nw&m_P\,a_h&=<<mp|2>>\cdot<<gah|2>>=<<FhZ|1>>\Nw\\M_{A,Z}&=<<FhZ|1>>\cdot0{,}250=\mathbf{<<MsplZ|2>>}\Nm&T_4&=<<Jcar|5>>\cdot<<ae|2>>=<<T4|3>>\Nm\end{align*}
+\textbf{Selección.} La Clase 4, p.~7, pide para el eje Z un coeficiente entre 3,0 y 4,5\dt{6.15}. Gobierna el momento sobre la tuerca estriada ($M_A$ de catálogo):
+\begin{table}[H]\centering\caption{THK BNS: comparación de tamaños.}\begin{tabular}{lrrrrr}\toprule Modelo&$M_A$ [N·m]&$n_M$&$n$ axial&$\delta_t$ [mm]&Masa [kg]\\\midrule BNS 1616&67,6&$<<nM16|2>>$&$<<nC16|0>>$&$<<fZ16|2>>$&$<<mB16|2>>$\\BNS 2020&118&$<<nM20|2>>$&$<<nC20|0>>$&$<<fZ20|2>>$&$<<mB20|2>>$\\\textbf{BNS 2525}&210&$\mathbf{<<nM25|2>>}$&$<<nC25|0>>$&$<<fZ25|2>>$&$<<mB25|2>>$\\\bottomrule\end{tabular}\end{table}
+El \textbf{THK BNS 2525}\dt{6.9,6.10,6.11} es el caso modelado. Ninguno de los tres tamaños alcanza el objetivo con el escenario de carga de la tabla. La masa incluye las dos tuercas y 350 mm de eje\dt{6.12}, sin motores.
+\par Otras verificaciones del BNS 2525: radial $25\,800/<<FhZ|1>>=<<nR25|0>>$; torque $103/<<T4|3>>=<<nT25|0>>$; velocidad: 400 mm/s\dt{6.14} con avance de 25 mm son $<<nt25|0>>\si{rpm}<2690$\dt{6.13}.
+@F6.2@
+$I_Z=\frac{\pi}{64}(21{,}9^4-18^4)=<<Iz25|0>>\si{mm^4}$ con $l_Z=250\mm$: $P_{cr}=<<Pcr25|0>>\Nw$, <<nP25|0>> veces $F_{a,Z}$.
+
+\begin{figure}[H]\centering\includegraphics[width=.95\linewidth]{f60_bns}\caption{Vista ilustrativa del eje Z. Modelo 3D propio, reconstruido con las cotas del catálogo THK 515-1E, pp.~A15-306/307 (BNS 2525). Las ranuras se representan de forma simplificada.}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.8\linewidth]{f60_thk}\caption{Vistas del fabricante. Fuente: THK Co., catálogo 515-1E, p.~A15-307 (BNS).}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=.5\linewidth]{f60_guia6}\caption{Accionamiento tipo C adoptado: dos motores comerciales, una correa para la tuerca del husillo (Z) y otra para la estriada ($\theta$). Fuente: Guía N.º~6, p.~8.}\end{figure}
+
+El momento local en la tuerca estriada se estimó con la carga, el gripper y el eje móvil. Con 350 mm de eje, se supone que su centro está a la mitad del voladizo. Resultan $M=<<M_BNS_movil|2>>\Nm$ y $n_M=<<nMgr|2>>$ para el BNS 2525.
+
+\begin{noverif}\textbf{Resultado del BNS 2525.} Con la masa concentrada en la punta resulta $n_M=<<nM25|2>>$. Al tomar sólo las partes móviles en el momento local de la tuerca, resulta $n_M=<<nMgr|2>>$. Ambos quedan por debajo del mínimo de 3,0. Se conserva el 2525 en el modelo y se vuelve a dimensionar con la masa y el centro de gravedad de una futura revisión del gripper.\end{noverif}
+
+\subsection{Modelo estructural (método único para todas las flechas)}
+\begin{hip}\begin{itemize}\item Todas las flechas se calculan con un mismo método: cada tramo es una viga en voladizo (Tabla A-9 de Shigley) y los giros de los tramos anteriores se amplifican por la distancia hasta el punto.
+\item Brazo extendido ($\theta_2=0$), como lo dibuja la Guía N.º~6, p.~9.
+\item Secciones de los eslabones deducidas de la densidad lineal dada por la guía: $h_1=\lambda_1/(\rho\,150)=<<h1c|2>>\approx40\mm$ y $h_2=\lambda_2/(\rho\,125)=<<h2c|2>>\approx33\mm$ en Al 7075-T6\dt{6.6}.
+\item \textbf{Cargas estáticas}: pesos. \textbf{Dinámicas verticales}: $m_P\,a_z$. \textbf{Dinámicas horizontales}: frenado de emergencia. No se mezclan $a_z$ y $\alpha_e$.
+\item Para la flecha se usan los dos ramales de la correa mientras conservan tensión. Falta sumar la flexibilidad del engrane, del reductor, de los rodamientos y de la columna.
+\item Las alturas y diámetros de los árboles son decisiones del grupo\dt{6.7,6.8}; la guía no los acota. El 7204 exige $\varnothing20$ en su asiento de A2: a revisar en el CAD.
+\end{itemize}\end{hip}
+\fig{f61_modelo}{1.0}{Modelo estructural con los puntos de la Guía N.º~6 y sus medidas (mm).}
+
+Materiales: $E_{ac}=20\,500\si{kgf/mm^2}=<<EA|0>>\MPa$, $G_{ac}=E/[2(1+0{,}29)]=<<GA|0>>\MPa$\dt{6.5}; $E_{al}=<<EL|0>>\MPa$\dt{6.6}. Secciones: $J_{A1}=\pi35^4/32=<<JA1|0>>$, $I_{s,A1}=<<IA1|0>>$, $I_{s,A2}=<<IA2s|0>>$, $I_{x,1}=<<Ix1|0>>$, $I_{zz,1}=<<Iz1|0>>$, $I_{x,2}=<<Ix2|0>>$, $I_{zz,2}=<<Iz2|0>>\si{mm^4}$.
+
+\subsection{Ítems A y B: rotaciones $\theta_1$ y $\theta_2$}
+@F6.3@
+\[\theta_1\text{\nm{6.6}}=\frac{<<Mzx|1*1000>>\cdot150}{<<GA|0>>\cdot<<JA1|0>>}=<<t1|6>>\si{rad}=\mathbf{<<t1g|4>>^\circ}\]
+En el brazo extendido el par en A2 es $(<<IA2|4>>+<<S2|4>>)\cdot<<ae|4>>=<<T2x|2>>\Nm$ y la tracción de la correa, $<<Fbx|1>>\Nw$ (\fr{5.10}, \fr{5.11}).\par Árbol A2 escalonado ($\varnothing25\times50$, $\varnothing100\times15$, $\varnothing47{,}5\times15$, $\varnothing25\times80$; decisión del grupo): $\sum l_j/J_j=<<sumlJ|6>>\si{mm^{-3}}$.
+\[\theta_{2,\text{árbol}}=\frac{<<T2x|1*1000>>\cdot<<sumlJ|6>>}{<<GA|0>>}=<<t2a|6>>\si{rad}=<<t2ag|4>>^\circ\]
+@F6.4@
+Dato: $k_b$\nm{6.9}$=29\,500\si{lbf}=<<Ecorr|0>>\Nw$ (rigidez axial del cordón para el ancho completo)\dt{5.19}. Cada ramal tiene $K_{\rm lin}=<<Ecorr|0>>/<<Lr|2>>=<<kb_lin|1>>\si{N/mm}$ y la rigidez de ambos se suma mientras $T_2>0$. La deformación del engrane actuaría en serie con los ramales. Faltan las dos rigideces de engrane para cuantificarla, así que la estimación de flecha de la correa es una cota inferior.
+\[\Delta x_b=\frac{<<Fbx|1>>\Nw}{2\cdot<<kb_lin|1>>\si{N/mm}}=<<dLc|4>>\mm\qquad\theta_{2,b}=\frac{<<dLc|4>>}{<<Rp2|3>>}=<<t2c|6>>\si{rad}\qquad\theta_2=\mathbf{<<t2g|4>>^\circ}\]
+Se obtiene $K_{\theta,b}=<<kb_rot_2|0>>\si{N\,m/rad}$ y, al sumar la flexibilidad del árbol A2, $k_{\theta 2}=<<k2|0>>\si{N\,m/rad}$. En reposo cada ramal se alarga $<<belt_dl_inst|3>>\mm$. Para cada estado se calcula $\Delta l_{b,j}=T_j/K_{\rm lin}$:
+\begin{table}[H]\centering\caption{Alargamientos respecto del ramal descargado.}\begin{tabular}{lrrrr}\toprule
+Caso & $\Delta l_{b,1}$ [mm] & $\Delta l_{b,2}$ [mm] & $\Delta l_{b,1}/p_b$ & $\Delta l_{b,2}/p_b$\\\midrule
+Normal & <<belt_dl1_n|3>> & <<belt_dl2_n|3>> & <<belt_strain_pitch1_n|3>> & <<belt_strain_pitch2_n|3>>\\
+Emergencia & <<belt_dl1_e|3>> & <<belt_dl2_e|3>> & <<belt_strain_pitch1_e|3>> & <<belt_strain_pitch2_e|3>>\\
+Emergencia, extendido & <<belt_dl1_x|3>> & <<belt_dl2_x|3>> & <<belt_strain_pitch1_x|3>> & <<belt_strain_pitch2_x|3>>\\\bottomrule
+\end{tabular}\end{table}
+@F6.11@
+Para la 225-L-100, Gates informa una masa de $<<belt_catalog_mass|2>>\si{kg}$\dt{5.25}; resulta $\lambda_b=<<belt_mass_per_m|3>>\si{kg/m}$. Con el modelo de cuerda, $f_{b}=\frac{500}{<<Lr|2>>}\sqrt{<<belt_pretension|1>>/<<belt_mass_per_m|3>>}=<<belt_f_inst|0>>\si{Hz}$ en reposo y $<<belt_f_slack_x|0>>\si{Hz}$ en el ramal flojo para el par máximo. Es una estimación transversal de un tramo libre. Para evaluar resonancia se necesitan las excitaciones del montaje y del engrane.
+
+
+\subsection{Ítems C y D: flechas relativas}
+@F6.5@
+\begin{table}[H]\centering\setlength{\tabcolsep}{4pt}\caption{Flechas $\delta$ [mm] y pendientes $\varphi$ [$10^{-4}$ rad] de cada tramo.}\begin{tabular}{llrrrr}\toprule&&\multicolumn{2}{c}{Estática (pesos)}&\multicolumn{2}{c}{Dinámica ($m_Pa_z=<<deltaPz|1>>\Nw$)}\\\cmidrule(lr){3-4}\cmidrule(lr){5-6}Tramo&Cargas&$\delta$&$\varphi$&$\delta$&$\varphi$\\\midrule Árbol A1&$M_e=<<vsM1|0>>$; $<<vdM1|0>>\Nw\mm$&$<<vsdA1|4>>$&$<<vstA1|3*10000>>$&$<<vddA1|4>>$&$<<vdtA1|3*10000>>$\\Eslabón 1&$F_e=<<vsV|2>>$; $<<deltaPz|1>>\Nw$; $M_e=<<vsM2|0>>$; $<<vdM2|0>>$&$<<vsd1|4>>$&$<<vst1|3*10000>>$&$<<vdd1|4>>$&$<<vdt1|3*10000>>$\\Árbol A2&$M_e=<<vsM2|0>>$; $<<vdM2|0>>\Nw\mm$&$<<vsdA2|4>>$&$<<vstA2|3*10000>>$&$<<vddA2|4>>$&$<<vdtA2|3*10000>>$\\Eslabón 2&$F_e=<<Wp|2>>$; $<<deltaPz|1>>\Nw$; $w=<<W2|2>>\Nw$&$<<vsd2|4>>$&--&$<<vdd2|4>>$&--\\\bottomrule\end{tabular}\end{table}
+Ejemplo desarrollado, eslabón 1 estático:
+\[\delta_1=\frac{<<vsV|2>>\cdot475^3}{3\cdot<<EL|0>>\cdot<<Ix1|0>>}+\frac{<<vsM2|0>>\cdot475^2}{2\cdot<<EL|0>>\cdot<<Ix1|0>>}+\frac{<<W1|2>>\cdot475^3}{8\cdot<<EL|0>>\cdot<<Ix1|0>>}=<<vsd1|4>>\mm\]
+\par Horizontales (emergencia, $F_{t,1}=<<F1x|2>>$, $F_{t,2}=<<F2x|2>>$, $F_{t,P}=<<Fpx|2>>\Nw$): $\delta_{h,A1}=<<dhA1|4>>$, $\delta_{h,1}=<<dh1|4>>$, $\delta_{h,A2}=<<dhA2|4>>$, $\delta_{h,2}=<<dh2|4>>\mm$, $\varphi_{h,1}=<<th1|6>>\si{rad}$.
+
+\subsection{Ítem E: flechas totales}
+@F6.6@
+\begin{align*}\delta_Z(c)&=(\varphi_{A1}L_1+\delta_1)_{est}+(\cdot)_{din}=<<vsc|4>>+<<vdc|4>>=<<dZc|3>>\mm\\\delta_Z(g)&=<<vsg|4>>+<<vdg|4>>=\mathbf{<<dZg|3>>}\mm\end{align*}
+@F6.7@
+\begin{align*}\delta_{XY}(c)&=<<t1|6>>\cdot475+<<dhA1|4>>+<<dh1|4>>=<<dXYc|3>>\mm\\\delta_{XY}(g)&=\underbrace{<<cA1|3>>}_{\text{torsión A1}}+\underbrace{<<cA2|3>>}_{\text{torsión A2}}+\underbrace{<<ccor|3>>}_{\text{correa}}+\underbrace{<<cfl|3>>}_{\text{flexión}}=\mathbf{<<dXYg|3>>}\mm\end{align*}
+Participación: correa <<pccor|1>>\,\%, torsión A1 <<pcA1|1>>\,\%, torsión A2 <<pcA2|1>>\,\%, flexión <<pcfl|1>>\,\%. A estas flechas se suma, en la punta de la herramienta, la del propio eje Z ($\delta_t=<<fZ25|2>>\mm$). Resultantes: $\delta(c)=<<dc|3>>\mm$ y $\delta(g)=<<dg|3>>\mm$. En frenado normal, $\delta_{XY}(g)=<<dXYgn|2>>\mm$.
+\begin{noverif}\textbf{Las flechas no verifican.} Clase 4 admite para prototipo $\delta_{XY}\le1{,}0$ y $\delta_Z\le0{,}5\mm$\dt{6.3}; se obtienen <<dXYg|2>> y <<dZg|2>> mm.\end{noverif}
+
+\subsection{Eslabones: tensiones, diagramas y flechas}
+@F6.8@
+El equilibrio se escribe desde cada corte hacia la punta, con peso propio e inercia distribuidos en cada barra, la masa de la herramienta y la pieza en el extremo, y el transporte de fuerzas y momentos por los desniveles. La convención de los diagramas es $x$ longitudinal, $y$ transversal en planta y $z$ vertical. Las componentes representan el resultante de las cargas del lado de la punta.
+@F6.12@
+En la pose de la Etapa 1 se recuperan $(<<esl_Fx_raiz|1>>;\,<<esl_Fy_raiz|1>>)\,\mathrm N$ y $M_z=<<esl_Mz_raiz|1>>\Nm$ en la raíz. El par en A2 es $<<esl_Mz_A2|1>>\Nm$ con el efecto centrífugo. Para dimensionar la transmisión se usó $<<T2|1>>\Nm$, despreciando el alivio centrífugo.
+\fig{f63_diagramas_eslabon1}{1}{Eslabón BR-01 extendido. Envolvente con frenado de emergencia y carga vertical.}
+\fig{f63_diagramas_eslabon2}{1}{Eslabón BR-02 extendido. El momento en la punta incluye la excentricidad vertical de la carga.}
+@F6.13@
+Se integra con las secciones netas de BR-01 y BR-02, incluidos los taladros y alivios. El giro por torsión usa una aproximación rectangular del tramo aliviado. La flecha vertical se toma con peso y aceleración vertical, sin descontar el alivio centrífugo. El factor estático nominal no incluye concentraciones locales ni fatiga.
+\begin{table}[H]\centering\caption{Resultados analíticos de las secciones de los eslabones. Referencia Al 7075-T6\dt{6.6}.}\begin{tabular}{lrrrrr}\toprule
+Pieza & $\sigma_{\rm VM}$ [MPa] & $n$ & $\Delta L$ [$\mu$m] & $\delta_y$ local [mm] & $|\delta_z|$ local [mm]\\\midrule
+BR-01 & <<esl1_vm|1>> & <<esl1_n|1>> & <<esl1_dx|2*1000>> & <<esl1_dy|3>> & <<esl1_dz_abs|3>>\\
+BR-02 & <<esl2_vm|1>> & <<esl2_n|1>> & <<esl2_dx|2*1000>> & <<esl2_dy|3>> & <<esl2_dz_abs|3>>\\\bottomrule
+\end{tabular}\end{table}
+\begin{noverif}\textbf{Resistencia y rigidez.} Las dos secciones tienen margen estático frente a fluencia. Los eslabones aportan $<<esl_flecha_xy|2>>\mm$ en horizontal y $<<esl_flecha_z|2>>\mm$ en vertical en el punto de carga, incluidos sus giros. El aporte vertical supera los $0{,}5\mm$ admisibles del conjunto. Como estimación conservadora que agrega árboles y correa L se obtienen $<<esl_flecha_xy_cota|2>>\mm$ y $<<esl_flecha_z_cota|2>>\mm$. Las paredes de 15 mm se consideran requisito de los alojamientos.\end{noverif}
+
+\subsection{Árboles y pernos de articulación}
+\fig{f64_arboles_cargas}{1}{Esquemas de los árboles. En A2 el momento de cálculo suma en envolvente el peso, la carga colgante y el voladizo de la correa.}
+@F6.14@
+Se toma SAE 4140 LC\dt{6.17}. En emergencia, A1 tiene $M=<<arb1_M|1>>\Nm$, $T=<<arb1_T|1>>\Nm$ y $V=<<arb1_V|0>>\Nw$. Para A2 se usan $M=<<arb2_M|1>>\Nm$, $T=<<arb2_T|1>>\Nm$ y $V=<<arb2_V|0>>\Nw$. Se fija $n_{\rm objetivo}=<<shaft_target|1>>$ para comparar alternativas estáticas. Se repite con $K_t=2{,}14$ y $K_{ts}=3$ para representar una sección con chavetero\dt{6.18}.
+\begin{table}[H]\centering\caption{Dimensionado nominal de árboles con las cargas actuales.}\begin{tabular}{lrrrr}\toprule
+Árbol & Ø [mm] & $n$ liso & $n$ con chavetero & Ø mín. con chavetero [mm]\\\midrule
+A1 & 30 & <<arb1_n30|2>> & <<arb1_n_ch30|2>> & \\
+A1 & 35 & <<arb1_n35|2>> & <<arb1_n_ch35|2>> & <<arb1_dmin_chaveta|1>>\\
+A1 & 40 & <<arb1_n40|2>> & <<arb1_n_ch40|2>> & \\
+A2 & 20 & <<arb2_n20|2>> & <<arb2_n_ch20|2>> & \\
+A2 & 25 & <<arb2_n25|2>> & <<arb2_n_ch25|2>> & \\
+A2 & 35 & <<arb2_n35|2>> & <<arb2_n_ch35|2>> & <<arb2_dmin_chaveta|1>>\\\bottomrule
+\end{tabular}\end{table}
+El asiento A1 de 35 mm supera el objetivo estático. Un escalón chaveteado de 30 mm sometido a la envolvente completa queda por debajo. En A2 se propone 35 mm nominales, compatibles con el diámetro interior del SKF 7307 BECBP. El modelo de estudio del eje de 35 mm sirve para ubicar apoyos y polea. El montaje definitivo define hombros, radios, ajuste, chaveta y fatiga.
+
+\subsection{Ítem G: frecuencias naturales}
+@F6.9@
+Masas concentradas en (c), $<<mcR|3>>\si{kg}$, y en (g), $<<mgR|3>>\si{kg}$, con las flechas estáticas $<<vsc|4>>$ y $<<vsg|4>>\mm$: $f_{n,Z}$\nm{6.11}$=\mathbf{<<fZ|2>>\si{Hz}}$.
+@F6.10@
+$k_{\theta1}$\nm{6.10}$=G_{ac}J_{A1}/L_{A1}=<<k1|0>>$ y $k_{\theta2}=M_{t,A2}/\theta_2=<<k2|0>>\si{N\,m/rad}$; $I_{11}=<<Ix|4>>$, $I_{12}=<<I12|4>>$, $I_{22}=<<IA2|4>>\si{kg\,m^2}$.
+\[f_{n,1}=\mathbf{<<fXY1|2>>\si{Hz}}\qquad f_{n,2}=<<fXY2|2>>\si{Hz}\]
+Con A1 sola se obtendrían <<fA1|1>> Hz: la correa baja la frecuencia a menos de la mitad.
+\begin{noverif}\textbf{No verifica} el mínimo de 25 Hz de Clase 4\dt{6.4} en ninguno de los dos planos.\end{noverif}
+
+\subsection{Propuesta de mejora}
+\begin{table}[H]\centering\caption{Efecto de rigidizar A1, A2 y la transmisión.}\begin{tabular}{lrrrr}\toprule Variante&$\delta_{XY}(g)$&$\delta_Z(g)$&$f_{n,XY}$&$f_{n,Z}$\\&[mm]&[mm]&[Hz]&[Hz]\\\midrule Actual: A1 $\varnothing35$, A2 $\varnothing25$, correa L&$<<dXYg|2>>$&$<<dZg|2>>$&$<<fXY1|1>>$&$<<fZ|1>>$\\A1 $\varnothing60$, correa L&$<<d60.dXYg|2>>$&$<<d60.dZg|2>>$&$<<d60.fXY1|1>>$&$<<d60.fZ|1>>$\\A1 $\varnothing60$, 8M GT2&$<<m8.dXYg|2>>$&$<<m8.dZg|2>>$&$<<m8.fXY1|1>>$&$<<m8.fZ|1>>$\\A1 $\varnothing70$, A2 $\varnothing40$, 14M GT2&$<<m14.dXYg|2>>$&$<<m14.dZg|2>>$&$<<m14.fXY1|1>>$&$<<m14.fZ|1>>$\\A1 $\varnothing90$, A2 $\varnothing50$, sin correa&$<<dir.dXYg|2>>$&$<<dir.dZg|2>>$&$<<dir.fXY1|1>>$&$<<dir.fZ|1>>$\\\bottomrule\end{tabular}\end{table}
+\fig{f62_flechas}{1}{Contribución de cada elemento a la flecha horizontal.}
+El caso 14M mejora el conjunto, pero sigue fuera de las metas. La alternativa directa reduce la flecha horizontal en el modelo idealizado. La aptitud depende además de la rigidez vertical, de los ejes y de la rigidez torsional del reductor real.
+La evaluación de los eslabones se entrega por cálculo analítico. Las frecuencias de esta etapa son estimaciones del modelo de rigidez con la transmisión L.

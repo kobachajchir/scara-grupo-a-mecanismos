@@ -1,0 +1,306 @@
+{
+  "paginas": 23,
+  "cotas_asociativas": 54,
+  "maestros_sin_cambios": true,
+  "hojas": [
+    {
+      "hoja": "GA-01",
+      "dimensiones_asociativas": 2,
+      "vistas": 3,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GA-02",
+      "dimensiones_asociativas": 0,
+      "vistas": 1,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GA-03",
+      "dimensiones_asociativas": 0,
+      "vistas": 2,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GA-04",
+      "dimensiones_asociativas": 0,
+      "vistas": 1,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GA-05",
+      "dimensiones_asociativas": 0,
+      "vistas": 0,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GA-06",
+      "dimensiones_asociativas": 0,
+      "vistas": 0,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GA-07",
+      "dimensiones_asociativas": 0,
+      "vistas": 2,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-01",
+      "dimensiones_asociativas": 4,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-02",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-03",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-10",
+      "dimensiones_asociativas": 4,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-11",
+      "dimensiones_asociativas": 4,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-12",
+      "dimensiones_asociativas": 4,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-13",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-14",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-15",
+      "dimensiones_asociativas": 4,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-16",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-18",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-19",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-05",
+      "dimensiones_asociativas": 3,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-08",
+      "dimensiones_asociativas": 4,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-09",
+      "dimensiones_asociativas": 4,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    },
+    {
+      "hoja": "GP-21",
+      "dimensiones_asociativas": 0,
+      "vistas": 4,
+      "papel_mm": [
+        210,
+        297
+      ],
+      "papel_nativo_redondeado_mm": [
+        209.90277777777777,
+        297.0388888888889
+      ]
+    }
+  ]
+}

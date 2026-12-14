@@ -1,0 +1,168 @@
+{
+  "source": "Diseno R03 en milimetros",
+  "sheets": [
+    {
+      "code": "BR-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.3,
+          "bounds_mm": [
+            16.074999969999997,
+            107.49999997,
+            183.92500003000004,
+            152.50000003
+          ],
+          "reserved_mm": [
+            7.074999969999997,
+            96.49999997,
+            184.92500003000004,
+            161.50000003
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 559.4999999999998
+            },
+            {
+              "axis": "y",
+              "model_mm": 150.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-01_Eslabon1_R03.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.3,
+          "bounds_mm": [
+            16.074999969999997,
+            65.99999997,
+            183.92500003000004,
+            78.00000003
+          ],
+          "reserved_mm": [
+            7.074999969999997,
+            59.999999970000005,
+            184.92500003000004,
+            87.00000003
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 39.999999999999986
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-01_Eslabon1_R03.ipt"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.13,
+          "bounds_mm": [
+            204.22191911831055,
+            95.1269127812089,
+            275.77808088168945,
+            124.8730872187911
+          ],
+          "reserved_mm": [
+            203.22191911831055,
+            89.1269127812089,
+            276.77808088168945,
+            125.8730872187911
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-01_Eslabon1_R03.ipt"
+        }
+      ],
+      "dimensions": 3
+    },
+    {
+      "code": "BR-02",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.45,
+          "bounds_mm": [
+            12.98749995499998,
+            101.87499995499999,
+            177.01250004500002,
+            158.125000045
+          ],
+          "reserved_mm": [
+            3.9874999549999792,
+            90.87499995499999,
+            178.01250004500002,
+            167.125000045
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 364.5000000000001
+            },
+            {
+              "axis": "y",
+              "model_mm": 125.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-02_Eslabon2_R03.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.45,
+          "bounds_mm": [
+            12.98749995499998,
+            62.574999954999996,
+            177.01250004500002,
+            77.425000045
+          ],
+          "reserved_mm": [
+            3.9874999549999792,
+            56.574999954999996,
+            178.01250004500002,
+            86.425000045
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 32.999999999999986
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-02_Eslabon2_R03.ipt"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.2,
+          "bounds_mm": [
+            208.51616285680294,
+            93.52602746492266,
+            281.4838371431971,
+            126.47397253507734
+          ],
+          "reserved_mm": [
+            207.51616285680294,
+            87.52602746492266,
+            282.4838371431971,
+            127.47397253507734
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-02_Eslabon2_R03.ipt"
+        }
+      ],
+      "dimensions": 3
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "carrera_mm": 0,
+    "pares": [
+      {
+        "a": "Tirante_M8",
+        "b": "Contratuerca_apoyo",
+        "volumen_cm3": 0.05579468552775729
+      },
+      {
+        "a": "Tirante_M8",
+        "b": "Tuerca_apoyo_diafragma",
+        "volumen_cm3": 0.10043043394996298
+      }
+    ]
+  },
+  {
+    "carrera_mm": 3,
+    "pares": [
+      {
+        "a": "Tirante_M8",
+        "b": "Contratuerca_apoyo",
+        "volumen_cm3": 0.05579468552775729
+      },
+      {
+        "a": "Tirante_M8",
+        "b": "Tuerca_apoyo_diafragma",
+        "volumen_cm3": 0.10043043394996298
+      }
+    ]
+  },
+  {
+    "carrera_mm": 6,
+    "pares": [
+      {
+        "a": "Tirante_M8",
+        "b": "Contratuerca_apoyo",
+        "volumen_cm3": 0.05579468552775729
+      },
+      {
+        "a": "Tirante_M8",
+        "b": "Tuerca_apoyo_diafragma",
+        "volumen_cm3": 0.10043043394996298
+      }
+    ]
+  }
+]

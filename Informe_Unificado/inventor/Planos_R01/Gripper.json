@@ -1,0 +1,791 @@
+{
+  "project": "SCARA / Gripper",
+  "date": "01/12/2026",
+  "source": "Etapa 7. Gripper 1L51090 reforzado",
+  "revision": "R01",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Gripper.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Gripper.pdf",
+  "sheets": [
+    {
+      "code": "GR-00",
+      "title": "Gripper 1L51090 y sección del mecanismo",
+      "views": [
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Gripper_1_millon_Refuerzo_Experimental.iam",
+          "position_mm": [
+            51,
+            122
+          ],
+          "scale": 0.29,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "A-A",
+          "section_name": "A",
+          "section_of": "Alzado",
+          "label": "A-A",
+          "position_mm": [
+            131,
+            122
+          ],
+          "scale": 0.29,
+          "section_align": false
+        },
+        {
+          "id": "B-B",
+          "section_name": "B",
+          "section_of": "Alzado",
+          "label": "B-B",
+          "position_mm": [
+            231,
+            117
+          ],
+          "scale": 0.45,
+          "section_align": false,
+          "section_axis": "horizontal",
+          "section_through_mm": [
+            0,
+            0,
+            110
+          ],
+          "section_depth_mm": 10
+        }
+      ],
+      "notes": [
+        "B-B horizontal, z=110 mm desde el origen del CAD; profundidad 10 mm.",
+        "Gripper documentado en reposo. Resorte 1L51090 representado por envolvente."
+      ]
+    },
+    {
+      "code": "GR-01",
+      "title": "Piezas del sistema de apriete",
+      "views": [
+        {
+          "id": "GR-01-1 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Mordaza_1L51090_Refuerzo.ipt",
+          "position_mm": [
+            53,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Mordaza"
+        },
+        {
+          "id": "GR-01-1 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Mordaza_1L51090_Refuerzo.ipt",
+          "position_mm": [
+            53,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-01-2 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Zapata_Contacto_Acero.ipt",
+          "position_mm": [
+            117,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Zapata Contacto Acero"
+        },
+        {
+          "id": "GR-01-2 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Zapata_Contacto_Acero.ipt",
+          "position_mm": [
+            117,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-01-3 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Lengueta_Acero.ipt",
+          "position_mm": [
+            181,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Lengueta Acero"
+        },
+        {
+          "id": "GR-01-3 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Lengueta_Acero.ipt",
+          "position_mm": [
+            181,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-01-4 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Arandela_1L51090_Refuerzo.ipt",
+          "position_mm": [
+            246,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Arandela"
+        },
+        {
+          "id": "GR-01-4 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Arandela_1L51090_Refuerzo.ipt",
+          "position_mm": [
+            246,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Medidas en mm. Pendiente acotado de roscas y tolerancias de fabricación."
+      ]
+    },
+    {
+      "code": "GR-02",
+      "title": "Conos, tirante y guía",
+      "views": [
+        {
+          "id": "GR-02-1 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Bloqueo_Compacto.ipt",
+          "position_mm": [
+            53,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Cono Bloqueo"
+        },
+        {
+          "id": "GR-02-1 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Bloqueo_Compacto.ipt",
+          "position_mm": [
+            53,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-02-2 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Desbloqueo_Compacto.ipt",
+          "position_mm": [
+            117,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Cono Desbloqueo"
+        },
+        {
+          "id": "GR-02-2 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Desbloqueo_Compacto.ipt",
+          "position_mm": [
+            117,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-02-3 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tirante_1L51090.ipt",
+          "position_mm": [
+            181,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Tirante"
+        },
+        {
+          "id": "GR-02-3 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tirante_1L51090.ipt",
+          "position_mm": [
+            181,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-02-4 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Guia_1L51090.ipt",
+          "position_mm": [
+            246,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Guia"
+        },
+        {
+          "id": "GR-02-4 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Guia_1L51090.ipt",
+          "position_mm": [
+            246,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Medidas en mm. Pendiente acotado de roscas y tolerancias de fabricación."
+      ]
+    },
+    {
+      "code": "GR-03",
+      "title": "Soporte y guiado de mordazas",
+      "views": [
+        {
+          "id": "GR-03-1 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Soporte_Compacto_6061.ipt",
+          "position_mm": [
+            53,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Soporte 6061"
+        },
+        {
+          "id": "GR-03-1 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Soporte_Compacto_6061.ipt",
+          "position_mm": [
+            53,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-03-2 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tapa_Brida_Compacta.ipt",
+          "position_mm": [
+            117,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Tapa Brida Compacta"
+        },
+        {
+          "id": "GR-03-2 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tapa_Brida_Compacta.ipt",
+          "position_mm": [
+            117,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-03-3 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_PosY.ipt",
+          "position_mm": [
+            181,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Reten Guia PosY"
+        },
+        {
+          "id": "GR-03-3 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_PosY.ipt",
+          "position_mm": [
+            181,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-03-4 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_NegY.ipt",
+          "position_mm": [
+            246,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Reten Guia NegY"
+        },
+        {
+          "id": "GR-03-4 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_NegY.ipt",
+          "position_mm": [
+            246,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Medidas en mm. Pendiente acotado de roscas y tolerancias de fabricación."
+      ]
+    },
+    {
+      "code": "GR-04",
+      "title": "Interfaz de accionamiento y topes",
+      "views": [
+        {
+          "id": "GR-04-1 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Acople_M12_M8_Compacto.ipt",
+          "position_mm": [
+            62,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Acople M12 M8"
+        },
+        {
+          "id": "GR-04-1 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Acople_M12_M8_Compacto.ipt",
+          "position_mm": [
+            62,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-04-2 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tuerca_Apoyo_Cono_M8.ipt",
+          "position_mm": [
+            148,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Tuerca Apoyo Cono M8"
+        },
+        {
+          "id": "GR-04-2 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tuerca_Apoyo_Cono_M8.ipt",
+          "position_mm": [
+            148,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "GR-04-3 planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tope_Apertura_6mm.ipt",
+          "position_mm": [
+            231,
+            156
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ],
+          "label": "Tope Apertura 6mm"
+        },
+        {
+          "id": "GR-04-3 alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tope_Apertura_6mm.ipt",
+          "position_mm": [
+            231,
+            94
+          ],
+          "scale": 0.28,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Medidas en mm. Pendiente acotado de roscas y tolerancias de fabricación."
+      ]
+    }
+  ]
+}

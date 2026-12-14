@@ -1,0 +1,49 @@
+﻿El estudio Análisis estático:1 ha empezado: 29/8/2026, 18:18:50
+Número de configuraciones: 1
+Malla por defecto: 5138 elementos, 10013 nodos
+Un modelo se separa en sus 2 componentes independientes
+Se ha añadido un muelle de variación no proporcional
+La deformación es grande en comparación con el tamaño del modelo. Verifique que las configuraciones de carga y restricción estén correctamente escaladas.
+Tiempo de solución 0.8
+Tasa de convergencia: 50%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 29/8/2026, 18:18:55
+Tiempo total 0:00:05
+
+El estudio Análisis estático:1 ha empezado: 29/8/2026, 18:23:18
+Número de configuraciones: 1
+Malla por defecto: 5141 elementos, 10063 nodos
+Tiempo de solución 0.8
+Tasa de convergencia: 50%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 29/8/2026, 18:23:21
+Tiempo total 0:00:03
+
+El estudio Análisis estático:1 ha empezado: 29/8/2026, 18:23:55
+Número de configuraciones: 1
+Malla por defecto: 5074 elementos, 9867 nodos
+Tiempo de solución 0.9
+Tasa de convergencia: 50%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 29/8/2026, 18:23:58
+Tiempo total 0:00:03
+
+El estudio Análisis estático:1 ha empezado: 29/8/2026, 18:42:26
+Número de configuraciones: 1
+Malla por defecto: 5245 elementos, 9774 nodos
+Tiempo de solución 0.8
+Tasa de convergencia: 50%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 29/8/2026, 18:42:29
+Tiempo total 0:00:03
+
+El estudio Análisis estático:1 ha empezado: 29/8/2026, 18:45:36
+Número de configuraciones: 1
+Malla por defecto: 3546 elementos, 6808 nodos
+La malla del contacto 3 es demasiado gruesa
+Tiempo de solución 0.6
+Tasa de convergencia: 50%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 29/8/2026, 18:45:39
+Tiempo total 0:00:03
+

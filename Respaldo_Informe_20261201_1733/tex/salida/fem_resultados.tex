@@ -1,0 +1,19 @@
+Geometría STEP de Inventor. Elasticidad lineal con Gmsh y scikit-fem, tetraedros cuadráticos. Se informa el percentil 95 de tensiones medias por elemento y el desplazamiento máximo.
+\begin{longtable}{lrrrr}\toprule Caso & $h$ [mm] & Tetraedros & $u_{\rm máx}$ [mm] & $p95$ [MPa]\\\midrule\endhead\bottomrule\endfoot
+Cordón y tubo & 3,0 & 45918 & 0,0053 & 2,36\\
+Eslabón 1 & 16,0 & 7196 & 0,3355 & 3,82\\
+Eslabón 1 & 12,0 & 11932 & 0,3358 & 3,88\\
+Eslabón 1 & 9,0 & 23864 & 0,3362 & 3,88\\
+Eslabón 2 & 13,0 & 5713 & 0,1096 & 6,80\\
+Eslabón 2 & 10,0 & 10106 & 0,1099 & 5,94\\
+Mordaza & 5,0 & 13181 & 0,4913 & 57,13\\
+Mordaza & 4,0 & 23773 & 0,4950 & 59,00\\
+\end{longtable}
+\begin{itemize}
+\item \textbf{Cordón y tubo.} Pie de brida fijo. Cargas en D2. Holgura de 0,2 mm bajo el tubo para transferir la carga por el filete.
+\item \textbf{Eslabón 1.} Asiento A1 fijo, inercia y peso distribuidos. Fuerzas y momentos de la punta en A2.
+\item \textbf{Eslabón 2.} Asiento A2 fijo, inercia y peso distribuidos. Carga estimada en el extremo Z.
+\item \textbf{Mordaza.} Carro idealmente fijo y carga en el asiento de la zapata.
+\end{itemize}
+Los apoyos fijos idealizan las uniones. Quedan por estudiar el contacto real, el deslizamiento y la fatiga. El percentil de la garganta describe la región muestreada. Una comparación con el cálculo de sección requiere usar la misma métrica.
+\paragraph{Modal del brazo extendido.} Modelo de vigas Euler--Bernoulli con masas distribuidas, masa distal y resortes de articulación. Con 16 elementos por eslabón, resultan 6,48 Hz en planta y 15,24 Hz verticales. En (c) y (g), las flechas XY son 2,14 y 23,50 mm. Las verticales son 0,82 y 1,58 mm. El modal de sólidos queda abierto.

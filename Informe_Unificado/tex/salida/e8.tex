@@ -1,0 +1,73 @@
+\section{Síntesis de resultados}
+{\begin{longtable}{@{}p{.07\linewidth}p{.25\linewidth}p{.43\linewidth}p{.17\linewidth}@{}}\toprule\textbf{Etapa}&\textbf{Elemento}&\textbf{Resultado}&\textbf{Estado}\\\midrule\endhead\bottomrule\endfoot
+1&Cargas&$M_{z,e}=368{,}2$, $M_v=102{,}0$, $M_{f,b}=298{,}8\Nm$; $F_R=765{,}2$, $F_h=517{,}8$, $F_z=195{,}9\Nw$&Base de cálculo\\
+2&Cordón inferior&$\sigma'_w=3{,}52\MPa$; $n_{ZAC}=55{,}1$; fatiga $12{,}0$&Verifica\\
+2&Tubo / agujeros D1&$n=117{,}5$ / $60$&Verifica\\
+3&Juntas D1 / D2&$P_a=1000\kgf\pm30\,\%$; deslizamiento $1{,}72/1{,}62$ (mínimo); $n_{est}=4{,}4/2{,}6$ y $n_{fat}=4{,}8/2{,}9$ (máximo)&Verifica\\
+4&32007X (A1)&$L_{h10}=1\,148\,277\si{h}$; $FS=14{,}3$&Verifica\\
+4&7204B (A2), cota con la correa L&$L_{h10}=567\si{h}$ nominal; $FS=0{,}60$ emergencia (sin correa: 3925 h; $FS=1{,}32$; con la Poly Chain: 773 h, $FS=0{,}65$)&No verifica\\
+4&6206 (eje solar)&$L_{h10}=1{,}1\cdot10^7\si{h}$; $FS=33{,}4$ (radial por desbalance del 20\,\%); con el esquema isostático del eje, $R=1247\Nw$, $L_{h10}=213\,075\si{h}$, $FS=9{,}0$&Verifica\\
+5&Planetario 6:1&Analítico con 90 mm (SAE 4340, 400 HB): $n_H=2{,}32$ (2{,}12 con reparto 1,2), $n_F=9{,}00$. Inventor con SAE 4340 y 90 mm: mínimo $k_N=1{,}71$ y $k_F=2{,}02$ en emergencia con $L_h=10\si{h}$&Verifica\\
+5&Rodamiento de agujas INA NA 6903-XL&$FS=9{,}2$ en emergencia&Verifica\\
+5&Porta-planetario de dos placas (CAD PG-00)&Perno biapoyado $n=5{,}55$; apoyo en la placa $n=83$; 6206 reubicado, sin interferencias&Verifica\\
+5&Reductor: corona, tapa PG-10, puentes PG-11, pernos y ajustes&Corona apretada entre carcasa y tapa: $T_{fr}/T_c=6{,}81$; pernos con DIN 471; asiento del 6206 corregido; sin interferencias&Verifica\\
+5&Chavetas (a) y (b) en Inventor&ISO 2491 A: $S=1{,}16$ / 1,35 (analítico: $n=1{,}38$ / 1{,}69)&Verifica\\
+5&Eje solar (generador de ejes de Inventor)&$\tau=39{,}06\MPa$; $\sigma_{red}=69{,}5\MPa$ (analítico 69{,}3); $n=4{,}67$ frente a SAE 1045 LC&Verifica\\
+5&Chavetas&$n=1{,}38$ / $1{,}69$&Verifica\\
+5&Correa A2: L 225L100 reemplazada por Poly Chain GT Carbon 8MGT-640-36&L: $n_T=0{,}09$. Poly Chain: $P_{\rm cat}/P_{\rm pico}=2{,}89$; $T_{inst}=1107$ a $1208\Nw$ (Gates), $T_2=378\Nw>0$, ramal tenso $+0{,}19\mm$, rigidez 13{,}5 veces la de la L. Inventor (generador de correas): la 225L100 da $c_{PR}=0{,}109$, con la misma $F_t=2256\Nw$ y el mismo entre ejes&Verifica con la Poly Chain\\
+6&Eje Z: BNS 2525&momento $n=1{,}66$ (masa concentrada); $2{,}25$ (tramo móvil)&No verifica\\
+6&Árbol A2 $\varnothing25$ en Inventor&$\sigma_{red}=151{,}9\MPa$, $n=4{,}20$ (analítico 3{,}55; con chavetero 1{,}71, se propone 35~mm)&Verifica\\
+6&Eslabones&$n=57$ / $27$; aporte vertical de los brazos $0{,}64\mm$&Fluencia sí; rigidez no\\
+6&Flechas totales, cota&$\delta_{XY}=15{,}02$; $\delta_Z=1{,}81\mm$ (con la Poly Chain: 5{,}95 / 1{,}81 mm). Inventor: 20,65 / 8,49 mm en el extremo&\textbf{No verifica}\\
+6&Frecuencias&Inventor (adoptado): 7,45 / 8,52 Hz (el modo 2, giro del eslabón 2, coincide con $f_{n,1}$ en 1,3\,\%); analítico: $8{,}4$ / $15{,}0\si{Hz}$; con la Poly Chain, $14{,}1\si{Hz}$ ($\ge25$)&\textbf{No verifica}\\
+7&Gripper: agarre&$N_{\text{mín}}=960\Nw$; $S_g=1{,}64$ (meta propia del grupo: 2)&Verifica\\
+7&Gripper: apertura&$6{,}49$ de 7 bar&Verifica\\
+7&Resorte BS 51090 (Clase 5)&$x_2/L_0=19{,}4\,\%<35\,\%$; estática $n=1{,}66$; Soderberg $n=0{,}96$ (1{,}06 granallado)&Verifica (fatiga en el límite con factores genéricos)\\
+7&Masa del gripper&Gripper $3{,}26$ kg; con eje Z $5{,}92$ kg&\textbf{No cumple} (ver \ref{s:masa})\\
+\end{longtable}}
+\textbf{Conclusión.} El planetario con 90~mm de cara verifica en el cálculo analítico y en Inventor con el material adoptado, con la vida de 10 h para la emergencia. El porta-planetario se rehízo en el CAD con dos placas y verifica; el reductor quedó cerrado con la corona apretada entre carcasa y tapa, los puentes entre placas y la retención de los pernos, y el eje solar verifica también en el generador de ejes de Inventor. La correa L, que tampoco verifica en el generador de correas de Inventor, se reemplaza por la Poly Chain GT Carbon, que verifica por potencia, tensión y rigidez. El rodamiento A2, la rigidez del brazo, las frecuencias y el momento admisible del BNS 2525 quedan fuera de los objetivos. La flecha total simulada en Inventor confirma que el brazo no cumple la rigidez. El gripper conserva su diseño, su resorte verifica por Clase 5, sostiene la pieza con $S_g=1{,}64$ y excede la masa de referencia. Una revisión del gripper cambia la masa de punta, las inercias y las cargas que se usaron para dimensionar el conjunto. El detalle de lo que no verifica, de lo pendiente y del orden de recálculo está en~\ref{sec:pendientes}.
+
+\subsection{Resultados que no verifican, pendientes y próxima iteración}\label{sec:pendientes}
+Se reúnen los resultados que no cumplen los requisitos, las tareas que requieren el modelo CAD, Inventor o datos de fabricante, y las hipótesis a validar, con el orden de recálculo de la próxima iteración. Los valores son los de este informe, calculados con $m_{Zg}=5{,}92\si{kg}$ y, en las Etapas 4 y 6, con la correa L como cota y la Poly Chain adoptada al lado.
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.065\linewidth}>{\raggedright\arraybackslash}p{.13\linewidth}>{\raggedright\arraybackslash}p{.20\linewidth}>{\raggedright\arraybackslash}p{.11\linewidth}>{\raggedright\arraybackslash}p{.20\linewidth}>{\raggedright\arraybackslash}p{.215\linewidth}@{}}\caption{Resultados que no verifican y acción prevista.}\\\toprule\textbf{Etapa}&\textbf{Elemento}&\textbf{Resultado}&\textbf{Requisito}&\textbf{Causa principal}&\textbf{Acción en la próxima iteración}\\\midrule\endfirsthead\toprule\textbf{Etapa}&\textbf{Elemento}&\textbf{Resultado}&\textbf{Requisito}&\textbf{Causa principal}&\textbf{Acción en la próxima iteración}\\\midrule\endhead\bottomrule\endfoot
+4&Rodamientos A2, FAG 7204B en «O»&Con correa L: $L_{h10,\min}=567\si{h}$; $FS_{\min}=0{,}60$. Sin correa: 3925 h; $FS=1{,}32$&$L_{h10}\ge20\,000\si{h}$&Tiro de la correa L (pretensión de 1395 N) amplificado por el voladizo de la polea (2,75 y 1,75 veces); inercia tangencial y centrífuga de la punta a $e_Z=250\mm$&Con la Poly Chain ($T_i=1208\Nw$) queda en 773 h y $FS=0{,}65$; acercar la polea a los apoyos; par con $C\ge43{,}95\si{kN}$ (7206 BECBP: 3256 h; 7307 BECBP: 16\,837 h; ninguno alcanza)\\
+6&Eje Z, THK BNS 2525 (momento admisible)&$n=1{,}66$ (masa concentrada); 2{,}25 (tramo móvil)&3,0 a 4,5&Masa de punta de 5{,}92 kg (guía: 2 kg); ninguno de los tamaños evaluados alcanza&Reducir la masa del gripper, incluir los motores del eje Z y reevaluar el tamaño\\
+6&Eslabones BR-01 y BR-02 (rigidez)&Aporte vertical de 0{,}64 mm (resistencia: $n=57$ / 27, verifica)&$\delta_Z\le0{,}5\mm$ del conjunto&Rigidez de sección de los eslabones R03&Aumentar la rigidez de sección de los eslabones\\
+6&Flechas totales en (g)&$\delta_{XY}=15{,}02\mm$; $\delta_Z=1{,}81\mm$&$\delta_{XY}\le1{,}0\mm$; $\delta_Z\le0{,}5\mm$&Correa (62{,}6\,\%), torsión de A1 (22{,}1\,\%) y de A2 (8{,}5\,\%), eslabones&Ninguna variante de~\ref{sec:mejora} cumple (la mejor da 1{,}13 / 0{,}68 mm): rigidizar a la vez transmisión, árboles y eslabones; con la Poly Chain la flecha baja a 5{,}95 / 1{,}81 mm\\
+6&Frecuencias naturales&Inventor: 7,45 / 8,52 Hz (analítico: 8{,}4 / 15{,}0 Hz)&$\ge25\si{Hz}$&Rigidez torsional de A1, A2 y la correa&Solo la variante directa A1 $\varnothing100$ / A2 $\varnothing60$ supera 25 Hz en Inventor (25,31 Hz, margen del 1\,\%); confirmar con la rigidez del reductor real\\
+7&Masa eje Z + gripper&5{,}92 kg (gripper 3{,}26 kg; BNS 2525 2{,}66 kg sin motores)&2 kg (guía)&Gripper (cilindro, resorte, piezas de acero) y eje Z&Rediseñar el gripper para bajar la masa; cerrar el balance con los motores del eje Z\\\end{longtable}}\stepcounter{table}% las longtable sin título no numeran; estas sí
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.04\linewidth}>{\raggedright\arraybackslash}p{.17\linewidth}>{\raggedright\arraybackslash}p{.13\linewidth}>{\raggedright\arraybackslash}p{.45\linewidth}>{\raggedright\arraybackslash}p{.13\linewidth}@{}}\caption{Pendientes que requieren CAD, Inventor o datos de fabricante (los demás de la revisión anterior quedaron resueltos: ver el Anexo de correcciones).}\\\toprule\textbf{N.º}&\textbf{Pendiente}&\textbf{Origen}&\textbf{Qué hay que hacer}&\textbf{Qué se actualiza}\\\midrule\endfirsthead\toprule\textbf{N.º}&\textbf{Pendiente}&\textbf{Origen}&\textbf{Qué hay que hacer}&\textbf{Qué se actualiza}\\\midrule\endhead\bottomrule\endfoot
+1&Asiento del 7204&6.4&El 7204 exige $\varnothing20$ en A2 y el modelo de rigidez usa $\varnothing25\times50$. No se compatibilizó en esta entrega porque cambia la rigidez de A2 y obliga a recalcular las flechas y las frecuencias; se hace junto con el cambio de rodamientos de A2&6.4, 6.8 a 6.11\\
+2&Posición del motor A2, motores reales y bujes&Etapas 4 y 5&Por decisión del grupo, los motores no se modelan en esta entrega. Quedan como hipótesis el motor genérico (BM-01, MOT-REF), la envolvente de dirección desfavorable del tiro de la correa y la masa de los motores del eje Z&4.3, 4.4, 5.5, 6.2\\
+\end{longtable}}\stepcounter{table}% las longtable sin título no numeran; estas sí
+
+{\small\setlength{\tabcolsep}{3pt}\begin{longtable}{@{}>{\raggedright\arraybackslash}p{.04\linewidth}>{\raggedright\arraybackslash}p{.38\linewidth}>{\raggedright\arraybackslash}p{.13\linewidth}>{\raggedright\arraybackslash}p{.37\linewidth}@{}}\caption{Hipótesis a validar.}\\\toprule\textbf{N.º}&\textbf{Hipótesis}&\textbf{Dónde se usa}&\textbf{Cómo se valida}\\\midrule\endfirsthead\toprule\textbf{N.º}&\textbf{Hipótesis}&\textbf{Dónde se usa}&\textbf{Cómo se valida}\\\midrule\endhead\bottomrule\endfoot
+1&SAE 4340 de 400 HB, $S_c=1088\MPa$ (AGMA grado 1), con el que verifican el analítico e Inventor&5.4&Confirmar material y tratamiento con el proveedor\\
+2&Vida de 10 h para la carga de emergencia de los engranajes&5.4&Cátedra (con 20\,000 h en emergencia, Inventor da $k_F=1{,}32$ en el solar y $k_N=1{,}06$ en la corona)\\
+3&Reparto uniforme de la carga en 90 mm de cara&5.4&$b=45\,M$, muy por encima del rango usual $3p$ a $5p$ (19 a 31 mm, Shigley). Con el perno biapoyado en el porta de dos placas la pendiente baja frente al voladizo; verificar la alineación en el montaje o revisar la geometría\\
+4&Motor genérico de catálogo (brida de 180 mm)&5.5 J&Hoja de datos del motor elegido\\
+5&Rigidez del cordón de la Poly Chain: 280\,500 lb por pulgada de ancho (dato de Gates citado de segunda mano), adoptada&5.7, 6.4, 6.11&Hoja técnica de Gates, si se consigue; la L queda como cota del lado seguro\\
+6&Pose asignada ($\phi_1=80^\circ$; $\phi_2=97{,}5^\circ$) para las cargas y brazo extendido para las flechas&Etapas 1 y 6&Cátedra (Clase 4 pide la pose extendida para el par)\\
+7&Masa de los motores del eje Z no incluida en $m_{Zg}$&Etapa 1, Etapa 7&Balance con los motores reales\\
+8&Centro de masa de la punta a $e_Z=250\mm$ bajo A2&4.3, 6.2&CAD del conjunto eje Z + gripper\\
+9&$950\,^\circ/\mathrm{s}^2$ como desaceleración absoluta&1.3&Cátedra (con la otra lectura: $F_R=856{,}9\Nw$ y pares de 470{,}7 y 140{,}1~N\,m)\\
+10&Paredes de 15 mm de los eslabones R03 como requisito de los alojamientos&6.7&CAD\\
+11&Precarga de 640 N del resorte&7.5&Medición en el montaje\\
+12&Norma del tornillo D1: ISO 8765 es de paso fino y la guía pide M10$\times$1,5 (ISO 4014)&Etapa 3, Anexo D&Cátedra (consulta abierta en el Anexo D)\\
+\end{longtable}}\stepcounter{table}% las longtable sin título no numeran; estas sí
+
+\textbf{Orden de recálculo de la próxima iteración.} Como se indica en la Etapa~7, cualquier cambio del gripper modifica la masa de punta y arrastra todo el cálculo. Orden de recálculo:
+\begin{enumerate}
+\item Gripper: geometría, masa, agarre ($S_g>1$; meta propia, 2) y presión de apertura ($\le7$ bar); sumar los motores del eje Z $\rightarrow$ nueva $m_{Zg}$.
+\item Etapa 1: masas, inercias, $M_{z,n}$ y $M_{z,e}$, fuerzas de inercia, $F_R$, $F_z$, $M_v$ y flectores $M_f$.
+\item Etapa 2: cordón, tubo y agujeros de D1.
+\item Etapa 3: juntas D1 y D2.
+\item Etapa 4: rodamientos A1 y A2 (con la tensión de la Poly Chain, la posición definitiva de la polea y la inercia tangencial y centrífuga de la punta) y 6206.
+\item Etapa 5: planetario (material y ancho definitivos, corrida de Inventor), motor A1 y buje, correa A2, motor A2, árboles y chavetas.
+\item Etapa 6: eje Z (BNS); rigidez de A1, A2, transmisión y eslabones; flechas (analíticas y en Inventor) y frecuencias.
+\item Etapa 7: resorte y presión de apertura con la geometría definitiva.
+\item Síntesis, esta sección y Anexo E.
+\end{enumerate}
+

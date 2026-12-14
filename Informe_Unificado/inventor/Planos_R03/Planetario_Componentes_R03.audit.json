@@ -1,0 +1,259 @@
+{
+  "source": "Geometria nativa de Design Accelerator",
+  "sheets": [
+    {
+      "code": "PG-04 / PG-03 / PG-05 / PG-00",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Planeta Planta",
+          "scale": 0.32,
+          "bounds_mm": [
+            41.23611026383778,
+            237.19999997088001,
+            58.76388973616222,
+            254.80000002911999
+          ],
+          "reserved_mm": [
+            40.23611026383778,
+            231.19999997088001,
+            59.76388973616222,
+            255.80000002911999
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt"
+        },
+        {
+          "id": "Planeta Alzado",
+          "scale": 0.32,
+          "bounds_mm": [
+            96.23611026383779,
+            231.599999968,
+            113.76388973616221,
+            260.40000003200004
+          ],
+          "reserved_mm": [
+            87.23611026383779,
+            225.599999968,
+            114.76388973616221,
+            269.40000003200004
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 89.99999999999997
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt"
+        },
+        {
+          "id": "Planeta Render",
+          "scale": 0.3,
+          "bounds_mm": [
+            153.7707552499889,
+            230.17966214616348,
+            170.22924475001108,
+            261.8203378538366
+          ],
+          "reserved_mm": [
+            152.7707552499889,
+            224.17966214616348,
+            171.22924475001108,
+            262.8203378538366
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt"
+        },
+        {
+          "id": "Solar Planta",
+          "scale": 0.24,
+          "bounds_mm": [
+            46.28678691716401,
+            186.31046695193473,
+            53.71321308283599,
+            193.68953304806527
+          ],
+          "reserved_mm": [
+            45.28678691716401,
+            180.31046695193473,
+            54.71321308283599,
+            194.68953304806527
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt"
+        },
+        {
+          "id": "Solar Alzado",
+          "scale": 0.24,
+          "bounds_mm": [
+            101.28678691716401,
+            171.86799997599996,
+            108.71321308283599,
+            208.13200002400004
+          ],
+          "reserved_mm": [
+            92.28678691716401,
+            165.86799997599996,
+            109.71321308283599,
+            217.13200002400004
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 151.1
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt"
+        },
+        {
+          "id": "Solar Render",
+          "scale": 0.25,
+          "bounds_mm": [
+            158.13281827961367,
+            172.299838185263,
+            165.86718172038633,
+            207.700161814737
+          ],
+          "reserved_mm": [
+            157.13281827961367,
+            166.299838185263,
+            166.86718172038633,
+            208.700161814737
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt"
+        },
+        {
+          "id": "Corona Planta",
+          "scale": 0.25,
+          "bounds_mm": [
+            31.6244999849,
+            117.6244999849,
+            68.37550001509999,
+            154.3755000151
+          ],
+          "reserved_mm": [
+            30.6244999849,
+            111.6244999849,
+            69.37550001509999,
+            155.3755000151
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-05_Corona_R02.ipt"
+        },
+        {
+          "id": "Corona Alzado",
+          "scale": 0.25,
+          "bounds_mm": [
+            86.62449998490001,
+            124.749999975,
+            123.37550001509999,
+            147.250000025
+          ],
+          "reserved_mm": [
+            77.62449998490001,
+            118.749999975,
+            124.37550001509999,
+            156.250000025
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 90.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-05_Corona_R02.ipt"
+        },
+        {
+          "id": "Corona Render",
+          "scale": 0.2,
+          "bounds_mm": [
+            147.29959998792,
+            120.57074443258966,
+            176.70040001208002,
+            151.42925556741034
+          ],
+          "reserved_mm": [
+            146.29959998792,
+            114.57074443258966,
+            177.70040001208002,
+            152.42925556741034
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-05_Corona_R02.ipt"
+        },
+        {
+          "id": "Conjunto Planta",
+          "scale": 0.22,
+          "bounds_mm": [
+            29.143999978,
+            61.143999978,
+            70.85600002199999,
+            102.85600002199999
+          ],
+          "reserved_mm": [
+            28.143999978,
+            55.143999978,
+            71.85600002199999,
+            103.85600002199999
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        },
+        {
+          "id": "Conjunto Alzado",
+          "scale": 0.22,
+          "bounds_mm": [
+            84.14399997800001,
+            61.18799997799999,
+            125.85600002199999,
+            102.81200002199998
+          ],
+          "reserved_mm": [
+            83.14399997800001,
+            55.18799997799999,
+            126.85600002199999,
+            103.81200002199998
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        },
+        {
+          "id": "Conjunto Render",
+          "scale": 0.2,
+          "bounds_mm": [
+            143.03999997999998,
+            61.258446044994265,
+            180.96000002,
+            102.74155395500571
+          ],
+          "reserved_mm": [
+            142.03999997999998,
+            55.258446044994265,
+            181.96000002,
+            103.74155395500571
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        }
+      ],
+      "dimensions": 3
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

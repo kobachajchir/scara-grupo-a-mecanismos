@@ -1,0 +1,74 @@
+\section{Nomenclatura}
+@ANEXO_NOM@
+\clearpage
+\section{Datos y su procedencia}
+@ANEXO_DAT@
+\clearpage
+\section{Fórmulas: de dónde salen y para qué se usan}
+``Equilibrio / derivación propia'' indica que se obtiene planteando equilibrio sobre el diagrama de cuerpo libre correspondiente, en la misma etapa.
+@ANEXO_FOR@
+\subsection*{Investigación, bibliografía y desarrollo propio}
+Entre corchetes, al lado de cada fuente, se indica el origen: \textbf{Cátedra} (clases y guías), \textbf{Bibliografía} (Shigley), \textbf{Investigación} (catálogos y normas buscados por el grupo), \textbf{Conocimiento propio} (fórmulas generales que no están en la teoría de la materia) y \textbf{Desarrollo propio} (deducidas por el grupo a partir de un diagrama). Todo lo que no es de la cátedra es:
+@ANEXO_INV@
+\clearpage
+\section{Fichas de catálogo}
+\subsection*{Rodamientos (catálogo FAG de la cátedra)}
+\begin{tabular}{lrrrrrl}\toprule Rodamiento&$d$ [mm]&$D$ [mm]&$B$ [mm]&$C$ [kN]&$C_0$ [kN]&Observaciones\\\midrule 32007X&35&62&18&46,5&58,5&$e=0{,}45$; $Y=1{,}32$; $Y_0=0{,}73$\\7204B.TVP&20&47&14&13,4&7,65&$\alpha=40^\circ$\\6206&30&62&16&19,3&11,2&\\NA 6902&15&28&23&19,5&25,5&INA, agujas\\\bottomrule\end{tabular}
+\par La tabla de precargas (Clase 8, p.~30) corresponde a la serie 72~C ($\alpha=15^\circ$); se usa para el 7204 porque es la que entrega la cátedra. A confirmar.
+\subsection*{Tornillos (ISO 898-1; Clase 7)}
+\begin{tabular}{lrrrl}\toprule Clase&$S_p$ [MPa]&$\sigma_r$ [MPa]&$\sigma_f$ [MPa]&Uso\\\midrule 8.8&580&800&640&D2, M10 DIN 912 ($k=10$, $d_k=16$)\\12.9&970&1220&1100&D1, M10 ISO 8765 ($s=17$)\\\bottomrule\end{tabular}
+\par ISO 8765 / DIN 960 es de paso \emph{fino} (M10$\times$1 o $\times$1,25); la guía pide M10$\times$1,5, que corresponde a ISO 4014 / DIN 931. A consultar.
+\subsection*{Correas Gates (17611-T), ancho 1 in}
+\begin{tabular}{lrrr}\toprule Tipo&Tensión de trabajo [N]&Rotura, 2 ramales [N]&Módulo [lbf/(in/in)]\\\midrule L Timing&218&9786&29\,500\\H Timing&600&17\,800&88\,000\\5M PowerGrip GT2&712&19\,573&86\,000\\8M PowerGrip GT2&1690&22\,700&110\,000\\14M PowerGrip GT2&2890&34\,700&121\,000\\\bottomrule\end{tabular}
+\par Válido a menos de 300 rpm y con diámetros de polea próximos al mínimo recomendado. Disponible en: \url{https://fab.cba.mit.edu/classes/865.21/topics/mechanical_design/reference/BeltTensileProperties.pdf}
+\subsection*{Husillo estriado THK BNS (515-1E, A15-306/307)}
+\begin{tabular}{lrrrrrrr}\toprule Modelo&$d/d_b$&$P_h$&$C_{0a}$ [kN]&$C_0$ [kN]&$M_A$ [N·m]&$C_{0T}$ [N·m]&rpm\\\midrule BNS 1616&16/11&16&7,2&12,6&67,6&34,3&4200\\BNS 2020&20/14&20&12,3&17,8&118&55,8&3370\\BNS 2525&25/18&25&19,3&25,8&210&103&2690\\\bottomrule\end{tabular}
+\subsection*{Cilindro Festo AEVUZ-50-25-A-P-A (157285)}
+Émbolo 50, vástago 16, carrera 25 mm; 999 N a 6 bar; resorte interno 60 a 45 N; masa 0,560 + 0,072 kg cada 10 mm.
+\subsection*{Resorte Bordignon 1L51090}
+Alojamiento $\varnothing50$, guía $\varnothing25$, $L_0=89\mm$, $k_r=56{,}6\si{N/mm}\pm10\,\%$; larga duración hasta 35\,\% de $L_0$.
+\clearpage
+\section{Modelos, láminas y resultados numéricos}
+\subsection*{E.1 Estudios numéricos}
+\input{fem_resultados}
+\subsection*{E.2 CAD y láminas}
+Los modelos nativos de columna R01, los eslabones BR-01 y BR-02 y el gripper de la Etapa 7 se documentan en láminas A4. La columna usa un origen común entre fundación, bridas y tubo. Las vistas A--A y B--B corresponden al gripper 1L51090. Los planos acotan envolventes, alojamientos y datos nominales de montaje. Para fabricación quedan por definir tolerancias, designaciones de rosca, asientos y acabados.
+\subsection*{E.3 Decisiones de diseño y consultas}
+\begin{enumerate}
+\item Ajustar las fijaciones D1 al M10$\times$1,5 clase 12.9 del Grupo A y resolver la designación ISO 8765. Completar la interfaz de la caja con la brida D2 y el anclaje al suelo.
+\item Solar y planetas. Verificar corrección compensada, interferencia de dientes y un contacto de al menos 1,5. Actualizar el generador y la chaveta (b) de la conexión al motor.
+\item Sustituir el rodamiento de A2 y ajustar el árbol cuando se cierre la transmisión. Cotejar tensión de montaje, forma constructiva, apoyos, rigidez y espacio de las poleas candidatas.
+\item Redimensionar el eje Z, volver a calcular con su masa y definir el alojamiento correspondiente.
+\item Completar el FEM de contacto con precarga de las juntas y el modelo modal de sólidos, incluida la rigidez de las juntas. Completar el detalle de fuerzas sobre los conos y correlacionar el agarre del gripper con las deformaciones y los ensayos de montaje.
+\end{enumerate}
+\clearpage
+\section{Respuesta a las correcciones de la cátedra}
+{\begin{longtable}{@{}p{.40\linewidth}p{.44\linewidth}p{.10\linewidth}@{}}\toprule\textbf{Corrección}&\textbf{Qué se hizo}&\textbf{Estado}\\\midrule\endhead\bottomrule\endfoot
+Suma vectorial en el plano superior&Etapa 1: componentes, polígono y resultante&Hecho\\
+Pasos salteados&Cada cálculo: fórmula, datos, reemplazo y resultado&Hecho\\
+Unidades y fórmulas&Unidades en todos los resultados; fórmula general antes de usarla&Hecho\\
+Consideraciones y cargas despreciadas&Recuadro de hipótesis en cada etapa&Hecho\\
+Medidas en los esquemas&Esquemas nuevos acotados&Hecho\\
+Momento de vuelco ($\approx126$), gráfico&Composición vectorial del peso y $\vec F_R$; $<<Mb|1>>\Nm$&Hecho\\
+Aproximación del estado de cargas&Reducción al plano superior, diagrama de flectores y comparación de criterios&Hecho\\
+Características del FEM; desviación $\le10\,\%$; malla fina en la soldadura&Anexo E.1, cordón y brida D1 en Inventor&Parcial\\
+Nomenclatura&Tabla por etapa y Anexo A; símbolos únicos&Hecho\\
+Esquemas de juntas&Etapa 3&Hecho\\
+Precargas por los momentos&F3.7, $P_a=500\kgf$&Hecho\\
+Valores cambiados ($M_v$)&Motor de cálculo único; tres flectores con símbolos distintos&Hecho\\
+Trazabilidad&Numeración N, D y F&Hecho\\
+Unificar flechas&Un solo método en la Etapa 6&Hecho\\
+Video o esquema del gripper&Cortes, secuencia y video existente&Hecho / Inventor\\
+Verificar engranajes con Inventor&Analítico nominal y emergencia, ambos pares&Inventor\\
+No mezclar variables (aceleraciones)&$\alpha_n$, $\alpha_e$, $a_z$, $\alpha_r$, $\alpha_k$, $\alpha_{en}$ separadas&Hecho\\
+Correas: cálculo y constantes&Datos Gates, par con los dos eslabones y alternativas&Hecho\\
+Referencias de datos&Anexo B&Hecho\\
+Sección de anexos&Anexos A a F&Hecho\\
+Modal en Inventor&Modelo acoplado de vigas y solución analítica&Parcial\\
+De dónde salen las fórmulas / anexo de fórmulas&Recuadro F con página y Anexo C&Hecho\\
+Eslabones: alargamiento y flexión&Etapa 6, eslabones BR-01/02&Parcial\\
+Bujes de motor $\ge15$ mm&Pared nominal reservada en los alojamientos&Estudio\\
+Planos individuales y de subconjuntos&A4 para columna, eslabones y gripper&Parcial\\
+Justificar actuador Z&Comparación, THK BNS 2525 y vistas&Hecho\\
+\end{longtable}}
+

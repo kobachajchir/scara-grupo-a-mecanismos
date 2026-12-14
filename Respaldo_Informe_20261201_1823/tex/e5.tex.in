@@ -1,0 +1,84 @@
+\section{Etapa 5: Reductor planetario (A1) y correa dentada (A2)}
+@INICIO5@
+\begin{hip}\begin{itemize}
+\item Corona fija, entrada por el solar y salida por el porta-planetarios; tres planetas a 120° con reparto uniforme.
+\item Dos estados: \textbf{nominal} (frenado normal, $M_{z,n}$), para vida; y \textbf{emergencia} ($M_{z,e}$), para resistencia.
+\item Se desprecian las pérdidas en el equilibrio de fuerzas y se incorporan en la selección del motor.
+\end{itemize}\end{hip}
+
+\subsection{A) a F) Geometría}
+@F5.1@
+Datos: $Z_c=65$\dt{5.2}, $K=5$\dt{5.3}. \quad $Z_s=65/5=\mathbf{13}$; $Z_p=(65-13)/2=\mathbf{26}$; $i_t$\nm{5.6}$=13/(13+65)=\mathbf{1/6}$. Relaciones parciales: $i_{c/p}=Z_c/Z_p=2{,}5$; $i_{s/p}=Z_s/Z_p=0{,}5$ (entrada/salida; el solar reduce 2:1).
+\par\textbf{Montaje.} Coaxialidad: $Z_s+2Z_p=13+52=65=Z_c$ \checkmark. Armado con tres planetas: $(Z_s+Z_c)/3=26$, entero \checkmark.
+@F5.2@
+\begin{table}[H]\centering\caption{Dimensiones de los engranajes [mm], $M=2\mm$\dt{5.1}.}\begin{tabular}{lrrrr}\toprule&$Z$&$D_p$&$D_e$&$D_i$\\\midrule Solar&13&$<<Dps|0>>$&$<<Des|0>>$&$<<Dis|2>>$\\Planeta&26&$<<Dpp|0>>$&$<<Dep|0>>$&$<<Dip|2>>$\\Corona (interna)&65&$<<Dpc|0>>$&$<<Dec|0>>$&$<<Dic|2>>$\\\bottomrule\end{tabular}\end{table}
+Distancia entre centros: $I$\nm{5.8}$=2(13+26)/2=39\mm$. El dedendum es $1{,}16\,M$ (Clase 9, p.~18).
+@F5.5@
+\[Z_{\text{mín}}=\frac{2}{\operatorname{sen}^220^\circ}=<<Zmin|2>>>13\ \Rightarrow\ \text{hay socavado};\qquad x_{cp}=1-\frac{13}{<<Zmin|2>>}=<<xmin|3>>\]
+El círculo interior del solar ($R_i=<<Ris|2>>\mm$) queda por debajo del círculo base ($<<Rbs|2>>\mm$), lo que confirma el socavado. Se debe tallar con corrección de perfil $x_{cp}\ge<<xmin|2>>$. \textbf{El CAD tiene $D_e=30\mm$, o sea sin corrección}: hay que regenerar el solar y el planeta en Inventor con desplazamiento compensado para no cambiar $I$.
+
+\subsection{G), H) Fuerzas, momentos y velocidades}
+@F5.3@
+\begin{table}[H]\centering\caption{Dinámica del planetario.}\begin{tabular}{llrr}\toprule Magnitud&Unidad&Nominal&Emergencia\\\midrule$M_{t(pp)}$ (salida)&N·m&$<<Mn|2>>$&$<<Mz|2>>$\\$M_{t(s)}=M_{t(pp)}/6$&N·m&$<<Mtsn|3>>$&$<<Mtse|3>>$\\Reacción en corona $M_{t(pp)}-M_{t(s)}$&N·m&$<<Mcorn|2>>$&$<<Mcore|2>>$\\$f_1=M_{t(s)}/(3\cdot13\mm)$&N&$<<f1n|1>>$&$<<f1e|1>>$\\Radial $f_1\tan20^\circ$&N&$<<fradn|1>>$&$<<frade|1>>$\\$F_n=f_1/\cos20^\circ$&N&$<<Fnn|1>>$&$<<Fne|1>>$\\$f_3=2f_1$ (perno)&N&$<<f3n|1>>$&$<<f3e|1>>$\\\bottomrule\end{tabular}\end{table}
+@F5.4@
+$\omega_s$\nm{5.10}$=6\cdot<<w1|4>>=<<ws|3>>\si{rad/s}$ (<<ns|1>> rpm); $\omega_p=\frac{13}{2\cdot26}\cdot<<ws|3>>=<<wp|3>>\si{rad/s}$ (<<np|1>> rpm); corona, 0.
+\fig{f51_planetario}{.95}{Fuerzas sobre un planeta y medidas principales (mm).}
+\textbf{Rodamiento de agujas NA 6902}\dt{5.10,5.23}: $FS=25{,}5/<<f3e|4*0.001>>=<<FSNA|1>>$ en emergencia; $L_{h10}=<<LhNA|0>>\si{h}$ en nominal, con \fr{4.4} y exponente 10/3.
+
+\subsection{I) Resistencia de los engranajes}
+Material: SAE 4340\dt{5.6} laminado en caliente, 401 HB (Clase 7, p.~23); se toma 400 HB. Tensiones admisibles AGMA grado 1: $S_t=<<St|1>>\MPa$\dt{5.12} y $S_c=<<Sc|0>>\MPa$\dt{5.22}.
+@F5.6@
+\[\text{Emergencia, solar: }\sigma_L=\frac{<<f1e|1>>}{28\cdot2\cdot0{,}261}=<<sLse|2>>\MPa,\ n=<<nFse|2>>\qquad\text{planeta: }\sigma_L=<<sLpe|2>>\MPa,\ n=<<nFpe|2>>\]
+@F5.7@
+Datos: $E=<<Eeng|0>>\MPa$, $\nu=0{,}29$\dt{5.13}; $\rho_s=13\operatorname{sen}20^\circ=<<ros|3>>$, $\rho_p=<<rop|3>>$, $\rho_c=<<roc|3>>\mm$.
+\begin{align*}\text{solar--planeta: }\sigma_H&=\sqrt{\frac{<<Fne|1>>}{\pi\cdot28}\cdot<<Eest|0>>\left(\frac{1}{<<ros|3>>}+\frac{1}{<<rop|3>>}\right)}=<<sHspe|1>>\MPa&n&=\frac{<<Sc|0>>}{<<sHspe|1>>}=<<nHspe|2>>\\\text{planeta--corona: }\sigma_H&=\sqrt{\frac{<<Fne|1>>}{\pi\cdot28}\cdot<<Eest|0>>\left(\frac{1}{<<rop|3>>}-\frac{1}{<<roc|3>>}\right)}=<<sHpce|1>>\MPa&n&=<<nHpce|2>>\end{align*}
+\begin{table}[H]\centering\caption{Seguridad de los engranajes a velocidad nominal (<<ns|0>> rpm en el solar).}\begin{tabular}{lrrrr}\toprule&\multicolumn{2}{c}{Par nominal}&\multicolumn{2}{c}{Emergencia}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}Verificación&$\sigma$ [MPa]&$n$&$\sigma$ [MPa]&$n$\\\midrule Flexión solar&$<<sLsn|1>>$&$<<nFsn|1>>$&$<<sLse|1>>$&$<<nFse|2>>$\\Flexión planeta&$<<sLpn|1>>$&$<<nFpn|1>>$&$<<sLpe|1>>$&$<<nFpe|2>>$\\Contacto solar--planeta&$<<sHspn|1>>$&$<<nHspn|2>>$&$<<sHspe|1>>$&$<<nHspe|2>>$\\Contacto planeta--corona&$<<sHpcn|1>>$&$<<nHpcn|2>>$&$<<sHpce|1>>$&$<<nHpce|2>>$\\\bottomrule\end{tabular}\end{table}
+Gobierna el contacto solar--planeta. Clase 4 (p.~7) pide entre 1,5 y 2,5 sobre el par pico. El cálculo de contacto de <<nHspe|2>> queda por debajo de la meta mínima de 1,5.
+
+Se propone $x_s=+<<x_gear_sun|2>>$, $x_p=<<x_gear_planet|2>>$ y $x_c=<<x_gear_ring|2>>$. La suma externa y la diferencia interna son nulas, de modo que se preserva el entrecentro nominal de 39 mm en ambos pares. La longitud geométrica de contacto da recubrimientos <<gear_eps_sp|2>> (solar--planeta) y <<gear_eps_pc|2>> (planeta--corona). Con la misma aproximación de Hertz y material, alcanzar 1,5 por aumento de ancho requiere aproximadamente <<gear_w_min|1>> mm, frente a 56 mm actuales. Esta estimación orienta el rediseño de caja y dentado. Quedan por calcular distribución de carga entre planetas, interferencia y factores del perfil corregido.
+\begin{inventor}Generador de engranajes: solar--planeta y planeta--corona, a <<ns|0>> rpm, con par nominal ($<<Mtsn|2>>\Nm$ en el solar) y de emergencia ($<<Mtse|2>>\Nm$), SAE 4340, vida 20\,000 h, $x_{cp}\ge<<xmin|2>>$ en el solar. Agregar el informe y capturas.\end{inventor}
+
+\subsection{J) Motor del eje A1}
+@F5.8@
+Datos: $N_r=6$, $\eta=0{,}95$, fricción 15\,\%\dt{5.14}.
+\[T_{mot,n}\text{\nm{5.14}}=\frac{1{,}15\cdot<<Mn|2>>}{6\cdot0{,}95}=<<Tmotn|2>>\Nm\qquad T_{mot,e}=\frac{1{,}15\cdot<<Mz|2>>}{6\cdot0{,}95}=\mathbf{<<Tmote|2>>}\Nm\text{ (pico)}\]
+$n_{mot}=<<ns|0>>\si{rpm}$ y $P_{pico}=<<Mz|2>>\cdot<<w1|4>>=<<Pote|0>>\si{W}$. Inercia reflejada: $<<It|4>>/36=<<Irefl|4>>\si{kg\,m^2}$, por lo que el rotor debe tener al menos $<<Irot|4>>\si{kg\,m^2}$ para cumplir $\le10$.
+
+\subsection{Árboles y chavetas}
+\textbf{Ubicación de la chaveta (b).} La Guía N.º~5, p.~3, la dibuja entre el solar y su eje. Con los datos del Grupo A el solar tiene $D_i=<<Dis|2>>\mm$, y en ese diámetro no entran un eje de 20 mm y un chavetero de 6 mm. Por eso el solar se talla \textbf{integral con su eje} y la chaveta (b) se pasa al acople con el motor, con el mismo par.
+
+
+El árbol porta-planetario se verificó con el generador de ejes de Inventor (informe del 23/10/2026): $\sigma_{red}=144\MPa$ en la punta roscada y coeficiente $637/144=4{,}4$ con SAE 4140 LC ($65\si{kgf/mm^2}$, Clase 7, p.~23). Como control, en $\varnothing30\mm$ la torsión da $16M_{z,e}/(\pi30^3)=<<tA1|1>>\MPa$.
+@F5.9@
+Datos: chavetas\dt{5.8}, diámetros\dt{5.15}, SAE 1045 LC ($\sigma_f=<<sf45|1>>\MPa$)\dt{2.7}.
+\begin{table}[H]\centering\caption{Chavetas en emergencia.}\begin{tabular}{lrrrrrrr}\toprule&$M_t$ [N·m]&$d$&$F$ [N]&$l_{ch}$&$\tau_{ch}$&$\sigma_{ch}$&$n_{\text{mín}}$\\\midrule (a) $8\times5\times50$&$<<Mz|1>>$&30&$<<Fka|0>>$&$<<lka|0>>$&$<<tka|1>>$&$<<ska|1>>$&$\mathbf{<<nska|2>>}$\\(b) $6\times4\times22$&$<<Mtse|2>>$&20&$<<Fkb|0>>$&$<<lkb|0>>$&$<<tkb|1>>$&$<<skb|1>>$&$\mathbf{<<nskb|2>>}$\\\bottomrule\end{tabular}\end{table}
+Gobierna el aplastamiento. El diámetro en la chaveta (a) es 30 mm (medido en el CAD); la forma A tiene extremos redondos, de modo que la longitud útil es $L_{ch}-b_{ch}$.
+
+\subsection{Correa dentada del eje A2}
+\begin{hip}\begin{itemize}\item Transmite por dientes: no se usa Euler--Prony (Clase 10, p.~9), que es para correas por fricción.
+\item Constantes tomadas de Gates para correa L de 1 in, neopreno con cordón de vidrio, a menos de 300 rpm (la polea motriz gira a <<nm2|0>> rpm).
+\item Se evalúa la correa normalizada 225L100 de la guía; el entre ejes resulta de ella.\end{itemize}\end{hip}
+\textbf{Por qué hay un término de acople.} La guía indica que desaceleran \emph{los dos} eslabones (``Eslabones 1 y 2''). Al frenar A1, el punto A2 también se acelera y arrastra al eslabón 2; el eje A2 tiene que equilibrar esa inercia además de la propia.
+@F5.10@
+\begin{align*}I_{A2}\text{\nm{5.17}}&=\frac13\cdot<<m2|4>>\cdot0{,}275^2+<<mp|2>>\cdot0{,}275^2=<<IA2|4>>\si{kg\,m^2}\\I_{ac}&=(<<m2|4>>\cdot0{,}1375+<<mp|2>>\cdot0{,}275)\cdot0{,}475\cdot\cos17{,}5^\circ=<<Icc|4>>\si{kg\,m^2}\\M_{t,A2,e}&=(<<IA2|4>>+<<Icc|4>>)\cdot<<ae|4>>=<<T2s|2>>+<<T2c|2>>=\mathbf{<<T2|2>>}\Nm\\M_{t,A2,n}&=(<<IA2|4>>+<<Icc|4>>)\cdot<<an|4>>=<<T2n|2>>\Nm\end{align*}
+Con los 2 kg de la guía, el mismo frenado simultáneo da $<<guia.T2|2>>\Nm$. El arrastre centrífugo de A1 alivia <<T2cen|1>> N·m mientras hay velocidad; se desprecia, del lado seguro.
+@F5.11@
+Datos: $Z_m=15$, $Z_e=30$\dt{5.17}, $p_b=9{,}525\mm$.
+\begin{align*}i&=15/30=0{,}5&D_{p,m}&=\frac{15\cdot9{,}525}{\pi}=<<Dm|2>>\mm&D_{p,e}&=<<De2|2>>\mm\\F_{t,e}\text{\nm{5.20}}&=\frac{2\cdot<<T2|1*1000>>}{<<De2|2>>}=\mathbf{<<Fte|1>>}\Nw=<<Ftekgf|2>>\kgf&F_{t,n}&=<<Ftn|1>>\Nw=<<Ftnkgf|2>>\kgf&V_t&=<<w2rel|4>>\cdot<<Rp2|5*0.001>>=<<Vt|3>>\si{m/s}\end{align*}
+@F5.12@
+Con $L_p=60\cdot9{,}525=571{,}5\mm$\dt{5.21}: $C_b$\nm{5.19}$=<<C|2>>\mm$, $L_r=<<Lr|2>>\mm$, $\theta_c=<<thg|1>>^\circ$ y $z_{en}=<<zm|2>>\ge6$ dientes engranados, por lo que no hay reducción de capacidad.
+\fig{f52_correa}{1.0}{Geometría de la transmisión (mm).}
+@F5.13@
+Datos: $T_{adm}=218\Nw$\dt{5.18}; rotura mínima por ramal $9786/2=<<Frot|0>>\Nw$\dt{5.20}.
+\[\text{Normal: }n_{cor}=\frac{218}{<<Ftn|1>>}=\mathbf{<<ncn|2>>}\qquad\text{Emergencia: }n_{cor}=\frac{218}{<<Fte|1>>}=\mathbf{<<nce|2>>}\qquad\text{a rotura: }\frac{<<Frot|0>>}{<<Fte|1>>}=<<nrot|1>>\]
+\begin{noverif}\textbf{La correa L de 25,4 mm no verifica}, ni en frenado normal (<<ncn|2>>) ni en emergencia (<<nce|2>>): la tracción de emergencia es <<xrec|1>> veces la de trabajo recomendada. Frente a la rotura queda <<nrot|1>>. Si se considerara sólo el eslabón 2, con A1 quieto, daría <<ncsn|2>> en normal y <<ncs|2>> en emergencia.\end{noverif}
+\begin{table}[H]\centering\caption{Alternativas de transmisión con poleas redimensionadas. Capacidad de trabajo de Gates 17611-T, por 25,4 mm de ancho.}\begin{tabular}{lrrrr}\toprule
+Tipo & Dientes motor/A2 & $C$ [mm] & $F_{t,e}$ [N] & $n_{e}$\\\midrule
+225L100 & 15/30 & <<C|0>> & <<Fte|0>> & <<nce|2>>\\
+8M GT2, 800 mm & 24/48 & <<m8.C|0>> & <<m8.Fte|0>> & <<m8.nce|2>>\\
+14M GT2, 1400 mm & 28/56 & <<m14.C|0>> & <<m14.Fte|0>> & <<m14.nce|2>>\\\bottomrule
+\end{tabular}\end{table}
+La construcción de referencia de la tabla es neopreno con cordones de fibra de vidrio. Para el modelo de rigidez se usan 29\,500, 110\,000 y 121\,000 lbf por unidad de deformación, respectivamente, con ancho de 25,4 mm. Se conserva L como caso de cátedra y se reserva 14M para comparar capacidad y rigidez. Su implantación requiere resolver diámetros, espacio, montaje, tensión de instalación y rodamientos. La 8M queda con margen mínimo. En la Etapa 6 se cuantifican las deformaciones.
+
+\textbf{Motor A2:} $T_{mot}=1{,}15\cdot<<T2|2>>/(2\cdot0{,}95)=<<Tm2r|2>>\Nm$ (pico), $\omega=<<wm2|2>>\si{rad/s}$ (<<nm2|0>> rpm), $P=<<Pm2|0>>\si{W}$.
+\begin{inventor}Módulo de correas síncronas: $Z_m=15$, $Z_e=30$, L, 25,4 mm, 225L100, $<<Pm2|0>>\si{W}$ a <<nm2|0>> rpm.\end{inventor}

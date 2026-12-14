@@ -1,0 +1,679 @@
+\section{Nomenclatura}
+\needspace{9\baselineskip}\subsection*{Etapa 1: Cinemática, dinámica y cargas}
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{N1.1}{}1.1 & $m_c$ & masa de la carga a manipular & kg\\
+\hypertarget{N1.2}{}1.2 & $m_{Zg}$ & masa asignada a eje Z + gripper & kg\\
+\hypertarget{N1.3}{}1.3 & $m_P$ & masa concentrada en la punta $P$ & kg\\
+\hypertarget{N1.4}{}1.4 & $R_{\text{máx}},R_{\text{mín}}$ & radios máximo y mínimo de trabajo & mm\\
+\hypertarget{N1.5}{}1.5 & $\lambda_1,\lambda_2$ & densidades lineales de los eslabones & kg/m\\
+\hypertarget{N1.6}{}1.6 & $L_1,L_2$ & longitudes de los eslabones & mm\\
+\hypertarget{N1.7}{}1.7 & $m_1,m_2$ & masas de los eslabones & kg\\
+\hypertarget{N1.8}{}1.8 & $\omega_1,\omega_2$ & velocidades angulares absolutas de los eslabones & rad/s\\
+\hypertarget{N1.9}{}1.9 & $\alpha_n$ & desaceleración angular \textbf{normal} & rad/s$^2$\\
+\hypertarget{N1.10}{}1.10 & $\alpha_e$ & desaceleración angular de \textbf{emergencia} & rad/s$^2$\\
+\hypertarget{N1.11}{}1.11 & $\phi_1,\phi_2$ & ángulos absolutos de los eslabones desde $X$ & $^\circ$\\
+\hypertarget{N1.12}{}1.12 & $d_1,d_2,d_P$ & distancias del eje A1 a $G_1$, $G_2$ y $P$ & mm\\
+\hypertarget{N1.13}{}1.13 & $I_1,I_2,I_P$ & inercias de cada cuerpo respecto de A1 & kg·m$^2$\\
+\hypertarget{N1.14}{}1.14 & $I_{A1}$ & inercia total respecto de A1 & kg·m$^2$\\
+\hypertarget{N1.15}{}1.15 & $M_{z,n}$ & par en A1 con frenado normal & N·m\\
+\hypertarget{N1.16}{}1.16 & $M_{z,e}$ & par en A1 con frenado de emergencia & N·m\\
+\hypertarget{N1.17}{}1.17 & $F_{t,i}$ & fuerza de inercia tangencial de la masa $i$ & N\\
+\hypertarget{N1.18}{}1.18 & $F_{c,i}$ & fuerza centrífuga de la masa $i$ & N\\
+\hypertarget{N1.19}{}1.19 & $\vec F_t,\vec F_R$ & resultantes tangencial y total en planta & N\\
+\hypertarget{N1.20}{}1.20 & $F_h$ & fuerza horizontal de diseño & N\\
+\hypertarget{N1.21}{}1.21 & $F_z$ & fuerza axial (peso) & N\\
+\hypertarget{N1.22}{}1.22 & $M_v$ & momento de vuelco \textbf{sólo por peso} & N·m\\
+\hypertarget{N1.23}{}1.23 & $h$ & distancia del plano superior al cordón inferior & mm\\
+\hypertarget{N1.24}{}1.24 & $M_{f,b}$ & momento flector total en el cordón inferior & N·m\\
+\hypertarget{N1.25}{}1.25 & $M_{f,D1}$ & momento flector en la junta D1 & N·m\\
+\hypertarget{N1.26}{}1.26 & $g$ & aceleración de la gravedad & m/s$^2$\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 2: Soldadura y sección crítica}
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{N2.1}{}2.1 & $h_w$ & cateto del filete & mm\\
+\hypertarget{N2.2}{}2.2 & $a_w$ & garganta del filete & mm\\
+\hypertarget{N2.3}{}2.3 & $r_i,r_e$ & radios interior y exterior de la sección resistente & mm\\
+\hypertarget{N2.4}{}2.4 & $A_w$ & área resistente del cordón & mm$^2$\\
+\hypertarget{N2.5}{}2.5 & $J_{p,w},J_{x,w}$ & momentos de inercia polar y axial del cordón & mm$^4$\\
+\hypertarget{N2.6}{}2.6 & $\tau_t,\tau_c$ & tensiones de corte por torsión y por corte directo & MPa\\
+\hypertarget{N2.7}{}2.7 & $\sigma_{fl},\sigma_{ax}$ & tensiones normales por flexión y axial & MPa\\
+\hypertarget{N2.8}{}2.8 & $\sigma'_w$ & tensión equivalente de Von Mises en el cordón & MPa\\
+\hypertarget{N2.9}{}2.9 & $\sigma_{f(s)},\sigma_{f(e)}$ & fluencia en la ZAC y del electrodo & MPa\\
+\hypertarget{N2.10}{}2.10 & $n_{ZAC},n_{MA}$ & coeficientes de seguridad en ZAC y metal de aporte & --\\
+\hypertarget{N2.11}{}2.11 & $R_{bc},N_b$ & radio del círculo de pernos y cantidad de tornillos & mm; --\\
+\hypertarget{N2.12}{}2.12 & $V_{M_z},V_{F_R},V_b$ & cortes por tornillo: por $M_{z,e}$, por $F_R$ y total & N\\
+\hypertarget{N2.13}{}2.13 & $d_a,w_a,t_b$ & diámetro del agujero, ancho del ligamento y espesor de brida & mm\\
+\hypertarget{N2.14}{}2.14 & $K_{t}$ & factor teórico de concentración en el agujero & --\\
+\hypertarget{N2.15}{}2.15 & $\sigma_{nom},\sigma_{\text{máx}},\sigma_{apl}$ & tensiones nominal, máxima local y de aplastamiento & MPa\\
+\hypertarget{N2.16}{}2.16 & $A_{tb},J_{p,tb}$ & área y momento polar del tubo & mm$^2$; mm$^4$\\
+\hypertarget{N2.17}{}2.17 & $h_b$ & distancia del centro del agujero al borde de la brida & mm\\
+\hypertarget{N2.18}{}2.18 & $k_h$ & aumento de $K_t$ por holgura entre perno y agujero & --\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 3: Juntas atornilladas}
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{N3.1}{}3.1 & $d_e,d_m,p_r$ & diámetros exterior y medio, y paso de la rosca & mm\\
+\hypertarget{N3.2}{}3.2 & $\psi$ & ángulo de hélice de la rosca & $^\circ$\\
+\hypertarget{N3.3}{}3.3 & $\alpha_r$ & semiángulo del filete de rosca & $^\circ$\\
+\hypertarget{N3.4}{}3.4 & $\alpha_k$ & ángulo del cono de presión & $^\circ$\\
+\hypertarget{N3.5}{}3.5 & $L,t_x$ & longitud de agarre y altura de cada cono & mm\\
+\hypertarget{N3.6}{}3.6 & $S$ & diámetro de apoyo de la cabeza & mm\\
+\hypertarget{N3.7}{}3.7 & $A_T$ & área resistente del tornillo & mm$^2$\\
+\hypertarget{N3.8}{}3.8 & $E_T,E_{pl}$ & módulos elásticos de tornillo y placas & kgf/mm$^2$\\
+\hypertarget{N3.9}{}3.9 & $K_T,K_x,K_P,K_S$ & rigideces: tornillo, un cono, placas y sistema & kgf/mm\\
+\hypertarget{N3.10}{}3.10 & $r$ & relación de deformación de la junta & --\\
+\hypertarget{N3.11}{}3.11 & $W$ & carga externa por tornillo & kgf\\
+\hypertarget{N3.12}{}3.12 & $P_i,P_{req},P_a$ & precarga mínima por $W$, requerida por fricción y adoptada & kgf\\
+\hypertarget{N3.13}{}3.13 & $W_T,W_P,W_s$ & cargas absorbidas por tornillo y placas, y de separación & kgf\\
+\hypertarget{N3.14}{}3.14 & $P_T,P_P$ & fuerza en el tornillo y residual en placas & kgf\\
+\hypertarget{N3.15}{}3.15 & $\delta_T,\delta_P,\delta,\delta_S$ & deformaciones de tornillo, placas, sistema y separación & mm\\
+\hypertarget{N3.16}{}3.16 & $\mu$ & coeficiente de rozamiento de la junta y rosca & --\\
+\hypertarget{N3.17}{}3.17 & $x$ & coeficiente de seguridad a la separación & --\\
+\hypertarget{N3.18}{}3.18 & $F_{r(i)},F_{r(P)},M_{r(i)}$ & rozamiento por precarga, por residual y su momento & kgf; kgf·mm\\
+\hypertarget{N3.19}{}3.19 & $M_{t(AP)},M_{t(C)},M_{t(T)}$ & momentos de apriete, de cabeza y total & kgf·mm\\
+\hypertarget{N3.20}{}3.20 & $\sigma_r,\sigma_f,S_p$ & rotura, fluencia y prueba del tornillo & kgf/mm$^2$\\
+\hypertarget{N3.21}{}3.21 & $\sigma'_e,\sigma_e$ & límite de fatiga del material y de diseño & kgf/mm$^2$\\
+\hypertarget{N3.22}{}3.22 & $\sigma_a,\sigma_m$ & tensiones alternante y media & kgf/mm$^2$\\
+\hypertarget{N3.23}{}3.23 & $K_a\dots K_e,K_f$ & factores de fatiga y de concentración & --\\
+\hypertarget{N3.24}{}3.24 & $n_{est},n_{fat}$ & coeficientes de seguridad estático y a fatiga & --\\
+\hypertarget{N3.25}{}3.25 & $\sigma_{a(adm)},\sigma_{m(adm)},\sigma_{adm}$ & tensiones admisibles a la fatiga (Soderberg) & kgf/mm$^2$\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 4: Rodamientos}
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{N4.1}{}4.1 & $L_v,L_s,L_a$ & vuelo en A1, separación en A1 y separación en A2 & mm\\
+\hypertarget{N4.2}{}4.2 & $R_1,R_2$ & reacciones radiales superior e inferior en A1 & N\\
+\hypertarget{N4.3}{}4.3 & $R_A,R_B$ & reacciones radiales en A2 & N\\
+\hypertarget{N4.4}{}4.4 & $F_{ax},F_a$ & carga axial externa y axial en el rodamiento & N\\
+\hypertarget{N4.5}{}4.5 & $Y,Y_0,e$ & factores axiales y factor límite de catálogo & --\\
+\hypertarget{N4.6}{}4.6 & $C,C_0$ & capacidades de carga dinámica y estática & kN\\
+\hypertarget{N4.7}{}4.7 & $P_{eq},P_0$ & cargas equivalentes dinámica y estática & N\\
+\hypertarget{N4.8}{}4.8 & $L_{10},L_{h10}$ & vida nominal & $10^6$ rev; h\\
+\hypertarget{N4.9}{}4.9 & $FS$ & coeficiente de seguridad estático & --\\
+\hypertarget{N4.10}{}4.10 & $F_{r,2},F_{a,2},M_{f,2}$ & cargas radial, axial y flectora en A2 & N; N; N·m\\
+\hypertarget{N4.11}{}4.11 & $P_{r},K_C,W_{s,r}$ & precarga, rigidez del par y carga de separación & N; N/µm; N\\
+\hypertarget{N4.12}{}4.12 & $n_1,n_2$ & velocidades de giro de A1 y A2 & rpm\\
+\hypertarget{N4.13}{}4.13 & $F_{rad}$ & carga radial sobre un rodamiento & N\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 5: Planetario y correa}
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{N5.1}{}5.1 & $M$ & módulo & mm\\
+\hypertarget{N5.2}{}5.2 & $Z_s,Z_p,Z_c$ & dientes de solar, planeta y corona & --\\
+\hypertarget{N5.3}{}5.3 & $K$ & relación $Z_c/Z_s$ & --\\
+\hypertarget{N5.4}{}5.4 & $\alpha_{en}$ & ángulo de presión del engrane & $^\circ$\\
+\hypertarget{N5.5}{}5.5 & $b_{en}$ & ancho de cara & mm\\
+\hypertarget{N5.6}{}5.6 & $i_t$ & relación de transmisión de la caja & --\\
+\hypertarget{N5.7}{}5.7 & $D_p,D_e,D_i$ & diámetros primitivo, exterior e interior & mm\\
+\hypertarget{N5.8}{}5.8 & $I$ & distancia entre centros & mm\\
+\hypertarget{N5.9}{}5.9 & $f_1,f_3,F_n$ & fuerzas: tangencial, sobre el perno y normal & N\\
+\hypertarget{N5.10}{}5.10 & $\omega_s,\omega_p$ & velocidades angulares de solar y planeta & rad/s\\
+\hypertarget{N5.11}{}5.11 & $Y_L$ & factor de forma de Lewis & --\\
+\hypertarget{N5.12}{}5.12 & $\sigma_L,\sigma_H$ & tensión de flexión (Lewis) y de contacto (Hertz) & MPa\\
+\hypertarget{N5.13}{}5.13 & $\rho_s,\rho_p,\rho_c$ & radios de curvatura en el punto primitivo & mm\\
+\hypertarget{N5.14}{}5.14 & $T_{mot}$ & par requerido en el motor & N·m\\
+\hypertarget{N5.15}{}5.15 & $\eta$ & rendimiento del reductor & --\\
+\hypertarget{N5.16}{}5.16 & $b_{ch},h_{ch},l_{ch}$ & ancho, alto y longitud efectiva de chaveta & mm\\
+\hypertarget{N5.17}{}5.17 & $I_{A2},I_{ac},M_{t,A2}$ & inercia propia, de acople con A1 y par en el eje A2 & kg·m$^2$; kg·m$^2$; N·m\\
+\hypertarget{N5.18}{}5.18 & $p_b,B$ & paso y ancho de la correa & mm\\
+\hypertarget{N5.19}{}5.19 & $C_b,L_r,\theta_c,z_{en}$ & entre ejes, ramal libre, ángulo abrazado y dientes engranados & mm; mm; $^\circ$; --\\
+\hypertarget{N5.20}{}5.20 & $F_{t,n},F_{t,e}$ & fuerza tangencial en la correa, normal y emergencia & N\\
+\hypertarget{N5.21}{}5.21 & $T_{adm}$ & tensión de trabajo admisible de la correa & N\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 6: Eje Z, eslabones, flechas y modal}
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{N6.1}{}6.1 & $a_z$ & aceleración lineal vertical de A3 & m/s$^2$\\
+\hypertarget{N6.2}{}6.2 & $F_{a,Z},M_{A,Z},T_4$ & cargas axial, flectora y torsora en el eje Z & N; N·m; N·m\\
+\hypertarget{N6.3}{}6.3 & $P_h$ & avance del husillo & mm\\
+\hypertarget{N6.4}{}6.4 & $E_{ac},G_{ac},E_{al}$ & módulos de acero y aluminio & MPa\\
+\hypertarget{N6.5}{}6.5 & $L_{A1},L_{A2}$ & alturas de los árboles A1 (a--b) y A2 (c--d) & mm\\
+\hypertarget{N6.6}{}6.6 & $\theta_1,\theta_2$ & rotaciones de A1 y A2 & rad\\
+\hypertarget{N6.7}{}6.7 & $\delta_Z,\delta_{XY}$ & flechas vertical y horizontal & mm\\
+\hypertarget{N6.8}{}6.8 & $\varphi_{A1},\varphi_{e1},\varphi_{A2}$ & pendientes por flexión & rad\\
+\hypertarget{N6.9}{}6.9 & $k_b$ & rigidez específica de la correa & N\\
+\hypertarget{N6.10}{}6.10 & $k_{\theta 1},k_{\theta 2}$ & rigideces torsionales de A1 y A2 & N·m/rad\\
+\hypertarget{N6.11}{}6.11 & $f_n$ & frecuencia natural & Hz\\
+\hypertarget{N6.12}{}6.12 & $\Delta L_1,\Delta L_2$ & alargamientos de los eslabones & µm\\
+\hypertarget{N6.13}{}6.13 & $\sigma_{es1},\sigma_{es2}$ & tensiones máximas en los eslabones & MPa\\
+\hypertarget{N6.14}{}6.14 & $I_x,I_{zz}$ & inercias de sección vertical y horizontal & mm$^4$\\
+\hypertarget{N6.15}{}6.15 & $e_Z$ & voladizo del centro de masa bajo la tuerca estriada & mm\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 7: Gripper}
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{N7.0}{}7.0 & $D_c$ & diámetro de la carga & mm\\
+\hypertarget{N7.1}{}7.1 & $h_c$ & altura de la carga & mm\\
+\hypertarget{N7.2}{}7.2 & $a_{h}$ & aceleración horizontal de la carga & m/s$^2$\\
+\hypertarget{N7.3}{}7.3 & $F_{h,g},F_{v,g},F_g$ & fuerzas horizontal, vertical y resultante sobre la carga & N\\
+\hypertarget{N7.4}{}7.4 & $\mu_g,S_g$ & rozamiento zapata--carga y seguridad de agarre & --\\
+\hypertarget{N7.5}{}7.5 & $N_{req},N_{\text{mín}}$ & normal requerida y mínima disponible por mordaza & N\\
+\hypertarget{N7.6}{}7.6 & $F_r$ & precarga del resorte (posición cerrada) & N\\
+\hypertarget{N7.7}{}7.7 & $\beta_c$ & semiángulo del cono & $^\circ$\\
+\hypertarget{N7.8}{}7.8 & $\mu_c,\varphi_c$ & rozamiento del cono y su ángulo & --; $^\circ$\\
+\hypertarget{N7.9}{}7.9 & $R_c,N_n,f_c$ & fuerza cono--lengüeta: total, normal y de roce & N\\
+\hypertarget{N7.10}{}7.10 & $N_h,V_c$ & componentes horizontal y vertical de $R_c$ & N\\
+\hypertarget{N7.11}{}7.11 & $k_r$ & rigidez del resorte & N/mm\\
+\hypertarget{N7.12}{}7.12 & $s_c,\Delta r$ & carrera axial y apertura radial & mm\\
+\hypertarget{N7.13}{}7.13 & $F_{r,\text{máx}}$ & fuerza máxima del resorte con tolerancias & N\\
+\hypertarget{N7.14}{}7.14 & $A_{an}$ & área anular del cilindro & mm$^2$\\
+\hypertarget{N7.15}{}7.15 & $F_{ret}$ & fuerza del resorte interno del cilindro & N\\
+\hypertarget{N7.16}{}7.16 & $p_{req}$ & presión de apertura requerida & bar\\
+\hypertarget{N7.17}{}7.17 & $\eta_p$ & rendimiento neumático & --\\
+\hypertarget{N7.18}{}7.18 & $N_g$ & pérdida de apriete por roce de la guía & N\\
+\end{longtable}}
+\clearpage
+\section{Datos y su procedencia}
+\needspace{9\baselineskip}\subsection*{Etapa 1: Cinemática, dinámica y cargas}
+{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{D1.1}{}D1.1 & Carga máxima $m_c$ & 3 kg & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.2}{}D1.2 & Radio máximo $R_{\text{máx}}$ & 750 mm & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.3}{}D1.3 & Radio mínimo $R_{\text{mín}}$ & 200 mm & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.4}{}D1.4 & Desplazamiento eje Z & 525 mm & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.5}{}D1.5 & Densidad lineal eslabón 1, $\lambda_1$ & 16,6 kg/m & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.6}{}D1.6 & Densidad lineal eslabón 2, $\lambda_2$ & 11,5 kg/m & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.7}{}D1.7 & Masa eje Z + gripper $m_{Zg}$ & 2 kg & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.8}{}D1.8 & Velocidad eslabón 1, $\omega_1$ & 290 °/s & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.9}{}D1.9 & Velocidad relativa A2, $\omega_{2/1}$ & 315 °/s & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.10}{}D1.10 & Desaceleración normal $\alpha_n$ & 950 °/s$^2$ & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.11}{}D1.11 & Frenado de emergencia $\alpha_e$ & $3\,\alpha_n$ & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.12}{}D1.12 & Ángulo $\phi_1$ & 80° & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.13}{}D1.13 & Ángulo $\phi_2$ & 97,5° & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.14}{}D1.14 & Ancho eslabón 1 & 150 mm & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.15}{}D1.15 & Ancho eslabón 2 & 125 mm & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.16}{}D1.16 & Peso estimado & 25 kg & Guía 1--2, p.~5, Gr.~A\\
+\hypertarget{D1.17}{}D1.17 & Longitud del tubo $h$ & 217 mm, medida de referencia adoptada & Medido en el CAD\\
+\hypertarget{D1.18}{}D1.18 & Signos de $\omega$ y de $\alpha$ & $(+)$ y $(-)$ & Guía 1--2, p.~5, Gr.~A\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 2: Soldadura y sección crítica}
+{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{D2.1}{}D2.1 & Tubo: diámetros exterior / interior & 203 / 183 mm & Medido en el CAD\\
+\hypertarget{D2.2}{}D2.2 & Cateto del filete $h_w$ & 6 mm & Decisión del grupo\\
+\hypertarget{D2.3}{}D2.3 & Brida inferior: diámetro y espesor $t_b$ & 300 mm; 25 mm & Medido en el CAD\\
+\hypertarget{D2.4}{}D2.4 & Agujeros: cantidad, $d_a$, $R_{bc}$ & 6; 11 mm; 130 mm (D1) y 120 mm (D2) & Medido en el CAD\\
+\hypertarget{D2.5}{}D2.5 & Fluencia SAE 1020 LC & 21 kgf/mm$^2$ = 205,9 MPa & Clase 7, pp.~23--24\\
+\hypertarget{D2.6}{}D2.6 & Rotura SAE 1020 LC & 38 kgf/mm$^2$ = 372,7 MPa & Clase 7, pp.~23--24\\
+\hypertarget{D2.7}{}D2.7 & Fluencia SAE 1045 LC & 33 kgf/mm$^2$ = 323,6 MPa & Clase 7, pp.~23--24\\
+\hypertarget{D2.8}{}D2.8 & Fluencia electrodo E7018-1, $\sigma_{f(e)}$ & 499 MPa & Clase 6, p.~22 (Conarco 18)\\
+\hypertarget{D2.9}{}D2.9 & Factor $K_{fs}$ filete, extremo & 2,7 & Clase 6, p.~18 (Tabla 9-5)\\
+\hypertarget{D2.10}{}D2.10 & Reducción en ZAC, flexión en filete & $0{,}6\,\sigma_f$ & Clase 6, p.~16 (tabla AISC)\\
+\hypertarget{D2.11}{}D2.11 & $K_t$ agujero cargado por perno, $d_a/w_a=0{,}275$, $h_b/w_a=0{,}50$ (lectura de gráfica, $\pm0{,}1$) & 4,35 & Shigley 9.ª ed., Tabla A-15, Fig.~A-15-12, p.~993\\
+\hypertarget{D2.12}{}D2.12 & Aumento de $K_t$ con holgura, $k_h$ & 35 a 50\,\% (se usa 1,5) & Shigley 9.ª ed., Tabla A-15, Fig.~A-15-12, p.~993\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 3: Juntas atornilladas}
+{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{D3.1}{}D3.1 & Tornillo D1 & M10$\times$1,5 cl.~12.9 ISO 8765 & Guía 3, p.~4, Gr.~A\\
+\hypertarget{D3.2}{}D3.2 & Tornillo D2 & M10$\times$1,5 cl.~8.8 DIN 912 & Guía 3, p.~4, Gr.~A\\
+\hypertarget{D3.3}{}D3.3 & Espesores $L_1,L_2,L_3,L_4$ & 17; 13; 15; 25 mm & Guía 3, p.~4, Gr.~A\\
+\hypertarget{D3.4}{}D3.4 & Material de placas & SAE 1045 & Guía 3, p.~4, Gr.~A\\
+\hypertarget{D3.5}{}D3.5 & Temperatura / confiabilidad / proceso & 100 °C / 99,9 \% / laminado & Guía N.º 3, p.~4 (enunciado)\\
+\hypertarget{D3.6}{}D3.6 & Arandela DIN 126, $L_{ar}$ & 2 mm & DIN 126-11 (arandela M10)\\
+\hypertarget{D3.7}{}D3.7 & Módulo SAE 1045 (placas y cl.~8.8) & 19\,500 kgf/mm$^2$ & Clase 7, pp.~23--24\\
+\hypertarget{D3.8}{}D3.8 & Módulo acero aleado (cl.~12.9) & 20\,500 kgf/mm$^2$ & Clase 7, pp.~23--24\\
+\hypertarget{D3.9}{}D3.9 & $\sigma_r,\sigma_f,S_p$ clase 12.9 & 1220; 1100; 970 MPa & Clase 7, p.~26 (Tabla 8-11)\\
+\hypertarget{D3.10}{}D3.10 & $\sigma_r,\sigma_f,S_p$ clase 8.8 & 800; 640; 580 MPa & ISO 898-1 (M10 $<$ M16)\\
+\hypertarget{D3.11}{}D3.11 & Rozamiento $\mu$ acero seco (mínimo) & 0,15 & Clase 7, p.~17 (Tabla 8-5)\\
+\hypertarget{D3.12}{}D3.12 & Apoyo de cabeza $S$ (D1; D2) & 17 mm; 16 mm & Clase 7, pp.~20--21 (DIN 960 / DIN 912)\\
+\hypertarget{D3.13}{}D3.13 & Altura de cabeza DIN 912 & 10 mm & Clase 7, pp.~20--21 (DIN 960 / DIN 912)\\
+\hypertarget{D3.14}{}D3.14 & $K_f$ rosca laminada / filete de cabeza & 3,0 / 2,3 & Clase 7, p.~16 (Tabla 8-16)\\
+\hypertarget{D3.15}{}D3.15 & Área resistente M10 & 58 mm$^2$ & Shigley 9.ª ed., Tabla 8-1\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 4: Rodamientos}
+{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{D4.1}{}D4.1 & Rod. (a) bolas, eje solar & FAG 6206 & Guía 4, p.~1, Gr.~A\\
+\hypertarget{D4.2}{}D4.2 & Rod. (b) cónicos, eje A1 & FAG 32007X & Guía 4, p.~1, Gr.~A\\
+\hypertarget{D4.3}{}D4.3 & Rod. (c) contacto angular, \textbf{eje A2} & FAG 7204, precarga baja & Guía 4, p.~1, Gr.~A\\
+\hypertarget{D4.4}{}D4.4 & $L_v$, $L_s$, $L_a$ & 60; 40; 20 mm & Guía 4, p.~1, Gr.~A\\
+\hypertarget{D4.5}{}D4.5 & 32007X: $C,C_0,e,Y,Y_0$ & 46,5 kN; 58,5 kN; 0,45; 1,32; 0,73 & Catálogo FAG, pp.~328--329\\
+\hypertarget{D4.6}{}D4.6 & 7204B.TVP: $C,C_0$ & 13,4 kN; 7,65 kN & Catálogo FAG, pp.~184--185\\
+\hypertarget{D4.7}{}D4.7 & 6206: $C,C_0$ & 19,3 kN; 11,2 kN & Catálogo FAG, pp.~160--161\\
+\hypertarget{D4.8}{}D4.8 & 7204 precarga ligera y rigidez & 110 N; 30 N/µm & Clase 8, p.~30 (tabla de precargas)\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 5: Planetario y correa}
+{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{D5.1}{}D5.1 & Módulo $M$ & 2 mm & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.2}{}D5.2 & Dientes de corona $Z_c$ & 65 & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.3}{}D5.3 & Relación $K=Z_c/Z_s$ & 5 & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.4}{}D5.4 & Ángulo de presión $\alpha_{en}$ & 20° & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.5}{}D5.5 & Ancho de cara $b_{en}$ & 28 mm & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.6}{}D5.6 & Material de engranajes / ejes / brida & SAE 4340 / 4140 / 1045 & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.7}{}D5.7 & Vida útil & 20\,000 h & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.8}{}D5.8 & Chaveta (a) / (b) ISO 2491 A & 8$\times$5$\times$50 / 6$\times$4$\times$22 & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.9}{}D5.9 & Distancias $t,d,s$ & 10; 12; 8 mm & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.10}{}D5.10 & Rodamiento de planetas (modelo) & INA NA 6902 & Guía 5, p.~2, Gr.~A\\
+\hypertarget{D5.11}{}D5.11 & Factor $Y_L$ para 13 / 26 dientes & 0,261 / 0,346 & Shigley 9.ª ed., Tabla 14-2, p.~710\\
+\hypertarget{D5.12}{}D5.12 & SAE 4340 LC, 400 HB: $S_t=0{,}533\,HB+88{,}3$ & 301,5 MPa & Shigley 9.ª ed., Fig.~14-2 (AGMA grado 1)\\
+\hypertarget{D5.13}{}D5.13 & Módulo SAE 4340 y Poisson & 20\,500 kgf/mm$^2$; 0,29 & Clase 7, pp.~23--24\\
+\hypertarget{D5.14}{}D5.14 & Rendimiento $\eta$ y fricción & 0,95; 15 \% de $T_{din}$ & Clase 4, p.~10\\
+\hypertarget{D5.15}{}D5.15 & Diámetro en chaveta (a) / (b) & 30 / 20 mm & Medido en el CAD\\
+\hypertarget{D5.16}{}D5.16 & Correa tipo / ancho & L / 25,4 mm & Guía 5, p.~5, Gr.~A\\
+\hypertarget{D5.17}{}D5.17 & Dientes $Z_m$ / $Z_e$ & 15 / 30 & Guía 5, p.~5, Gr.~A\\
+\hypertarget{D5.18}{}D5.18 & Tensión de trabajo L, 1 in, $<$300 rpm & 218 N & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07)\\
+\hypertarget{D5.19}{}D5.19 & Módulo a tracción correa L, 1 in & 29\,500 lbf = 131\,223 N & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07)\\
+\hypertarget{D5.20}{}D5.20 & Rotura mínima (dos ramales) & 9786 N & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07)\\
+\hypertarget{D5.21}{}D5.21 & Correa adoptada & 225L100 (60 dientes) & Decisión del grupo\\
+\hypertarget{D5.22}{}D5.22 & SAE 4340 LC, 400 HB: $S_c=2{,}22\,HB+200$ & 1088 MPa & Shigley 9.ª ed., Fig.~14-5 (AGMA grado 1)\\
+\hypertarget{D5.23}{}D5.23 & NA 6902: $C$ / $C_0$ & 19,5 / 25,5 kN & INA NA 6902 (RS Components y Loyal)\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 6: Eje Z, eslabones, flechas y modal}
+{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{D6.1}{}D6.1 & Carrera para seleccionar el actuador & 50 mm & Guía N.º 6, p.~9\\
+\hypertarget{D6.2}{}D6.2 & Aceleración vertical (3 a 5 m/s$^2$) & 4 m/s$^2$ & Clase 4, p.~4\\
+\hypertarget{D6.3}{}D6.3 & Límites prototipo $\delta_{XY}$ / $\delta_Z$ & 1,0 / 0,5 mm & Clase 4, p.~6\\
+\hypertarget{D6.4}{}D6.4 & Frecuencia natural mínima & 25 Hz & Clase 4, p.~7\\
+\hypertarget{D6.5}{}D6.5 & Módulo y Poisson SAE 4140 & 20\,500 kgf/mm$^2$; 0,29 & Clase 7, pp.~23--24\\
+\hypertarget{D6.6}{}D6.6 & Al 7075-T6: módulo; fluencia; densidad & 7200; 50,3 kgf/mm$^2$; 2,77 g/cm$^3$ & Clase 7, pp.~23--24\\
+\hypertarget{D6.7}{}D6.7 & Alturas $L_{A1}$ / $L_{A2}$ & 150 / 65 mm & Decisión del grupo\\
+\hypertarget{D6.8}{}D6.8 & Diámetros A1 / A2 & 35 / 25 mm & Decisión del grupo\\
+\hypertarget{D6.9}{}D6.9 & BNS 2525: $d,d_b,P_h$ & 25; 18; 25 mm & THK, catálogo 515-1E, pp.~A15-306/307\\
+\hypertarget{D6.10}{}D6.10 & BNS 2525: $C_{0a}$ husillo; $C_0$ estriado & 19,3; 25,8 kN & THK, catálogo 515-1E, pp.~A15-306/307\\
+\hypertarget{D6.11}{}D6.11 & BNS 2525: $M_A$; $C_{0T}$ & 210; 103 N·m & THK, catálogo 515-1E, pp.~A15-306/307\\
+\hypertarget{D6.12}{}D6.12 & BNS 2525: masas tuercas y eje & 1,10; 0,93 kg; 1,79 kg/m & THK, catálogo 515-1E, pp.~A15-306/307\\
+\hypertarget{D6.13}{}D6.13 & BNS 2525: velocidad admisible & 2690 rpm & THK, catálogo 515-1E, pp.~A15-306/307\\
+\hypertarget{D6.14}{}D6.14 & Velocidad lineal A3 (400 a 800 mm/s) & 400 mm/s & Clase 4, p.~3\\
+\hypertarget{D6.15}{}D6.15 & Seguridad del eje Z & 3,0 a 4,5 & Clase 4, p.~7\\
+\hypertarget{D6.16}{}D6.16 & Brida del gripper al centro de masa & 185 mm & Medido en el CAD\\
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 7: Gripper}
+{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{D7.1}{}D7.1 & Carga / diámetro / densidad & 3 kg / 87,5 mm / 7,83 g/cm$^3$ & Guía 7, p.~1, Gr.~A\\
+\hypertarget{D7.2}{}D7.2 & Cilindro & FESTO AEVUZ-50-25-A-P-A & Guía 7, p.~1, Gr.~A\\
+\hypertarget{D7.3}{}D7.3 & Zona de agarre & $h_c/3$ superior & Guía 7, p.~1, Gr.~A\\
+\hypertarget{D7.4}{}D7.4 & Rozamiento zapata--carga $\mu_g$ (acero seco) & 0,15 & Clase 7, p.~17 (Tabla 8-5)\\
+\hypertarget{D7.5}{}D7.5 & Seguridad de agarre $S_g$ & 2 & Decisión del grupo\\
+\hypertarget{D7.6}{}D7.6 & Semiángulo del cono $\beta_c$ & 12° & Medido en el CAD\\
+\hypertarget{D7.7}{}D7.7 & Rozamiento cono lubricado $\mu_c$ & 0,10 & Decisión del grupo\\
+\hypertarget{D7.8}{}D7.8 & Resorte 1L51090: $L_0$; $k_r$ & 89 mm; 56,6 N/mm $\pm10\,\%$ & Bordignon, serie 1L, ref.~1L51090\\
+\hypertarget{D7.9}{}D7.9 & Precarga objetivo $F_r$ & 640 N $\pm1\,\%$ & Decisión del grupo\\
+\hypertarget{D7.10}{}D7.10 & Carrera $s_c$ (tope; máxima) & 6; 6,1 mm & Medido en el CAD\\
+\hypertarget{D7.11}{}D7.11 & Fuerza publicada a 6 bar & 999 N & Festo AEVU/AEVUZ (2018/05), p.~37\\
+\hypertarget{D7.12}{}D7.12 & Resorte interno $F_{ret}$ (curva 2, 0--25 mm) & 60 a 45 N & Festo AEVU/AEVUZ (2018/05), p.~37\\
+\hypertarget{D7.13}{}D7.13 & Émbolo / vástago & 50 / 16 mm & Festo AEVU/AEVUZ (2018/05), p.~37\\
+\hypertarget{D7.14}{}D7.14 & Masa: 0 mm + 10 mm de carrera & 0,560 + 0,072 kg & Festo AEVU/AEVUZ (2018/05), p.~37\\
+\hypertarget{D7.15}{}D7.15 & Presión disponible & 7 bar & Decisión del grupo\\
+\hypertarget{D7.16}{}D7.16 & Rendimiento neumático $\eta_p$ & 0,95 & Decisión del grupo\\
+\end{longtable}}
+\clearpage
+\section{Fórmulas: de dónde salen y para qué se usan}
+``Equilibrio / derivación propia'' indica que se obtiene planteando equilibrio sobre el diagrama de cuerpo libre correspondiente, en la misma etapa.
+\needspace{9\baselineskip}\subsection*{Etapa 1: Cinemática, dinámica y cargas}
+{\begin{longtable}{@{}>{\color{fref}\bfseries}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Fórmula y para qué se usa} & \textbf{De dónde sale}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{F1.1}{}F1.1 & \textit{Longitud de los eslabones desde el alcance ($R_{m\acute ax}=L_1+L_2$, $R_{m\acute in}=L_1-L_2$)} & Física / Estática general \textbf{[Conocimiento propio]}\\*
+1.1a & \celda{L_1=\dfrac{R_{\text{máx}}+R_{\text{mín}}}{2}} & \\
+1.1b & \celda{L_2=\dfrac{R_{\text{máx}}-R_{\text{mín}}}{2}} & \\\addlinespace[7pt]
+\hypertarget{F1.2}{}F1.2 & \textit{Masas} & Física / Estática general \textbf{[Conocimiento propio]}\\*
+1.2a & \celda{m_j=\lambda_j\,L_j} & \\
+1.2b & \celda{m_P=m_c+m_{Zg}} & \\\addlinespace[7pt]
+\hypertarget{F1.3}{}F1.3 & \textit{Conversión de unidades} & Clase 10, pp.~6--8 \textbf{[Cátedra]}\\*
+1.3a & \celda{\omega[\mathrm{rad/s}]=\omega[^\circ/\mathrm s]\,\dfrac{\pi}{180}} & \\
+1.3b & \celda{n=\dfrac{60\,\omega}{2\pi}} & \\\addlinespace[7pt]
+\hypertarget{F1.4}{}F1.4 & \textit{Posición de los centros de masa} & Clase 1, p.~3 \textbf{[Cátedra]}\\*
+1.4a & \celda{\hat e_j=(\cos\phi_j,\ \operatorname{sen}\phi_j)} & \\
+1.4b & \celda{\vec r_{G_1}=\dfrac{L_1}{2}\hat e_1} & \\
+1.4c & \celda{\vec r_{G_2}=L_1\hat e_1+\dfrac{L_2}{2}\hat e_2} & \\
+1.4d & \celda{\vec r_P=L_1\hat e_1+L_2\hat e_2} & \\\addlinespace[7pt]
+\hypertarget{F1.5}{}F1.5 & \textit{Inercia respecto de A1 (Steiner)} & Clase 4, p.~9 \textbf{[Cátedra]}\\*
+1.5a & \celda{I_{i}=I_{G,i}+m_i\,d_i^2} & \\
+1.5b & \celda{I_{G,j}=\dfrac{m_jL_j^2}{12}} & \\
+1.5c & \celda{I_{A1}=I_1+I_2+I_P} & \\\addlinespace[7pt]
+\hypertarget{F1.6}{}F1.6 & \textit{Par de frenado (normal y emergencia)} & Clase 4, p.~10 \textbf{[Cátedra]}\\*
+ & \celda{M_{z}=I_{A1}\,\alpha+M_{z,c}} & \\\addlinespace[7pt]
+\hypertarget{F1.7}{}F1.7 & \textit{Inercia tangencial de cada masa}\newline{\color{black!60}Origen mixto: la guía da $F=m\,a$; la forma vectorial es propia.} & Guía Parte 2, p.~3 ($F=m\,a$) \textbf{[Cátedra]}\\*
+ & \celda{\vec F_{t,i}=m_i\,\alpha_e\,(\hat k\times\vec r_i)} & \\\addlinespace[7pt]
+\hypertarget{F1.8}{}F1.8 & \textit{Fuerza centrífuga de cada masa}\newline{\color{black!60}Origen mixto: la guía da $F=m\,a$; la aceleración normal de dos eslabones es cinemática general.} & Guía Parte 2, p.~3 ($F=m\,a$) \textbf{[Cátedra]}\\*
+1.8a & \celda{\vec F_{c,1}=m_1\omega_1^2\,\vec r_{G_1}} & \\
+1.8b & \celda{\vec F_{c,2}=m_2\left(\omega_1^2L_1\hat e_1+\omega_2^2\dfrac{L_2}{2}\hat e_2\right)} & \\
+1.8c & \celda{\vec F_{c,P}=m_P\left(\omega_1^2L_1\hat e_1+\omega_2^2L_2\hat e_2\right)} & \\\addlinespace[7pt]
+\hypertarget{F1.9}{}F1.9 & \textit{Suma vectorial en el plano superior}\newline{\color{black!60}Origen mixto: el principio es de Clase 2; la separación tangencial/centrífuga es propia.} & Clase 2, pp.~1--3 \textbf{[Cátedra]}\\*
+1.9a & \celda{\vec F_t=\sum_i\vec F_{t,i}} & \\
+1.9b & \celda{\vec F_c=\sum_i\vec F_{c,i}} & \\
+1.9c & \celda{\vec F_R=\vec F_t+\vec F_c} & \\\addlinespace[7pt]
+\hypertarget{F1.10}{}F1.10 & \textit{Cargas por peso} & Clase 2, pp.~1--3 \textbf{[Cátedra]}\\*
+1.10a & \celda{F_z=g\sum_i m_i} & \\
+1.10b & \celda{\vec M_v=\sum_i\vec r_i\times(-m_i g\hat k)} & \\\addlinespace[7pt]
+\hypertarget{F1.11}{}F1.11 & \textit{Momento flector en una sección de la columna}\newline{\color{black!60}Origen mixto: el producto vectorial es de Clase 2; su aplicación a la columna es propia.} & Clase 2, pp.~1--3 \textbf{[Cátedra]}\\*
+ & \celda{\vec M_{f}(z)=\vec M_v+(z_{\mathrm{sup}}-z)\hat k\times\vec F_R} & \\\addlinespace[7pt]
+\hypertarget{F1.12}{}F1.12 & \textit{Momento de las fuerzas centrífugas respecto de A1 (control)} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{M_{z,c}=\left(m_2\dfrac{L_2}{2}+m_PL_2\right)L_1\operatorname{sen}(\phi_2-\phi_1)\,(\omega_2^2-\omega_1^2)} & \\\addlinespace[7pt]
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 2: Soldadura y sección crítica}
+{\begin{longtable}{@{}>{\color{fref}\bfseries}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Fórmula y para qué se usa} & \textbf{De dónde sale}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{F2.1}{}F2.1 & \textit{Garganta del filete} & Clase 6, pp.~11--14 \textbf{[Cátedra]}\\*
+ & \celda{a_w=h_w\cos45^\circ=0{,}707\,h_w} & \\\addlinespace[7pt]
+\hypertarget{F2.2}{}F2.2 & \textit{Sección resistente anular} & Clase 6, pp.~11--14 \textbf{[Cátedra]}\\*
+2.2a & \celda{r_e=r_i+a_w} & \\
+2.2b & \celda{A_w=\pi(r_e^2-r_i^2)} & \\
+2.2c & \celda{J_{p,w}=\dfrac{\pi(r_e^4-r_i^4)}{2}} & \\
+2.2d & \celda{J_{x,w}=\dfrac{J_{p,w}}{2}} & \\\addlinespace[7pt]
+\hypertarget{F2.3}{}F2.3 & \textit{Corte en la garganta (suma vectorial)} & Clase 6, pp.~11--14 \textbf{[Cátedra]}\\*
+2.3a & \celda{\tau_t=\dfrac{M_{z,e}\,r_e}{J_{p,w}}} & \\
+2.3b & \celda{\tau_c=\dfrac{F_R}{A_w}} & \\
+2.3c & \celda{\vec\tau_{\text{máx}}=\vec\tau_t+\vec\tau_c} & \\\addlinespace[7pt]
+\hypertarget{F2.4}{}F2.4 & \textit{Tensiones normales en la garganta} & Clase 6, pp.~11--14 \textbf{[Cátedra]}\\*
+2.4a & \celda{\sigma_{fl}=\dfrac{M_{f,b}\,r_e}{J_{x,w}}} & \\
+2.4b & \celda{\sigma_{ax}=\dfrac{F_z}{A_w}} & \\\addlinespace[7pt]
+\hypertarget{F2.5}{}F2.5 & \textit{Tensión equivalente} & Clase 6, p.~18 \textbf{[Cátedra]}\\*
+ & \celda{\sigma'_w=\sqrt{(\sigma_{fl}+\sigma_{ax})^2+3\,\tau^2}} & \\\addlinespace[7pt]
+\hypertarget{F2.6}{}F2.6 & \textit{Seguridad estática} & Clase 6, pp.~16 y 21 \textbf{[Cátedra]}\\*
+2.6a & \celda{n_{ZAC}=\dfrac{\sigma_{f(s)}}{\sigma'_w}} & \\
+2.6b & \celda{n_{MA}=\dfrac{\sigma_{f(e)}}{\sigma'_w}} & \\\addlinespace[7pt]
+\hypertarget{F2.7}{}F2.7 & \textit{Fatiga del cordón (Soderberg)} & Clase 6, pp.~16--18 \textbf{[Cátedra]}\\*
+2.7a & \celda{\sigma_{e(s)}=K_aK_bK_cK_dK_e\,(0{,}9\cdot0{,}5\,\sigma_r)} & \\
+2.7b & \celda{n_{fat,w}=\left(\dfrac{\sigma'_a}{\sigma_{e(s)}}+\dfrac{\sigma'_m}{\sigma_{f(s)}}\right)^{-1}} & \\\addlinespace[7pt]
+\hypertarget{F2.8}{}F2.8 & \textit{Tensiones en el tubo}\newline{\color{black!60}Origen mixto: Clase 2 da cada término; la suma es propia.} & Clase 2, p.~13 \textbf{[Cátedra]}\\*
+2.8a & \celda{A_{tb}=\pi(r_o^2-r_{in}^2)} & \\
+2.8b & \celda{J_{p,tb}=\dfrac{\pi(r_o^4-r_{in}^4)}{2}} & \\
+2.8c & \celda{\tau=\dfrac{M_t\,r_o}{J_{p,tb}}+\dfrac{F_R}{A_{tb}}} & \\
+2.8d & \celda{\sigma=\dfrac{2M_f\,r_o}{J_{p,tb}}+\dfrac{F_z}{A_{tb}}} & \\\addlinespace[7pt]
+\hypertarget{F2.9}{}F2.9 & \textit{Corte resultante en la fijación i} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{\vec V_i=\dfrac{\vec F_R}{N_b}+\dfrac{M_z}{N_bR^2}(-y_i,x_i)} & \\\addlinespace[7pt]
+\hypertarget{F2.10}{}F2.10 & \textit{Separación en la fijación i por equilibrio, con peso positivo hacia abajo} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{W_i=-\dfrac{F_z}{N_b}+\dfrac{M_x y_i-M_y x_i}{N_bR^2/2}} & \\\addlinespace[7pt]
+\hypertarget{F2.11}{}F2.11 & \textit{Concentración en un agujero cargado por el perno (gráfica)} & Shigley 9.ª ed., Tabla A-15, Fig.~A-15-12, p.~993 \textbf{[Bibliografía]}\\*
+ & \celda{K_t=f\left(\dfrac{d_a}{w_a},\,\dfrac{h_b}{w_a}\right)} & \\\addlinespace[7pt]
+\hypertarget{F2.12}{}F2.12 & \textit{Tensiones en el agujero} & Clase 2, pp.~9 y 12 \textbf{[Cátedra]}\\*
+2.12a & \celda{\sigma_{nom}=\dfrac{V_b}{(w_a-d_a)\,t_b}} & \\
+2.12b & \celda{\sigma_{\text{máx}}=k_h\,K_t\,\sigma_{nom}} & \\
+2.12c & \celda{\sigma_{apl}=\dfrac{V_b}{d_a\,t_b}} & \\\addlinespace[7pt]
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 3: Juntas atornilladas}
+{\begin{longtable}{@{}>{\color{fref}\bfseries}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Fórmula y para qué se usa} & \textbf{De dónde sale}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{F3.1}{}F3.1 & \textit{Geometría de rosca} & Clase 7, p.~3 \textbf{[Cátedra]}\\*
+3.1a & \celda{d_m=d_e-\dfrac{3\sqrt3}{8}\,p_r} & \\
+3.1b & \celda{\tan\psi=\dfrac{p_r}{\pi\,d_m}} & \\\addlinespace[7pt]
+\hypertarget{F3.2}{}F3.2 & \textit{Rigidez de las placas; dos conos iguales de altura $t_x=L/2$} & Clase 7, pp.~7--10 \textbf{[Cátedra]}\\*
+3.2a & \celda{K_x=\dfrac{\pi E_{pl}\,d_e\tan\alpha_k}{\ln\left[\dfrac{(2t_x\tan\alpha_k+S-d_e)(S+d_e)}{(2t_x\tan\alpha_k+S+d_e)(S-d_e)}\right]}} & \\
+3.2b & \celda{K_P=\dfrac{K_x}{2}} & \\\addlinespace[7pt]
+\hypertarget{F3.3}{}F3.3 & \textit{Rigidez del tornillo y del sistema} & Clase 7, pp.~7--10 \textbf{[Cátedra]}\\*
+3.3a & \celda{K_T=\dfrac{A_T\,E_T}{L}} & \\
+3.3b & \celda{K_S=K_T+K_P} & \\\addlinespace[7pt]
+\hypertarget{F3.4}{}F3.4 & \textit{Precarga y reparto de carga ($P_k$ es $P_i$ o $P_a$)} & Clase 7, pp.~12--13 \textbf{[Cátedra]}\\*
+3.4a & \celda{r=\dfrac{K_T}{K_P}} & \\
+3.4b & \celda{P_i=W\left(x+\dfrac{1}{1+r}\right)} & \\
+3.4c & \celda{W_T=W\,\dfrac{r}{1+r}} & \\
+3.4d & \celda{W_P=\dfrac{W}{1+r}} & \\
+3.4e & \celda{P_T=P_k+W_T} & \\
+3.4f & \celda{P_P=P_k-W_P} & \\
+3.4g & \celda{W_s=P_k(1+r)} & \\\addlinespace[7pt]
+\hypertarget{F3.5}{}F3.5 & \textit{Deformaciones} & Clase 7, p.~14 \textbf{[Cátedra]}\\*
+3.5a & \celda{\delta_T=\dfrac{P_k}{K_T}} & \\
+3.5b & \celda{\delta_P=\dfrac{P_k}{K_P}} & \\
+3.5c & \celda{\delta=\dfrac{W}{K_S}} & \\
+3.5d & \celda{\delta_S=\dfrac{W_s}{K_S}} & \\\addlinespace[7pt]
+\hypertarget{F3.6}{}F3.6 & \textit{Rozamiento entre bridas} & Clase 7, p.~14 \textbf{[Cátedra]}\\*
+3.6a & \celda{F_{r(i)}=P_k\,\mu N_b} & \\
+3.6b & \celda{F_{r(P)}=P_P\,\mu N_b} & \\
+3.6c & \celda{M_{r(i)}=F_{r(i)}R_{bc}} & \\\addlinespace[7pt]
+\hypertarget{F3.7}{}F3.7 & \textit{Precarga nominal para evitar descarga y deslizamiento de las placas} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{P_{req}=\max\left[P_i,\ \max_j\left(\dfrac{|\vec V_j|}{\mu}+\dfrac{\max(W_j,0)}{1+r}\right)\right]} & \\\addlinespace[7pt]
+\hypertarget{F3.8}{}F3.8 & \textit{Momento de apriete de rosca} & Clase 7, p.~5 \textbf{[Cátedra]}\\*
+ & \celda{M_{t(AP)}=\dfrac{P_k\,d_m}{2}\cdot\dfrac{\cos\alpha_r\operatorname{sen}\psi+\mu\cos\psi}{\cos\alpha_r\cos\psi-\mu\operatorname{sen}\psi}} & \\\addlinespace[7pt]
+\hypertarget{F3.9}{}F3.9 & \textit{Momento de cabeza y total} & Clase 7, p.~6 \textbf{[Cátedra]}\\*
+3.9a & \celda{r_{ce}=\dfrac S2} & \\
+3.9b & \celda{r_{ci}=\dfrac{d_e}{2}} & \\
+3.9c & \celda{M_{t(C)}=\dfrac23\,\mu P_k\,\dfrac{r_{ce}^3-r_{ci}^3}{r_{ce}^2-r_{ci}^2}} & \\
+3.9d & \celda{M_{t(T)}=M_{t(AP)}+M_{t(C)}} & \\\addlinespace[7pt]
+\hypertarget{F3.10}{}F3.10 & \textit{Límite de fatiga} & Clase 3, pp.~16--19 \textbf{[Cátedra]}\\*
+3.10a & \celda{\sigma'_e=0{,}5\,\sigma_r} & \\
+3.10b & \celda{\sigma_e=K_aK_bK_cK_dK_e\,\sigma'_e} & \\
+3.10c & \celda{K_a=4{,}51\,\sigma_r[\mathrm{MPa}]^{-0{,}265}} & \\\addlinespace[7pt]
+\hypertarget{F3.11}{}F3.11 & \textit{Tensiones alternante y media ($F$ entre $P_k$ y $P_T$)}\newline{\color{black!60}Origen mixto: Clase 3 da $\sigma_a$ y $\sigma_m$; acá con $F_{\text{máx}}=P_T$ y $F_{\text{mín}}=P_k$.} & Clase 3, pp.~11 y 15 \textbf{[Cátedra]}\\*
+3.11a & \celda{\sigma_a=\dfrac{W_T}{2A_T}} & \\
+3.11b & \celda{\sigma_m=\dfrac{P_k+W_T/2}{A_T}} & \\\addlinespace[7pt]
+\hypertarget{F3.12}{}F3.12 & \textit{Tensión admisible de Soderberg con $n=1$} & Clase 3, pp.~11 y 15 \textbf{[Cátedra]}\\*
+3.12a & \celda{\sigma_{a(adm)}=\dfrac{\sigma_e}{1+\dfrac{\sigma_e}{\sigma_f}\dfrac{\sigma_m}{\sigma_a}\dfrac{1}{K_f}}} & \\
+3.12b & \celda{\sigma_{m(adm)}=\dfrac{\sigma_f}{1+\dfrac{\sigma_f}{\sigma_e}\dfrac{\sigma_a}{\sigma_m}K_f}} & \\
+3.12c & \celda{\sigma_{adm}=\sigma_{a(adm)}+\sigma_{m(adm)}} & \\\addlinespace[7pt]
+\hypertarget{F3.13}{}F3.13 & \textit{Condición de irreversibilidad} & Clase 7, p.~5 \textbf{[Cátedra]}\\*
+ & \celda{\dfrac{\mu}{\cos\alpha_r}>\tan\psi} & \\\addlinespace[7pt]
+\hypertarget{F3.14}{}F3.14 & \textit{Coeficientes de seguridad estático y a fatiga} & Clase 3, pp.~11 y 15 \textbf{[Cátedra]}\\*
+3.14a & \celda{n_{est}=\dfrac{S_p\,A_T}{P_T}} & \\
+3.14b & \celda{n_{fat}=\dfrac{\sigma_{adm}}{\sigma_a+\sigma_m}} & \\\addlinespace[7pt]
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 4: Rodamientos}
+{\begin{longtable}{@{}>{\color{fref}\bfseries}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Fórmula y para qué se usa} & \textbf{De dónde sale}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{F4.1}{}F4.1 & \textit{Reacciones en A1 (momentos respecto del rodamiento inferior)}\newline{\color{black!60}Origen mixto: la guía da el esquema; las ecuaciones salen de equilibrio.} & Guía N.º 4, pp.~1--2 (cortes A-A) \textbf{[Cátedra]}\\*
+4.1a & \celda{\vec R_1=\dfrac{(L_v+L_s)\vec F_R+(M_{v,y},-M_{v,x})}{L_s}} & \\
+4.1b & \celda{\vec R_2=\vec R_1-\vec F_R} & \\\addlinespace[7pt]
+\hypertarget{F4.2}{}F4.2 & \textit{Axial inducida en cónicos, caso $\dfrac{F_{rA}}{Y_A}>\dfrac{F_{rB}}{Y_B}$ y $F_{ax}>\dfrac12\left(\dfrac{F_{rA}}{Y_A}-\dfrac{F_{rB}}{Y_B}\right)$} & Clase 8, pp.~17--18 \textbf{[Cátedra]}\\*
+ & \celda{F_{a(A)}=F_{ax}+0{,}5\,\dfrac{F_{rB}}{Y_B}} & \\\addlinespace[7pt]
+\hypertarget{F4.3}{}F4.3 & \textit{Carga dinámica equivalente, cónicos} & Clase 8, pp.~17--18 \textbf{[Cátedra]}\\*
+4.3a & \celda{P_{eq}=F_{rad}\quad\text{si }F_a/F_{rad}\le e} & \\
+4.3b & \celda{P_{eq}=0{,}4\,F_{rad}+Y\,F_a\quad\text{si }F_a/F_{rad}>e} & \\\addlinespace[7pt]
+\hypertarget{F4.4}{}F4.4 & \textit{Vida y seguridad estática ($p=3$ bolas, $10/3$ rodillos)} & Clase 8, pp.~17--18 \textbf{[Cátedra]}\\*
+4.4a & \celda{L_{10}=\left(\dfrac{C}{P_{eq}}\right)^{p}} & \\
+4.4b & \celda{L_{h10}=\dfrac{L_{10}\,10^6}{60\,n}} & \\
+4.4c & \celda{FS=\dfrac{C_0}{P_0}} & \\\addlinespace[7pt]
+\hypertarget{F4.5}{}F4.5 & \textit{Reacciones en A2 (carga en el centro del par)}\newline{\color{black!60}Origen mixto: la guía da el esquema; las ecuaciones salen de equilibrio.} & Guía N.º 4, pp.~1--2 (cortes A-A) \textbf{[Cátedra]}\\*
+4.5a & \celda{\vec R_A=\dfrac{\vec F_{r,2}}{2}+\dfrac{M_{f,2}}{L_a}\hat e_2} & \\
+4.5b & \celda{\vec R_B=\dfrac{\vec F_{r,2}}{2}-\dfrac{M_{f,2}}{L_a}\hat e_2} & \\\addlinespace[7pt]
+\hypertarget{F4.6}{}F4.6 & \textit{Contacto angular con precarga ($x=0{,}25$)} & Clase 8, pp.~27--29 \textbf{[Cátedra]}\\*
+4.6a & \celda{W_{s,r}=2\sqrt2\,P_r} & \\
+4.6b & \celda{D_r=(2-x^{2/3})^{3/2}-x} & \\
+4.6c & \celda{P_{r,\text{mín}}=\dfrac{F_{a,2}}{D_r}} & \\
+4.6d & \celda{F_{a(A)}=P_r+F_{a,2}\,\dfrac{(2-x^{2/3})^{3/2}-1}{D_r}} & \\\addlinespace[7pt]
+\hypertarget{F4.7}{}F4.7 & \textit{Cargas equivalentes, serie 72B} & Clase 8, pp.~27--29 \textbf{[Cátedra]}\\*
+4.7a & \celda{P_{eq}=F_{rad}\quad\text{si }F_a/F_{rad}\le1{,}14} & \\
+4.7b & \celda{P_0=F_{rad}\quad\text{si }F_a/F_{rad}\le1{,}9} & \\
+4.7c & \celda{\delta_r=\dfrac{W_{s,r}}{K_C}} & \\\addlinespace[7pt]
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 5: Planetario y correa}
+{\begin{longtable}{@{}>{\color{fref}\bfseries}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Fórmula y para qué se usa} & \textbf{De dónde sale}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{F5.1}{}F5.1 & \textit{Dientes y relación de transmisión} & Clase 9, p.~54 \textbf{[Cátedra]}\\*
+5.1a & \celda{Z_s=\dfrac{Z_c}{K}} & \\
+5.1b & \celda{Z_p=\dfrac{Z_c-Z_s}{2}} & \\
+5.1c & \celda{i_t=\dfrac{Z_s}{Z_s+Z_c}} & \\\addlinespace[7pt]
+\hypertarget{F5.2}{}F5.2 & \textit{Dimensiones normalizadas (signo inferior: corona interna)}\newline{\color{black!60}Origen mixto: Clase 9 da el engranaje externo; la corona interna (cambio de signo) es extensión propia.} & Clase 9, p.~18 \textbf{[Cátedra]}\\*
+5.2a & \celda{D_p=MZ} & \\
+5.2b & \celda{D_e=D_p\pm2M} & \\
+5.2c & \celda{D_i=D_p\mp2(1{,}16\,M)} & \\
+5.2d & \celda{I=\dfrac{M(Z_s+Z_p)}{2}} & \\\addlinespace[7pt]
+\hypertarget{F5.3}{}F5.3 & \textit{Dinámica del planetario} & Clase 9, pp.~51--52 \textbf{[Cátedra]}\\*
+5.3a & \celda{M_{t(s)}=i_t\,M_{t(pp)}} & \\
+5.3b & \celda{f_1=\dfrac{M_{t(s)}}{3\,R_{p(s)}}} & \\
+5.3c & \celda{f_3=2f_1} & \\
+5.3d & \celda{F_n=\dfrac{f_1}{\cos\alpha_{en}}} & \\\addlinespace[7pt]
+\hypertarget{F5.4}{}F5.4 & \textit{Velocidades} & Clase 9, pp.~48--49 \textbf{[Cátedra]}\\*
+5.4a & \celda{\omega_s=\dfrac{\omega_{pp}}{i_t}} & \\
+5.4b & \celda{\omega_p=\dfrac{R_{p(s)}}{2R_{p(p)}}\,\omega_s} & \\\addlinespace[7pt]
+\hypertarget{F5.5}{}F5.5 & \textit{Socavado y corrección mínima} & Shigley 9.ª ed., ec.~(13-13) con $k=1$; concepto en Clase 9, p.~21 \textbf{[Bibliografía]}\\*
+5.5a & \celda{Z_{\text{mín}}=\dfrac{2}{\operatorname{sen}^2\alpha_{en}}} & \\
+5.5b & \celda{x_{cp}=1-\dfrac{Z}{Z_{\text{mín}}}} & \\\addlinespace[7pt]
+\hypertarget{F5.6}{}F5.6 & \textit{Flexión del diente} & Shigley 9.ª ed., ec.~(14-2) \textbf{[Bibliografía]}\\*
+ & \celda{\sigma_L=\dfrac{f_1}{b_{en}\,M\,Y_L}} & \\\addlinespace[7pt]
+\hypertarget{F5.7}{}F5.7 & \textit{Contacto ($+$ externo, $-$ interno)} & Shigley 9.ª ed., ecs.~(3-73) y (3-74) \textbf{[Bibliografía]}\\*
+5.7a & \celda{\sigma_H=\sqrt{\dfrac{F_n}{\pi\,b_{en}}\,\dfrac{E}{2(1-\nu^2)}\left(\dfrac1{\rho_1}\pm\dfrac1{\rho_2}\right)}} & \\
+5.7b & \celda{\rho=\dfrac{D_p}{2}\operatorname{sen}\alpha_{en}} & \\\addlinespace[7pt]
+\hypertarget{F5.8}{}F5.8 & \textit{Selección del motor ($N_r=1/i_t$)} & Clase 4, p.~10 \textbf{[Cátedra]}\\*
+5.8a & \celda{T_{mot}=\dfrac{M_z+0{,}15\,M_z}{N_r\,\eta}} & \\
+5.8b & \celda{\dfrac{I_{A1}/N_r^2}{I_{rotor}}\le10} & \\\addlinespace[7pt]
+\hypertarget{F5.9}{}F5.9 & \textit{Chaveta forma A} & Shigley 9.ª ed., sec.~7-7 (cuñas), Ej.~7-6 \textbf{[Bibliografía]}\\*
+5.9a & \celda{\tau_{ch}=\dfrac{2M_t/d}{b_{ch}\,l_{ch}}} & \\
+5.9b & \celda{\sigma_{ch}=\dfrac{2M_t/d}{(h_{ch}/2)\,l_{ch}}} & \\
+5.9c & \celda{l_{ch}=L_{ch}-b_{ch}} & \\\addlinespace[7pt]
+\hypertarget{F5.10}{}F5.10 & \textit{Par en el eje A2 cuando frenan los dos eslabones} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+5.10a & \celda{I_{A2}=\dfrac13m_2L_2^2+m_PL_2^2} & \\
+5.10b & \celda{I_{ac}=\left(m_2\dfrac{L_2}{2}+m_PL_2\right)L_1\cos(\phi_2-\phi_1)} & \\
+5.10c & \celda{M_{t,A2}=I_{A2}\,\alpha_{(2)}+I_{ac}\,\alpha_{(1)}} & \\\addlinespace[7pt]
+\hypertarget{F5.11}{}F5.11 & \textit{Cinemática y fuerza de la correa ($D_p$: perímetro $=Z\,p_b$)}\newline{\color{black!60}Origen mixto: Clase 10 da $M_t$, $V_t$, $i$; el primitivo $Z\,p_b/\pi$ se deduce del perímetro.} & Clase 10, pp.~6--8 \textbf{[Cátedra]}\\*
+5.11a & \celda{i=\dfrac{Z_m}{Z_e}} & \\
+5.11b & \celda{D_p=\dfrac{Z\,p_b}{\pi}} & \\
+5.11c & \celda{F_t=\dfrac{2M_{t,A2}}{D_{p,e}}} & \\
+5.11d & \celda{V_t=\omega_2\,\dfrac{D_{p,e}}{2}} & \\
+5.11e & \celda{P_{ot}=M_t\,\omega} & \\\addlinespace[7pt]
+\hypertarget{F5.12}{}F5.12 & \textit{Geometría de la correa} & Shigley 9.ª ed., ecs.~(17-1) y (17-2) (geometría de bandas) \textbf{[Bibliografía]}\\*
+5.12a & \celda{b_0=L_p-\dfrac{\pi}{2}(D_{p,e}+D_{p,m})} & \\
+5.12b & \celda{C_b=\dfrac{b_0+\sqrt{b_0^2-2(D_{p,e}-D_{p,m})^2}}{4}} & \\
+5.12c & \celda{L_r=\sqrt{C_b^2-\dfrac{(D_{p,e}-D_{p,m})^2}{4}}} & \\
+5.12d & \celda{z_{en}=\dfrac{Z_m\,\theta_c}{360^\circ}} & \\\addlinespace[7pt]
+\hypertarget{F5.13}{}F5.13 & \textit{Verificación de la correa} & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07) \textbf{[Investigación]}\\*
+ & \celda{n_{cor}=\dfrac{T_{adm}}{F_t}} & \\\addlinespace[7pt]
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 6: Eje Z, eslabones, flechas y modal}
+{\begin{longtable}{@{}>{\color{fref}\bfseries}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Fórmula y para qué se usa} & \textbf{De dónde sale}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{F6.1}{}F6.1 & \textit{Cargas sobre el eje Z y flecha de su extremo} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+6.1a & \celda{F_{a,Z}=m_P(g+a_z)} & \\
+6.1b & \celda{M_{A,Z}=m_P\,a_h\,e_Z} & \\
+6.1c & \celda{T_4=\dfrac{m_c(D_c/2)^2}{2}\,\alpha_e} & \\
+6.1d & \celda{\delta_{t}=\dfrac{m_P\,a_h\,e_Z^3}{3E\,I_s}} & \\\addlinespace[7pt]
+\hypertarget{F6.2}{}F6.2 & \textit{Pandeo (empotrado--libre)} & Shigley 9.ª ed., ec.~(4-42), Euler \textbf{[Bibliografía]}\\*
+ & \celda{P_{cr}=\dfrac{\pi^2E\,I_Z}{(2\,l_Z)^2}} & \\\addlinespace[7pt]
+\hypertarget{F6.3}{}F6.3 & \textit{Rotación torsional de un árbol} & Shigley 9.ª ed., ec.~(4-5) \textbf{[Bibliografía]}\\*
+ & \celda{\theta=\sum_j\dfrac{T\,l_j}{G\,J_j}} & \\\addlinespace[7pt]
+\hypertarget{F6.4}{}F6.4 & \textit{Rotación por elasticidad de la correa} & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07) \textbf{[Investigación]}\\*
+6.4a & \celda{\Delta L_b=\dfrac{F_t\,L_r}{k_b}} & \\
+6.4b & \celda{\theta_{2,b}=\dfrac{\Delta L_b}{D_{p,e}/2}} & \\\addlinespace[7pt]
+\hypertarget{F6.5}{}F6.5 & \textit{Viga en voladizo: fuerza $F_e$ y par $M_e$ en el extremo, peso total $w$ distribuido; $I_s$ es la inercia de la sección} & Shigley 9.ª ed., Tabla A-9, p.~977 \textbf{[Bibliografía]}\\*
+6.5a & \celda{\delta=\dfrac{F_e\,l^3}{3E\,I_s}+\dfrac{M_e\,l^2}{2E\,I_s}+\dfrac{w\,l^3}{8E\,I_s}} & \\
+6.5b & \celda{\varphi=\dfrac{F_e\,l^2}{2E\,I_s}+\dfrac{M_e\,l}{E\,I_s}+\dfrac{w\,l^2}{6E\,I_s}} & \\\addlinespace[7pt]
+\hypertarget{F6.6}{}F6.6 & \textit{Superposición vertical} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{\delta_Z(g)=\varphi_{A1}(L_1+L_2)+\delta_1+(\varphi_{e1}+\varphi_{A2})L_2+\delta_2} & \\\addlinespace[7pt]
+\hypertarget{F6.7}{}F6.7 & \textit{Superposición horizontal} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{\delta_{XY}(g)=\theta_1(L_1+L_2)+\theta_2L_2+\delta_{h,A1}+\delta_{h,1}+\varphi_{h,1}L_2+\delta_{h,A2}+\delta_{h,2}} & \\\addlinespace[7pt]
+\hypertarget{F6.8}{}F6.8 & \textit{Tensión y alargamiento del eslabón}\newline{\color{black!60}Origen mixto: Navier y tracción son de Clase 2; la suma y el alargamiento, resistencia de materiales.} & Clase 2, pp.~9 y 12 \textbf{[Cátedra]}\\*
+6.8a & \celda{\sigma_{es}=\dfrac{M_{f,V}\,h_e/2}{I_x}+\dfrac{M_{f,H}\,b_e/2}{I_{zz}}+\dfrac{N_c}{A_e}} & \\
+6.8b & \celda{\Delta L=\dfrac{N_c\,L}{E\,A_e}} & \\\addlinespace[7pt]
+\hypertarget{F6.9}{}F6.9 & \textit{Frecuencia vertical} & Shigley 9.ª ed., ec.~(7-23), Rayleigh \textbf{[Bibliografía]}\\*
+ & \celda{f_{n,Z}=\dfrac1{2\pi}\sqrt{\dfrac{g\sum m_i\,\delta_i}{\sum m_i\,\delta_i^2}}} & \\\addlinespace[7pt]
+\hypertarget{F6.10}{}F6.10 & \textit{Frecuencias en planta con A1 y A2 acoplados} & Vibraciones, sistema de 2 GDL \textbf{[Conocimiento propio]}\\*
+ & \celda{\det\!\left(\begin{bmatrix}k_{\theta1}&0\\0&k_{\theta2}\end{bmatrix}-(2\pi f_n)^2\begin{bmatrix}I_{11}&I_{12}\\I_{12}&I_{22}\end{bmatrix}\right)=0} & \\\addlinespace[7pt]
+\end{longtable}}
+\needspace{9\baselineskip}\subsection*{Etapa 7: Gripper}
+{\begin{longtable}{@{}>{\color{fref}\bfseries}p{0.08\linewidth}>{\raggedright\arraybackslash}p{0.62\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Fórmula y para qué se usa} & \textbf{De dónde sale}\\\midrule\endhead\bottomrule\endfoot
+\hypertarget{F7.1}{}F7.1 & \textit{Altura de la carga} & Física / Estática general \textbf{[Conocimiento propio]}\\*
+ & \celda{h_c=\dfrac{4\,m_c}{\rho\,\pi\,D_c^2}} & \\\addlinespace[7pt]
+\hypertarget{F7.2}{}F7.2 & \textit{Fuerzas sobre la carga} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+7.2a & \celda{a_h=\sqrt{(\omega_1^2L_1+\omega_2^2L_2)^2+\left[\alpha_e(L_1+L_2)\right]^2}} & \\
+7.2b & \celda{F_{h,g}=m_c\,a_h} & \\
+7.2c & \celda{F_{v,g}=m_c(g+a_z)} & \\
+7.2d & \celda{F_g=\sqrt{F_{h,g}^2+F_{v,g}^2}} & \\\addlinespace[7pt]
+\hypertarget{F7.3}{}F7.3 & \textit{Normal requerida por mordaza (dos mordazas, dos caras de fricción)} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{N_{req}=\dfrac{S_g\,F_g}{2\,\mu_g}} & \\\addlinespace[7pt]
+\hypertarget{F7.4}{}F7.4 & \textit{Equilibrio vertical del cono de bloqueo} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+7.4a & \celda{\varphi_c=\arctan\mu_c} & \\
+7.4b & \celda{2\,R_c\operatorname{sen}(\beta_c+\varphi_c)=F_r} & \\\addlinespace[7pt]
+\hypertarget{F7.5}{}F7.5 & \textit{Descomposición de la fuerza del resorte} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+7.5a & \celda{N_n=R_c\cos\varphi_c} & \\
+7.5b & \celda{f_c=\mu_cN_n} & \\
+7.5c & \celda{V_c=\dfrac{F_r}{2}} & \\
+7.5d & \celda{N_h=R_c\cos(\beta_c+\varphi_c)=\dfrac{F_r}{2\tan(\beta_c+\varphi_c)}} & \\\addlinespace[7pt]
+\hypertarget{F7.6}{}F7.6 & \textit{Ley de Hooke del resorte y máximo con tolerancias}\newline{\color{black!60}Origen mixto: Clase 5 da la ley de Hooke; el máximo con tolerancias es propio.} & Clase 5, pp.~12--13 \textbf{[Cátedra]}\\*
+7.6a & \celda{x_1=\dfrac{F_r}{k_r}} & \\
+7.6b & \celda{F=F_r+k_r\,s_c} & \\
+7.6c & \celda{F_{r,\text{máx}}=1{,}01\,F_r+1{,}1\,k_r\,s_{c,\text{máx}}} & \\\addlinespace[7pt]
+\hypertarget{F7.7}{}F7.7 & \textit{Apertura por mordaza} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{\Delta r=s_c\tan\beta_c} & \\\addlinespace[7pt]
+\hypertarget{F7.8}{}F7.8 & \textit{Presión de apertura} & Física / Estática general \textbf{[Conocimiento propio]}\\*
+7.8a & \celda{A_{an}=\dfrac{\pi(D_{em}^2-d_{v}^2)}{4}} & \\
+7.8b & \celda{p_{req}=\dfrac{F_{r,\text{máx}}+F_{ret}}{\eta_p\,A_{an}}} & \\\addlinespace[7pt]
+\hypertarget{F7.9}{}F7.9 & \textit{Apriete que se pierde por el roce de la guía de la mordaza} & Equilibrio / derivación propia \textbf{[Desarrollo propio]}\\*
+ & \celda{N_g=\mu_c\,V_c} & \\\addlinespace[7pt]
+\end{longtable}}
+\subsection*{Investigación, bibliografía y desarrollo propio}
+Entre corchetes, al lado de cada fuente, se indica el origen: \textbf{Cátedra} (clases y guías), \textbf{Bibliografía} (Shigley), \textbf{Investigación} (catálogos y normas buscados por el grupo), \textbf{Conocimiento propio} (fórmulas generales que no están en la teoría de la materia) y \textbf{Desarrollo propio} (deducidas por el grupo a partir de un diagrama). Todo lo que no es de la cátedra es:
+{\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.52\linewidth}@{}}
+\toprule\textbf{Fórmulas y datos} & \textbf{Origen} & \textbf{De dónde viene}\\\midrule\endhead\bottomrule\endfoot
+\hyperlink{D3.10}{D3.10} & Investigación & ISO 898-1 (M10 $<$ M16). Norma; valores de M10, porque la Tabla 8-11 de Clase 7 da la clase 8.8 sólo para M16--M36\\\addlinespace
+\hyperlink{D5.12}{D5.12} & Bibliografía & Shigley 9.ª ed., Fig.~14-2 (AGMA grado 1)\\\addlinespace
+\hyperlink{D5.22}{D5.22} & Bibliografía & Shigley 9.ª ed., Fig.~14-5 (AGMA grado 1)\\\addlinespace
+\hyperlink{F1.12}{F1.12}, \hyperlink{F2.9}{F2.9}, \hyperlink{F2.10}{F2.10}, \hyperlink{F3.7}{F3.7}, \hyperlink{F5.10}{F5.10}, \hyperlink{F6.1}{F6.1}, \hyperlink{F6.6}{F6.6}, \hyperlink{F6.7}{F6.7}, \hyperlink{F7.2}{F7.2}, \hyperlink{F7.3}{F7.3}, \hyperlink{F7.4}{F7.4}, \hyperlink{F7.5}{F7.5}, \hyperlink{F7.7}{F7.7}, \hyperlink{F7.9}{F7.9} & Desarrollo propio & Equilibrio / derivación propia. Equilibrio o cinemática sobre el diagrama de la misma etapa\\\addlinespace
+\hyperlink{D5.11}{D5.11} & Bibliografía & Shigley 9.ª ed., Tabla 14-2, p.~710\\\addlinespace
+\hyperlink{F5.6}{F5.6} & Bibliografía & Shigley 9.ª ed., ec.~(14-2)\\\addlinespace
+\hyperlink{F5.7}{F5.7} & Bibliografía & Shigley 9.ª ed., ecs.~(3-73) y (3-74)\\\addlinespace
+\hyperlink{F6.5}{F6.5} & Bibliografía & Shigley 9.ª ed., Tabla A-9, p.~977\\\addlinespace
+\hyperlink{F2.11}{F2.11}, \hyperlink{D2.11}{D2.11}, \hyperlink{D2.12}{D2.12} & Bibliografía & Shigley 9.ª ed., Tabla A-15, Fig.~A-15-12, p.~993. Placa cargada por un pasador, lectura de la gráfica; contrastada con el FEM de Inventor (Anexo E.1.2)\\\addlinespace
+\hyperlink{D3.15}{D3.15} & Bibliografía & Shigley 9.ª ed., Tabla 8-1\\\addlinespace
+\hyperlink{F6.3}{F6.3} & Bibliografía & Shigley 9.ª ed., ec.~(4-5)\\\addlinespace
+\hyperlink{F6.9}{F6.9} & Bibliografía & Shigley 9.ª ed., ec.~(7-23), Rayleigh\\\addlinespace
+\hyperlink{F5.12}{F5.12} & Bibliografía & Shigley 9.ª ed., ecs.~(17-1) y (17-2) (geometría de bandas)\\\addlinespace
+\hyperlink{F6.2}{F6.2} & Bibliografía & Shigley 9.ª ed., ec.~(4-42), Euler\\\addlinespace
+\hyperlink{F5.9}{F5.9} & Bibliografía & Shigley 9.ª ed., sec.~7-7 (cuñas), Ej.~7-6\\\addlinespace
+\hyperlink{F5.5}{F5.5} & Bibliografía & Shigley 9.ª ed., ec.~(13-13) con $k=1$; concepto en Clase 9, p.~21\\\addlinespace
+\hyperlink{F5.13}{F5.13}, \hyperlink{F6.4}{F6.4}, \hyperlink{D5.18}{D5.18}, \hyperlink{D5.19}{D5.19}, \hyperlink{D5.20}{D5.20} & Investigación & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07). \url{https://fab.cba.mit.edu/classes/865.21/topics/mechanical_design/reference/BeltTensileProperties.pdf}\\\addlinespace
+\hyperlink{D6.9}{D6.9}, \hyperlink{D6.10}{D6.10}, \hyperlink{D6.11}{D6.11}, \hyperlink{D6.12}{D6.12}, \hyperlink{D6.13}{D6.13} & Investigación & THK, catálogo 515-1E, pp.~A15-306/307. \url{https://tech.thk.com/en/products/pdfs/en_a15_306.pdf}\\\addlinespace
+\hyperlink{D7.11}{D7.11}, \hyperlink{D7.12}{D7.12}, \hyperlink{D7.13}{D7.13}, \hyperlink{D7.14}{D7.14} & Investigación & Festo AEVU/AEVUZ (2018/05), p.~37. Catálogo guardado en el proyecto, \emph{Parte 7 -- Gripper / Revision}\\\addlinespace
+\hyperlink{D7.8}{D7.8} & Investigación & Bordignon, serie 1L, ref.~1L51090. \url{https://bordignonsprings.com/en/mold-springs/1l-series/} (catálogo oficial, fila 1L51090)\\\addlinespace
+\hyperlink{F1.1}{F1.1}, \hyperlink{F1.2}{F1.2}, \hyperlink{F7.1}{F7.1}, \hyperlink{F7.8}{F7.8} & Conocimiento propio & Física / Estática general. Física general\\\addlinespace
+\hyperlink{F6.10}{F6.10} & Conocimiento propio & Vibraciones, sistema de 2 GDL. Teoría general de vibraciones de dos grados de libertad\\\addlinespace
+\hyperlink{D5.23}{D5.23} & Investigación & INA NA 6902 (RS Components y Loyal). \url{https://www.loyal.sg/product/m135845/na6902.pdf}; coincide con \url{https://uk.rs-online.com/web/p/roller-bearings/1947300}\\\addlinespace
+\hyperlink{D3.6}{D3.6} & Investigación & DIN 126-11 (arandela M10). Norma DIN 126: espesor 2 mm para M10\\\addlinespace
+\end{longtable}}
+\textbf{Fórmulas de origen mixto} (el principio es de la cátedra y la forma final es propia): \hyperlink{F1.7}{F1.7}: la guía da $F=m\,a$; la forma vectorial es propia; \hyperlink{F1.8}{F1.8}: la guía da $F=m\,a$; la aceleración normal de dos eslabones es cinemática general; \hyperlink{F1.9}{F1.9}: el principio es de Clase 2; la separación tangencial/centrífuga es propia; \hyperlink{F1.11}{F1.11}: el producto vectorial es de Clase 2; su aplicación a la columna es propia; \hyperlink{F2.8}{F2.8}: Clase 2 da cada término; la suma es propia; \hyperlink{F3.11}{F3.11}: Clase 3 da $\sigma_a$ y $\sigma_m$; acá con $F_{\text{máx}}=P_T$ y $F_{\text{mín}}=P_k$; \hyperlink{F4.1}{F4.1}: la guía da el esquema; las ecuaciones salen de equilibrio; \hyperlink{F4.5}{F4.5}: la guía da el esquema; las ecuaciones salen de equilibrio; \hyperlink{F5.2}{F5.2}: Clase 9 da el engranaje externo; la corona interna (cambio de signo) es extensión propia; \hyperlink{F5.11}{F5.11}: Clase 10 da $M_t$, $V_t$, $i$; el primitivo $Z\,p_b/\pi$ se deduce del perímetro; \hyperlink{F6.8}{F6.8}: Navier y tracción son de Clase 2; la suma y el alargamiento, resistencia de materiales; \hyperlink{F7.6}{F7.6}: Clase 5 da la ley de Hooke; el máximo con tolerancias es propio.
+\clearpage
+\section{Fichas de catálogo}
+\subsection*{Rodamientos (catálogo FAG de la cátedra)}
+\begin{tabular}{lrrrrrl}\toprule Rodamiento&$d$ [mm]&$D$ [mm]&$B$ [mm]&$C$ [kN]&$C_0$ [kN]&Observaciones\\\midrule 32007X&35&62&18&46,5&58,5&$e=0{,}45$; $Y=1{,}32$; $Y_0=0{,}73$\\7204B.TVP&20&47&14&13,4&7,65&$\alpha=40^\circ$\\6206&30&62&16&19,3&11,2&\\NA 6902&15&28&23&19,5&25,5&INA, agujas\\\bottomrule\end{tabular}
+\par La tabla de precargas (Clase 8, p.~30) corresponde a la serie 72~C ($\alpha=15^\circ$); se usa para el 7204 porque es la que entrega la cátedra. A confirmar.
+\subsection*{Tornillos (ISO 898-1; Clase 7)}
+\begin{tabular}{lrrrl}\toprule Clase&$S_p$ [MPa]&$\sigma_r$ [MPa]&$\sigma_f$ [MPa]&Uso\\\midrule 8.8&580&800&640&D2, M10 DIN 912 ($k=10$, $d_k=16$)\\12.9&970&1220&1100&D1, M10 ISO 8765 ($s=17$)\\\bottomrule\end{tabular}
+\par ISO 8765 / DIN 960 es de paso \emph{fino} (M10$\times$1 o $\times$1,25); la guía pide M10$\times$1,5, que corresponde a ISO 4014 / DIN 931. A consultar.
+\subsection*{Correas Gates (17611-T), ancho 1 in}
+\begin{tabular}{lrrr}\toprule Tipo&Tensión de trabajo [N]&Rotura, 2 ramales [N]&Módulo [lbf/(in/in)]\\\midrule L Timing&218&9786&29\,500\\H Timing&600&17\,800&88\,000\\5M PowerGrip GT2&712&19\,573&86\,000\\8M PowerGrip GT2&1690&22\,700&110\,000\\14M PowerGrip GT2&2890&34\,700&121\,000\\\bottomrule\end{tabular}
+\par Válido a menos de 300 rpm y con diámetros de polea próximos al mínimo recomendado. Disponible en: \url{https://fab.cba.mit.edu/classes/865.21/topics/mechanical_design/reference/BeltTensileProperties.pdf}
+\subsection*{Husillo estriado THK BNS (515-1E, A15-306/307)}
+\begin{tabular}{lrrrrrrr}\toprule Modelo&$d/d_b$&$P_h$&$C_{0a}$ [kN]&$C_0$ [kN]&$M_A$ [N·m]&$C_{0T}$ [N·m]&rpm\\\midrule BNS 1616&16/11&16&7,2&12,6&67,6&34,3&4200\\BNS 2020&20/14&20&12,3&17,8&118&55,8&3370\\BNS 2525&25/18&25&19,3&25,8&210&103&2690\\\bottomrule\end{tabular}
+\subsection*{Cilindro Festo AEVUZ-50-25-A-P-A (157285)}
+Émbolo 50, vástago 16, carrera 25 mm; 999 N a 6 bar; resorte interno 60 a 45 N; masa 0,560 + 0,072 kg cada 10 mm.
+\subsection*{Resorte Bordignon 1L51090}
+Alojamiento $\varnothing50$, guía $\varnothing25$, $L_0=89\mm$, $k_r=56{,}6\si{N/mm}\pm10\,\%$; larga duración hasta 35\,\% de $L_0$.
+\clearpage
+\section{Modelos, láminas y resultados numéricos}
+\subsection*{E.1 Estudios numéricos}
+\input{fem_resultados}
+\subsection*{E.2 CAD y láminas}
+Los modelos nativos de columna R01, los eslabones BR-01 y BR-02 y el gripper de la Etapa 7 se documentan en láminas A4. La columna usa un origen común entre fundación, bridas y tubo. Las vistas A--A y B--B corresponden al gripper 1L51090. Los planos acotan envolventes, alojamientos y datos nominales de montaje. Para fabricación quedan por definir tolerancias, designaciones de rosca, asientos y acabados.
+\subsection*{E.3 Decisiones de diseño y consultas}
+\begin{enumerate}
+\item Ajustar las fijaciones D1 al M10$\times$1,5 clase 12.9 del Grupo A y resolver la designación ISO 8765. Completar la interfaz de la caja con la brida D2 y el anclaje al suelo.
+\item Solar y planetas. Verificar corrección compensada, interferencia de dientes y un contacto de al menos 1,5. Actualizar el generador y la chaveta (b) de la conexión al motor.
+\item Sustituir el rodamiento de A2 y ajustar el árbol cuando se cierre la transmisión. Cotejar tensión de montaje, forma constructiva, apoyos, rigidez y espacio de las poleas candidatas.
+\item Redimensionar el eje Z, volver a calcular con su masa y definir el alojamiento correspondiente.
+\item Hacer el FEM de contacto de las juntas, revisar la precarga de 500 kgf y hacer el modal de sólidos. Completar las fuerzas sobre los conos y contrastar el agarre con ensayos.
+\end{enumerate}
+\clearpage
+\section{Respuesta a las correcciones de la cátedra}
+{\begin{longtable}{@{}p{.40\linewidth}p{.44\linewidth}p{.10\linewidth}@{}}\toprule\textbf{Corrección}&\textbf{Qué se hizo}&\textbf{Estado}\\\midrule\endhead\bottomrule\endfoot
+Suma vectorial en el plano superior&Etapa 1: componentes, polígono y resultante&Hecho\\
+Pasos salteados&Cada cálculo: fórmula, datos, reemplazo y resultado&Hecho\\
+Unidades y fórmulas&Unidades en todos los resultados; fórmula general antes de usarla&Hecho\\
+Consideraciones y cargas despreciadas&Recuadro de hipótesis en cada etapa&Hecho\\
+Medidas en los esquemas&Esquemas nuevos acotados&Hecho\\
+Momento de vuelco ($\approx126$), gráfico&Composición vectorial del peso y $\vec F_R$; $255{,}4\Nm$&Hecho\\
+Aproximación del estado de cargas&Reducción al plano superior, diagrama de flectores y comparación de criterios&Hecho\\
+Características del FEM; desviación $\le10\,\%$; malla fina en la soldadura&Anexo E.1: cordón, agujeros y precarga de D1 en Inventor, con equilibrio, convergencia y comparación&Hecho\\
+Nomenclatura&Tabla por etapa y Anexo A; símbolos únicos&Hecho\\
+Esquemas de juntas&Etapa 3&Hecho\\
+Precargas por los momentos&F3.7, $P_a=500\kgf$&Hecho\\
+Valores cambiados ($M_v$)&Motor de cálculo único; tres flectores con símbolos distintos&Hecho\\
+Trazabilidad&Numeración N, D y F&Hecho\\
+Unificar flechas&Un solo método en la Etapa 6&Hecho\\
+Video o esquema del gripper&Cortes, secuencia y video existente&Hecho / Inventor\\
+Verificar engranajes con Inventor&Analítico nominal y emergencia, ambos pares&Inventor\\
+No mezclar variables (aceleraciones)&$\alpha_n$, $\alpha_e$, $a_z$, $\alpha_r$, $\alpha_k$, $\alpha_{en}$ separadas&Hecho\\
+Correas: cálculo y constantes&Datos Gates, par con los dos eslabones y alternativas&Hecho\\
+Referencias de datos&Anexo B&Hecho\\
+Sección de anexos&Anexos A a F&Hecho\\
+Modal en Inventor&Modelo acoplado de vigas y solución analítica&Parcial\\
+De dónde salen las fórmulas / anexo de fórmulas&Recuadro F con página y Anexo C&Hecho\\
+Eslabones: alargamiento y flexión&Etapa 6, eslabones BR-01/02&Parcial\\
+Bujes de motor $\ge15$ mm&Pared nominal reservada en los alojamientos&Estudio\\
+Planos individuales y de subconjuntos&A4 para columna, eslabones y gripper&Parcial\\
+Justificar actuador Z&Comparación, THK BNS 2525 y vistas&Hecho\\
+\end{longtable}}
+

@@ -1,0 +1,12 @@
+pin r 0.85
+bore r 1.5
+rep NA6902-XL 1 - envolvente
+rep NA6902-XL 2 - envolvente
+rep NA6902-XL 3 - envolvente
+rep NA6902-XL 1.2 - envolvente
+rep NA6902-XL 1.3 - envolvente
+rep NA6902-XL 2.2 - envolvente
+rep NA6902-XL 2.3 - envolvente
+rep NA6902-XL 3.2 - envolvente
+rep NA6902-XL 3.3 - envolvente
+ok

@@ -1,0 +1,50 @@
+\section{Etapa 4: Rodamientos}
+\textbf{Objetivo.} Verificar los tres tipos de rodamiento de la Guía N.º~4. El corte de la guía ubica a los \textbf{cónicos (b) en el eje A1} y a los de \textbf{contacto angular (c) en el eje A2}.
+
+@INICIO4@
+\begin{hip}\begin{itemize}
+\item El par $M_{z,e}$ no carga a los rodamientos: gira con el árbol y lo toma el reductor.
+\item En A1 se calcula la vida como si el frenado de emergencia fuera permanente, lo que es muy conservador. En A2, donde la correa carga mucho, se separan vida (nominal) y estática (emergencia).
+\item En A1 la resultante horizontal $\vec F_R$ se traslada desde el eje del brazo (Etapa 1) a cada apoyo con la distancia $L_v$. El vuelco de peso se introduce en ese mismo plano.
+\item Se toma $n_1=<<n1|2>>\si{rpm}$ (brazo), no la del motor.
+\end{itemize}\end{hip}
+\fig{f41_rodamientos}{1.0}{Diagramas de cuerpo libre de los árboles A1 y A2, medidas en mm. La composición de cargas radiales se efectúa en los dos ejes de la planta.}
+
+\subsection{A) Cónicos FAG 32007X en «O» -- eje A1}
+@F4.1@
+Datos: $L_v=60$, $L_s=40\mm$\dt{4.4}. Tomando momentos respecto del rodamiento inferior:
+\[\vec R_1=((L_v+L_s)\vec F_R+1000(M_{v,y},-M_{v,x}))/L_s\]
+\[|\vec R_1|\text{\nm{4.2}}=\mathbf{<<R1|1>>}\Nw\qquad |\vec R_1-\vec F_R|=<<R2|1>>\Nw\]
+
+@F4.2@
+Datos\dt{4.5}: $C=46{,}5\si{kN}$, $C_0=58{,}5\si{kN}$, $e=0{,}45$, $Y=1{,}32$, $Y_0=0{,}73$. El rodamiento A es el superior, que recibe $F_{ax}$\nm{4.4}$=F_z=<<Fz|2>>\Nw$.
+\[\frac{<<R1|1>>}{1{,}32}=<<FAY|1>>>\frac{<<R2|1>>}{1{,}32}=<<FBY|1>>;\quad F_{ax}=<<Fz|1>>>\tfrac12(<<FAY|1>>-<<FBY|1>>)=<<dY|1>>\ \Rightarrow\ F_{a(A)}=<<Fz|1>>+0{,}5\cdot<<FBY|1>>=<<FaA|1>>\Nw\]
+@F4.3@
+$F_a/F_{rad}=<<FaA|1>>/<<R1|1>>=<<eA|3>>\le0{,}45\ \Rightarrow\ P_{eq}=<<PA|1>>\Nw$. Como $<<eA|3>>\le1/(2Y_0)=0{,}685$, $P_0=<<P0A|1>>\Nw$.
+@F4.4@
+\[L_{10}=\left(\frac{46{,}5}{<<PA|4*0.001>>}\right)^{10/3}=<<L10A|0>>\cdot10^6\si{rev}\qquad L_{h10}=\frac{<<L10A|0>>\cdot10^6}{60\cdot<<n1|2>>}=\mathbf{<<LhA|0>>\si{h}}\qquad FS=\frac{58{,}5}{<<P0A|4*0.001>>}=\mathbf{<<FSA|1>>}\]
+
+\subsection{B) Contacto angular FAG 7204B en «O» con precarga -- eje A2}
+\textbf{Cargas.} La resultante del segundo eslabón y la punta, incluidos sus términos centrífugos, es $F_{r,2}$\nm{4.10}$=<<FrA2|2>>\Nw$. El peso aporta $F_{a,2}=<<FaA2|2>>\Nw$ y $M_{f,2}=<<MfA2|2>>\Nm$.
+
+@F4.5@
+Dato: $L_a=20\mm$\dt{4.4}. Se ubica A encima de B. Con el centro de masa supuesto a $e_Z=<<eZ|0>>\mm$ bajo A2, la componente tangencial de la inercia de la punta agrega un par flector de $<<MA2_zg|1>>\Nm$, repartido en sentidos opuestos entre ambos apoyos.
+\[|\vec R_A|\text{\nm{4.3}}=<<RA2|1>>\Nw\qquad |\vec R_B|=<<RB2|1>>\Nw\]
+
+@F4.6@
+Datos: $P_r=110\Nw$ y $K_C=30\si{N/\mu m}$\dt{4.8}; $x=0{,}25$ (Clase 8, p.~28).
+\begin{align*}D_r&=(2-0{,}25^{2/3})^{3/2}-0{,}25=<<Db|4>>&P_{r,\text{mín}}&=<<FaA2|2>>/<<Db|4>>=<<Pim|1>>\Nw\le110\ \checkmark\\W_{s,r}&=2\sqrt2\cdot110=<<WsB|1>>\Nw><<FaA2|1>>\ \checkmark&F_{a(A)}&=110+<<WAb|1>>=<<FaAb|1>>\Nw\end{align*}
+@F4.7@
+$F_a/F_{rad}=<<eB|3>>\le1{,}14$: $P_{eq}=P_0=<<PB|1>>\Nw$; despegue $\delta_r=<<WsB|1>>/30=<<dib|2>>\si{\mu m}$. Con $C=13{,}4$ y $C_0=7{,}65\si{kN}$\dt{4.6}, exponente 3, por \fr{4.4}:
+\[L_{10}=\left(\frac{13{,}4}{<<PB|4*0.001>>}\right)^3=<<L10B|0>>\cdot10^6\si{rev}\qquad L_{h10}=\mathbf{<<LhB|0>>\si{h}}\qquad FS=\frac{7{,}65}{<<P0B|4*0.001>>}=\mathbf{<<FSB|2>>}\]
+\textbf{Agregado de la correa.} Se usa la resultante de los ramales de \fr{5.14}, con la misma pretensión de $<<belt_pretension|1>>\Nw$ para ambos regímenes. Con la polea volada a 45 mm del punto medio del par, se suma en cada apoyo la cota por dirección desfavorable hasta fijar en CAD la orientación del motor y la posición de los apoyos.
+\begin{align*}F_{r,b,n}&=<<belt_radial_n|1>>\Nw\qquad F_{r,b,e}=<<belt_radial_e|1>>\Nw\\
+R_{A,e}&=<<RAcorr|1>>\Nw\qquad R_{B,e}=<<RBcorr|1>>\Nw\qquad FS_{\min}=<<FSBc|2>>\\
+R_{A,n}&=<<RAcn|1>>\Nw\qquad R_{B,n}=<<RBcn|1>>\Nw\qquad L_{h10,\min}=<<LhBn|0>>\si{h}\end{align*}
+
+\subsection{C) Rígido de bolas FAG 6206 -- eje solar}
+Los engranajes son de dientes rectos, por lo que la fuerza axial de engrane es nula, y las radiales de los tres planetas a 120° se cancelan. Quedan el peso del eje solar y los desbalances, despreciables frente a $C=19{,}3\si{kN}$\dt{4.7}. Como cota, si un planeta tomara 20\,\% más que los otros, la radial neta sería $0{,}2\,F_n=0{,}2\cdot<<Fne|1>>\approx205\Nw$, menos del 2\,\% de $C$.
+
+\begin{noverif}\textbf{Resultado.} Con la correa L, el FAG 7204B queda con $FS=<<FSBc|2>>$ y vida de <<LhBn|0>> h, por debajo de 20\,000 h. El cónico A1 da <<LhA|0>> h en la hipótesis de cálculo.\end{noverif}
+
+Con la carga dinámica nominal de esta envolvente, \fr{4.4} despejada para 20\,000 h da $C_{\rm req}=<<bearing_C_required|1*0.001>>\si{kN}$. El montaje anterior remite a la serie SKF 7206. Con las capacidades del 7206 BECBP\dt{4.10} se obtienen $FS_{\min}\approx<<bearing_7206_FS|2>>$ y $L_{h10,\min}\approx<<bearing_7206_Lh|0>>\si{h}$, que tampoco alcanza la vida exigida. El 7307 BECBP (35$\times$80$\times$21 mm por rodamiento)\dt{4.9} da $FS_{\min}\approx<<bearing_7307_FS|2>>$ y $L_{h10,\min}\approx<<bearing_7307_Lh|0>>\si{h}$ conservando la carga equivalente del caso de referencia. Requiere un alojamiento nuevo y un nuevo cálculo para la posición definitiva de los apoyos y de la polea.

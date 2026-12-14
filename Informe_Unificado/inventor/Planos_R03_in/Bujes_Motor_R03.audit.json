@@ -1,0 +1,160 @@
+{
+  "source": "Diseno R03 en milimetros",
+  "sheets": [
+    {
+      "code": "BM-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.3,
+          "bounds_mm": [
+            12.999999969999996,
+            82.99999997,
+            97.00000003,
+            167.00000003
+          ],
+          "reserved_mm": [
+            11.999999969999996,
+            71.99999997,
+            98.00000003,
+            176.00000003
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 280.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BM-01_Buje_Motor_R03.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.3,
+          "bounds_mm": [
+            122.99999997,
+            115.99999996999999,
+            207.00000003,
+            134.00000003
+          ],
+          "reserved_mm": [
+            113.99999997,
+            109.99999996999999,
+            208.00000003,
+            143.00000003
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 60.00000000000003
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BM-01_Buje_Motor_R03.ipt"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.17,
+          "bounds_mm": [
+            228.199999983,
+            110.78511313726182,
+            275.800000017,
+            139.21488686273818
+          ],
+          "reserved_mm": [
+            227.199999983,
+            104.78511313726182,
+            276.800000017,
+            140.21488686273818
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BM-01_Buje_Motor_R03.ipt"
+        }
+      ],
+      "dimensions": 2
+    },
+    {
+      "code": "MOT-REF",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.4,
+          "bounds_mm": [
+            24.0,
+            89.0,
+            96.0,
+            161.0
+          ],
+          "reserved_mm": [
+            23.0,
+            78.0,
+            97.0,
+            170.0
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 179.99999999999997
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\MOT-REF_Motor_clase180_R03.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.4,
+          "bounds_mm": [
+            124.0,
+            88.59999997999999,
+            196.0,
+            161.40000002
+          ],
+          "reserved_mm": [
+            115.0,
+            82.59999997999999,
+            197.0,
+            170.40000002
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 182.00000000000003
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\MOT-REF_Motor_clase180_R03.ipt"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.2,
+          "bounds_mm": [
+            227.85046584300227,
+            98.65567181411542,
+            276.14953415699773,
+            151.3443281858846
+          ],
+          "reserved_mm": [
+            226.85046584300227,
+            92.65567181411542,
+            277.14953415699773,
+            152.3443281858846
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\MOT-REF_Motor_clase180_R03.ipt"
+        }
+      ],
+      "dimensions": 2
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

@@ -1,0 +1,5 @@
+_regen_c.py:7: SyntaxWarning: invalid escape sequence '\{'
+  if os.path.exists(f"{D}\{n}{e}"): os.remove(f"{D}\{n}{e}")
+_regen_c.py:7: SyntaxWarning: invalid escape sequence '\{'
+  if os.path.exists(f"{D}\{n}{e}"): os.remove(f"{D}\{n}{e}")
+Planetario_Componentes_R03: 1 hojas

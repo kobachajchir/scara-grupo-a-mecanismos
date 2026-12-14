@@ -1,0 +1,201 @@
+\section{Etapa 1: Cinemática, dinámica y estado de cargas}
+\textbf{Objetivo.} Obtener las fuerzas y momentos que el brazo transmite a la columna en el frenado de emergencia, que es la condición más severa. Todas las etapas siguientes toman sus cargas de acá.
+
+\subsection{Nomenclatura y datos de la etapa}
+Los números en color son la referencia que se usa en todo el informe: los de nomenclatura (por ejemplo \textsuperscript{\color{nref}\scriptsize[1.1]}) van al Anexo A, los de datos (D) al Anexo B y los de fórmulas (F) al Anexo C.
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+1.1 & $m_c$ & masa de la carga a manipular & kg\\
+1.2 & $m_{Zg}$ & masa asignada a eje Z + gripper & kg\\
+1.3 & $m_P$ & masa concentrada en la punta $P$ & kg\\
+1.4 & $R_{\text{máx}},R_{\text{mín}}$ & radios máximo y mínimo de trabajo & mm\\
+1.5 & $\lambda_1,\lambda_2$ & densidades lineales de los eslabones & kg/m\\
+1.6 & $L_1,L_2$ & longitudes de los eslabones & mm\\
+1.7 & $m_1,m_2$ & masas de los eslabones & kg\\
+1.8 & $\omega_1,\omega_2$ & velocidades angulares absolutas de los eslabones & rad/s\\
+1.9 & $\alpha_n$ & desaceleración angular \textbf{normal} & rad/s$^2$\\
+1.10 & $\alpha_e$ & desaceleración angular de \textbf{emergencia} & rad/s$^2$\\
+1.11 & $\phi_1,\phi_2$ & ángulos absolutos de los eslabones desde $X$ & $^\circ$\\
+1.12 & $d_1,d_2,d_P$ & distancias del eje A1 a $G_1$, $G_2$ y $P$ & mm\\
+1.13 & $I_1,I_2,I_P$ & inercias de cada cuerpo respecto de A1 & kg·m$^2$\\
+1.14 & $I_{A1}$ & inercia total respecto de A1 & kg·m$^2$\\
+1.15 & $M_{z,n}$ & par en A1 con frenado normal & N·m\\
+1.16 & $M_{z,e}$ & par en A1 con frenado de emergencia & N·m\\
+1.17 & $F_{t,i}$ & fuerza de inercia tangencial de la masa $i$ & N\\
+1.18 & $F_{c,i}$ & fuerza centrífuga de la masa $i$ & N\\
+1.19 & $\vec F_t,\vec F_R$ & resultantes tangencial y total en planta & N\\
+1.20 & $F_h$ & fuerza horizontal de diseño & N\\
+1.21 & $F_z$ & fuerza axial (peso) & N\\
+1.22 & $M_v$ & momento de vuelco \textbf{sólo por peso} & N·m\\
+1.23 & $h$ & longitud del tubo entre bridas & mm\\
+1.24 & $M_{f,b}$ & momento flector total en el cordón inferior & N·m\\
+1.25 & $M_{f,D1}$ & momento flector en la junta D1 & N·m\\
+1.26 & $g$ & aceleración de la gravedad & m/s$^2$\\
+1.27 & $h_F$ & altura de $\vec F_R$ (eje del brazo) sobre el plano D2 & mm\\
+1.28 & $B_b$ & ancho del rodamiento superior de A1 & mm\\
+\end{longtable}}{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+D1.1 & Carga máxima $m_c$ & 3 kg & Guía 1--2, p.~5, Gr.~A\\
+D1.2 & Radio máximo $R_{\text{máx}}$ & 750 mm & Guía 1--2, p.~5, Gr.~A\\
+D1.3 & Radio mínimo $R_{\text{mín}}$ & 200 mm & Guía 1--2, p.~5, Gr.~A\\
+D1.4 & Desplazamiento eje Z & 525 mm & Guía 1--2, p.~5, Gr.~A\\
+D1.5 & Densidad lineal eslabón 1, $\lambda_1$ & 16,6 kg/m & Guía 1--2, p.~5, Gr.~A\\
+D1.6 & Densidad lineal eslabón 2, $\lambda_2$ & 11,5 kg/m & Guía 1--2, p.~5, Gr.~A\\
+D1.7 & Masa eje Z + gripper $m_{Zg}$ & 2 kg & Guía 1--2, p.~5, Gr.~A\\
+D1.8 & Velocidad eslabón 1, $\omega_1$ & 290 °/s & Guía 1--2, p.~5, Gr.~A\\
+D1.9 & Velocidad relativa A2, $\omega_{2/1}$ & 315 °/s & Guía 1--2, p.~5, Gr.~A\\
+D1.10 & Desaceleración normal $\alpha_n$ & 950 °/s$^2$ & Guía 1--2, p.~5, Gr.~A\\
+D1.11 & Frenado de emergencia $\alpha_e$ & $3\,\alpha_n$ & Guía 1--2, p.~5, Gr.~A\\
+D1.12 & Ángulo $\phi_1$ & 80° & Guía 1--2, p.~5, Gr.~A\\
+D1.13 & Ángulo $\phi_2$ & 97,5° & Guía 1--2, p.~5, Gr.~A\\
+D1.14 & Ancho eslabón 1 & 150 mm & Guía 1--2, p.~5, Gr.~A\\
+D1.15 & Ancho eslabón 2 & 125 mm & Guía 1--2, p.~5, Gr.~A\\
+D1.16 & Peso estimado & 25 kg & Guía 1--2, p.~5, Gr.~A\\
+D1.17 & Longitud del tubo $h$ & 217 mm, medida de referencia adoptada & Medido en el CAD\\
+D1.18 & Signos de $\omega$ y de $\alpha$ & $(+)$ y $(-)$ & Guía 1--2, p.~5, Gr.~A\\
+D1.19 & 32007X: ancho $B_b$ & 18 mm & Catálogo FAG, pp.~328--329\\
+\end{longtable}}
+\begin{hip}\begin{itemize}
+\item Caso A confirmado por el grupo. Los ángulos de la pose son absolutos. Los $315\,^\circ/\mathrm{s}$ de A2 se interpretan como velocidad relativa de la segunda articulación. Los dos motores frenan a la vez. Se conserva la aceleración angular absoluta de la guía para cada barra, pendiente de confirmar el perfil de frenado del controlador.
+\item Los eslabones son barras homogéneas; eje Z, gripper y carga se concentran en $P$.
+\item Se usan 3 kg de carga y una estimación de 5{,}92 kg para el eje Z con gripper. La Etapa 7 desglosa la estimación y conserva los 2 kg de la guía como caso de comparación. Por decisión del grupo se excluye la masa de los motores.
+\item Se desprecian la resistencia del aire, la masa de cables y la inercia propia de la carga alrededor de su eje ($\approx0{,}003\si{kg\,m^2}$ frente a 6{,}69$\si{kg\,m^2}$, menos del 0,1\,\%).
+\item La fricción en las articulaciones se desprecia en el frenado porque ayuda a frenar; en la selección de motores (Etapa 5) sí se agrega.
+\item \textbf{Pose de cálculo:} la asignada al Grupo A. Al final de la etapa se compara con el brazo extendido, que es el peor caso geométrico según Clase 4, p.~9.
+\end{itemize}\end{hip}
+
+\subsection{Geometría y masas}
+\textbf{Qué se busca y por qué.} La guía da el alcance, no los largos. Con el brazo estirado el alcance es $L_1+L_2$ y con el brazo plegado es $L_1-L_2$; de esas dos condiciones salen los eslabones.
+\begin{formula}{F1.1}{Longitud de los eslabones desde el alcance ($R_{m\acute ax}=L_1+L_2$, $R_{m\acute in}=L_1-L_2$)}{Física / Estática general \textit{[Conocimiento propio]}}{{\color{nref}Símbolos: \hyperlink{N1.4}{1.4}, \hyperlink{N1.6}{1.6}}}
+\formlin{a)}{L_1=\dfrac{R_{\text{máx}}+R_{\text{mín}}}{2}}
+\formlin{b)}{L_2=\dfrac{R_{\text{máx}}-R_{\text{mín}}}{2}}
+\end{formula}
+Datos: $R_{\text{máx}}=750\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.2}{D1.2}]} y $R_{\text{mín}}=200\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.3}{D1.3}]}.
+
+\autofit{L_1=\dfrac{750+200}{2}=475\mm\qquad L_2=\dfrac{750-200}{2}=275\mm}{\begin{aligned}L_1&=\dfrac{750+200}{2}=475\mm\\[5pt]L_2&=\dfrac{750-200}{2}=275\mm\end{aligned}}{\begin{aligned}L_1&=\dfrac{750+200}{2}\\[5pt]&=475\mm\\[5pt]L_2&=\dfrac{750-200}{2}\\[5pt]&=275\mm\end{aligned}}
+
+\begin{formula}{F1.2}{Masas}{Física / Estática general \textit{[Conocimiento propio]}}{{\color{nref}Símbolos: \hyperlink{N1.1}{1.1}, \hyperlink{N1.2}{1.2}, \hyperlink{N1.3}{1.3}}}
+\formlin{a)}{m_j=\lambda_j\,L_j}
+\formlin{b)}{m_P=m_c+m_{Zg}}
+\end{formula}
+Datos: $\lambda_1=16{,}6\si{kg/m}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.5}{D1.5}]}, $\lambda_2=11{,}5\si{kg/m}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.6}{D1.6}]}, $m_c=3\si{kg}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.1}{D1.1}]}, $m_{Zg}=2\si{kg}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.7}{D1.7}]}.
+
+\autofit{\begin{aligned}m_1\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.7}{1.7}]}}&=16{,}6\si{kg/m}\cdot0{,}475\si{m}=7{,}885\si{kg}& m_2&=11{,}5\si{kg/m}\cdot0{,}275\si{m}=3{,}1625\si{kg}\\[5pt]m_P\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.3}{1.3}]}}&=3+5{,}92=8{,}92\si{kg}\end{aligned}}{\begin{aligned}m_1\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.7}{1.7}]}}&=16{,}6\si{kg/m}\cdot0{,}475\si{m}=7{,}885\si{kg}\\[5pt]m_2&=11{,}5\si{kg/m}\cdot0{,}275\si{m}=3{,}1625\si{kg}\\[5pt]m_P\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.3}{1.3}]}}&=3+5{,}92=8{,}92\si{kg}\end{aligned}}{\begin{aligned}m_1\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.7}{1.7}]}}&=16{,}6\si{kg/m}\cdot0{,}475\si{m}\\[5pt]&=7{,}885\si{kg}\\[5pt]m_2&=11{,}5\si{kg/m}\cdot0{,}275\si{m}\\[5pt]&=3{,}1625\si{kg}\\[5pt]m_P\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.3}{1.3}]}}&=3+5{,}92\\[5pt]&=8{,}92\si{kg}\end{aligned}}
+
+
+\subsection{Velocidades y aceleraciones}
+\begin{formula}{F1.3}{Conversión de unidades}{Clase 10, pp.~6--8 \textit{[Cátedra]}}{}
+\formlin{a)}{\omega[\mathrm{rad/s}]=\omega[^\circ/\mathrm s]\,\dfrac{\pi}{180}}
+\formlin{b)}{n=\dfrac{60\,\omega}{2\pi}}
+\end{formula}
+Datos: $290\,^\circ/\mathrm s$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.8}{D1.8}]}, $315\,^\circ/\mathrm s$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.9}{D1.9}]}, $950\,^\circ/\mathrm s^2$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.10}{D1.10}]} y factor 3 para emergencia\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.11}{D1.11}]}.
+
+\autofit{\begin{aligned}\omega_1&=290\cdot\dfrac{\pi}{180}=5{,}0615\si{rad/s}\ (n_1=48{,}33\si{rpm})\\[5pt]\omega_{2/1}&=315\cdot\dfrac{\pi}{180}=5{,}4978\si{rad/s}\ (n_{2/1}=52{,}50\si{rpm})\\[5pt]\omega_2&=\omega_1+\omega_{2/1}=10{,}5592\si{rad/s}\ (n_{2,\mathrm{abs}}=100{,}83\si{rpm})\\[5pt]\alpha_n\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.9}{1.9}]}}&=950\cdot\dfrac{\pi}{180}=16{,}5806\si{rad/s^2}&\alpha_e\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.10}{1.10}]}}&=3\,\alpha_n=49{,}7419\si{rad/s^2}\end{aligned}}{\begin{aligned}\omega_1&=290\cdot\dfrac{\pi}{180}=5{,}0615\si{rad/s}\ (n_1=48{,}33\si{rpm})\\[5pt]\omega_{2/1}&=315\cdot\dfrac{\pi}{180}=5{,}4978\si{rad/s}\ (n_{2/1}=52{,}50\si{rpm})\\[5pt]\omega_2&=\omega_1+\omega_{2/1}=10{,}5592\si{rad/s}\ (n_{2,\mathrm{abs}}=100{,}83\si{rpm})\\[5pt]\alpha_n\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.9}{1.9}]}}&=950\cdot\dfrac{\pi}{180}=16{,}5806\si{rad/s^2}\\[5pt]\alpha_e\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.10}{1.10}]}}&=3\,\alpha_n=49{,}7419\si{rad/s^2}\end{aligned}}{\begin{aligned}\omega_1&=290\cdot\dfrac{\pi}{180}\\[5pt]&=5{,}0615\si{rad/s}\ (n_1\\[5pt]&=48{,}33\si{rpm})\\[5pt]\omega_{2/1}&=315\cdot\dfrac{\pi}{180}\\[5pt]&=5{,}4978\si{rad/s}\ (n_{2/1}\\[5pt]&=52{,}50\si{rpm})\\[5pt]\omega_2&=\omega_1+\omega_{2/1}\\[5pt]&=10{,}5592\si{rad/s}\ (n_{2,\mathrm{abs}}\\[5pt]&=100{,}83\si{rpm})\\[5pt]\alpha_n\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.9}{1.9}]}}&=950\cdot\dfrac{\pi}{180}\\[5pt]&=16{,}5806\si{rad/s^2}\\[5pt]\alpha_e\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.10}{1.10}]}}&=3\,\alpha_n\\[5pt]&=49{,}7419\si{rad/s^2}\end{aligned}}
+
+
+Si $950\,^\circ/\mathrm{s^2}$ especificara la desaceleración de cada motor en su coordenada de articulación, la desaceleración absoluta del segundo eslabón sería la suma. Con esa lectura, la resultante de emergencia subiría a 856{,}9 N y los pares de A1 y A2 a 470{,}7 y 140{,}1 N·m. La revisión R01 usa la lectura de aceleraciones absolutas que da 63{,}6 N·m en A2 con la masa de la guía. Los estudios numéricos corresponden a esa lectura.
+
+\subsection{Posiciones}
+\begin{formula}{F1.4}{Posición de los centros de masa}{Clase 1, p.~3 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.6}{1.6}}}
+\formlin{a)}{\hat e_j=(\cos\phi_j,\ \operatorname{sen}\phi_j)}
+\formlin{b)}{\vec r_{G_1}=\dfrac{L_1}{2}\hat e_1}
+\formlin{c)}{\vec r_{G_2}=L_1\hat e_1+\dfrac{L_2}{2}\hat e_2}
+\formlin{d)}{\vec r_P=L_1\hat e_1+L_2\hat e_2}
+\end{formula}
+Datos: $\phi_1=80^\circ$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.12}{D1.12}]}, $\phi_2=97{,}5^\circ$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.13}{D1.13}]}.
+
+\autofit{\begin{aligned}\vec r_{A_2}&=475\,(\cos80^\circ,\operatorname{sen}80^\circ)=(82{,}48;\ 467{,}78)\mm\\[5pt]\vec r_{G_1}&=(41{,}24;\ 233{,}89)\mm&d_1&=|\vec r_{G_1}|=237{,}50\mm\\[5pt]\vec r_{G_2}&=(82{,}48+137{,}5\cos97{,}5^\circ;\ 467{,}78+137{,}5\operatorname{sen}97{,}5^\circ)=(64{,}54;\ 604{,}11)\mm&d_2&=607{,}54\mm\\[5pt]\vec r_{P}&=(82{,}48+275\cos97{,}5^\circ;\ 467{,}78+275\operatorname{sen}97{,}5^\circ)=(46{,}59;\ 740{,}43)\mm&d_P&=741{,}90\mm\end{aligned}}{\begin{aligned}\vec r_{A_2}&=475\,(\cos80^\circ,\operatorname{sen}80^\circ)=(82{,}48;\ 467{,}78)\mm\\[5pt]\vec r_{G_1}&=(41{,}24;\ 233{,}89)\mm\\[5pt]d_1&=|\vec r_{G_1}|=237{,}50\mm\\[5pt]\vec r_{G_2}&=(82{,}48+137{,}5\cos97{,}5^\circ;\ 467{,}78+137{,}5\operatorname{sen}97{,}5^\circ)=(64{,}54;\ 604{,}11)\mm\\[5pt]d_2&=607{,}54\mm\\[5pt]\vec r_{P}&=(82{,}48+275\cos97{,}5^\circ;\ 467{,}78+275\operatorname{sen}97{,}5^\circ)=(46{,}59;\ 740{,}43)\mm\\[5pt]d_P&=741{,}90\mm\end{aligned}}{\begin{aligned}\vec r_{A_2}&=475\,(\cos80^\circ,\operatorname{sen}80^\circ)\\[5pt]&=(82{,}48;\ 467{,}78)\mm\\[5pt]\vec r_{G_1}&=(41{,}24;\ 233{,}89)\mm\\[5pt]d_1&=|\vec r_{G_1}|\\[5pt]&=237{,}50\mm\\[5pt]\vec r_{G_2}&=(82{,}48+137{,}5\cos97{,}5^\circ;\ 467{,}78+137{,}5\operatorname{sen}97{,}5^\circ)\\[5pt]&=(64{,}54;\ 604{,}11)\mm\\[5pt]d_2&=607{,}54\mm\\[5pt]\vec r_{P}&=(82{,}48+275\cos97{,}5^\circ;\ 467{,}78+275\operatorname{sen}97{,}5^\circ)\\[5pt]&=(46{,}59;\ 740{,}43)\mm\\[5pt]d_P&=741{,}90\mm\end{aligned}}
+
+\fig{f11_cinematica}{.8}{Modelo de barras en planta, pose del Grupo A, con sus medidas.}
+
+\subsection{Inercia respecto de A1 y par de frenado}
+\textbf{Por qué Steiner.} Cada cuerpo gira alrededor de A1 y no de su propio centro, así que a su inercia propia se le suma la masa por el cuadrado de la distancia.
+\begin{formula}{F1.5}{Inercia respecto de A1 (Steiner)}{Clase 4, p.~9 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.13}{1.13}, \hyperlink{N1.14}{1.14}}}
+\formlin{a)}{I_{i}=I_{G,i}+m_i\,d_i^2}
+\formlin{b)}{I_{G,j}=\dfrac{m_jL_j^2}{12}}
+\formlin{c)}{I_{A1}=I_1+I_2+I_P}
+\end{formula}
+
+\autofit{\begin{aligned}I_1&=\dfrac{1}{12}\,7{,}885\cdot0{,}475^2+7{,}885\cdot0{,}2375^2=0{,}1483+0{,}4448=0{,}5930\si{kg\,m^2}\\[5pt]I_2&=\dfrac{1}{12}\,3{,}1625\cdot0{,}275^2+3{,}1625\cdot0{,}60754^2=0{,}0199+1{,}1673=1{,}1872\si{kg\,m^2}\\[5pt]I_P&=8{,}92\cdot0{,}74190^2=4{,}9089\si{kg\,m^2}\\[5pt]I_{A1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.14}{1.14}]}}&=0{,}5930+1{,}1872+4{,}9089=\mathbf{6{,}6892}\si{kg\,m^2}\end{aligned}}{\begin{aligned}I_1&=\dfrac{1}{12}\,7{,}885\cdot0{,}475^2+7{,}885\cdot0{,}2375^2=0{,}1483+0{,}4448=0{,}5930\si{kg\,m^2}\\[5pt]I_2&=\dfrac{1}{12}\,3{,}1625\cdot0{,}275^2+3{,}1625\cdot0{,}60754^2=0{,}0199+1{,}1673=1{,}1872\si{kg\,m^2}\\[5pt]I_P&=8{,}92\cdot0{,}74190^2=4{,}9089\si{kg\,m^2}\\[5pt]I_{A1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.14}{1.14}]}}&=0{,}5930+1{,}1872+4{,}9089=\mathbf{6{,}6892}\si{kg\,m^2}\end{aligned}}{\begin{aligned}I_1&=\dfrac{1}{12}\,7{,}885\cdot0{,}475^2+7{,}885\cdot0{,}2375^2\\[5pt]&=0{,}1483+0{,}4448\\[5pt]&=0{,}5930\si{kg\,m^2}\\[5pt]I_2&=\dfrac{1}{12}\,3{,}1625\cdot0{,}275^2+3{,}1625\cdot0{,}60754^2\\[5pt]&=0{,}0199+1{,}1673\\[5pt]&=1{,}1872\si{kg\,m^2}\\[5pt]I_P&=8{,}92\cdot0{,}74190^2\\[5pt]&=4{,}9089\si{kg\,m^2}\\[5pt]I_{A1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.14}{1.14}]}}&=0{,}5930+1{,}1872+4{,}9089\\[5pt]&=\mathbf{6{,}6892}\si{kg\,m^2}\end{aligned}}
+
+\begin{formula}{F1.6}{Par de frenado (normal y emergencia)}{Clase 4, p.~10 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.14}{1.14}}}
+\formlin{}{M_{z}=I_{A1}\,\alpha+M_{z,c}}
+\end{formula}
+
+\autofit{\begin{aligned}M_{z,n}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.15}{1.15}]}}&=I_{A1}\alpha_n+M_{z,c}=110{,}91+35{,}42=146{,}33\Nm\\[5pt]M_{z,e}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.16}{1.16}]}}&=I_{A1}\alpha_e+M_{z,c}=332{,}73+35{,}42=\mathbf{368{,}15}\Nm\end{aligned}}{\begin{aligned}M_{z,n}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.15}{1.15}]}}&=I_{A1}\alpha_n+M_{z,c}=110{,}91+35{,}42=146{,}33\Nm\\[5pt]M_{z,e}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.16}{1.16}]}}&=I_{A1}\alpha_e+M_{z,c}=332{,}73+35{,}42=\mathbf{368{,}15}\Nm\end{aligned}}{\begin{aligned}M_{z,n}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.15}{1.15}]}}&=I_{A1}\alpha_n+M_{z,c}\\[5pt]&=110{,}91+35{,}42\\[5pt]&=146{,}33\Nm\\[5pt]M_{z,e}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.16}{1.16}]}}&=I_{A1}\alpha_e+M_{z,c}\\[5pt]&=332{,}73+35{,}42\\[5pt]&=\mathbf{368{,}15}\Nm\end{aligned}}
+
+
+\subsection{Suma vectorial de fuerzas en el plano superior}
+\textbf{Sentidos.} El brazo gira en sentido antihorario y frena. La inercia se opone a la desaceleración, por lo que cada $\vec F_{t,i}$ apunta en el sentido en que el brazo se venía moviendo. La centrífuga apunta hacia afuera.
+\begin{formula}{F1.7}{Inercia tangencial de cada masa}{Guía Parte 2, p.~3 ($F=m\,a$) \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.17}{1.17}}}
+\formlin{}{\vec F_{t,i}=m_i\,\alpha_e\,(\hat k\times\vec r_i)}
+\end{formula}
+
+\autofit{F_{t,1}=7{,}885\cdot49{,}7419\cdot0{,}2375=93{,}15\Nw\quad F_{t,2}=3{,}1625\cdot49{,}7419\cdot0{,}60754=95{,}57\Nw\quad F_{t,P}=8{,}9\cdot49{,}7419\cdot0{,}74190=329{,}13\Nw}{\begin{aligned}F_{t,1}&=7{,}885\cdot49{,}7419\cdot0{,}2375=93{,}15\Nw\\[5pt]F_{t,2}&=3{,}1625\cdot49{,}7419\cdot0{,}60754=95{,}57\Nw\\[5pt]F_{t,P}&=8{,}9\cdot49{,}7419\cdot0{,}74190=329{,}13\Nw\end{aligned}}{\begin{aligned}F_{t,1}&=7{,}885\cdot49{,}7419\cdot0{,}2375\\[5pt]&=93{,}15\Nw\\[5pt]F_{t,2}&=3{,}1625\cdot49{,}7419\cdot0{,}60754\\[5pt]&=95{,}57\Nw\\[5pt]F_{t,P}&=8{,}9\cdot49{,}7419\cdot0{,}74190\\[5pt]&=329{,}13\Nw\end{aligned}}
+
+\begin{formula}{F1.8}{Fuerza centrífuga de cada masa}{Guía Parte 2, p.~3 ($F=m\,a$) \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.3}{1.3}, \hyperlink{N1.6}{1.6}, \hyperlink{N1.7}{1.7}, \hyperlink{N1.8}{1.8}}}
+\formlin{a)}{\vec F_{c,1}=m_1\omega_1^2\,\vec r_{G_1}}
+\formlin{b)}{\vec F_{c,2}=m_2\left(\omega_1^2L_1\hat e_1+\omega_2^2\dfrac{L_2}{2}\hat e_2\right)}
+\formlin{c)}{\vec F_{c,P}=m_P\left(\omega_1^2L_1\hat e_1+\omega_2^2L_2\hat e_2\right)}
+\end{formula}
+\begin{formula}{F1.9}{Suma vectorial en el plano superior}{Clase 2, pp.~1--3 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.17}{1.17}, \hyperlink{N1.18}{1.18}, \hyperlink{N1.19}{1.19}}}
+\formlin{a)}{\vec F_t=\sum_i\vec F_{t,i}}
+\formlin{b)}{\vec F_c=\sum_i\vec F_{c,i}}
+\formlin{c)}{\vec F_R=\vec F_t+\vec F_c}
+\end{formula}
+\begin{table}[H]\centering\caption{Componentes en planta [N].}\begin{tabular}{lrrrrrr}\toprule&\multicolumn{3}{c}{Tangencial}&\multicolumn{3}{c}{Centrífuga}\\\cmidrule(lr){2-4}\cmidrule(lr){5-7}Masa&$X$&$Y$&módulo&$X$&$Y$&módulo\\\midrule
+Eslabón 1&$-91{,}74$&$16{,}18$&$93{,}15$&$8{,}33$&$47{,}25$&$47{,}98$\\
+Eslabón 2&$-95{,}03$&$10{,}15$&$95{,}57$&$0{,}35$&$85{,}97$&$85{,}97$\\
+Punta $P$&$-328{,}48$&$20{,}67$&$329{,}13$&$-16{,}85$&$378{,}00$&$378{,}38$\\\midrule
+Suma vectorial&$-515{,}24$&$47{,}00$&$\mathbf{517{,}38}$&$-8{,}16$&$511{,}22$&$\mathbf{511{,}28}$\\\bottomrule\end{tabular}\end{table}
+
+\autofit{\begin{aligned}|\vec F_t|&=\sqrt{(-515{,}24)^2+47{,}00^2}=517{,}38\Nw&\text{ángulo }&174{,}79^\circ\\[5pt]|\vec F_c|&=\sqrt{-8{,}16^2+511{,}22^2}=511{,}28\Nw\\[5pt]|\vec F_R|&=\sqrt{(-523{,}41)^2+558{,}21^2}=\mathbf{765{,}22}\Nw&\text{ángulo }&133{,}16^\circ\end{aligned}}{\begin{aligned}|\vec F_t|&=\sqrt{(-515{,}24)^2+47{,}00^2}=517{,}38\Nw\\[5pt]\text{ángulo }174{,}79^\circ\\[5pt]|\vec F_c|&=\sqrt{-8{,}16^2+511{,}22^2}=511{,}28\Nw\\[5pt]|\vec F_R|&=\sqrt{(-523{,}41)^2+558{,}21^2}=\mathbf{765{,}22}\Nw\\[5pt]\text{ángulo }133{,}16^\circ\end{aligned}}{\begin{aligned}|\vec F_t|&=\sqrt{(-515{,}24)^2+47{,}00^2}\\[5pt]&=517{,}38\Nw\\[5pt]\text{ángulo }174{,}79^\circ\\[5pt]|\vec F_c|&=\sqrt{-8{,}16^2+511{,}22^2}\\[5pt]&=511{,}28\Nw\\[5pt]|\vec F_R|&=\sqrt{(-523{,}41)^2+558{,}21^2}\\[5pt]&=\mathbf{765{,}22}\Nw\\[5pt]\text{ángulo }133{,}16^\circ\end{aligned}}
+
+\fig{f12_dinamica}{1}{a) Fuerzas de inercia en cada masa (sobre el dibujo del brazo, 1 mm equivale a 1 N). b) Suma vectorial en el plano superior, a escala, con sus componentes.}
+\textbf{Componentes en el plano superior.} $F_{R,x}=-523{,}41\Nw$ y $F_{R,y}=558{,}21\Nw$. Para el caso de 2 kg de la guía, la misma cinemática da $|\vec F_R|=533{,}73\Nw$.
+
+\begin{hip}\textbf{Qué fuerza se usa en cada cálculo.}\begin{itemize}
+\item $F_h$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.20}{1.20}]}$=\sum|F_{t,i}|=517{,}85\Nw$ es la suma escalar tangencial de referencia.
+\item $\vec F_R=\vec F_t+\vec F_c$ es la carga horizontal simultánea que produce el corte y, con su brazo respecto de cada sección, el vuelco adicional. Al comenzar el frenado la velocidad puede ser máxima.
+\end{itemize}\end{hip}
+\begin{formula}{F1.12}{Momento de las fuerzas centrífugas respecto de A1 (control)}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N1.6}{1.6}, \hyperlink{N1.7}{1.7}, \hyperlink{N1.8}{1.8}, \hyperlink{N1.11}{1.11}}}
+\formlin{}{M_{z,c}=\left(m_2\dfrac{L_2}{2}+m_PL_2\right)L_1\operatorname{sen}(\phi_2-\phi_1)\,(\omega_2^2-\omega_1^2)}
+\end{formula}
+
+\autofit{M_{z,c}=(m_2\cdot0{,}1375+m_P\cdot0{,}275)\cdot0{,}475\operatorname{sen}17{,}5^\circ(\omega_2^2-\omega_1^2)=35{,}42\Nm}{\begin{aligned}M_{z,c}&=(m_2\cdot0{,}1375+m_P\cdot0{,}275)\cdot0{,}475\operatorname{sen}17{,}5^\circ(\omega_2^2-\omega_1^2)=35{,}42\Nm\end{aligned}}{\begin{aligned}M_{z,c}&=(m_2\cdot0{,}1375+m_P\cdot0{,}275)\cdot0{,}475\operatorname{sen}17{,}5^\circ(\omega_2^2-\omega_1^2)\\[5pt]&=35{,}42\Nm\end{aligned}}
+
+Las centrífugas producen un par neto de 10{,}65\,\% del par tangencial de emergencia en esta pose. Se incorpora a la torsión de la columna y a la carga del reductor A1.
+
+\subsection{Cargas por peso}
+\begin{formula}{F1.10}{Cargas por peso}{Clase 2, pp.~1--3 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.21}{1.21}, \hyperlink{N1.22}{1.22}, \hyperlink{N1.26}{1.26}}}
+\formlin{a)}{F_z=g\sum_i m_i}
+\formlin{b)}{\vec M_v=\sum_i\vec r_i\times(-m_i g\hat k)}
+\end{formula}
+
+\autofit{\begin{aligned}F_z\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.21}{1.21}]}}&=(7{,}885+3{,}1625+8{,}92)\cdot9{,}81=\mathbf{195{,}87}\Nw\\[5pt](M_{v,x},M_{v,y})&=\sum_i(-y_i W_i,\ x_i W_i)=(-101{,}62,9{,}27)\Nm\\[5pt]M_v\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.22}{1.22}]}}&=\sqrt{M_{v,x}^2+M_{v,y}^2}=\mathbf{102{,}04}\Nm\end{aligned}}{\begin{aligned}F_z\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.21}{1.21}]}}&=(7{,}885+3{,}1625+8{,}92)\cdot9{,}81=\mathbf{195{,}87}\Nw\\[5pt](M_{v,x},M_{v,y})&=\sum_i(-y_i W_i,\ x_i W_i)=(-101{,}62,9{,}27)\Nm\\[5pt]M_v\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.22}{1.22}]}}&=\sqrt{M_{v,x}^2+M_{v,y}^2}=\mathbf{102{,}04}\Nm\end{aligned}}{\begin{aligned}F_z\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.21}{1.21}]}}&=(7{,}885+3{,}1625+8{,}92)\cdot9{,}81\\[5pt]&=\mathbf{195{,}87}\Nw\\[5pt](M_{v,x},M_{v,y})&=\sum_i(-y_i W_i,\ x_i W_i)\\[5pt]&=(-101{,}62,9{,}27)\Nm\\[5pt]M_v\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.22}{1.22}]}}&=\sqrt{M_{v,x}^2+M_{v,y}^2}\\[5pt]&=\mathbf{102{,}04}\Nm\end{aligned}}
+
+
+\subsection{Estado de cargas en la columna}
+\textbf{Punto de aplicación.} La Guía N.º~4, p.~2, dibuja $\vec F_R$ sobre el eje del brazo, a $L_v=60\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.4}{D4.4}]} de la cara \emph{inferior} del rodamiento superior. La cara superior de ese rodamiento está al ras de la caja. Con el ancho del 32007X, $B_b$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.28}{1.28}]}$=18\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.19}{D1.19}]}, y el plato de la caja, $L_1=17\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.3}{D3.3}]}, la altura sobre el plano D2 es:
+
+\autofit{h_F\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.27}{1.27}]}}=L_v-B_b+L_1=60-18+17=59\mm}{\begin{aligned}h_F\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.27}{1.27}]}}&=L_v-B_b+L_1=60-18+17=59\mm\end{aligned}}{\begin{aligned}h_F\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.27}{1.27}]}}&=L_v-B_b+L_1\\[5pt]&=60-18+17\\[5pt]&=59\mm\end{aligned}}
+
+Es el mismo punto que usa la Etapa 4, de modo que la fuerza actúa en un único lugar en todo el informe. $M_v$ no depende de esta altura, porque es el momento de cargas verticales.
+
+\textbf{Traslado a cada plano.} El origen vertical está en el fondo de la fundación: D1 en $z=15\mm$, raíz del cordón en $40\mm$, D2 en $270\mm$ y $\vec F_R$ en $z_F=329\mm$. Se trasladan las dos componentes de la fuerza horizontal mediante el producto vectorial.
+\begin{formula}{F1.11}{Momento flector en una sección de la columna}{Clase 2, pp.~1--3 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.22}{1.22}}}
+\formlin{}{\vec M_{f}(z)=\vec M_v+(z_{F}-z)\hat k\times\vec F_R}
+\end{formula}
+El tubo mide 217 mm\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D1.17}{D1.17}]}. El brazo $d$ desde $\vec F_R$ vale 59 mm para D2, $59+13+217=289\mm$ para el cordón y $289+25=314\mm$ para D1.
+
+\autofit{\begin{aligned}(M_x,M_y)(d)&=(M_{v,x}-dF_{R,y},\,M_{v,y}+dF_{R,x})\qquad[d]=\mathrm m\\[5pt]M_{f,b}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.24}{1.24}]}}&=|(-262{,}94,-142{,}00)|=\mathbf{298{,}83}\Nm\\[5pt]M_{f,D1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.25}{1.25}]}}&=|(-276{,}89,-155{,}08)|=\mathbf{317{,}36}\Nm\\[5pt]M_{f,D2}&=|(-134{,}55,-21{,}61)|=\mathbf{136{,}27}\Nm\end{aligned}}{\begin{aligned}(M_x,M_y)(d)&=(M_{v,x}-dF_{R,y},\,M_{v,y}+dF_{R,x})\\[5pt][d]&=\mathrm m\\[5pt]M_{f,b}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.24}{1.24}]}}&=|(-262{,}94,-142{,}00)|=\mathbf{298{,}83}\Nm\\[5pt]M_{f,D1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.25}{1.25}]}}&=|(-276{,}89,-155{,}08)|=\mathbf{317{,}36}\Nm\\[5pt]M_{f,D2}&=|(-134{,}55,-21{,}61)|=\mathbf{136{,}27}\Nm\end{aligned}}{\begin{aligned}(M_x,M_y)(d)&=(M_{v,x}-dF_{R,y},\,M_{v,y}+dF_{R,x})\\[5pt][d]&=\mathrm m\\[5pt]M_{f,b}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.24}{1.24}]}}&=|(-262{,}94,-142{,}00)|\\[5pt]&=\mathbf{298{,}83}\Nm\\[5pt]M_{f,D1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N1.25}{1.25}]}}&=|(-276{,}89,-155{,}08)|\\[5pt]&=\mathbf{317{,}36}\Nm\\[5pt]M_{f,D2}&=|(-134{,}55,-21{,}61)|\\[5pt]&=\mathbf{136{,}27}\Nm\end{aligned}}
+
+\textbf{Por qué se suman.} El vuelco del peso y el de la fuerza horizontal giran hacia el mismo lado: se componen como vectores, no se restan. Con la fuerza en el borde del tubo y $h\approx150\mm$ (geometría anterior) se obtenían unos $130\Nm$, del orden de los $\approx126\Nm$ que citó la cátedra. El valor actual es mayor por la velocidad relativa de A2, la masa del eje Z y el gripper, la altura de la columna y este punto de aplicación.
+\fig{f13_estado}{1.0}{Columna R01. Punto de aplicación de $\vec F_R$ en el eje del brazo y momento flector en cada plano.}
+
+\subsection{Comparación con el brazo extendido}
+Con $\phi_2=\phi_1$: $I_{A1}=6{,}8161\si{kg\,m^2}$, $M_{z,e}=339{,}0\Nm$ y $M_v=102{,}99\Nm$. La pose asignada está prácticamente extendida: el par crece sólo 1{,}90\,\%. Clase 4, p.~9, pide usar la pose extendida; la tabla de la guía fija otra para el Grupo A. Se mantiene la de la guía y se usa el brazo extendido en las flechas (Etapa 6), donde la guía lo dibuja así.
+
+\needspace{7\baselineskip}
+\begin{verif}\textbf{Cargas que pasan a las etapas siguientes:}\par $|\vec F_R|=765{,}22\Nw$ (cortes)\par 
+\begin{tabular}{@{}llll@{}}$F_h=517{,}85\Nw$&$F_z=195{,}87\Nw$&$M_{z,e}=368{,}15\Nm$&$M_{z,n}=146{,}33\Nm$\\$M_v=102{,}04\Nm$&$M_{f,b}=298{,}8\Nm$&$M_{f,D1}=317{,}4\Nm$&$M_{f,D2}=136{,}3\Nm$\end{tabular}\end{verif}

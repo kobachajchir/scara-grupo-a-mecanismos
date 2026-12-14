@@ -1,0 +1,66 @@
+{
+  "revision": "R01",
+  "date": "2026-11-30",
+  "piece": {
+    "diameter_mm": 87.5,
+    "mass_kg": 3,
+    "density_kg_m3": 7830
+  },
+  "mechanism": {
+    "cone_deg": 7.5,
+    "usable_stroke_mm": 6,
+    "follower_inner_mm": 28.25,
+    "follower_outer_mm": 39,
+    "cone_datum_z_mm": 132,
+    "contact_angle_deg": 90,
+    "jaw_width_mm": 25,
+    "jaw_thickness_mm": 10,
+    "rail_datum_z_mm": 13.7611,
+    "pu_thickness_mm": 3.8
+  },
+  "spring": {
+    "wire_mm": 6,
+    "mean_diameter_mm": 36,
+    "active_turns": 12,
+    "total_turns": 14,
+    "free_length_mm": 140,
+    "shear_mpa": 80000,
+    "preload_n": 820,
+    "fixed_seat_z_mm": 115
+  },
+  "motion": {
+    "r1_m": 0.475,
+    "r2_m": 0.275,
+    "w1_deg_s": 290,
+    "w2_deg_s": 315,
+    "alpha_deg_s2": 2850,
+    "alpha4_deg_s2": 2850,
+    "az_m_s2": 1,
+    "g_m_s2": 9.81
+  },
+  "sizing": {
+    "friction_insert": 0.3,
+    "friction_cone": 0.1,
+    "guide_efficiency": 0.9,
+    "load_factor": 2,
+    "jaw_radial_load_n": 1500,
+    "jaw_lever_mm": 35,
+    "robot_z_and_gripper_budget_kg": 2
+  },
+  "cylinder": {
+    "model": "AEVUZ-50-25-A-P-A",
+    "number": 157285,
+    "piston_mm": 50,
+    "rod_mm": 16,
+    "stroke_mm": 25,
+    "body_width_mm": 68,
+    "body_length_mm": 78,
+    "mount_square_mm": 50,
+    "return_n": 120,
+    "opening_losses_n": 70,
+    "supply_bar": 7.5,
+    "mass_base_g": 560,
+    "mass_added_per_10mm_g": 72,
+    "catalog_force_at_6bar_n": 999
+  }
+}

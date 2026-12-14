@@ -1,0 +1,30 @@
+{
+  "pieza": "Tirante",
+  "h_mm": 3.5,
+  "tetraedros": 8862,
+  "gdl_P2": 46314,
+  "E_MPa": 210000.0,
+  "poisson": 0.3,
+  "area_cargada_mm2": 97.3748138968388,
+  "F_N": [
+    0.0,
+    0.0,
+    -1026.1859999999997
+  ],
+  "reaccion_N": [
+    4.087841176669826e-12,
+    -5.641020983659928e-11,
+    1026.1860000001802
+  ],
+  "residuo_relativo": 3.721901816390452e-12,
+  "desplazamiento_max_mm": 0.014734807929979544,
+  "desplazamiento_medio_en_carga_mm": [
+    -0.00010788903753382458,
+    3.854272880585897e-06,
+    -0.01408439655581083
+  ],
+  "von_mises_pico_gauss_MPa": 70.03169322799687,
+  "von_mises_media_region_MPa": 20.81754008778478,
+  "von_mises_p95_region_MPa": 20.874748864912874,
+  "elementos_region": 7653
+}

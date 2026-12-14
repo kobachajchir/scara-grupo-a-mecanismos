@@ -1,0 +1,18 @@
+exec(compile(open(__file__.replace('compacto_05_tornillos.py','compacto_common.py'),encoding='utf-8').read(),'compacto_common.py','exec'))
+for diameter,length,headD,headH,socket in [(3,25,5.5,3,2.5),(4,12,7,4,3),(4,16,7,4,3),(5,30,8.5,5,4),(8,85,13,8,6)]:
+    name='Tornillo_M'+str(diameter)+'x'+str(length)
+    newpart(name)
+    ring(diameter,0,-length,length,'Cuerpo_roscado_simplificado')
+    ring(headD,0,0,headH,'Cabeza_cilindrica')
+    s=sk('XY',headH/2,'sk_Hexagono_interior')
+    polygon(s,[(socket/math.sqrt(3)*math.cos(i*math.pi/3),socket/math.sqrt(3)*math.sin(i*math.pi/3)) for i in range(6)])
+    ext(s,headH/2,'Hexagono_interior',20482)
+    finish(name,desc='ISO 4762 clase 8.8 con rosca simplificada')
+for diameter,s,height,inner in [(5,8,4,4.3),(8,13,6.5,6.8)]:
+    name='Tuerca_M'+str(diameter)
+    newpart(name)
+    skt=sk('XY',0,'sk_Hexagono_tuerca')
+    polygon(skt,[(s/math.sqrt(3)*math.cos(i*math.pi/3),s/math.sqrt(3)*math.sin(i*math.pi/3)) for i in range(6)])
+    ext(skt,height,'Tuerca_hexagonal')
+    holes([(0,0)],inner,0,height,'Rosca_simplificada')
+    finish(name)

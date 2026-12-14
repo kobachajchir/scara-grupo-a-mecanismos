@@ -1,0 +1,91 @@
+{
+  "project": "SCARA - Gripper Grupo A",
+  "date": "11/11/2026",
+  "revision": "1M Nervios preliminar",
+  "source": "Inventor 2027 - diseño 1L51090",
+  "projection": "Primer diedro",
+  "status": "PRELIMINAR - NO APTO PARA FABRICACION",
+  "page": {
+    "format": "A4",
+    "orientation": "portrait",
+    "margin_mm": 10,
+    "footer_mm": 30,
+    "notes_mm": 22
+  },
+  "idw": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Planos\\Gripper_1M_Nervios_Planos_Preliminares.idw",
+  "pdf": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Planos\\Gripper_1M_Nervios_Planos_Preliminares.pdf",
+  "sheets": [
+    {
+      "code": "1M-01",
+      "title": "Conjunto vistas generales",
+      "views": [
+        {
+          "id": "Alzado",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Modelo_3D\\Gripper_1_millon_Nervios_Experimental.iam",
+          "position_mm": [
+            58,
+            200
+          ],
+          "scale": 0.32,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "Perfil",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Modelo_3D\\Gripper_1_millon_Nervios_Experimental.iam",
+          "position_mm": [
+            148,
+            200
+          ],
+          "scale": 0.32,
+          "eye": [
+            -100,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Isometrica",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Modelo_3D\\Gripper_1_millon_Nervios_Experimental.iam",
+          "position_mm": [
+            105,
+            107
+          ],
+          "scale": 0.23,
+          "eye": [
+            42,
+            -55,
+            30
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Carga Grupo A 3 kg y diametro 87,5 mm.",
+        "Resorte representado por envolvente; verificaciones y tolerancias pendientes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+\section{Etapa 4: Rodamientos}
+\textbf{Objetivo.} Verificar los tres tipos de rodamiento de la Guía N.º~4. El corte de la guía ubica a los \textbf{cónicos (b) en el eje A1} y a los de \textbf{contacto angular (c) en el eje A2}.
+
+\subsection{Nomenclatura y datos de la etapa}
+Los números en color son la referencia que se usa en todo el informe: los de nomenclatura (por ejemplo \textsuperscript{\color{nref}\scriptsize[4.1]}) van al Anexo A, los de datos (D) al Anexo B y los de fórmulas (F) al Anexo C.
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+4.1 & $L_v,L_s,L_a$ & vuelo en A1, separación en A1 y separación en A2 & mm\\
+4.2 & $R_1,R_2$ & reacciones radiales superior e inferior en A1 & N\\
+4.3 & $R_A,R_B$ & reacciones radiales en A2 & N\\
+4.4 & $F_{ax},F_a$ & carga axial externa y axial en el rodamiento & N\\
+4.5 & $Y,Y_0,e$ & factores axiales y factor límite de catálogo & --\\
+4.6 & $C,C_0$ & capacidades de carga dinámica y estática & kN\\
+4.7 & $P_{eq},P_0$ & cargas equivalentes dinámica y estática & N\\
+4.8 & $L_{10},L_{h10}$ & vida nominal & $10^6$ rev; h\\
+4.9 & $FS$ & coeficiente de seguridad estático & --\\
+4.10 & $F_{r,2},F_{a,2},M_{f,2}$ & cargas radial, axial y flectora en A2 & N; N; N·m\\
+4.11 & $P_{r},K_C,W_{s,r}$ & precarga, rigidez del par y carga de separación & N; N/µm; N\\
+4.12 & $n_1,n_2$ & velocidades de giro de A1 y A2 & rpm\\
+4.13 & $F_{rad}$ & carga radial sobre un rodamiento & N\\
+\end{longtable}}{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+D4.1 & Rod. (a) bolas, eje solar & FAG 6206 & Guía 4, p.~1, Gr.~A\\
+D4.2 & Rod. (b) cónicos, eje A1 & FAG 32007X & Guía 4, p.~1, Gr.~A\\
+D4.3 & Rod. (c) contacto angular, \textbf{eje A2} & FAG 7204, precarga baja & Guía 4, p.~1, Gr.~A\\
+D4.4 & $L_v$, $L_s$, $L_a$ & 60; 40; 20 mm & Guía 4, p.~1, Gr.~A\\
+D4.5 & 32007X: $C,C_0,e,Y,Y_0$ & 46,5 kN; 58,5 kN; 0,45; 1,32; 0,73 & Catálogo FAG, pp.~328--329\\
+D4.6 & 7204B.TVP: $C,C_0$ & 13,4 kN; 7,65 kN & Catálogo FAG, pp.~184--185\\
+D4.7 & 6206: $C,C_0$ & 19,3 kN; 11,2 kN & Catálogo FAG, pp.~160--161\\
+D4.8 & 7204 precarga ligera y rigidez & 110 N; 30 N/µm & Clase 8, p.~30 (tabla de precargas)\\
+D4.9 & SKF 7307 BECBP: $C$ / $C_0$ & 41,5 / 26,5 kN & SKF, \emph{Rolling bearings}, sección 3.1, fila 7307 BECBP\\
+D4.10 & SKF 7206 BECBP: $C$ / $C_0$ & 24,0 / 15,6 kN & SKF, \emph{Rolling bearings}, sección 3.1, fila 7206 BECBP\\
+\end{longtable}}
+\begin{hip}\begin{itemize}
+\item El par $M_{z,e}$ no carga a los rodamientos: gira con el árbol y lo toma el reductor.
+\item En A1 se calcula la vida como si el frenado de emergencia fuera permanente, lo que es muy conservador. En A2, donde la correa carga mucho, se separan vida (nominal) y estática (emergencia).
+\item En A1 la resultante horizontal $\vec F_R$ se traslada desde el eje del brazo (Etapa 1) a cada apoyo con la distancia $L_v$. El vuelco de peso se introduce en ese mismo plano.
+\item Se toma $n_1=48{,}33\si{rpm}$ (brazo), no la del motor.
+\end{itemize}\end{hip}
+\fig{f41_rodamientos}{1.0}{Diagramas de cuerpo libre de los árboles A1 y A2, medidas en mm. La composición de cargas radiales se efectúa en los dos ejes de la planta.}
+
+\subsection{A) Cónicos FAG 32007X en «O» -- eje A1}
+\begin{formula}{F4.1}{Reacciones en A1 (momentos respecto del rodamiento inferior)}{Guía N.º 4, pp.~1--2 (cortes A-A) \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.19}{1.19}, \hyperlink{N4.1}{4.1}, \hyperlink{N4.2}{4.2}}}
+\formlin{a)}{\vec R_1=\dfrac{(L_v+L_s)\vec F_R+(M_{v,y},-M_{v,x})}{L_s}}
+\formlin{b)}{\vec R_2=\vec R_1-\vec F_R}
+\end{formula}
+Datos: $L_v=60$, $L_s=40\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.4}{D4.4}]}. Tomando momentos respecto del rodamiento inferior:
+
+\autofit{\vec R_1=((L_v+L_s)\vec F_R+1000(M_{v,y},-M_{v,x}))/L_s}{\begin{aligned}\vec R_1&=((L_v+L_s)\vec F_R+1000(M_{v,y},-M_{v,x}))/L_s\end{aligned}}{\begin{aligned}\vec R_1&=((L_v+L_s)\vec F_R+1000(M_{v,y},-M_{v,x}))/L_s\end{aligned}}
+
+
+\autofit{|\vec R_1|\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.2}{4.2}]}}=\mathbf{4080{,}6}\Nw\qquad |\vec R_1-\vec F_R|=3422{,}7\Nw}{\begin{aligned}|\vec R_1|\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.2}{4.2}]}}&=\mathbf{4080{,}6}\Nw\\[5pt]|\vec R_1-\vec F_R|&=3422{,}7\Nw\end{aligned}}{\begin{aligned}|\vec R_1|\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.2}{4.2}]}}&=\mathbf{4080{,}6}\Nw\\[5pt]|\vec R_1-\vec F_R|&=3422{,}7\Nw\end{aligned}}
+
+\begin{formula}{F4.2}{Axial inducida en cónicos, caso $\dfrac{F_{rA}}{Y_A}>\dfrac{F_{rB}}{Y_B}$ y $F_{ax}>\dfrac12\left(\dfrac{F_{rA}}{Y_A}-\dfrac{F_{rB}}{Y_B}\right)$}{Clase 8, pp.~17--18 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N4.4}{4.4}}}
+\formlin{}{F_{a(A)}=F_{ax}+0{,}5\,\dfrac{F_{rB}}{Y_B}}
+\end{formula}
+Datos\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.5}{D4.5}]}: $C=46{,}5\si{kN}$, $C_0=58{,}5\si{kN}$, $e=0{,}45$, $Y=1{,}32$, $Y_0=0{,}73$. El rodamiento A es el superior, que recibe $F_{ax}$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.4}{4.4}]}$=F_z=195{,}87\Nw$.
+
+\autofit{\dfrac{4080{,}6}{1{,}32}=3091{,}3>\dfrac{3422{,}7}{1{,}32}=2593{,}0;\quad F_{ax}=195{,}9>\dfrac12(3091{,}3-2593{,}0)=249{,}2\ \Rightarrow\ F_{a(A)}=195{,}9+0{,}5\cdot2593{,}0=1492{,}4\Nw}{\begin{aligned}\dfrac{4080{,}6}{1{,}32}&=3091{,}3>\dfrac{3422{,}7}{1{,}32}=2593{,}0\\[5pt]F_{ax}&=195{,}9>\dfrac12(3091{,}3-2593{,}0)=249{,}2\ \Rightarrow\ F_{a(A)}=195{,}9+0{,}5\cdot2593{,}0=1492{,}4\Nw\end{aligned}}{\begin{aligned}\dfrac{4080{,}6}{1{,}32}&=3091{,}3>\dfrac{3422{,}7}{1{,}32}\\[5pt]&=2593{,}0\\[5pt]F_{ax}&=195{,}9>\dfrac12(3091{,}3-2593{,}0)\\[5pt]&=249{,}2\ \Rightarrow\ F_{a(A)}\\[5pt]&=195{,}9+0{,}5\cdot2593{,}0\\[5pt]&=1492{,}4\Nw\end{aligned}}
+
+\begin{formula}{F4.3}{Carga dinámica equivalente, cónicos}{Clase 8, pp.~17--18 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N4.4}{4.4}, \hyperlink{N4.5}{4.5}, \hyperlink{N4.7}{4.7}, \hyperlink{N4.13}{4.13}}}
+\formlin{a)}{P_{eq}=F_{rad}\quad\text{si }F_a/F_{rad}\le e}
+\formlin{b)}{P_{eq}=0{,}4\,F_{rad}+Y\,F_a\quad\text{si }F_a/F_{rad}>e}
+\end{formula}
+$F_a/F_{rad}=1492{,}4/4080{,}6=0{,}366\le0{,}45\ \Rightarrow\ P_{eq}=4080{,}6\Nw$. Como $0{,}366\le1/(2Y_0)=0{,}685$, $P_0=4080{,}6\Nw$.
+\begin{formula}{F4.4}{Vida y seguridad estática ($p=3$ bolas, $10/3$ rodillos)}{Clase 8, pp.~17--18 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N4.6}{4.6}, \hyperlink{N4.7}{4.7}, \hyperlink{N4.8}{4.8}, \hyperlink{N4.9}{4.9}}}
+\formlin{a)}{L_{10}=\left(\dfrac{C}{P_{eq}}\right)^{p}}
+\formlin{b)}{L_{h10}=\dfrac{L_{10}\,10^6}{60\,n}}
+\formlin{c)}{FS=\dfrac{C_0}{P_0}}
+\end{formula}
+
+\autofit{L_{10}=\left(\dfrac{46{,}5}{4{,}0806}\right)^{10/3}=3330\cdot10^6\si{rev}\qquad L_{h10}=\dfrac{3330\cdot10^6}{60\cdot48{,}33}=\mathbf{1\,148\,277\si{h}}\qquad FS=\dfrac{58{,}5}{4{,}0806}=\mathbf{14{,}3}}{\begin{aligned}L_{10}&=\left(\dfrac{46{,}5}{4{,}0806}\right)^{10/3}=3330\cdot10^6\si{rev}\\[5pt]L_{h10}&=\dfrac{3330\cdot10^6}{60\cdot48{,}33}=\mathbf{1\,148\,277\si{h}}\\[5pt]FS&=\dfrac{58{,}5}{4{,}0806}=\mathbf{14{,}3}\end{aligned}}{\begin{aligned}L_{10}&=\left(\dfrac{46{,}5}{4{,}0806}\right)^{10/3}\\[5pt]&=3330\cdot10^6\si{rev}\\[5pt]L_{h10}&=\dfrac{3330\cdot10^6}{60\cdot48{,}33}\\[5pt]&=\mathbf{1\,148\,277\si{h}}\\[5pt]FS&=\dfrac{58{,}5}{4{,}0806}\\[5pt]&=\mathbf{14{,}3}\end{aligned}}
+
+\subsection{B) Contacto angular FAG 7204B en «O» con precarga -- eje A2}
+\textbf{Cargas.} La resultante del segundo eslabón y la punta, incluidos sus términos centrífugos, es $F_{r,2}$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.10}{4.10}]}$=662{,}13\Nw$. El peso aporta $F_{a,2}=118{,}52\Nw$ y $M_{f,2}=28{,}33\Nm$.
+
+\begin{formula}{F4.5}{Reacciones en A2 con la inercia tangencial de P bajo el plano del brazo}{Guía N.º 4, pp.~1--2 (cortes A-A) \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N4.1}{4.1}, \hyperlink{N4.10}{4.10}}}
+\formlin{a)}{\vec Q_A=\dfrac{\vec F_{r,2}}2+\dfrac{M_{f,2}\hat e_2-e_Z\vec F_{t,P}}{L_a}}
+\formlin{b)}{\vec Q_B=\vec F_{r,2}-\vec Q_A}
+\end{formula}
+Dato: $L_a=20\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.4}{D4.4}]}. Se ubica A encima de B. Con el centro de masa supuesto a $e_Z=250\mm$ bajo A2, la componente tangencial de la inercia de la punta agrega un par flector de $82{,}3\Nm$, repartido en sentidos opuestos entre ambos apoyos.
+
+\autofit{|\vec R_A|\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.3}{4.3}]}}=3954{,}6\Nw\qquad |\vec R_B|=4237{,}4\Nw}{\begin{aligned}|\vec R_A|\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.3}{4.3}]}}&=3954{,}6\Nw\\[5pt]|\vec R_B|&=4237{,}4\Nw\end{aligned}}{\begin{aligned}|\vec R_A|\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N4.3}{4.3}]}}&=3954{,}6\Nw\\[5pt]|\vec R_B|&=4237{,}4\Nw\end{aligned}}
+
+\begin{formula}{F4.6}{Contacto angular con precarga ($x=0{,}25$)}{Clase 8, pp.~27--29 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N4.10}{4.10}, \hyperlink{N4.11}{4.11}}}
+\formlin{a)}{W_{s,r}=2\sqrt2\,P_r}
+\formlin{b)}{D_r=(2-x^{2/3})^{3/2}-x}
+\formlin{c)}{P_{r,\text{mín}}=\dfrac{F_{a,2}}{D_r}}
+\formlin{d)}{F_{a(A)}=P_r+F_{a,2}\,\dfrac{(2-x^{2/3})^{3/2}-1}{D_r}}
+\end{formula}
+Datos: $P_r=110\Nw$ y $K_C=30\si{N/\mu m}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.8}{D4.8}]}; $x=0{,}25$ (Clase 8, p.~28).
+
+\autofit{\begin{aligned}D_r&=(2-0{,}25^{2/3})^{3/2}-0{,}25=1{,}7798&P_{r,\text{mín}}&=118{,}52/1{,}7798=66{,}6\Nw\le110\ \checkmark\\[5pt]W_{s,r}&=2\sqrt2\cdot110=311{,}1\Nw>118{,}5\ \checkmark&F_{a(A)}&=110+68{,}6=178{,}6\Nw\end{aligned}}{\begin{aligned}D_r&=(2-0{,}25^{2/3})^{3/2}-0{,}25=1{,}7798\\[5pt]P_{r,\text{mín}}&=118{,}52/1{,}7798=66{,}6\Nw\le110\ \checkmark\\[5pt]W_{s,r}&=2\sqrt2\cdot110=311{,}1\Nw>118{,}5\ \checkmark\\[5pt]F_{a(A)}&=110+68{,}6=178{,}6\Nw\end{aligned}}{\begin{aligned}D_r&=(2-0{,}25^{2/3})^{3/2}-0{,}25\\[5pt]&=1{,}7798\\[5pt]P_{r,\text{mín}}&=118{,}52/1{,}7798\\[5pt]&=66{,}6\Nw\le110\ \checkmark\\[5pt]W_{s,r}&=2\sqrt2\cdot110\\[5pt]&=311{,}1\Nw>118{,}5\ \checkmark\\[5pt]F_{a(A)}&=110+68{,}6\\[5pt]&=178{,}6\Nw\end{aligned}}
+
+\begin{formula}{F4.7}{Cargas equivalentes, serie 72B}{Clase 8, pp.~27--29 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N4.4}{4.4}, \hyperlink{N4.7}{4.7}, \hyperlink{N4.11}{4.11}, \hyperlink{N4.13}{4.13}}}
+\formlin{a)}{P_{eq}=F_{rad}\quad\text{si }F_a/F_{rad}\le1{,}14}
+\formlin{b)}{P_0=F_{rad}\quad\text{si }F_a/F_{rad}\le1{,}9}
+\formlin{c)}{\delta_r=\dfrac{W_{s,r}}{K_C}}
+\end{formula}
+$F_a/F_{rad}=0{,}045\le1{,}14$: $P_{eq}=P_0=3954{,}6\Nw$; despegue $\delta_r=311{,}1/30=10{,}37\si{\mu m}$. Con $C=13{,}4$ y $C_0=7{,}65\si{kN}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.6}{D4.6}]}, exponente 3, por \textcolor{fref}{(\protect\hyperlink{F4.4}{F4.4})}:
+
+\autofit{L_{10}=\left(\dfrac{13{,}4}{3{,}9546}\right)^3=39\cdot10^6\si{rev}\qquad L_{h10}=\mathbf{12\,350\si{h}}\qquad FS=\dfrac{7{,}65}{3{,}9546}=\mathbf{1{,}93}}{\begin{aligned}L_{10}&=\left(\dfrac{13{,}4}{3{,}9546}\right)^3=39\cdot10^6\si{rev}\\[5pt]L_{h10}&=\mathbf{12\,350\si{h}}\\[5pt]FS&=\dfrac{7{,}65}{3{,}9546}=\mathbf{1{,}93}\end{aligned}}{\begin{aligned}L_{10}&=\left(\dfrac{13{,}4}{3{,}9546}\right)^3\\[5pt]&=39\cdot10^6\si{rev}\\[5pt]L_{h10}&=\mathbf{12\,350\si{h}}\\[5pt]FS&=\dfrac{7{,}65}{3{,}9546}\\[5pt]&=\mathbf{1{,}93}\end{aligned}}
+
+\textbf{Agregado de la correa.} Se usa la resultante de los ramales de \textcolor{fref}{(\protect\hyperlink{F5.14}{F5.14})}, con la misma pretensión de $1395{,}0\Nw$ para ambos regímenes. Con la polea volada a 45 mm del punto medio del par, se suma en cada apoyo la cota por dirección desfavorable hasta fijar en CAD la orientación del motor y la posición de los apoyos.
+
+\autofit{\begin{aligned}F_{r,b,n}&=2768{,}6\Nw\qquad F_{r,b,e}=2782{,}0\Nw\\[5pt]R_{A,e}&=11\,605{,}3\Nw\qquad R_{B,e}=9106{,}0\Nw\qquad FS_{\min}=0{,}66\\[5pt]R_{A,n}&=9521{,}5\Nw\qquad R_{B,n}=6507{,}2\Nw\qquad L_{h10,\min}=885\si{h}\end{aligned}}{\begin{aligned}F_{r,b,n}&=2768{,}6\Nw\\[5pt]F_{r,b,e}&=2782{,}0\Nw\\[5pt]R_{A,e}&=11\,605{,}3\Nw\\[5pt]R_{B,e}&=9106{,}0\Nw\\[5pt]FS_{\min}&=0{,}66\\[5pt]R_{A,n}&=9521{,}5\Nw\\[5pt]R_{B,n}&=6507{,}2\Nw\\[5pt]L_{h10,\min}&=885\si{h}\end{aligned}}{\begin{aligned}F_{r,b,n}&=2768{,}6\Nw\\[5pt]F_{r,b,e}&=2782{,}0\Nw\\[5pt]R_{A,e}&=11\,605{,}3\Nw\\[5pt]R_{B,e}&=9106{,}0\Nw\\[5pt]FS_{\min}&=0{,}66\\[5pt]R_{A,n}&=9521{,}5\Nw\\[5pt]R_{B,n}&=6507{,}2\Nw\\[5pt]L_{h10,\min}&=885\si{h}\end{aligned}}
+
+
+\subsection{C) Rígido de bolas FAG 6206 -- eje solar}
+Los engranajes son de dientes rectos, por lo que la fuerza axial de engrane es nula, y las radiales de los tres planetas a 120° se cancelan. Quedan el peso del eje solar y los desbalances, despreciables frente a $C=19{,}3\si{kN}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.7}{D4.7}]}. Como cota, si un planeta tomara 20\,\% más que los otros, la radial neta sería $0{,}2\,F_n=0{,}2\cdot1674{,}3\approx205\Nw$, menos del 2\,\% de $C$.
+
+\begin{noverif}\textbf{Resultado.} Con la correa L, el FAG 7204B queda con $FS=0{,}66$ y vida de 885 h, por debajo de 20\,000 h. El cónico A1 da 1\,148\,277 h en la hipótesis de cálculo.\end{noverif}
+
+Con la carga dinámica nominal de esta envolvente, \textcolor{fref}{(\protect\hyperlink{F4.4}{F4.4})} despejada para 20\,000 h da $C_{\rm req}=37{,}9\si{kN}$. El montaje anterior remite a la serie SKF 7206. Con las capacidades del 7206 BECBP\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.10}{D4.10}]} se obtienen $FS_{\min}\approx1{,}34$ y $L_{h10,\min}\approx5084\si{h}$, que tampoco alcanza la vida exigida. El 7307 BECBP (35$\times$80$\times$21 mm por rodamiento)\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D4.9}{D4.9}]} da $FS_{\min}\approx2{,}28$ y $L_{h10,\min}\approx26\,286\si{h}$ conservando la carga equivalente del caso de referencia. Requiere un alojamiento nuevo y un nuevo cálculo para la posición definitiva de los apoyos y de la polea.

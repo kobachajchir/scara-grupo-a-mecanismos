@@ -1,0 +1,37 @@
+{
+  "pieza": "Arandela_Precarga_Compacta",
+  "h_mm": 2.2,
+  "nodos_lineales": 5404,
+  "tetraedros": 19905,
+  "grados_libertad_P2": 104871,
+  "volumen_CAD_mm3": 11379.099918714515,
+  "volumen_malla_mm3": 11374.303741913824,
+  "error_volumen_pct": -0.04214899978867148,
+  "area_cargada_mm2": 1259.8481201845211,
+  "fuerza_aplicada_N": [
+    0.0,
+    0.0,
+    -836.227912808642
+  ],
+  "reaccion_N": [
+    -6.272671271290164e-11,
+    -1.7539036889502313e-10,
+    836.2279128095397
+  ],
+  "residuo_relativo": 6.174915275545246e-11,
+  "desplazamiento_max_mm": 0.15723324563172703,
+  "energia_N_mm": 51.614031731528456,
+  "von_mises_max_cuadratura_MPa": 313.4319246047357,
+  "von_mises_max_media_elemento_MPa": 156.26655169198975,
+  "von_mises_region_MPa": 69.16019188131247,
+  "seguridad_region_fluencia": 3.47020436860369,
+  "material": {
+    "E": 69000,
+    "nu": 0.33,
+    "Sy": 240
+  },
+  "apoyo": "Apoyo inferior central R<=7,5 mm, Z=7",
+  "carga": "Banda de asiento del resorte R26,5..33,5 mm, cara superior Z=10",
+  "duracion_s": 89.28065776824951,
+  "nota": "Elasticidad lineal; apoyo rígido idealizado. Picos en aristas/apoyos deben analizarse por convergencia, sin asumir su aprobación."
+}

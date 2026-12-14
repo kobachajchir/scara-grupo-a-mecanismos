@@ -1,0 +1,782 @@
+{
+  "Robot_GrupoA.iam": [
+    {
+      "name": "Base_Fundacion:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Base_Fundacion.ipt",
+      "matrix": [
+        [
+          0.8682262543067274,
+          -0.43040619305372,
+          0.24684748391117564,
+          -12.094095841326965
+        ],
+        [
+          -0.44571521728224367,
+          -0.8951481857847465,
+          0.006904387676617519,
+          15.455538967732819
+        ],
+        [
+          0.21799338617340264,
+          -0.11601825057781875,
+          -0.969029746250099,
+          27.43312308955461
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Tubo_Bridas_Soldado:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Tubo_Bridas_Soldado.iam",
+      "matrix": [
+        [
+          0.999999999999999,
+          1.7069679003606335e-15,
+          -6.689716094746612e-16,
+          3.2571921309176144
+        ],
+        [
+          -8.743006318928628e-16,
+          0.9999999999999963,
+          6.323460081311335e-15,
+          9.487857126383748
+        ],
+        [
+          2.237281524931848e-15,
+          -5.0646413664823185e-15,
+          0.9999999999999881,
+          0.34501240671973726
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Caja_Reductora:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Reductora.ipt",
+      "matrix": [
+        [
+          0.9682193288891542,
+          -0.04022003047904376,
+          -0.246847483911191,
+          -16.46658096601089
+        ],
+        [
+          0.039746117175267784,
+          0.9991859564666928,
+          -0.00690438767661979,
+          15.495536660134055
+        ],
+        [
+          0.24692423399606134,
+          -0.0031262674173042557,
+          0.9690297462501594,
+          45.7204246679476
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "ISO 4017 M10 x 30:4",
+      "bad": true
+    },
+    {
+      "name": "ISO 4017 M10 x 30:3",
+      "bad": true
+    },
+    {
+      "name": "ISO 4017 M10 x 30:5",
+      "bad": true
+    },
+    {
+      "name": "ISO 4017 M10 x 30:6",
+      "bad": true
+    },
+    {
+      "name": "ISO 4017 M10 x 30:2",
+      "bad": true
+    },
+    {
+      "name": "ISO 4017 M10 x 30:1",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:1",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:2",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:3",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:4",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:5",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:6",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M10x1:2",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M10x1:3",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M10x1:4",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M10x1:5",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M10x1:6",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M10x1:7",
+      "bad": true
+    },
+    {
+      "name": "M 10x20:5",
+      "bad": true
+    },
+    {
+      "name": "M 10x20:2",
+      "bad": true
+    },
+    {
+      "name": "M 10x20:1",
+      "bad": true
+    },
+    {
+      "name": "M 10x20:6",
+      "bad": true
+    },
+    {
+      "name": "M 10x20:4",
+      "bad": true
+    },
+    {
+      "name": "M 10x20:3",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:7",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:8",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:9",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:10",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:11",
+      "bad": true
+    },
+    {
+      "name": "DIN 126 11:12",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M8x1:1",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M8x1:2",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M8x1:3",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M8x1:4",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M8x1:5",
+      "bad": true
+    },
+    {
+      "name": "ISO 8673 M8x1:6",
+      "bad": true
+    }
+  ],
+  "Ensamblaje_Robot.iam": [
+    {
+      "name": "_Cord\u00f3n de soldadura:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Ensamblaje_Robot.iam",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Base_Empotramiento:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Base_Empotramiento.ipt",
+      "matrix": [
+        [
+          1.0,
+          1.395739213010602e-31,
+          0.0,
+          5.212249396599985
+        ],
+        [
+          -1.3957392130106018e-31,
+          1.0,
+          4.4948321076979835e-16,
+          -1.4003549844467242
+        ],
+        [
+          0.0,
+          -4.4948321076979835e-16,
+          1.0,
+          5.225520033461381
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Columna:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Columna.ipt",
+      "matrix": [
+        [
+          0.9999999999999992,
+          -5.551115123125769e-17,
+          -3.1052087810359264e-16,
+          5.212249396599985
+        ],
+        [
+          6.106226635438356e-16,
+          1.0000000000000002,
+          4.494832107697979e-16,
+          -1.4003549844467238
+        ],
+        [
+          -3.330669073875468e-16,
+          -4.996003610813207e-16,
+          0.9999999999999989,
+          6.425520033461382
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "Caja_Planetaria.iam": [
+    {
+      "name": "Eje_Solar",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Eje1.ipt",
+      "matrix": [
+        [
+          -0.9999999999999973,
+          2.705984323173272e-15,
+          -1.9625146300716853e-15,
+          28.811146881704932
+        ],
+        [
+          1.720845688168961e-15,
+          0.9999754824564029,
+          -0.007002462851441815,
+          3.412422711006554
+        ],
+        [
+          2.0021378972878515e-15,
+          -0.0070024628514419865,
+          -0.9999754824563986,
+          -4.195050708684603
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Eje_Porta_Planetario",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Eje3.ipt",
+      "matrix": [
+        [
+          1.0000000000000002,
+          -2.121636973667095e-15,
+          9.29682069166464e-16,
+          -15.522982220946192
+        ],
+        [
+          -1.9207563542260213e-15,
+          -0.3628466277449655,
+          0.9318488744072803,
+          3.41242271100664
+        ],
+        [
+          -2.124602577202592e-15,
+          -0.9318488744072803,
+          -0.3628466277449655,
+          -4.195050708684509
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Engranajes_Sol_Planeta",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranajes rectos2.iam",
+      "matrix": [
+        [
+          3.164088046647126e-16,
+          -4.996003610813207e-16,
+          -0.9999999999999958,
+          28.66114688170493
+        ],
+        [
+          -1.4970173713443138e-16,
+          0.9999999999999918,
+          5.273559366969402e-16,
+          3.4124227110065544
+        ],
+        [
+          0.9999999999999918,
+          1.3845317342751446e-15,
+          2.0021378972878487e-15,
+          -4.195050708684603
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Engranaje_Corona",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranajes rectos3.iam",
+      "matrix": [
+        [
+          2.0021378972878593e-15,
+          1.7208456881689873e-15,
+          -1.0,
+          28.66114688170493
+        ],
+        [
+          1.7208456881689873e-15,
+          1.0,
+          1.7208456881689899e-15,
+          3.4124227110065544
+        ],
+        [
+          1.0,
+          -1.7208456881689899e-15,
+          2.002137897287857e-15,
+          -4.195050708684603
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Engranajes rectos:3",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranajes rectos1.iam",
+      "matrix": [
+        [
+          -1.9537231887090192e-15,
+          5.215123681620498e-16,
+          1.0,
+          25.861146881704933
+        ],
+        [
+          0.11982852884558294,
+          0.9927946029641214,
+          -2.836428890158188e-16,
+          7.3124227110065245
+        ],
+        [
+          -0.9927946029641213,
+          0.11982852884558293,
+          -2.002137897287856e-15,
+          -4.195050708684592
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Engranajes rectos:4",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranajes rectos1.iam",
+      "matrix": [
+        [
+          -1.9537231887090196e-15,
+          5.215123681620498e-16,
+          1.0,
+          25.86114688170492
+        ],
+        [
+          0.11982852884558294,
+          0.9927946029641214,
+          -2.8364288901581874e-16,
+          1.462422711006572
+        ],
+        [
+          -0.9927946029641213,
+          0.11982852884558293,
+          -2.0021378972878566e-15,
+          -7.572549783443877
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Engranajes rectos:5",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranajes rectos1.iam",
+      "matrix": [
+        [
+          -1.9537231887090196e-15,
+          5.215123681620498e-16,
+          1.0,
+          25.86114688170493
+        ],
+        [
+          0.11982852884558294,
+          0.9927946029641214,
+          -2.8364288901581874e-16,
+          1.4624227110065675
+        ],
+        [
+          -0.9927946029641213,
+          0.11982852884558293,
+          -2.0021378972878566e-15,
+          -0.8175516339253086
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Eje_Planetario",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Eje2.ipt",
+      "matrix": [
+        [
+          -1.0,
+          5.67285778031635e-16,
+          -2.002137897287821e-15,
+          29.261146881704935
+        ],
+        [
+          5.672857780316344e-16,
+          1.0,
+          -4.293880541724188e-59,
+          7.312422711006524
+        ],
+        [
+          2.0021378972878566e-15,
+          -5.678921773947716e-31,
+          -1.0,
+          -4.195050708684599
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Eje:2",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Eje2.ipt",
+      "matrix": [
+        [
+          -1.0,
+          5.67285778031635e-16,
+          -2.002137897287821e-15,
+          29.26114688170492
+        ],
+        [
+          5.672857780316343e-16,
+          1.0,
+          -4.293880541724188e-59,
+          1.4624227111237573
+        ],
+        [
+          2.0021378972878566e-15,
+          -5.678921773947716e-31,
+          -1.0,
+          -7.57254978337624
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Eje:3",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Eje2.ipt",
+      "matrix": [
+        [
+          -1.0,
+          5.67285778031635e-16,
+          -2.002137897287821e-15,
+          29.26114688170493
+        ],
+        [
+          5.672857780316343e-16,
+          1.0,
+          -4.293880541724188e-59,
+          1.4624227111237422
+        ],
+        [
+          2.0021378972878566e-15,
+          -5.678921773947716e-31,
+          -1.0,
+          -0.8175516339929807
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Porta_Planetarios:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Porta_Planetarios.ipt",
+      "matrix": [
+        [
+          1.0,
+          -2.0141389677892858e-15,
+          1.706783601010671e-15,
+          24.552593807918875
+        ],
+        [
+          -1.720845688168955e-15,
+          -0.007002462851442251,
+          0.9999754824564605,
+          3.4124227110065615
+        ],
+        [
+          -2.002137897287857e-15,
+          -0.9999754824564606,
+          -0.007002462851442077,
+          -4.195050708684593
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Brida_Brazo:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Brida_Brazo.ipt",
+      "matrix": [
+        [
+          5.245136735145492e-16,
+          -2.019302229054107e-15,
+          0.9999999999999992,
+          -15.422982220946189
+        ],
+        [
+          -0.8837885664619884,
+          0.4678864924220937,
+          8.958551400643738e-16,
+          3.4124227110066387
+        ],
+        [
+          -0.46788649242209546,
+          -0.8837885664619907,
+          -2.12460257720259e-15,
+          -4.195050708684509
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Rodamiento:1",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Rodamiento1.iam",
+      "matrix": [
+        [
+          1.5392233593410942e-15,
+          -2.8167268493947927e-15,
+          -1.0,
+          -8.129421966486188
+        ],
+        [
+          2.1677858817358547e-30,
+          1.0,
+          -2.8167268493947927e-15,
+          3.4124227110066236
+        ],
+        [
+          1.0,
+          2.1677858817358547e-30,
+          1.5392233593410942e-15,
+          -4.195050708684523
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Rodamiento:2",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Rodamiento2.iam",
+      "matrix": [
+        [
+          -1.5392233593410937e-15,
+          0.0,
+          1.0,
+          -7.433496751096195
+        ],
+        [
+          -2.1677858817358533e-30,
+          1.0,
+          0.0,
+          3.4124227110066223
+        ],
+        [
+          -1.0,
+          -2.1677858817358533e-30,
+          -1.5392233593410937e-15,
+          -4.195050708684527
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "Rodamiento:3",
+      "path": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Rodamiento3.iam",
+      "matrix": [
+        [
+          3.0370689123701283e-15,
+          4.116094177008994e-15,
+          -1.0,
+          24.555459405954938
+        ],
+        [
+          0.4963212731397307,
+          0.868138925419749,
+          5.080703484955713e-15,
+          3.4124227110065615
+        ],
+        [
+          0.868138925419749,
+          -0.4963212731397307,
+          5.936926397145936e-16,
+          -4.195050708684594
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ]
+}

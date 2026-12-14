@@ -1,0 +1,42 @@
+﻿ID;Componente;Conjunto;Material o referencia;Masa kg;Origen de masa
+A01;Anillo inferior de bastidor;01 · Estructura fija;Aluminio de diseño;0,09527;Volumen CAD por densidad nominal
+A02_1;Montante aligerado 1;01 · Estructura fija;Aluminio de diseño;0,03386;Volumen CAD por densidad nominal
+A02_2;Montante aligerado 2;01 · Estructura fija;Aluminio de diseño;0,03386;Volumen CAD por densidad nominal
+A02_3;Montante aligerado 3;01 · Estructura fija;Aluminio de diseño;0,03386;Volumen CAD por densidad nominal
+A03;Asiento fijo y guía superior del resorte;01 · Estructura fija;Aluminio de diseño;0,05420;Volumen CAD por densidad nominal
+A04;Placa inferior del actuador y travesaños;04 · Actuador e interfaz Z;Aluminio de diseño;0,10657;Volumen CAD por densidad nominal
+A05;Brida superior de interfaz Z;04 · Actuador e interfaz Z;Aluminio de diseño;0,39902;Volumen CAD por densidad nominal
+B01_1;Cuerpo de guía radial 1;02 · Mordazas y guías;Aluminio de diseño;0,02720;Volumen CAD por densidad nominal
+B02_1;Tapa de guía radial 1;02 · Mordazas y guías;Acero, calidad pendiente;0,03275;Volumen CAD por densidad nominal
+B03_1;Mordaza con seguidor 1;02 · Mordazas y guías;Acero SAE 1045 propuesto;0,44810;Volumen CAD por densidad nominal
+B04_1;Inserto cóncavo de 90 grados 1;02 · Mordazas y guías;Poliuretano, grado pendiente;0,00694;Volumen CAD por densidad nominal
+B05_1_1;Tornillo guía 1.1;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_1_2;Tornillo guía 1.2;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_1_3;Tornillo guía 1.3;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_1_4;Tornillo guía 1.4;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B01_2;Cuerpo de guía radial 2;02 · Mordazas y guías;Aluminio de diseño;0,02720;Volumen CAD por densidad nominal
+B02_2;Tapa de guía radial 2;02 · Mordazas y guías;Acero, calidad pendiente;0,03275;Volumen CAD por densidad nominal
+B03_2;Mordaza con seguidor 2;02 · Mordazas y guías;Acero SAE 1045 propuesto;0,44810;Volumen CAD por densidad nominal
+B04_2;Inserto cóncavo de 90 grados 2;02 · Mordazas y guías;Poliuretano, grado pendiente;0,00694;Volumen CAD por densidad nominal
+B05_2_1;Tornillo guía 2.1;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_2_2;Tornillo guía 2.2;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_2_3;Tornillo guía 2.3;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_2_4;Tornillo guía 2.4;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B01_3;Cuerpo de guía radial 3;02 · Mordazas y guías;Aluminio de diseño;0,02720;Volumen CAD por densidad nominal
+B02_3;Tapa de guía radial 3;02 · Mordazas y guías;Acero, calidad pendiente;0,03275;Volumen CAD por densidad nominal
+B03_3;Mordaza con seguidor 3;02 · Mordazas y guías;Acero SAE 1045 propuesto;0,44810;Volumen CAD por densidad nominal
+B04_3;Inserto cóncavo de 90 grados 3;02 · Mordazas y guías;Poliuretano, grado pendiente;0,00694;Volumen CAD por densidad nominal
+B05_3_1;Tornillo guía 3.1;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_3_2;Tornillo guía 3.2;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_3_3;Tornillo guía 3.3;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+B05_3_4;Tornillo guía 3.4;02 · Mordazas y guías;Acero, calidad pendiente;0,00042;Volumen CAD por densidad nominal
+C01;Cono exterior de bloqueo;03 · Conos, vástago y resorte;Acero, acabado de representación;0,45186;Volumen CAD por densidad nominal
+C02;Cono interior de desbloqueo;03 · Conos, vástago y resorte;Acero, acabado de representación;0,53191;Volumen CAD por densidad nominal
+C03;Portaconos móvil;03 · Conos, vástago y resorte;Acero, calidad pendiente;0,28164;Volumen CAD por densidad nominal
+C04;Vástago y acople axial esquemático;03 · Conos, vástago y resorte;Acero, calidad pendiente;0,27805;Volumen CAD por densidad nominal
+C05;Resorte helicoidal de bloqueo;03 · Conos, vástago y resorte;Acero de resorte ASTM A228 propuesto;0,35211;Volumen CAD por densidad nominal
+C06;Asiento móvil de resorte;03 · Conos, vástago y resorte;Acero, calidad pendiente;0,04895;Volumen CAD por densidad nominal
+C07;Ajuste de precarga esquemático;03 · Conos, vástago y resorte;Acero, calidad pendiente;0,01367;Volumen CAD por densidad nominal
+C08;Tope fijo de apertura;03 · Conos, vástago y resorte;Acero, calidad pendiente;0,03502;Volumen CAD por densidad nominal
+D01;AEVUZ-50-25-A-P-A · envolvente;04 · Actuador e interfaz Z;Envolvente del actuador Festo;0,74000;Estimación de catálogo Festo
+R01;Pieza Ø87,5 mm · referencia;05 · Carga de referencia;Pieza de referencia de la Guía 7;3,00000;Guía 7. Excluida de masa del gripper

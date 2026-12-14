@@ -1,0 +1,150 @@
+{
+  "project": "SCARA / Montaje",
+  "date": "01/12/2026",
+  "source": "Montaje documental R01",
+  "revision": "R01",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Montaje.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Montaje.pdf",
+  "sheets": [
+    {
+      "code": "SC-00",
+      "title": "SCARA extendido y eje Z",
+      "views": [
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R01_Montaje_documental.iam",
+          "position_mm": [
+            76,
+            127
+          ],
+          "scale": 0.115,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "Isométrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R01_Montaje_documental.iam",
+          "position_mm": [
+            219,
+            126
+          ],
+          "scale": 0.115,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Montaje documental de columna, eslabones y gripper 1L51090.",
+        "A1/A2 y THK BNS 2525 nominales. Interfaces de transmisión y montaje bajo estudio."
+      ]
+    },
+    {
+      "code": "SC-01",
+      "title": "Pernos A1 y A2 y eje Z nominal",
+      "views": [
+        {
+          "id": "A1 Eje",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A1_Eje_Estudio.ipt",
+          "position_mm": [
+            53,
+            124
+          ],
+          "scale": 0.5,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "A2 Perno",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2_Perno_Estudio.ipt",
+          "position_mm": [
+            142,
+            123
+          ],
+          "scale": 0.75,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "Z-00 Alojamiento y eje",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam",
+          "position_mm": [
+            231,
+            120
+          ],
+          "scale": 0.22,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Asientos nominales: A1 Ø35, A2 Ø20. Radios y ajustes pendientes.",
+        "BNS 2525 es referencia comercial de cálculo. Ranuras y tuercas simplificadas."
+      ]
+    }
+  ]
+}

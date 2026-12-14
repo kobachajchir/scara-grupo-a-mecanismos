@@ -1,0 +1,27 @@
+{
+  "0": {
+    "interferencias": [],
+    "altura_resorte_mm": 104.0928724822804,
+    "apertura_derecha_mm": 0.0
+  },
+  "3": {
+    "interferencias": [],
+    "altura_resorte_mm": 101.0928724822804,
+    "apertura_derecha_mm": 0.6376696850100665
+  },
+  "6": {
+    "interferencias": [],
+    "altura_resorte_mm": 98.09287248228038,
+    "apertura_derecha_mm": 1.275339370020133
+  },
+  "9": {
+    "interferencias": [],
+    "altura_resorte_mm": 95.09287248228037,
+    "apertura_derecha_mm": 1.9130090550301992
+  },
+  "12": {
+    "interferencias": [],
+    "altura_resorte_mm": 92.09287248228037,
+    "apertura_derecha_mm": 2.550678740040266
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "pieza": "Mordaza_1L51090",
+  "h_mm": 4.0,
+  "nodos_lineales": 5140,
+  "tetraedros": 20292,
+  "grados_libertad_P2": 102420,
+  "volumen_CAD_mm3": 104177.7492214862,
+  "volumen_malla_mm3": 104223.14698860105,
+  "error_volumen_pct": 0.043577220139723316,
+  "area_cargada_mm2": 1346.0313923140886,
+  "fuerza_aplicada_N": [
+    1012.0733675743041,
+    63.83701068358503,
+    -29.715000000000003
+  ],
+  "reaccion_N": [
+    -1012.0733675853853,
+    -63.83701068183832,
+    29.715000000220265
+  ],
+  "residuo_relativo": 5.139308018400186e-10,
+  "desplazamiento_max_mm": 0.7856905356564877,
+  "energia_N_mm": 342.1176598441823,
+  "von_mises_max_cuadratura_MPa": 119.76579935790268,
+  "von_mises_max_media_elemento_MPa": 92.18361878430638,
+  "von_mises_region_MPa": 92.18361878430638,
+  "seguridad_region_fluencia": 2.603499441278805,
+  "material": {
+    "E": 69000,
+    "nu": 0.33,
+    "Sy": 240
+  },
+  "apoyo": "Cara superior del carro, Z=73,2; empotramiento idealizado",
+  "carga": "Asiento curvo de zapata R47,75, más cortantes equivalentes por mordaza",
+  "duracion_s": 263.56022453308105,
+  "nota": "Elasticidad lineal; apoyo rígido idealizado. Picos en aristas/apoyos deben analizarse por convergencia, sin asumir su aprobación."
+}

@@ -1,0 +1,45 @@
+﻿El estudio Cordon tubo-brida ha empezado: 1/12/2026, 16:45:34
+Número de configuraciones: 1
+Malla por defecto: 109309 elementos, 168233 nodos
+Tiempo de solución 8.6
+Tasa de convergencia: 19%
+Se ha alcanzado el número total de refinados h 
+El estudio Cordon tubo-brida ha terminado: 1/12/2026, 16:45:44
+Tiempo total 0:00:10
+
+El estudio Cordon tubo-brida ha empezado: 1/12/2026, 16:50:47
+Número de configuraciones: 1
+Malla por defecto: 122200 elementos, 188270 nodos
+Tiempo de solución 8.5
+Tasa de convergencia: 19%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1.64  on element 37957 ha terminado: 1/12/2026, 16:51:26
+Tiempo total 0:00:39
+
+El estudio Cordon tubo-brida ha empezado: 1/12/2026, 16:54:46
+Número de configuraciones: 1
+Malla por defecto: 214119 elementos, 321143 nodos
+Tiempo de solución 16.6
+Tasa de convergencia: 19%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1.58  on element 61783 ha terminado: 1/12/2026, 16:55:59
+Tiempo total 0:01:13
+
+El estudio Cordon tubo-brida ha empezado: 1/12/2026, 16:59:13
+Número de configuraciones: 1
+Malla por defecto: 648991 elementos, 946487 nodos
+Tiempo de solución 50.4
+Tasa de convergencia: 17%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  2.1  on element 33364 ha terminado: 1/12/2026, 17:04:59
+Tiempo total 0:05:46
+
+El estudio Cordon tubo-brida ha empezado: 1/12/2026, 17:56:07
+Número de configuraciones: 1
+Malla por defecto: 648991 elementos, 946487 nodos
+Tiempo de solución 50.1
+Tasa de convergencia: 17%
+Se ha alcanzado el número total de refinados h 
+El estudio Cordon tubo-brida ha terminado: 1/12/2026, 17:57:08
+Tiempo total 0:01:01
+

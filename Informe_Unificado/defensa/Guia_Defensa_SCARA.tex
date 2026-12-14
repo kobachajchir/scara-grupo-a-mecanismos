@@ -1,0 +1,491 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs,tabularx,array,enumitem,xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlist{itemsep=2pt,topsep=2pt}
+\definecolor{az}{HTML}{1F4E79}
+\definecolor{ve}{HTML}{2E7D32}
+\definecolor{ro}{HTML}{B71C1C}
+\definecolor{gr}{HTML}{455A64}
+\titleformat{\section}{\Large\bfseries\color{az}}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\large\bfseries\color{az}}{\thesubsection}{0.5em}{}
+\newtcolorbox{clave}{colback=az!5,colframe=az,boxrule=0.6pt,left=4pt,right=4pt,top=2pt,bottom=2pt,title=Para decir en la defensa,fonttitle=\bfseries\small}
+\newtcolorbox{pregunta}{colback=orange!6,colframe=orange!70!black,boxrule=0.6pt,left=4pt,right=4pt,top=2pt,bottom=2pt,title=Si preguntan,fonttitle=\bfseries\small}
+\newtcolorbox{concepto}[1]{colback=gr!6,colframe=gr,boxrule=0.6pt,left=4pt,right=4pt,top=2pt,bottom=2pt,title=Concepto: #1,fonttitle=\bfseries\small}
+\newtcolorbox{ensayo}[1]{colback=ve!5,colframe=ve!70!black,boxrule=0.6pt,left=4pt,right=4pt,top=2pt,bottom=2pt,title=Ensayo en Inventor: #1,fonttitle=\bfseries\small}
+\newcommand{\ok}{\textcolor{ve}{\textbf{Verifica}}}
+\newcommand{\no}{\textcolor{ro}{\textbf{No verifica}}}
+\newcommand{\Nm}{\ensuremath{\,\mathrm{N\,m}}}
+\newcommand{\paso}[2]{\item \textbf{#1.} #2}
+\newcommand{\porque}{\textit{Por qué:} }
+\newcommand{\fuente}{\textit{De dónde:} }
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries\color{az} Guía de defensa\\[2pt] Proyecto Integrador SCARA RRPR -- Grupo A}\\[6pt]
+{\large Mecanismos y Elementos de Máquinas -- UNER 2026}\\[4pt]
+{\small Qué hicimos paso a paso, por qué y de dónde sale cada cosa. El detalle numérico está en el informe; acá se cita como «Inf. 5.4».}
+\end{center}
+\tableofcontents
+\newpage
+
+%=====================================================================
+\section{Cómo usar esta guía}
+Cada etapa sigue el mismo orden:
+\begin{enumerate}
+\item \textbf{Objetivo}: qué pide la guía de la cátedra y para qué sirve.
+\item \textbf{Datos}: qué se usa y de dónde viene.
+\item \textbf{Paso a paso}: cada paso dice qué se hace, \textit{por qué} y \textit{de dónde} sale la fórmula o el dato.
+\item \textbf{Ensayos}: qué se simuló en Inventor, cómo se armó el modelo y contra qué se comparó.
+\item \textbf{Resultado}, con \ok\ o \no.
+\end{enumerate}
+Además hay cuatro tipos de recuadros:
+\begin{itemize}
+\item gris, \textbf{Concepto}: la teoría mínima para explicar ese paso;
+\item verde, \textbf{Ensayo}: cómo se hizo cada simulación;
+\item azul, \textbf{Para decir}: la idea que conviene transmitir;
+\item naranja, \textbf{Si preguntan}: las preguntas probables con su respuesta corta.
+\end{itemize}
+
+\textbf{Regla de oro: todo número tiene origen.} En el informe hay cuatro orígenes: \textbf{guía} (lo impone la cátedra), \textbf{catálogo o teoría} (FAG, SKF, THK, Gates, Festo, Bordignon, Shigley, clases), \textbf{medido en el CAD} y \textbf{decisión del grupo}. Los símbolos llevan un número azul (Anexo A), los datos un número D marrón (Anexo B) y las fórmulas un número F violeta (Anexo C, con la página de la clase o del libro).
+
+%=====================================================================
+\section{El proyecto en una página}
+\subsection{Qué es el robot}
+Un \textbf{SCARA RRPR}: dos rotaciones en planta (A1 en la columna y A2 en el codo), un eje vertical prismático (Z) y una rotación de la herramienta. En la punta, un \textbf{gripper} toma una pieza de 3~kg.
+\begin{itemize}
+\item \textbf{Columna}: tubo soldado a dos bridas. Abajo se atornilla a la fundación (junta \textbf{D1}) y arriba a la caja del reductor (junta \textbf{D2}).
+\item \textbf{A1}: motor $\rightarrow$ \textbf{reductor planetario 6:1} $\rightarrow$ eslabón 1, sobre dos cónicos \textbf{32007X}.
+\item \textbf{A2}: motor $\rightarrow$ \textbf{correa dentada} 15/30 dientes $\rightarrow$ eslabón 2, sobre dos \textbf{7204B} de contacto angular.
+\item \textbf{Eje Z}: THK \textbf{BNS 2525}, husillo de bolas con estriado en el mismo eje (sube, baja y gira).
+\item \textbf{Gripper}: cerrado por un resorte de matriz y abierto por un cilindro neumático Festo.
+\end{itemize}
+
+\subsection{Datos del Grupo A (Guía 1--2)}
+\begin{tabular}{ll}
+\toprule
+Alcance máximo / mínimo & 750 / 200~mm\\
+Carga & 3~kg (cilindro de acero de Ø87,5)\\
+Densidad lineal de los eslabones & 16,6 y 11,5~kg/m\\
+Velocidades & $\omega_1=290\,^\circ$/s; $\omega_{2/1}=315\,^\circ$/s\\
+Desaceleración normal / emergencia & 950\,$^\circ$/s$^2$ / $3\times$ la normal\\
+Pose de cálculo & $\varphi_1=80^\circ$, $\varphi_2=97{,}5^\circ$\\
+Masa eje Z + gripper & 2~kg (guía); \textbf{5,92~kg} adoptada (Etapa 7)\\
+\bottomrule
+\end{tabular}
+
+\subsection{La cadena de cálculo}
+\begin{clave}
+Movimiento $\rightarrow$ fuerzas de inercia en el \textbf{frenado de emergencia} (E1) $\rightarrow$ cargas en la columna $\rightarrow$ soldadura (E2), tornillos (E3), rodamientos (E4), reductor, motor, árboles y correa (E5) $\rightarrow$ rigidez, flechas y frecuencias (E6) $\rightarrow$ gripper (E7). La Etapa 7 alimenta a la 1: la masa del gripper define la masa de la punta, así que si cambia el gripper se recalcula todo.
+\end{clave}
+
+\subsection{Cómo trabajamos}
+\begin{itemize}
+\item \textbf{Cálculo en Python} (\texttt{calculo/motor.py}): hace todas las cuentas y escribe los resultados en el informe LaTeX. Si cambia un dato, se recalcula todo sin errores de copia. Por eso el informe es coherente de punta a punta.
+\item \textbf{Inventor}: para el modelo 3D, las láminas, los generadores del Design Accelerator (engranajes, ejes, chavetas, correas) y el análisis de tensiones (estático y modal).
+\item \textbf{Criterio}: primero el cálculo analítico con las fórmulas de clase y después el ensayo en Inventor para \emph{contrastarlo}. Si difieren, se explica por qué.
+\end{itemize}
+
+\subsection{Revisiones}
+\begin{itemize}
+\item \textbf{R01}: primer modelo (columna, eslabones de estudio, gripper) y cálculo completo, con FEM de la columna y las juntas.
+\item \textbf{R02}: planetario armado con el Design Accelerator.
+\item \textbf{R03}, por las correcciones de la cátedra:
+\begin{itemize}
+\item engranajes de 90~mm de cara y porta-planetario de dos placas;
+\item eslabones rediseñados y láminas en mm;
+\item reductor cerrado (tapa, puentes, corona);
+\item correa Poly Chain;
+\item modal y estático del brazo;
+\item ejes, chavetas y correa verificados en Inventor.
+\end{itemize}
+\end{itemize}
+
+%=====================================================================
+\section{Etapa 1: cinemática, dinámica y cargas (Inf. 1)}
+\textbf{Objetivo.} Obtener las fuerzas y momentos que el brazo le transmite a la columna en el peor caso. Todas las etapas toman sus cargas de acá.
+
+\textbf{Datos.} Todos de la Guía 1--2, salvo la masa de punta (Etapa 7) y la altura del tubo (CAD).
+
+\textbf{Paso a paso.}
+\begin{enumerate}
+\paso{Largos de los eslabones}{Con el brazo estirado el alcance es $L_1+L_2=750$ y con el brazo plegado es $L_1-L_2=200$, así que $L_1=475$ y $L_2=275$~mm. \porque la guía da el alcance, no los largos.}
+\paso{Masas}{$m_j=\lambda_j L_j$: $m_1=7{,}89$ y $m_2=3{,}16$~kg. En la punta se concentran la carga y el eje Z con el gripper: $m_P=3+5{,}92=8{,}92$~kg. \porque los eslabones se modelan como barras homogéneas y lo de la punta como masa puntual.}
+\paso{Velocidades y aceleraciones}{Se pasan a rad/s. $\omega_2=\omega_1+\omega_{2/1}=10{,}56$~rad/s es la velocidad absoluta del eslabón 2. $\alpha_n=16{,}58$ y $\alpha_e=3\alpha_n=49{,}74$~rad/s$^2$. \fuente Clase 10.}
+\paso{Posiciones}{Con vectores unitarios $\hat e_j=(\cos\varphi_j,\sin\varphi_j)$ se ubican G1, G2 y P y sus distancias a A1 ($d_P=741{,}9$~mm). \fuente Clase 1.}
+\paso{Inercia respecto de A1 y par de frenado}{Cada barra aporta $mL^2/12+md^2$ (Steiner) y la punta $m_Pd_P^2$: $I_{A1}=6{,}69$~kg\,m$^2$. El par que tiene que hacer A1 para frenar es $M_z=I_{A1}\alpha$: $M_{z,n}=146{,}3\Nm$ y $M_{z,e}=368{,}2\Nm$.}
+\paso{Fuerzas de inercia}{Cada masa tiene una fuerza tangencial $m\alpha d$ (por frenar) y una centrífuga $m\omega^2d$ (por girar). \porque al empezar a frenar la velocidad todavía es máxima, así que actúan las dos a la vez. La suma \emph{vectorial} da $F_R=765{,}2$~N en planta.}
+\paso{Cargas por peso}{$F_z=195{,}9$~N hacia abajo y un \textbf{momento de vuelco} $M_v=102{,}0\Nm$, porque las masas están corridas respecto del eje de la columna.}
+\paso{Estado de cargas en la columna}{Se trasladan $F_R$, $F_z$, $M_v$ y $M_z$ a cada sección: el cordón inferior ($M_{f,b}=298{,}8\Nm$, componiendo el vuelco del peso con el de $F_R$ por su altura), la junta D1 y la junta D2.}
+\paso{Comparación con el brazo extendido}{Es el peor caso geométrico según la Clase 4. Se calcula y se compara con la pose asignada.}
+\end{enumerate}
+\begin{concepto}{por qué emergencia}
+La desaceleración de emergencia triplica la normal y las fuerzas de inercia son proporcionales a la aceleración. Por eso es la condición que \emph{dimensiona} (resistencia y estática). La \emph{vida} (rodamientos, engranajes) se calcula con la condición normal, que es la que se repite.
+\end{concepto}
+\begin{pregunta}
+\textbf{¿Por qué 5,92 kg y no 2?} Es la masa real del gripper más el BNS (Etapa 7). Con 2~kg se subestiman las cargas; el informe conserva los 2~kg como comparación.\\
+\textbf{¿Cómo leyeron los 315\,$^\circ$/s y los 950\,$^\circ$/s$^2$?} Los 315\,$^\circ$/s como velocidad relativa de A2 y los 950\,$^\circ$/s$^2$ como aceleración absoluta de cada barra. Con la otra lectura, $F_R=856{,}9$~N. Queda como hipótesis a validar.\\
+\textbf{¿Y la fricción?} En el frenado ayuda a frenar, así que despreciarla es conservador. En el motor sí se suma (15\%).
+\end{pregunta}
+
+%=====================================================================
+\section{Etapa 2: soldadura de la columna (Inf. 2)}
+\textbf{Objetivo.} Verificar el cordón que une el tubo con la brida inferior (estático y a fatiga), el tubo y los agujeros de la brida.
+
+\textbf{Datos.}
+\begin{itemize}
+\item Medidos en el CAD: tubo de 203/183~mm, filete de 6~mm y brida de 300$\times$25 con 6 agujeros de Ø11 en un radio de 130~mm.
+\item Materiales: tubo de SAE 1020 (decisión del grupo), brida de SAE 1045 y electrodo E7018 (Conarco).
+\item Teoría: Clase 6 y Shigley.
+\end{itemize}
+
+\textbf{Paso a paso.}
+\begin{enumerate}
+\paso{Sección resistente}{Se toma la \textbf{garganta} del filete ($0{,}707\,h_w$) y se la trata como un anillo: área, módulo resistente a flexión y momento polar. \porque el cordón rompe por la garganta. \fuente Clase 6.}
+\paso{Tensiones}{Corte directo por $F_R$, corte por torsión por $M_{z,e}$ y tensión de flexión por $M_{f,b}$. Se componen en la tensión equivalente $\sigma'_w=3{,}52$~MPa.}
+\paso{Comparación}{Contra la \textbf{zona afectada por el calor} (ZAC), donde el material base pierde resistencia ($0{,}6\,\sigma_f$, tabla AISC): $n=55{,}1$. También contra el electrodo.}
+\paso{Fatiga}{Límite de fatiga corregido con los factores de Marin y $K_{fs}=2{,}7$ en el extremo del filete (Shigley, Tabla 9-5): $n=12$.}
+\paso{Tubo}{Se verifica el tubo en la misma sección: $n=117{,}5$.}
+\paso{Agujeros de la brida}{Cada agujero se carga como una placa con un perno apoyado. Se usa el $K_t$ de agujero cargado por pasador (Shigley, Fig.~A-15-12) aumentado por la holgura: $n=60$.}
+\end{enumerate}
+\begin{ensayo}{cordón y tubo (FEM estático)}
+\textbf{Modelo}: un solo cuerpo con la brida D1, el tubo, los filetes y la brida D2. Se dejó una \textbf{holgura de 0,2~mm bajo el tubo} para que toda la carga pase por el filete, igual que la hipótesis de cálculo.\\
+\textbf{Cargas y apoyos}: las de la Etapa 1, reducidas a la cara superior; la cara inferior de la brida fija.\\
+\textbf{Malla}: tetraedros de 10 nodos, refinada en el filete, de 2, 1 y 0,8~mm (estudio de \textbf{convergencia}).\\
+\textbf{Resultado}: la tensión media en la garganta da 3,22 a 3,39~MPa contra 3,52 del cálculo ($-8{,}8$ a $-3{,}8\%$). En el tubo, 1,64 contra 1,65~MPa. El pico en la raíz crece al refinar porque es una \textbf{singularidad} (un vértice entrante), así que no se usa.
+\end{ensayo}
+\begin{ensayo}{agujeros de la brida}
+\textbf{Modelo}: la brida con sus 6 agujeros. En cada agujero se aplica una carga de rodamiento opuesta al corte del tornillo de la Etapa 3, como si la junta ya hubiese deslizado (el peor caso para el agujero).\\
+\textbf{Resultado}: 3,37~MPa (percentil 99) y 3,71~MPa (máximo nodal) contra $K_t\sigma_{nom}=3{,}57$~MPa. Las diferencias de $-5{,}6$ y $+3{,}8\%$ validan la lectura del $K_t$ en la gráfica.
+\end{ensayo}
+\textbf{Resultado.} \ok\ con mucho margen.
+\begin{clave}
+La columna está sobrada en resistencia porque se dimensionó por montaje y rigidez. El FEM confirma el cálculo a mano dentro del 10\%. El pico de la raíz no se usa porque es una singularidad numérica: al refinar la malla crece sin límite.
+\end{clave}
+
+%=====================================================================
+\section{Etapa 3: juntas atornilladas D1 y D2 (Inf. 3)}
+\textbf{Objetivo.} Los incisos a) a l) de la Guía 3 (rigideces, precarga, deformaciones, apriete y fatiga), en kgf y mm, y fijar una precarga que aguante los momentos.
+
+\textbf{Datos.}
+\begin{itemize}
+\item \textbf{D1}, columna a fundación: 6 tornillos M10$\times$1,5 clase 12.9.
+\item \textbf{D2}, brida del reductor: M10 clase 8.8 DIN 912 con la cabeza embutida.
+\item Espesores de placa, 100\,$^\circ$C y 99,9\% de confiabilidad (guía).
+\item Tablas de la Clase 7 (Shigley, cap. 8).
+\end{itemize}
+
+\textbf{Paso a paso.}
+\begin{enumerate}
+\paso{Carga sobre cada tornillo}{$F_R$ actúa 59~mm sobre D2 y 314~mm sobre D1. Además de cortar, \emph{tracciona} unos tornillos y descarga otros. El momento (peso más $F_R$ por su altura) se reparte entre los tornillos en proporción a su distancia al eje de vuelco, y el corte se reparte por igual más la parte del par.}
+\paso{Geometría de la rosca}{Área resistente (58~mm$^2$ en M10), diámetros y longitud roscada y lisa dentro del agarre.}
+\paso{a) Rigideces}{La del tornillo, $k_b$, sale de los tramos liso y roscado en serie. La de las placas, $k_m$, sale del \textbf{método de los conos de presión}: dos conos iguales de altura igual a la mitad del agarre (Clase 7).}
+\paso{b) y c) Precarga mínima y reparto}{La constante de la junta $C=k_b/(k_b+k_m)$ dice qué parte de la carga externa toma el tornillo. La precarga mínima es la que evita que la junta se \textbf{separe} con la tracción del tornillo más cargado.}
+\paso{Ajuste por los momentos}{Se sube la precarga para que tampoco haya \textbf{deslizamiento} con el corte ($\mu=0{,}15$, acero seco). Se adoptó $P_a=1000$~kgf $\pm30\%$, el rango de dispersión de una llave dinamométrica.}
+\paso{d) a h) Deformaciones, rozamiento y apriete}{Alargamiento del tornillo y compresión de las placas. El par de apriete es $T=K\,F_i\,d$.}
+\paso{i) a l) Fatiga y seguridad}{Con $K_f=3{,}0$ en la rosca laminada: coeficiente estático con la precarga \emph{máxima} y deslizamiento con la \emph{mínima}.}
+\end{enumerate}
+\begin{concepto}{precarga y constante de la junta}
+Al apretar, el tornillo queda traccionado y las placas comprimidas. Cuando entra una carga externa $P$, el tornillo solo ve una fracción $C\,P$ y el resto descomprime las placas. Por eso una junta bien precargada protege al tornillo a fatiga, no se abre y no desliza. Se verifica con la precarga mínima (que no se abra ni deslice) y con la máxima (que el tornillo no fluya).
+\end{concepto}
+\begin{ensayo}{precarga en D1 (FEM)}
+\textbf{Modelo}: el mismo de los agujeros, con la base \emph{adherida} a la placa. En cada arandela se aplica la precarga más la parte de la carga externa, y en el pie del cordón la resultante de la columna. Se corrió con 500 y 1000~kgf; 700 y 1300 se sacan por superposición.\\
+\textbf{Resultado}: alrededor de los pernos la junta queda comprimida. El área que tiende a abrirse baja de 19,7 a 17,5\% al duplicar la precarga. Es un modelo lineal y adherido, así que muestra la tendencia; el deslizamiento se toma del cálculo de la Etapa 3.
+\end{ensayo}
+\textbf{Resultado.} Deslizamiento 1,72 / 1,62, estático 4,4 / 2,6 y fatiga 4,8 / 2,9 (D1 / D2). \ok
+\begin{pregunta}
+\textbf{¿Agarre de D2?} La cabeza Allen va embutida 10~mm, así que solo agarra 7~mm de la primera placa.\\
+\textbf{¿$K_f$ para 12.9?} La Tabla 8-16 llega a 10.9; se tomó su valor más alto.\\
+\textbf{¿Qué quedó abierto?} La ISO 8765 es de paso fino y la guía pide M10$\times$1,5. Está anotado como consulta a la cátedra.
+\end{pregunta}
+
+%=====================================================================
+\section{Etapa 4: rodamientos (Inf. 4)}
+\textbf{Objetivo.} Verificar los tres rodamientos de la Guía 4: vida $L_{h10}\ge20\,000$~h y estática.
+
+\textbf{Datos.}
+\begin{itemize}
+\item Guía 4: \textbf{32007X} cónicos en «O» (A1), \textbf{7204B} de contacto angular en «O» con precarga ligera (A2) y \textbf{6206} rígido de bolas (eje solar), con las distancias $L_v$, $L_s$ y $L_a$.
+\item Catálogos FAG ($C$, $C_0$, $e$, $Y$) y SKF (alternativas).
+\end{itemize}
+
+\textbf{Paso a paso.}
+\begin{enumerate}
+\paso{Reacciones radiales}{$F_R$ y el vuelco se trasladan al plano de cada rodamiento con su distancia. El par $M_z$ no carga a los rodamientos, porque gira con el árbol y lo toma el reductor.}
+\paso{Axiales en los cónicos}{Un cónico cargado radialmente genera una axial inducida $0{,}5F_r/Y$. En «O», la axial neta de cada uno sale de comparar las inducidas (FAG).}
+\paso{Carga equivalente}{$P=XF_r+YF_a$ según el cociente $F_a/F_r$ frente a $e$.}
+\paso{Vida y estática}{$L_{10}=(C/P)^p$ millones de vueltas ($p=3$ en bolas, $10/3$ en rodillos), pasadas a horas con la velocidad del brazo. Estática: $FS=C_0/P_0$. En A1 se calcula la vida como si la emergencia fuera permanente, que es muy conservador.}
+\paso{A2}{Se suma el \textbf{tiro de la correa} (con la polea en voladizo respecto de los apoyos), la inercia tangencial y centrífuga de la punta y la precarga del 7204. Se separan vida (con la carga nominal) y estática (con la de emergencia).}
+\paso{6206 del eje solar}{El solar es flotante y las radiales de los tres planetas se cancelan. Como cota se toma un desbalance del 20\%: un planeta toma un 20\% más que los otros. En R03 se agregó el \textbf{esquema isostático del eje}: el 6206 como apoyo fijo, el acople como apoyo libre y la radial en el engranaje.}
+\end{enumerate}
+\textbf{Resultado.}
+\begin{itemize}
+\item 32007X: $L_{h10}=1{,}15\cdot10^6$~h y $FS=14{,}3$. \ok
+\item 6206: $FS=33{,}4$, o 9,0 con el esquema del eje. \ok
+\item 7204B: 567~h y $FS=0{,}60$ con la correa L; con la Poly Chain, 773~h. \no
+\end{itemize}
+\begin{clave}
+El 7204B no verifica porque el tiro de la correa se amplifica con el voladizo de la polea y se le suma la inercia de la punta. Ni el 7206 ni el 7307 alcanzan: hace falta $C\ge43{,}95$~kN, acercar la polea a los apoyos y rehacer el asiento.
+\end{clave}
+\begin{pregunta}
+\textbf{¿Por qué en «O»?} Los centros de presión quedan más separados y el par resiste mejor el vuelco. Además, así los dibuja la guía.\\
+\textbf{¿Por qué precarga en el 7204?} Elimina el juego y le da rigidez al codo.
+\end{pregunta}
+
+%=====================================================================
+\section{Etapa 5: reductor, motor, árboles y correa (Inf. 5)}
+\subsection{Planetario 6:1 (eje A1)}
+\textbf{Objetivo.} Geometría (A--F), fuerzas (G--H), resistencia de los engranajes (I) y motor (J).
+
+\textbf{Datos.}
+\begin{itemize}
+\item Guía 5: módulo 2, corona de 65 dientes, $K=Z_c/Z_s=5$, 20$^\circ$, cara de 28~mm y 20\,000~h.
+\item Material SAE 4340 de 400~HB: $S_t=301{,}5$ y $S_c=1088$~MPa (Shigley, AGMA grado 1).
+\end{itemize}
+
+\textbf{Paso a paso.}
+\begin{enumerate}
+\paso{Número de dientes}{$Z_s=65/5=13$ y $Z_p=(Z_c-Z_s)/2=26$, para que los planetas encajen entre el solar y la corona.}
+\paso{Relación}{Con la corona fija, la entrada por el solar y la salida por el porta, $i=1+Z_c/Z_s=6$. \fuente fórmula de Willis.}
+\paso{Cantidad de planetas}{La \textbf{condición de montaje} exige que $(Z_s+Z_c)/N$ sea entero: solo valen 2, 3, 6 o 13. Seis no caben, así que quedan \textbf{3 planetas} a 120$^\circ$, con reparto uniforme supuesto.}
+\paso{Fuerzas}{Par por planeta, tangencial $W_t=2T/d$ y radial $W_r=W_t\tan20^\circ$, en los estados nominal y de emergencia.}
+\paso{Resistencia AGMA}{A flexión ($n_F$, con el factor de forma) y a contacto o \textbf{picado} ($n_H$). \fuente Shigley, cap.~14.}
+\paso{Iteración}{Con 28~mm no se llegaba a la meta de 1,5 (Clase 4, p.~7) por picado, así que se aumentó el ancho de cara hasta \textbf{90~mm}. Analítico final: $n_H=2{,}32$ y $n_F=9{,}0$.}
+\end{enumerate}
+\begin{concepto}{picado}
+La falla por contacto es la fatiga superficial del flanco: aparecen cráteres por las tensiones de Hertz repetidas. Depende del ancho de cara y de la dureza. Por eso se ensanchó la cara y se cuidó el material.
+\end{concepto}
+\begin{ensayo}{generador de engranajes (Design Accelerator)}
+\textbf{Método}: ANSI/AGMA 2001-D04, con el mismo material SAE 4340.\\
+\textbf{Cargas}: por engrane, potencia nominal de 205,8~W y de emergencia de 517,5~W por planeta, a la velocidad relativa al porta. Las tangenciales de Inventor (625 y 1573~N) coinciden con las del analítico.\\
+\textbf{Iteración}: con 40~mm la corona no llegaba. Con 90~mm y la emergencia como pico de \textbf{10~h} de vida, el mínimo es $k_N=1{,}71$ (corona, contacto) y $k_F=2{,}02$. Se probó $S_c=1500$~MPa solo como sensibilidad. Con 20\,000~h en emergencia, la corona daría $k_N=1{,}06$.
+\end{ensayo}
+
+\subsection{Porta-planetario y cierre del reductor (R03)}
+\begin{enumerate}
+\paso{Problema detectado en el CAD de R02}{Los pernos de los planetas estaban en voladizo ($n=2{,}11$), la placa tenía mucha presión en el agujero ($n=1{,}79$) y el análisis de interferencias mostraba que el 6206 chocaba con el porta.}
+\paso{Porta de dos placas}{Se agregó la placa superior PG-09. El perno queda \textbf{biapoyado} ($n=5{,}55$) y la presión en la placa da $n=83$. El 6206 se bajó 15~mm.}
+\paso{Rodamientos de los planetas}{Tres INA NA 6903-XL (agujas) en tándem por planeta.}
+\paso{Corona}{Mide Ø147 con 6~mm de pared bajo los dientes, así que no admite agujeros. Se centra en la carcasa y queda \textbf{apretada entre la carcasa y la tapa PG-10} con 6 tornillos M8. El par de reacción pasa por \textbf{rozamiento} en sus dos caras: $T_{fr}=2\mu(6F_i)r_m$, con la precarga de Shigley, da $T_{fr}/T_c=6{,}81$.}
+\paso{Puentes y pernos}{Tres columnas PG-11 unen las dos placas para que giren como un cuerpo. Los pernos se retienen con anillos DIN 471.}
+\paso{Ajustes ISO 286}{El aro con carga rotativa lleva apriete: el 6206 en el solar k5 y el NA 6903 en el planeta N7.}
+\paso{Interferencias}{Inventor no muestra contactos entre las piezas del reductor; solo quedan los solapes propios de los dientes del generador.}
+\end{enumerate}
+
+\subsection{Motor de A1}
+$T_{mot}=1{,}15\,M_z/(N_r\eta)$, con 15\% de fricción, $N_r=6$ y $\eta=0{,}95$: $T_{mot,e}=74{,}3\Nm$ de pico y $T_{mot,n}=29{,}5\Nm$. La inercia reflejada, $I_{A1}/N_r^2=0{,}186$~kg\,m$^2$, debe ser $\le10$ veces la del rotor (Clase 4). Se tomó un \textbf{motor genérico de catálogo} (hipótesis). Su buje BM-01 tiene una pared de 17,85~mm, mayor que los 15 que pide la cátedra.
+
+\subsection{Árboles y chavetas}
+\begin{enumerate}
+\paso{Ubicación de la chaveta (b)}{El solar es muy chico (13 dientes) y en su interior no entran un eje de 20 y un chavetero. Por eso se \textbf{talla integral con su eje} y la chaveta pasa al acople con el motor.}
+\paso{Chavetas}{(a) $8\times5\times50$ en A1 con $M_{z,e}$ y (b) $6\times4\times22$ en Ø20 con el par del solar. $F=2T/d$; se verifica el corte y el \textbf{aplastamiento}, que gobierna: $n=1{,}38$ y 1,69.}
+\paso{Eje solar}{Esquema isostático: reacciones, momento y tensión equivalente en la espiga.}
+\paso{Árbol A2}{Se verifica la sección del apoyo superior con flexión, torsión y corte: sin chavetero alcanza, pero con chavetero da $n=1{,}71$ y por eso se propone Ø35.}
+\end{enumerate}
+\begin{ensayo}{generador de ejes: eje solar y árbol A2}
+\textbf{Cómo}: se arma el eje por tramos (cilindros), se ubican los apoyos (fijo y libre), las fuerzas radiales, los momentos y el par, y el programa da los diagramas de corte, momento, tensión y flecha.\\
+\textbf{Eje solar}: el 6206 como apoyo fijo y el acople como libre. $\sigma_{red}=69{,}5$~MPa, prácticamente igual al analítico; la pequeña diferencia es el peso propio. $n=4{,}67$.\\
+\textbf{Árbol A2}: Ø25$\times$70 con la correa en voladizo, el momento del brazo y el par. $M_{máx}=207{,}99\Nm$ (igual al analítico) y $\sigma_{red}=151{,}9$~MPa contra 179,8: el analítico suma el corte máximo con la flexión máxima, así que es más conservador. $n=4{,}20$.
+\end{ensayo}
+\begin{ensayo}{generador de chavetas paralelas}
+Se cargan el par, el diámetro, la chaveta ISO 2491 A y la presión admisible (323,6~MPa). Da (a) $p=278$~MPa y $S=1{,}16$; (b) $p=240$~MPa y $S=1{,}35$. Sale más exigente que el analítico porque usa la altura de contacto real del cubo según la norma, y no $h/2$.
+\end{ensayo}
+
+\subsection{Correa dentada de A2}
+\begin{enumerate}
+\paso{Par en A2}{Inercia del eslabón 2 y de la punta más un \textbf{término de acople}: al frenar A1, el codo también se acelera y arrastra al eslabón 2.}
+\paso{Geometría}{Poleas de 15 y 30 dientes (relación 2) y la correa normalizada 225L100, que fija el entre ejes.}
+\paso{Verificación}{$F_t=2T/D_p$ contra la tensión admisible de Gates para la L de 1~in: $n_T=0{,}09$. \no. \porque no se usa Euler--Prony: eso es para correas por fricción y esta transmite por los dientes.}
+\paso{Alternativa}{\textbf{Gates Poly Chain GT Carbon 8MGT-640-36}. Su potencia de catálogo es 2,89 veces el pico, el ramal flojo sigue tenso con la tensión de instalación de Gates y su rigidez es 13,5 veces la de la L. \textbf{Adoptada}.}
+\end{enumerate}
+\begin{ensayo}{generador de correas síncronas}
+Con la 225L100, poleas de 15 y 30, la potencia y la velocidad, la geometría y la $F_t$ coinciden con el analítico. Da $c_{PR}=0{,}109$: confirma que la L no sirve. Inventor no tiene el perfil de la Poly Chain, así que esa se verificó con el catálogo.
+\end{ensayo}
+
+%=====================================================================
+\section{Etapa 6: eje Z, rigidez, flechas y frecuencias (Inf. 6)}
+\subsection{Actuador del eje Z}
+\begin{enumerate}
+\paso{Por qué BNS}{Hay que subir, bajar y girar la herramienta. El BNS junta un husillo de bolas (lineal) y un estriado (rotación) en el mismo eje, con dos tuercas motorizadas.}
+\paso{Selección}{Se comparan los tamaños del catálogo THK por momento admisible, carga, velocidad, pandeo y masa.}
+\paso{Resultado}{Gobierna el \textbf{momento admisible} por la fuerza de inercia de la punta: $n=1{,}66$ en el 2525, contra los 3,0 a 4,5 de la Clase 4. \no. Ningún tamaño alcanza con 5,92~kg.}
+\end{enumerate}
+
+\subsection{Modelo de flechas (Guía 6)}
+\textbf{Límites} (Clase 4): $\delta_{XY}\le1$~mm, $\delta_Z\le0{,}5$~mm y $f_n\ge25$~Hz. Brazo extendido, como lo dibuja la guía.
+\begin{enumerate}
+\paso{A y B: rotaciones}{Torsión del árbol de A1, $\theta=TL/GJ$. En A2 se suman la torsión del árbol escalonado y el \textbf{estiramiento de la correa}: cada ramal es un resorte $k=EA/L$ y el giro es $\Delta x/R_p$.}
+\paso{C y D: flechas relativas}{Cada tramo (árbol A1, eslabón 1, árbol A2, eslabón 2) es una \textbf{viga en voladizo} (Shigley, Tabla A-9) con su carga en la punta, su peso y el momento transmitido. Por separado, estático (pesos) y dinámico (aceleración vertical de la punta).}
+\paso{E: flecha total}{Las flechas de cada tramo más los \textbf{giros amplificados}: un giro en A1 se multiplica por los 750~mm hasta la punta. Los eslabones se toman con su sección real (taladros y alivios).}
+\paso{Eslabones}{Tensiones y diagramas de corte y momento: resisten de sobra ($n=57$ y 27), pero son flexibles.}
+\paso{G: frecuencias}{Vertical por \textbf{Rayleigh} con las flechas estáticas. En planta, un sistema de \textbf{2 grados de libertad} (A1 y A2 acoplados): $\det(K-\omega^2M)=0$, con las rigideces torsionales $k_{\theta1}=76\,531$ y $k_{\theta2}=2721$~N\,m/rad.}
+\paso{Propuesta de mejora}{Variantes: correa 14M, transmisión directa y árboles más gruesos. Se ve cuánto aporta cada una.}
+\end{enumerate}
+\textbf{Resultado analítico.} $\delta_{XY}=15{,}0$ y $\delta_Z=1{,}81$~mm (5,95~mm en planta con la Poly Chain); $f=8{,}4$ / 15,0~Hz. \no
+\begin{clave}
+Lo que más pesa en la flecha en planta es la \textbf{correa} (62,6\%), después la torsión de A1 (22,1\%) y la de A2 (8,5\%). Un giro chico en la base se multiplica por el largo del brazo. Ninguna mejora sola alcanza: hay que rigidizar a la vez la transmisión, los árboles y los eslabones.
+\end{clave}
+
+\begin{ensayo}{análisis modal del brazo (MOD-00)}
+\textbf{Modelo}: la columna, los eslabones BR-01 y BR-02 (R03) y la masa de Z y del gripper (5,92~kg) como un cilindro de acero en la punta. Las articulaciones son \textbf{barras de torsión equivalentes}: se eligió su diámetro para que $GJ/L$ sea igual a $k_{\theta1}$ y $k_{\theta2}$ del analítico. Base fija, contactos unidos y una malla de 64\,737 nodos. Aluminio 7075 en los eslabones y acero en el resto.\\
+\textbf{Resultado}: 8 modos. Modo 1, 7,45~Hz: cabeceo vertical. Modo 2, 8,52~Hz: giro del eslabón 2 en planta. Modo 3, 37,68~Hz: flexión vertical del eslabón 1.\\
+\textbf{Contraste}: el modo 2 es el primer modo del modelo de 2 GDL (8,41~Hz), con 1,3\% de diferencia, así que \textbf{el modelo de rigidez queda validado}. El modo 1 sale más bajo que el analítico porque la barra equivalente de A2 (Ø10,7) también flexiona, cosa que el árbol real no hace: es una cota inferior.
+\end{ensayo}
+\begin{ensayo}{iteración de rigidización (modal)}
+Se cambiaron las rigideces de las barras por las de cada variante:
+\begin{center}\small\begin{tabular}{lcc}
+\toprule Variante & $k_{A1}$ / $k_{A2}$ [N\,m/rad] & $f_1$ / $f_2$ [Hz]\\\midrule
+Actual & 76\,530 / 2721 & 7,45 / 8,52\\
+14M GT2 (A1 Ø70, A2 Ø40) & $1{,}22\cdot10^6$ / $3{,}26\cdot10^4$ & 18,42 / 27,20\\
+Directa (A1 Ø90, A2 Ø50) & $3{,}35\cdot10^6$ / $3{,}20\cdot10^5$ & 24,33 / 51,26\\
+Directa (A1 Ø100, A2 Ø60) & $5{,}10\cdot10^6$ / $6{,}64\cdot10^5$ & \textbf{25,31} / 57,80\\\bottomrule
+\end{tabular}\end{center}
+Solo la última supera los 25~Hz, con un 1\% de margen. La 14M, que en el analítico daba 30~Hz, da 18,4: Inventor incluye la flexibilidad de los eslabones y de la columna. Se adopta el resultado de Inventor como referencia.
+\end{ensayo}
+\begin{ensayo}{flecha total (estático del brazo)}
+El mismo modelo del modal, con las cargas de emergencia: gravedad, las inercias tangenciales de los eslabones (93,15 y 96,35~N) y la de la punta (332,72~N). Los desplazamientos se leyeron con sondas: \textbf{20,65~mm en planta y 8,49~mm vertical en la punta}. Confirma que no verifica, y da más que el analítico porque suma la flexibilidad real de la columna y de los eslabones.
+\end{ensayo}
+
+%=====================================================================
+\section{Etapa 7: gripper (Inf. 7)}
+\subsection{Cómo funciona}
+\begin{enumerate}
+\item \textbf{Cerrado, sin aire}: el resorte, comprimido, tira de un tirante M8. El \textbf{cono de bloqueo} baja y empuja las \textbf{lengüetas} hacia adentro, y las mordazas aprietan la pieza.
+\item \textbf{Apertura}: entra aire al cilindro Festo AEVUZ-50-25, el pistón vence al resorte y levanta los conos. El \textbf{cono de desbloqueo} abre las lengüetas.
+\item \textbf{Cierre}: se descarga el aire y el resorte vuelve a cerrar.
+\end{enumerate}
+\begin{clave}
+Es un diseño de \textbf{falla segura}: si se corta el aire, el gripper sigue apretando y no suelta la pieza.
+\end{clave}
+
+\subsection{Paso a paso}
+\begin{enumerate}
+\paso{Altura de la carga}{Con 3~kg, Ø87,5 y la densidad del acero sale la altura de la pieza. Se agarra en el tercio superior (guía).}
+\paso{Aceleraciones en la pieza}{La horizontal es la suma de la centrífuga y la tangencial en el peor caso (brazo extendido, velocidades máximas y emergencia). Se suma la aceleración vertical. Todas actúan a la vez.}
+\paso{Fuerza de sujeción}{El roce zapata--pieza ($\mu_g=0{,}15$, acero seco) tiene que sostener el peso y las inercias: $N_{mín}=960$~N.}
+\paso{Del resorte al apriete}{El equilibrio de fuerzas en el cono (semiángulo de 12$^\circ$ y roce lubricado $\mu_c=0{,}10$) transforma la fuerza axial del resorte en fuerza normal en las lengüetas. \porque un cono de ángulo chico multiplica la fuerza. Con la precarga de 640~N: $S_g=1{,}64$ ($>1$; la meta propia era 2).}
+\paso{Resorte, criterio del fabricante}{Bordignon 1L51090 (ISO 10243). La deflexión máxima es el 19,4\% del largo libre, menos del 35\% que el fabricante admite para larga duración.}
+\paso{Resorte, Clase 5}{Con la sección del alambre de catálogo (10,70$\times$4,40~mm, Cr-Si):
+\begin{itemize}
+\item tensión de corte para sección rectangular, $\tau=K_w FD/(2\alpha bt^2)$;
+\item estática: $n=1{,}66$;
+\item fatiga por Soderberg: 0,96 sin granallar y 1,06 granallado, en el límite con factores genéricos;
+\item no pandea y su frecuencia propia está muy por encima de la de trabajo.
+\end{itemize}}
+\paso{Presión de apertura}{La fuerza para vencer al resorte comprimido más el resorte interno del cilindro, dividida por el área del pistón: 6,49~bar de los 7 disponibles.}
+\paso{Masa}{Gripper de 3,26~kg y, con el BNS, 5,92~kg contra los 2~kg de la guía. \no}
+\end{enumerate}
+\begin{clave}
+El gripper funciona, sostiene la pieza y abre con la presión disponible, pero \textbf{es pesado}. Esa masa de punta es la causa raíz del BNS, del 7204B y de parte de la flecha. Un gripper nuevo obliga a recalcular todo desde la Etapa 1, y el orden de recálculo está escrito en el informe (8.1).
+\end{clave}
+
+%=====================================================================
+\section{Resumen de todos los ensayos}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright}p{3.6cm}X@{}}
+\toprule
+Ensayo & Qué valida y resultado\\\midrule
+FEM del cordón y del tubo & Hipótesis de Clase 6; $-8{,}8$ a $-3{,}8\%$ contra el cálculo\\
+FEM de los agujeros de D1 & Lectura del $K_t$; $-5{,}6$ / $+3{,}8\%$\\
+FEM de la precarga de D1 & Tendencia de compresión; el área que abre baja con la precarga\\
+Generador de engranajes & Planetario de 90~mm: $k_N=1{,}71$, $k_F=2{,}02$\\
+Interferencias del reductor & Porta de dos placas, tapa, puentes y pernos sin choques\\
+Generador de ejes & Solar $n=4{,}67$; A2 $n=4{,}20$\\
+Generador de chavetas & (a) $S=1{,}16$; (b) $S=1{,}35$\\
+Generador de correas & La 225L100 no sirve ($c_{PR}=0{,}109$)\\
+Modal del brazo & Valida el modelo de rigidez (1,3\%); 7,45 / 8,52~Hz\\
+Iteración modal & Solo la transmisión directa Ø100/Ø60 llega a 25,31~Hz\\
+Estático del brazo & 20,65 / 8,49~mm en la punta\\
+\bottomrule
+\end{tabularx}
+\begin{concepto}{cómo defender un FEM}
+Hay que decir cuatro cosas: el \textbf{modelo} (qué piezas y qué simplificación), las \textbf{cargas y apoyos} (de dónde salen), la \textbf{malla} (tipo de elemento y refinamiento) y la \textbf{comparación} con el cálculo a mano. Una diferencia menor al 10\% valida el modelo. Los picos en vértices son singularidades: no se usan para dimensionar.
+\end{concepto}
+
+\textbf{Modelo del eje Z en el CAD.} Es una envolvente del BNS 2525 con las medidas exteriores del catálogo THK: eje Ø25/18, tuercas Ø72 y Ø62 con bridas Ø92 y Ø78, y largos de 65 y 71~mm. No tiene la rosca ni las bolas; para montaje, masa y láminas alcanza.
+
+%=====================================================================
+\section{Lo que no verifica (y qué se haría)}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}
+\toprule
+Elemento & Causa & Próxima iteración\\\midrule
+7204B (A2) & Tiro de la correa en voladizo e inercia de la punta & Polea cerca de los apoyos; rodamiento con $C\ge44$~kN\\
+BNS 2525 & Masa de punta de 5,92~kg & Bajar la masa del gripper\\
+Flechas y frecuencias & Correa, torsión de A1 y A2, eslabones & Transmisión directa y árboles más gruesos\\
+Masa del gripper & Cilindro, resorte y acero & Rediseñar el gripper\\
+\bottomrule
+\end{tabularx}
+\begin{clave}
+La cátedra admite documentar lo que no cumple si se explica la causa y la acción. Todo tiene dos raíces: \textbf{la masa en la punta} y \textbf{la flexibilidad de la transmisión}.
+\end{clave}
+
+\section{Hipótesis y decisiones del grupo}
+\begin{itemize}
+\item SAE 4340 de 400~HB y \textbf{10~h de vida} para la emergencia en los engranajes.
+\item \textbf{Motor genérico} de catálogo. Motores, su posición y bujes de A2 y Z \textbf{sin modelar}, por decisión del grupo.
+\item Rigidez de la Poly Chain: 280\,500~lb/in, dato de Gates de segunda mano.
+\item 950\,$^\circ$/s$^2$ como aceleración absoluta. Pose asignada para las cargas y brazo extendido para las flechas.
+\item Precarga de 640~N del resorte, a medir en el montaje.
+\item Asiento del 7204 (Ø20) contra el Ø25 del modelo de rigidez: no se compatibilizó porque obliga a recalcular las flechas.
+\end{itemize}
+
+%=====================================================================
+\section{Fórmulas clave (machete)}
+{\renewcommand{\arraystretch}{1.9}\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+Par de frenado & $M_z=I_{A1}\,\alpha$; \quad $I=\tfrac{1}{12}mL^2+md^2$\\
+Fuerzas de inercia & $F_t=m\,\alpha\,d$; \quad $F_c=m\,\omega^2 d$\\
+Soldadura & garganta $0{,}707\,h_w$; \quad $\sigma'=\sqrt{\sigma^2+3\tau^2}$\\
+Junta & $C=\dfrac{k_b}{k_b+k_m}$; \quad $F_b=F_i+C\,P$; \quad $T=K\,F_i\,d$\\
+Rodamientos & $L_{10}=(C/P)^p$ ($p=3$ bolas, $10/3$ rodillos); \quad $FS=C_0/P_0$\\
+Planetario & $i=1+Z_c/Z_s$; \quad montaje $(Z_s+Z_c)/N$ entero; \quad AGMA $n_F$, $n_H$\\
+Motor & $T_{mot}=\dfrac{1{,}15\,M_z}{N_r\,\eta}$; \quad $I_{refl}=I/N_r^2\le10\,I_{rotor}$\\
+Chaveta & $F=2T/d$; \quad $\sigma=\dfrac{F}{l\,h/2}$; \quad $\tau=\dfrac{F}{b\,l}$\\
+Ejes & $\sigma=\dfrac{32M}{\pi d^3}$; \quad $\tau=\dfrac{16T}{\pi d^3}$; \quad $\sigma_{red}=\sqrt{\sigma^2+3\tau^2}$\\
+Torsión y voladizo & $\theta=\dfrac{TL}{GJ}$; \quad $\delta=\dfrac{FL^3}{3EI}$; \quad correa $k=\dfrac{EA}{L}$\\
+Frecuencia & $f=\dfrac{1}{2\pi}\sqrt{k/m}$; \quad Rayleigh; \quad $\det(K-\omega^2M)=0$\\
+Resorte & $\tau=K_w\dfrac{F\,D/2}{\alpha\,b\,t^2}$; \quad Soderberg $\dfrac1n=\dfrac{\tau_a}{\tau_e}+\dfrac{\tau_m}{\tau_f}$\\
+\bottomrule
+\end{tabularx}}
+
+\section{Números para memorizar}
+\begin{tabular}{@{}ll@{}}
+\toprule
+$L_1$ / $L_2$ & 475 / 275~mm\\
+$m_P$ (punta) & 8,92~kg (3 de carga + 5,92)\\
+$I_{A1}$ & 6,69~kg\,m$^2$\\
+$M_{z,n}$ / $M_{z,e}$ & 146,3 / 368,2\Nm\\
+$F_R$ / $F_z$ / $M_{f,b}$ & 765,2~N / 195,9~N / 298,8\Nm\\
+Precarga de las juntas & 1000~kgf $\pm30\%$\\
+Planetario & 13 / 26 / 65 dientes, módulo 2, 6:1, 3 planetas, cara de 90~mm\\
+Motor A1 & 74,3\Nm\ de pico\\
+Correa adoptada & Poly Chain GT Carbon 8MGT-640-36\\
+Límites de rigidez & 1,0 / 0,5~mm y 25~Hz\\
+Brazo & 15,0 / 1,81~mm (Inventor: 20,65 / 8,49); 7,45~Hz\\
+Agarre & $N_{mín}=960$~N, $S_g=1{,}64$; apertura a 6,49~bar\\
+\bottomrule
+\end{tabular}
+
+%=====================================================================
+\section{Guion de exposición (10 a 15 minutos)}
+\begin{enumerate}
+\item \textbf{Presentación} (1~min): el robot, sus ejes y la pieza. Mostrar el conjunto.
+\item \textbf{Cargas} (2~min): por qué la emergencia y de dónde salen los 368\Nm\ y los 765~N.
+\item \textbf{Columna y juntas} (2~min): cálculo a mano, FEM con convergencia y precarga.
+\item \textbf{Rodamientos} (1~min): A1 y el solar bien; A2 no, y por qué.
+\item \textbf{Reductor} (3~min): 6:1, 3 planetas por montaje, picado, 90~mm, Inventor, porta de dos placas, corona por rozamiento.
+\item \textbf{Correa, ejes y chavetas} (1~min): la L no alcanza, Poly Chain y generadores de Inventor.
+\item \textbf{Rigidez} (2~min): el modelo de vigas, qué aporta cada parte, el modal que lo valida y la iteración.
+\item \textbf{Gripper} (2~min): falla segura, cono, agarre, resorte y masa.
+\item \textbf{Cierre} (1~min): qué verifica, qué no, las dos causas raíz y el orden de recálculo.
+\end{enumerate}
+\begin{clave}
+Si preguntan algo que no sabés de memoria: «el dato está en el Anexo B y la fórmula en el Anexo C, con la página de la clase». El informe es trazable: cada número tiene su origen.
+\end{clave}
+\end{document}

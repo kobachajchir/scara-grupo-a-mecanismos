@@ -1,0 +1,30 @@
+{
+  "pieza": "Mordaza",
+  "h_mm": 3.2,
+  "tetraedros": 41994,
+  "gdl_P2": 204819,
+  "E_MPa": 69000.0,
+  "poisson": 0.33,
+  "area_cargada_mm2": 1345.1287615368788,
+  "F_N": [
+    979.7533675743043,
+    85.19978549127018,
+    -20.715000000000003
+  ],
+  "reaccion_N": [
+    -979.7533675623688,
+    -85.19978549210121,
+    20.71499999985297
+  ],
+  "residuo_relativo": 1.4605033522877061e-08,
+  "desplazamiento_max_mm": 0.49643761706575296,
+  "desplazamiento_medio_en_carga_mm": [
+    0.4335877099138574,
+    0.003276464939799359,
+    -0.03139805968104952
+  ],
+  "von_mises_pico_gauss_MPa": 142.4776399002386,
+  "von_mises_media_region_MPa": 21.30495067433007,
+  "von_mises_p95_region_MPa": 61.807696774895476,
+  "elementos_region": 15486
+}

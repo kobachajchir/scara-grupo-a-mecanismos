@@ -1,0 +1,246 @@
+\section{Etapa 5: Reductor planetario (A1) y correa dentada (A2)}
+\subsection{Nomenclatura y datos de la etapa}
+Los números en color son la referencia que se usa en todo el informe: los de nomenclatura (por ejemplo \textsuperscript{\color{nref}\scriptsize[5.1]}) van al Anexo A, los de datos (D) al Anexo B y los de fórmulas (F) al Anexo C.
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+5.1 & $M$ & módulo & mm\\
+5.2 & $Z_s,Z_p,Z_c$ & dientes de solar, planeta y corona & --\\
+5.3 & $K$ & relación $Z_c/Z_s$ & --\\
+5.4 & $\alpha_{en}$ & ángulo de presión del engrane & $^\circ$\\
+5.5 & $b_{en}$ & ancho de cara & mm\\
+5.6 & $i_t$ & relación de transmisión de la caja & --\\
+5.7 & $D_p,D_e,D_i$ & diámetros primitivo, exterior e interior & mm\\
+5.8 & $I$ & distancia entre centros & mm\\
+5.9 & $f_1,f_3,F_n$ & fuerzas: tangencial, sobre el perno y normal & N\\
+5.10 & $\omega_s,\omega_p$ & velocidades angulares de solar y planeta & rad/s\\
+5.11 & $Y_L$ & factor de forma de Lewis & --\\
+5.12 & $\sigma_L,\sigma_H$ & tensión de flexión (Lewis) y de contacto (Hertz) & MPa\\
+5.13 & $\rho_s,\rho_p,\rho_c$ & radios de curvatura en el punto primitivo & mm\\
+5.14 & $T_{mot}$ & par requerido en el motor & N·m\\
+5.15 & $\eta$ & rendimiento del reductor & --\\
+5.16 & $b_{ch},h_{ch},l_{ch}$ & ancho, alto y longitud efectiva de chaveta & mm\\
+5.17 & $I_{A2},I_{ac},M_{t,A2}$ & inercia propia, de acople con A1 y par en el eje A2 & kg·m$^2$; kg·m$^2$; N·m\\
+5.18 & $p_b,B$ & paso y ancho de la correa & mm\\
+5.19 & $C_b,L_r,\theta_c,z_{en}$ & entre ejes, ramal libre, ángulo abrazado y dientes engranados & mm; mm; $^\circ$; --\\
+5.20 & $F_{t,n},F_{t,e}$ & fuerza tangencial en la correa, normal y emergencia & N\\
+5.21 & $T_{adm}$ & tensión de trabajo admisible de la correa & N\\
+\end{longtable}}{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+D5.1 & Módulo $M$ & 2 mm & Guía 5, p.~2, Gr.~A\\
+D5.2 & Dientes de corona $Z_c$ & 65 & Guía 5, p.~2, Gr.~A\\
+D5.3 & Relación $K=Z_c/Z_s$ & 5 & Guía 5, p.~2, Gr.~A\\
+D5.4 & Ángulo de presión $\alpha_{en}$ & 20° & Guía 5, p.~2, Gr.~A\\
+D5.5 & Ancho de cara $b_{en}$ & 28 mm & Guía 5, p.~2, Gr.~A\\
+D5.6 & Material de engranajes / ejes / brida & SAE 4340 / 4140 / 1045 & Guía 5, p.~2, Gr.~A\\
+D5.7 & Vida útil & 20\,000 h & Guía 5, p.~2, Gr.~A\\
+D5.8 & Chaveta (a) / (b) ISO 2491 A & 8$\times$5$\times$50 / 6$\times$4$\times$22 & Guía 5, p.~2, Gr.~A\\
+D5.9 & Distancias $t,d,s$ & 10; 12; 8 mm & Guía 5, p.~2, Gr.~A\\
+D5.10 & Rodamiento de planetas (modelo) & INA NA 6902 & Guía 5, p.~2, Gr.~A\\
+D5.11 & Factor $Y_L$ para 13 / 26 dientes & 0,261 / 0,346 & Shigley 9.ª ed., Tabla 14-2, p.~710\\
+D5.12 & SAE 4340 LC, 400 HB: $S_t=0{,}533\,HB+88{,}3$ & 301,5 MPa & Shigley 9.ª ed., Fig.~14-2 (AGMA grado 1)\\
+D5.13 & Módulo SAE 4340 y Poisson & 20\,500 kgf/mm$^2$; 0,29 & Clase 7, pp.~23--24\\
+D5.14 & Rendimiento $\eta$ y fricción & 0,95; 15 \% de $T_{din}$ & Clase 4, p.~10\\
+D5.15 & Diámetro en chaveta (a) / (b) & 30 / 20 mm & Medido en el CAD\\
+D5.16 & Correa tipo / ancho & L / 25,4 mm & Guía 5, p.~5, Gr.~A\\
+D5.17 & Dientes $Z_m$ / $Z_e$ & 15 / 30 & Guía 5, p.~5, Gr.~A\\
+D5.18 & Tensión de trabajo L, 1 in, $<$300 rpm & 218 N & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07)\\
+D5.19 & Módulo a tracción correa L, 1 in & 29\,500 lbf = 131\,223 N & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07)\\
+D5.20 & Rotura mínima (dos ramales) & 9786 N & Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07)\\
+D5.21 & Correa adoptada & 225L100 (60 dientes) & Decisión del grupo\\
+D5.22 & SAE 4340 LC, 400 HB: $S_c=2{,}22\,HB+200$ & 1088 MPa & Shigley 9.ª ed., Fig.~14-5 (AGMA grado 1)\\
+D5.23 & NA 6902: $C$ / $C_0$ & 19,5 / 25,5 kN & INA NA 6902 (RS Components y Loyal)\\
+D5.24 & Flex inox: largo mínimo y admisible de dientes & 1600 mm; referencia con 12 dientes en engrane & Gates, \emph{Synchro-Power Flex Stainless Steel FDA}, pp.~2 y 4\\
+D5.25 & Masa de la correa de referencia 225-L-100 & 0,05 kg & Gates, \emph{Industrial Power Transmission} (2024), p.~233, fila 225-L-100\\
+D5.26 & Poly Chain GT Carbon 8MGT-640-36, 9274-2080 & 640 mm; paso 8 mm; ancho 36 mm & Gates, \emph{Poly Chain GT Carbon Drive Design Manual}, p.~50, y catálogo 2021, p.~51 del PDF\\
+D5.27 & Planetario, geometría de pares PG-01 y PG-02 & 39 mm entre centros; ancho de cara 40 mm; módulo 2 mm & Autodesk Inventor, Design Accelerator, parámetros nativos de los pares PG-01 y PG-02\\
+\end{longtable}}
+\begin{hip}\begin{itemize}
+\item Corona fija, entrada por el solar y salida por el porta-planetarios; tres planetas a 120° con reparto uniforme.
+\item Dos estados: \textbf{nominal} (frenado normal, $M_{z,n}$), para vida; y \textbf{emergencia} ($M_{z,e}$), para resistencia.
+\item Se desprecian las pérdidas en el equilibrio de fuerzas y se incorporan en la selección del motor.
+\end{itemize}\end{hip}
+
+\subsection{A) a F) Geometría}
+\begin{formula}{F5.1}{Dientes y relación de transmisión}{Clase 9, p.~54 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N5.2}{5.2}, \hyperlink{N5.3}{5.3}, \hyperlink{N5.6}{5.6}}}
+\formlin{a)}{Z_s=\dfrac{Z_c}{K}}
+\formlin{b)}{Z_p=\dfrac{Z_c-Z_s}{2}}
+\formlin{c)}{i_t=\dfrac{Z_s}{Z_s+Z_c}}
+\end{formula}
+Datos: $Z_c=65$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.2}{D5.2}]}, $K=5$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.3}{D5.3}]}. \quad $Z_s=65/5=\mathbf{13}$; $Z_p=(65-13)/2=\mathbf{26}$; $i_t$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.6}{5.6}]}$=13/(13+65)=\mathbf{1/6}$. Relaciones parciales: $i_{c/p}=Z_c/Z_p=2{,}5$; $i_{s/p}=Z_s/Z_p=0{,}5$ (entrada/salida; el solar reduce 2:1).
+\par\textbf{Montaje.} Coaxialidad: $Z_s+2Z_p=13+52=65=Z_c$ \checkmark. Armado con tres planetas: $(Z_s+Z_c)/3=26$, entero \checkmark.
+\begin{formula}{F5.2}{Dimensiones normalizadas (signo inferior: corona interna)}{Clase 9, p.~18 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N5.1}{5.1}, \hyperlink{N5.2}{5.2}, \hyperlink{N5.7}{5.7}, \hyperlink{N5.8}{5.8}}}
+\formlin{a)}{D_p=MZ}
+\formlin{b)}{D_e=D_p\pm2M}
+\formlin{c)}{D_i=D_p\mp2(1{,}16\,M)}
+\formlin{d)}{I=\dfrac{M(Z_s+Z_p)}{2}}
+\end{formula}
+\begin{table}[H]\centering\caption{Dimensiones de referencia del perfil sin corregir [mm], $M=2\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.1}{D5.1}]}.}\begin{tabular}{lrrrr}\toprule&$Z$&$D_p$&$D_e$&$D_i$\\\midrule Solar&13&$26$&$30$&$21{,}36$\\Planeta&26&$52$&$56$&$47{,}36$\\Corona (interna)&65&$130$&$126$&$134{,}64$\\\bottomrule\end{tabular}\end{table}
+Distancia entre centros: $I$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.8}{5.8}]}$=2(13+26)/2=39\mm$. El dedendum es $1{,}16\,M$ (Clase 9, p.~18).
+\begin{formula}{F5.5}{Socavado y corrección mínima}{Shigley 9.ª ed., ec.~(13-13) con $k=1$; concepto en Clase 9, p.~21 \textit{[Bibliografía]}}{{\color{nref}Símbolos: \hyperlink{N5.4}{5.4}}}
+\formlin{a)}{Z_{\text{mín}}=\dfrac{2}{\operatorname{sen}^2\alpha_{en}}}
+\formlin{b)}{x_{cp}=1-\dfrac{Z}{Z_{\text{mín}}}}
+\end{formula}
+
+\autofit{Z_{\text{mín}}=\dfrac{2}{\operatorname{sen}^220^\circ}=17{,}10>13\ \Rightarrow\ \text{hay socavado};\qquad x_{cp}=1-\dfrac{13}{17{,}10}=0{,}240}{\begin{aligned}Z_{\text{mín}}&=\dfrac{2}{\operatorname{sen}^220^\circ}=17{,}10>13\ \Rightarrow\ \text{hay socavado}\\[5pt]x_{cp}&=1-\dfrac{13}{17{,}10}=0{,}240\end{aligned}}{\begin{aligned}Z_{\text{mín}}&=\dfrac{2}{\operatorname{sen}^220^\circ}\\[5pt]&=17{,}10>13\ \Rightarrow\ \text{hay socavado}\\[5pt]x_{cp}&=1-\dfrac{13}{17{,}10}\\[5pt]&=0{,}240\end{aligned}}
+
+El perfil estándar de 13 dientes presenta riesgo de socavado según \textcolor{fref}{(\protect\hyperlink{F5.5}{F5.5})}. Se generó el perfil corregido del solar en Inventor con desplazamiento compensado en el planeta, manteniendo el entrecentro.
+
+\subsection{G), H) Fuerzas, momentos y velocidades}
+\begin{formula}{F5.3}{Dinámica del planetario}{Clase 9, pp.~51--52 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N5.6}{5.6}, \hyperlink{N5.9}{5.9}}}
+\formlin{a)}{M_{t(s)}=i_t\,M_{t(pp)}}
+\formlin{b)}{f_1=\dfrac{M_{t(s)}}{3\,R_{p(s)}}}
+\formlin{c)}{f_3=2f_1}
+\formlin{d)}{F_n=\dfrac{f_1}{\cos\alpha_{en}}}
+\end{formula}
+\begin{table}[H]\centering\caption{Dinámica del planetario.}\begin{tabular}{llrr}\toprule Magnitud&Unidad&Nominal&Emergencia\\\midrule$M_{t(pp)}$ (salida)&N·m&$146{,}33$&$368{,}15$\\$M_{t(s)}=M_{t(pp)}/6$&N·m&$24{,}388$&$61{,}358$\\Reacción en corona $M_{t(pp)}-M_{t(s)}$&N·m&$121{,}94$&$306{,}79$\\$f_1=M_{t(s)}/(3\cdot13\mm)$&N&$625{,}3$&$1573{,}3$\\Radial $f_1\tan20^\circ$&N&$227{,}6$&$572{,}6$\\$F_n=f_1/\cos20^\circ$&N&$665{,}5$&$1674{,}3$\\$f_3=2f_1$ (perno)&N&$1250{,}7$&$3146{,}6$\\\bottomrule\end{tabular}\end{table}
+\begin{formula}{F5.4}{Velocidades}{Clase 9, pp.~48--49 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N5.6}{5.6}, \hyperlink{N5.10}{5.10}}}
+\formlin{a)}{\omega_s=\dfrac{\omega_{pp}}{i_t}}
+\formlin{b)}{\omega_p=\dfrac{R_{p(s)}}{2R_{p(p)}}\,\omega_s}
+\end{formula}
+$\omega_s$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.10}{5.10}]}$=6\cdot5{,}0615=30{,}369\si{rad/s}$ (290{,}0 rpm). El planeta gira en sentido contrario a 72{,}5 rpm en el marco fijo. Respecto del porta, el solar gira a 242 rpm y el planeta a 121 rpm en magnitud. La corona permanece fija y la velocidad relativa del planeta se usa para la vida de su rodamiento.
+\fig{f51_planetario}{.95}{Fuerzas sobre un planeta y medidas principales (mm).}
+\textbf{Rodamiento INA NA6902-XL}\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.10}{D5.10},\protect\hyperlink{D5.23}{D5.23}]}: $FS=25{,}5/3{,}1466=8{,}1$ en emergencia y $L_{h10}=1\,306\,036\si{h}$ en nominal, con \textcolor{fref}{(\protect\hyperlink{F4.4}{F4.4})} y exponente 10/3.
+\fig{f52_perno_planeta}{.73}{Modelo de carga del perno del planeta en emergencia.}
+El perno se modela liso, de SAE 4140 LC\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D6.17}{D6.17}]}, en voladizo. La carga $3147\Nw$ actúa a la mitad del ancho de cara, con una luz de 1{,}1 mm al porta. Resultan $M=3147\times21{,}1/1000=66{,}4\Nm$ y $\sigma_{\rm VM,cota}=204{,}6\MPa$ por flexión y corte, con \textcolor{fref}{(\protect\hyperlink{F6.14}{F6.14})}. Para $n=2$ como objetivo estático se requiere $d\geq12{,}9\mm$. Se conserva $\varnothing15\mm$ por el diámetro interior del rodamiento, con $n=3{,}12$. Quedan por definir los ajustes y la retención axial.
+
+\subsection{I) Resistencia de los engranajes}
+Material: SAE 4340\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.6}{D5.6}]} laminado en caliente, 401 HB (Clase 7, p.~23); se toma 400 HB. Tensiones admisibles AGMA grado 1: $S_t=301{,}5\MPa$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.12}{D5.12}]} y $S_c=1088\MPa$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.22}{D5.22}]}.
+\begin{formula}{F5.6}{Flexión del diente}{Shigley 9.ª ed., ec.~(14-2) \textit{[Bibliografía]}}{{\color{nref}Símbolos: \hyperlink{N5.5}{5.5}, \hyperlink{N5.9}{5.9}, \hyperlink{N5.12}{5.12}}}
+\formlin{}{\sigma_L=\dfrac{f_1}{b_{en}\,M\,Y_L}}
+\end{formula}
+
+\autofit{\text{Emergencia, solar: }\sigma_L=\dfrac{1573{,}3}{28\cdot2\cdot0{,}261}=107{,}64\MPa,\ n=2{,}80\qquad\text{planeta: }\sigma_L=81{,}20\MPa,\ n=3{,}71}{\begin{aligned}\text{Emergencia, solar: }\sigma_L&=\dfrac{1573{,}3}{28\cdot2\cdot0{,}261}=107{,}64\MPa,\ n=2{,}80\\[5pt]\text{planeta: }\sigma_L&=81{,}20\MPa,\ n=3{,}71\end{aligned}}{\begin{aligned}\text{Emergencia, solar: }\sigma_L&=\dfrac{1573{,}3}{28\cdot2\cdot0{,}261}\\[5pt]&=107{,}64\MPa,\ n\\[5pt]&=2{,}80\\[5pt]\text{planeta: }\sigma_L&=81{,}20\MPa,\ n\\[5pt]&=3{,}71\end{aligned}}
+
+\begin{formula}{F5.7}{Contacto ($+$ externo, $-$ interno)}{Shigley 9.ª ed., ecs.~(3-73) y (3-74) \textit{[Bibliografía]}}{{\color{nref}Símbolos: \hyperlink{N5.4}{5.4}, \hyperlink{N5.7}{5.7}, \hyperlink{N5.9}{5.9}, \hyperlink{N5.12}{5.12}}}
+\formlin{a)}{\sigma_H=\sqrt{\dfrac{F_n}{\pi\,b_{en}}\,\dfrac{E}{2(1-\nu^2)}\left(\dfrac1{\rho_1}\pm\dfrac1{\rho_2}\right)}}
+\formlin{b)}{\rho=\dfrac{D_p}{2}\operatorname{sen}\alpha_{en}}
+\end{formula}
+Datos: $E=201\,036\MPa$, $\nu=0{,}29$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.13}{D5.13}]}; $\rho_s=13\operatorname{sen}20^\circ=4{,}446$, $\rho_p=8{,}893$, $\rho_c=22{,}231\mm$.
+
+\autofit{\begin{aligned}\text{solar--planeta: }\sigma_H&=\sqrt{\dfrac{1674{,}3}{\pi\cdot28}\cdot109\,748\left(\dfrac{1}{4{,}446}+\dfrac{1}{8{,}893}\right)}=839{,}5\MPa&n&=\dfrac{1088}{839{,}5}=1{,}30\\[5pt]\text{planeta--corona: }\sigma_H&=\sqrt{\dfrac{1674{,}3}{\pi\cdot28}\cdot109\,748\left(\dfrac{1}{8{,}893}-\dfrac{1}{22{,}231}\right)}=375{,}4\MPa&n&=2{,}90\end{aligned}}{\begin{aligned}\text{solar--planeta: }\sigma_H&=\sqrt{\dfrac{1674{,}3}{\pi\cdot28}\cdot109\,748\left(\dfrac{1}{4{,}446}+\dfrac{1}{8{,}893}\right)}=839{,}5\MPa\\[5pt]n&=\dfrac{1088}{839{,}5}=1{,}30\\[5pt]\text{planeta--corona: }\sigma_H&=\sqrt{\dfrac{1674{,}3}{\pi\cdot28}\cdot109\,748\left(\dfrac{1}{8{,}893}-\dfrac{1}{22{,}231}\right)}=375{,}4\MPa\\[5pt]n&=2{,}90\end{aligned}}{\begin{aligned}\text{solar--planeta: }\sigma_H&=\sqrt{\dfrac{1674{,}3}{\pi\cdot28}\cdot109\,748\left(\dfrac{1}{4{,}446}+\dfrac{1}{8{,}893}\right)}\\[5pt]&=839{,}5\MPa\\[5pt]n&=\dfrac{1088}{839{,}5}\\[5pt]&=1{,}30\\[5pt]\text{planeta--corona: }\sigma_H&=\sqrt{\dfrac{1674{,}3}{\pi\cdot28}\cdot109\,748\left(\dfrac{1}{8{,}893}-\dfrac{1}{22{,}231}\right)}\\[5pt]&=375{,}4\MPa\\[5pt]n&=2{,}90\end{aligned}}
+
+\begin{table}[H]\centering\caption{Seguridad de los engranajes a velocidad nominal (290 rpm en el solar).}\begin{tabular}{lrrrr}\toprule&\multicolumn{2}{c}{Par nominal}&\multicolumn{2}{c}{Emergencia}\\\cmidrule(lr){2-3}\cmidrule(lr){4-5}Verificación&$\sigma$ [MPa]&$n$&$\sigma$ [MPa]&$n$\\\midrule Flexión solar&$42{,}8$&$7{,}0$&$107{,}6$&$2{,}80$\\Flexión planeta&$32{,}3$&$9{,}3$&$81{,}2$&$3{,}71$\\Contacto solar--planeta&$529{,}2$&$2{,}06$&$839{,}5$&$1{,}30$\\Contacto planeta--corona&$236{,}7$&$4{,}60$&$375{,}4$&$2{,}90$\\\bottomrule\end{tabular}\end{table}
+Gobierna el contacto solar--planeta. Clase 4 (p.~7) pide entre 1,5 y 2,5 sobre el par pico. El cálculo de contacto de 1{,}30 queda por debajo de la meta mínima de 1,5.
+
+Se generaron en Inventor los pares PG-01 solar--planeta y PG-02 planeta--corona con $x_s=+0{,}25$, $x_p=-0{,}25$ y $x_c=-0{,}25$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.27}{D5.27}]}. La suma externa y la diferencia interna son nulas. Los dos entrecentros son de 39 mm. La longitud geométrica de contacto da recubrimientos 1{,}49 y 2{,}15. Con Hertz en el punto primitivo, el ancho de referencia es $28\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.5}{D5.5}]}. La meta de contacto requiere $b_{en,\min}=28(1{,}5/1{,}296)^2=37{,}5\mm$ con reparto uniforme.
+\begin{noverif}\textbf{Contacto del rediseño.} Con $40\mm$ de ancho y reparto uniforme se obtiene $n_H=1{,}55$. Si el planeta más cargado recibe $1{,}20$ veces la carga nominal por planeta, se obtiene $n_H=1{,}41$, debajo de 1,5. El rediseño queda como solución de estudio. El generador aporta la geometría y las cargas se justifican con el cálculo analítico.\end{noverif}
+El conjunto PG-00 incorpora las ruedas nuevas, el solar con eje integrado de estudio, los pasadores, el porta y las envolventes de rodamientos. La caja centradora se ajusta a la columna R01 en el montaje SCARA R02. Quedan por resolver la fijación de la corona, la tapa y los ajustes. Las láminas PG-00 a PG-05 documentan la revisión.
+
+\subsection{J) Motor del eje A1}
+\begin{formula}{F5.8}{Selección del motor ($N_r=1/i_t$)}{Clase 4, p.~10 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.14}{1.14}, \hyperlink{N5.14}{5.14}}}
+\formlin{a)}{T_{mot}=\dfrac{M_z+0{,}15\,M_z}{N_r\,\eta}}
+\formlin{b)}{\dfrac{I_{A1}/N_r^2}{I_{rotor}}\le10}
+\end{formula}
+Datos: $N_r=6$, $\eta=0{,}95$, fricción 15\,\%\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.14}{D5.14}]}.
+
+\autofit{T_{mot,n}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.14}{5.14}]}}=\dfrac{1{,}15\cdot146{,}33}{6\cdot0{,}95}=29{,}52\Nm\qquad T_{mot,e}=\dfrac{1{,}15\cdot368{,}15}{6\cdot0{,}95}=\mathbf{74{,}28}\Nm\text{ (pico)}}{\begin{aligned}T_{mot,n}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.14}{5.14}]}}&=\dfrac{1{,}15\cdot146{,}33}{6\cdot0{,}95}=29{,}52\Nm\\[5pt]T_{mot,e}&=\dfrac{1{,}15\cdot368{,}15}{6\cdot0{,}95}=\mathbf{74{,}28}\Nm\text{ (pico)}\end{aligned}}{\begin{aligned}T_{mot,n}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.14}{5.14}]}}&=\dfrac{1{,}15\cdot146{,}33}{6\cdot0{,}95}\\[5pt]&=29{,}52\Nm\\[5pt]T_{mot,e}&=\dfrac{1{,}15\cdot368{,}15}{6\cdot0{,}95}\\[5pt]&=\mathbf{74{,}28}\Nm\text{ (pico)}\end{aligned}}
+
+$n_{mot}=290\si{rpm}$ y $P_{pico}=368{,}15\cdot5{,}0615=1863\si{W}$. Inercia reflejada: $6{,}6892/36=0{,}1858\si{kg\,m^2}$, por lo que el rotor debe tener al menos $0{,}0186\si{kg\,m^2}$ para cumplir $\le10$.
+
+\subsection{Árboles y chavetas}
+\textbf{Ubicación de la chaveta (b).} La Guía N.º~5, p.~3, la dibuja entre el solar y su eje. Con los datos del Grupo A el solar tiene $D_i=21{,}36\mm$, y en ese diámetro no entran un eje de 20 mm y un chavetero de 6 mm. Por eso el solar se talla \textbf{integral con su eje} y la chaveta (b) se pasa al acople con el motor, con el mismo par.
+
+
+El árbol porta-planetario se verificó con el generador de ejes de Inventor (informe del 23/10/2026): $\sigma_{red}=144\MPa$ en la punta roscada y coeficiente $637/144=4{,}4$ con SAE 4140 LC ($65\si{kgf/mm^2}$, Clase 7, p.~23). Como control, en $\varnothing30\mm$ la torsión da $16M_{z,e}/(\pi30^3)=69{,}4\MPa$.
+\begin{formula}{F5.9}{Chaveta forma A}{Shigley 9.ª ed., sec.~7-7 (cuñas), Ej.~7-6 \textit{[Bibliografía]}}{{\color{nref}Símbolos: \hyperlink{N5.16}{5.16}}}
+\formlin{a)}{\tau_{ch}=\dfrac{2M_t/d}{b_{ch}\,l_{ch}}}
+\formlin{b)}{\sigma_{ch}=\dfrac{2M_t/d}{(h_{ch}/2)\,l_{ch}}}
+\formlin{c)}{l_{ch}=L_{ch}-b_{ch}}
+\end{formula}
+Datos: chavetas\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.8}{D5.8}]}, diámetros\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.15}{D5.15}]}, SAE 1045 LC ($\sigma_f=323{,}6\MPa$)\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.7}{D2.7}]}.
+\begin{table}[H]\centering\caption{Chavetas en emergencia.}\begin{tabular}{lrrrrrrr}\toprule&$M_t$ [N·m]&$d$&$F$ [N]&$l_{ch}$&$\tau_{ch}$&$\sigma_{ch}$&$n_{\text{mín}}$\\\midrule (a) $8\times5\times50$&$368{,}2$&30&$24\,543$&$42$&$73{,}0$&$233{,}7$&$\mathbf{1{,}38}$\\(b) $6\times4\times22$&$61{,}36$&20&$6136$&$16$&$63{,}9$&$191{,}7$&$\mathbf{1{,}69}$\\\bottomrule\end{tabular}\end{table}
+Gobierna el aplastamiento. El diámetro en la chaveta (a) es 30 mm (medido en el CAD); la forma A tiene extremos redondos, de modo que la longitud útil es $L_{ch}-b_{ch}$.
+
+\subsection{Correa dentada del eje A2}
+\begin{hip}\begin{itemize}\item Transmite por dientes: no se usa Euler--Prony (Clase 10, p.~9), que es para correas por fricción.
+\item Constantes tomadas de Gates para correa L de 1 in, neopreno con cordón de vidrio, a menos de 300 rpm (la polea motriz gira a 105 rpm).
+\item Se evalúa la correa normalizada 225L100 de la guía; el entre ejes resulta de ella.\end{itemize}\end{hip}
+\textbf{Por qué hay un término de acople.} La guía indica que desaceleran \emph{los dos} eslabones (``Eslabones 1 y 2''). Al frenar A1, el punto A2 también se acelera y arrastra al eslabón 2; el eje A2 tiene que equilibrar esa inercia además de la propia.
+\begin{formula}{F5.10}{Par en el eje A2 cuando frenan los dos eslabones}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N1.6}{1.6}, \hyperlink{N1.7}{1.7}, \hyperlink{N1.11}{1.11}, \hyperlink{N5.17}{5.17}}}
+\formlin{a)}{I_{A2}=\dfrac13m_2L_2^2+m_PL_2^2}
+\formlin{b)}{I_{ac}=\left(m_2\dfrac{L_2}{2}+m_PL_2\right)L_1\cos(\phi_2-\phi_1)}
+\formlin{c)}{M_{t,A2}=I_{A2}\,\alpha_{(2)}+I_{ac}\,\alpha_{(1)}}
+\end{formula}
+
+\autofit{\begin{aligned}I_{A2}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.17}{5.17}]}}&=\dfrac13\cdot3{,}1625\cdot0{,}275^2+8{,}92\cdot0{,}275^2=0{,}7542\si{kg\,m^2}\\[5pt]I_{ac}&=(3{,}1625\cdot0{,}1375+8{,}92\cdot0{,}275)\cdot0{,}475\cdot\cos17{,}5^\circ=1{,}3081\si{kg\,m^2}\\[5pt]M_{t,A2,e}&=(0{,}7542+1{,}3081)\cdot49{,}7419=37{,}51+65{,}07=\mathbf{102{,}58}\Nm\\[5pt]M_{t,A2,n}&=(0{,}7542+1{,}3081)\cdot16{,}5806=34{,}19\Nm\end{aligned}}{\begin{aligned}I_{A2}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.17}{5.17}]}}&=\dfrac13\cdot3{,}1625\cdot0{,}275^2+8{,}92\cdot0{,}275^2=0{,}7542\si{kg\,m^2}\\[5pt]I_{ac}&=(3{,}1625\cdot0{,}1375+8{,}92\cdot0{,}275)\cdot0{,}475\cdot\cos17{,}5^\circ=1{,}3081\si{kg\,m^2}\\[5pt]M_{t,A2,e}&=(0{,}7542+1{,}3081)\cdot49{,}7419=37{,}51+65{,}07=\mathbf{102{,}58}\Nm\\[5pt]M_{t,A2,n}&=(0{,}7542+1{,}3081)\cdot16{,}5806=34{,}19\Nm\end{aligned}}{\begin{aligned}I_{A2}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.17}{5.17}]}}&=\dfrac13\cdot3{,}1625\cdot0{,}275^2+8{,}92\cdot0{,}275^2\\[5pt]&=0{,}7542\si{kg\,m^2}\\[5pt]I_{ac}&=(3{,}1625\cdot0{,}1375+8{,}92\cdot0{,}275)\cdot0{,}475\cdot\cos17{,}5^\circ\\[5pt]&=1{,}3081\si{kg\,m^2}\\[5pt]M_{t,A2,e}&=(0{,}7542+1{,}3081)\cdot49{,}7419\\[5pt]&=37{,}51+65{,}07\\[5pt]&=\mathbf{102{,}58}\Nm\\[5pt]M_{t,A2,n}&=(0{,}7542+1{,}3081)\cdot16{,}5806\\[5pt]&=34{,}19\Nm\end{aligned}}
+
+Con los 2 kg de la guía, el mismo frenado simultáneo da $63{,}56\Nm$. El arrastre centrífugo de A1 alivia 10{,}6 N·m mientras hay velocidad; se desprecia, del lado seguro.
+\begin{formula}{F5.11}{Cinemática y fuerza de la correa ($D_p$: perímetro $=Z\,p_b$)}{Clase 10, pp.~6--8 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.8}{1.8}, \hyperlink{N5.7}{5.7}, \hyperlink{N5.17}{5.17}}}
+\formlin{a)}{i=\dfrac{Z_m}{Z_e}}
+\formlin{b)}{D_p=\dfrac{Z\,p_b}{\pi}}
+\formlin{c)}{F_t=\dfrac{2M_{t,A2}}{D_{p,e}}}
+\formlin{d)}{V_t=\omega_2\,\dfrac{D_{p,e}}{2}}
+\formlin{e)}{P_{ot}=M_t\,\omega}
+\end{formula}
+Datos: $Z_m=15$, $Z_e=30$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.17}{D5.17}]}, $p_b=9{,}525\mm$.
+
+\autofit{\begin{aligned}i&=15/30=0{,}5&D_{p,m}&=\dfrac{15\cdot9{,}525}{\pi}=45{,}48\mm&D_{p,e}&=90{,}96\mm\\[5pt]F_{t,e}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.20}{5.20}]}}&=\dfrac{2\cdot102\,580{,}7}{90{,}96}=\mathbf{2255{,}6}\Nw=230{,}01\kgf&F_{t,n}&=751{,}9\Nw=76{,}67\kgf&V_t&=5{,}4978\cdot0{,}04548=0{,}250\si{m/s}\end{aligned}}{\begin{aligned}i&=15/30=0{,}5\\[5pt]D_{p,m}&=\dfrac{15\cdot9{,}525}{\pi}=45{,}48\mm\\[5pt]D_{p,e}&=90{,}96\mm\\[5pt]F_{t,e}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.20}{5.20}]}}&=\dfrac{2\cdot102\,580{,}7}{90{,}96}=\mathbf{2255{,}6}\Nw=230{,}01\kgf\\[5pt]F_{t,n}&=751{,}9\Nw=76{,}67\kgf\\[5pt]V_t&=5{,}4978\cdot0{,}04548=0{,}250\si{m/s}\end{aligned}}{\begin{aligned}i&=15/30\\[5pt]&=0{,}5\\[5pt]D_{p,m}&=\dfrac{15\cdot9{,}525}{\pi}\\[5pt]&=45{,}48\mm\\[5pt]D_{p,e}&=90{,}96\mm\\[5pt]F_{t,e}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.20}{5.20}]}}&=\dfrac{2\cdot102\,580{,}7}{90{,}96}\\[5pt]&=\mathbf{2255{,}6}\Nw\\[5pt]&=230{,}01\kgf\\[5pt]F_{t,n}&=751{,}9\Nw\\[5pt]&=76{,}67\kgf\\[5pt]V_t&=5{,}4978\cdot0{,}04548\\[5pt]&=0{,}250\si{m/s}\end{aligned}}
+
+\begin{formula}{F5.12}{Geometría exacta de tangentes y arcos}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N5.19}{5.19}}}
+\formlin{a)}{\gamma=\arcsin\!\left(\dfrac{r_2-r_m}{C_b}\right)}
+\formlin{b)}{L_r=\sqrt{C_b^2-(r_2-r_m)^2}}
+\formlin{c)}{L_p=2L_r+\pi(r_2+r_m)+2\gamma(r_2-r_m)}
+\formlin{d)}{z_{en}=Z_m\dfrac{\pi-2\gamma}{2\pi}}
+\end{formula}
+Con $L_p=60\cdot9{,}525=571{,}5\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.21}{D5.21}]} se resuelve el largo exacto con dos tangentes y dos arcos. El entrecentro $C_b$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N5.19}{5.19}]} es $177{,}13\mm$, cada ramal libre mide $L_r=175{,}67\mm$ y la envolvente menor es $\theta_c=165{,}2^\circ$. Engranan $6{,}89$ dientes en la motriz y $16{,}23$ en A2. Para las capacidades de potencia PowerGrip, Gates especifica un factor $1{,}00$ con esos dientes en contacto (manual 17195, p.~135).
+\fig{f52_correa}{1.0}{Geometría de la transmisión (mm).}
+\begin{formula}{F5.14}{Tensión de montaje, reparto y resultante con centros fijos y ramales iguales}{Gates Mectrol, \emph{Timing Belt Theory}, pp.~13--16, ecs.~(50)--(60) \textit{[Investigación]}}{}
+\formlin{a)}{T_1=T_i+\dfrac{|F_t|}{2},\quad T_2=T_i-\dfrac{|F_t|}{2}}
+\formlin{b)}{T_i=\left(\dfrac12+0{,}10\right)|F_{t,\max}|}
+\formlin{c)}{F_{r,b}=\sqrt{T_1^2+T_2^2-2T_1T_2\cos\theta_c}}
+\end{formula}
+Se supone una corredera de motor bloqueada durante el servicio. Se toma el extremo inferior de la recomendación de Gates, $10\,\%$ del esfuerzo efectivo en el ramal flojo para el caso de mayor par. Se usa la misma pretensión para ambos frenados y para el brazo extendido.
+
+\autofit{T_i=(0{,}5+0{,}10)\cdot2325{,}0=1395{,}0\Nw}{\begin{aligned}T_i&=(0{,}5+0{,}10)\cdot2325{,}0=1395{,}0\Nw\end{aligned}}{\begin{aligned}T_i&=(0{,}5+0{,}10)\cdot2325{,}0\\[5pt]&=1395{,}0\Nw\end{aligned}}
+
+\begin{table}[H]\centering\caption{Equilibrio de la correa L con el mismo ajuste de montaje.}\begin{tabular}{lrrrr}\toprule
+Caso&$F_t$ [N]&$T_1$ [N]&$T_2$ [N]&$F_{r,b}$ [N]\\\midrule
+Detenido&0&1395&1395&2767\\
+Normal&752&1771&1019&2769\\
+Emergencia, pose asignada&2256&2523&267&2782\\
+Emergencia, brazo extendido&2325&2558&233&2783\\\bottomrule
+\end{tabular}\end{table}
+\begin{formula}{F5.13}{Comparaciones preliminares con la referencia de trabajo}{Gates, \emph{Synchronous Belt Data Summary} 17611-T (3/07) \textit{[Investigación]}}{{\color{nref}Símbolos: \hyperlink{N5.21}{5.21}}}
+\formlin{a)}{n_{\rm ref}=T_{adm}/F_t}
+\formlin{b)}{n_T=T_{adm}/T_1}
+\end{formula}
+El boletín Gates 17611-T da $T_{adm}=218\Nw$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.18}{D5.18}]} como referencia de trabajo y una resistencia última de ensayo para los dos ramales\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.20}{D5.20}]}. Para la L se usan dos comparaciones preliminares con la referencia de trabajo, una frente a $F_t$ y otra, más exigente, frente a la tensión del ramal tenso.
+
+\autofit{\dfrac{218}{751{,}9}=0{,}29\quad\dfrac{218}{2255{,}6}=0{,}10\quad\dfrac{218}{1770{,}9}=0{,}12\quad\dfrac{218}{2522{,}8}=0{,}09}{\begin{aligned}\dfrac{218}{751{,}9}&=0{,}29\\[5pt]\dfrac{218}{2255{,}6}&=0{,}10\\[5pt]\dfrac{218}{1770{,}9}&=0{,}12\\[5pt]\dfrac{218}{2522{,}8}&=0{,}09\end{aligned}}{\begin{aligned}\dfrac{218}{751{,}9}&=0{,}29\\[5pt]\dfrac{218}{2255{,}6}&=0{,}10\\[5pt]\dfrac{218}{1770{,}9}&=0{,}12\\[5pt]\dfrac{218}{2522{,}8}&=0{,}09\end{aligned}}
+
+\begin{noverif}\textbf{La correa L no cumple.} La pretensión que mantiene los dos ramales tensos supera por sí sola la referencia de trabajo. Se conserva la L como referencia de la cátedra y para estimar la rigidez idealizada.\end{noverif}
+
+\begin{formula}{F5.15}{Estimación de dientes y cordón para las variantes Flex}{Gates Mectrol, \emph{Belt Sizing Guide}, pp.~6--8, Tablas 3 y 4 \textit{[Investigación]}}{{\color{nref}Símbolos: \hyperlink{N5.19}{5.19}}}
+\formlin{a)}{F_{t,\mathrm{adm}}=F_{12}\,\min\!\left(1,\dfrac{t_m(z_{en})}{t_m(12)}\right)t_v}
+\formlin{b)}{n_d=\dfrac{F_{t,\mathrm{adm}}}{|F_t|}}
+\formlin{c)}{n_T=\dfrac{T_{1,\mathrm{adm}}}{T_1}}
+\end{formula}
+Para las variantes de poliuretano se separan el admisible del cordón y el de dientes. La ficha Synchro-Power Flex fija la referencia con 12 dientes y un largo mínimo de 1600 mm\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.24}{D5.24}]}. Para estimar el efecto de menos dientes se usa la Tabla 3 de Mectrol normalizada al valor de 12, más el factor de velocidad de la Tabla 4. El resultado fuera de los límites de la ficha sirve para comparar, sujeto a confirmación del fabricante. Ejemplo HTD8 de 25 mm, con 11{,}1 dientes y 0{,}34 m/s:
+
+\autofit{F_{t,\mathrm{adm}}=2325\Nw\cdot0{,}968\cdot0{,}99=2229\Nw\qquad n_d=\dfrac{2229}{1730}=1{,}29}{\begin{aligned}F_{t,\mathrm{adm}}&=2325\Nw\cdot0{,}968\cdot0{,}99=2229\Nw\\[5pt]n_d&=\dfrac{2229}{1730}=1{,}29\end{aligned}}{\begin{aligned}F_{t,\mathrm{adm}}&=2325\Nw\cdot0{,}968\cdot0{,}99\\[5pt]&=2229\Nw\\[5pt]n_d&=\dfrac{2229}{1730}\\[5pt]&=1{,}29\end{aligned}}
+
+\begin{table}[H]\centering\small\caption{Comparación con los mismos árboles. Cocientes al máximo par extendido. $n_T$ compara $T_1$ con la referencia de trabajo (vidrio) o el admisible de cordón (PU). $n_d$ se estima para PU.}\begin{tabular}{lrrrrrr}\toprule
+Perfil y construcción & $b$ [mm] & $Z_m/Z_e$ & $D_{p,e}$ [mm] & $n_T$ & $n_d$ & $\delta_b$ [mm]\\\midrule
+L vidrio & 25,4 & 15/30 & 91 & 0{,}09 & -- & 9{,}41\\
+H vidrio & 25,4 & 15/30 & 121 & 0{,}31 & -- & 1{,}71\\
+H PU/acero & 25,4 & 15/30 & 121 & 0{,}93 & 0{,}66 & 1{,}50\\
+HTD8 vidrio & 25,4 & 24/48 & 122 & 0{,}42 & -- & 3{,}15\\
+HTD8 PU/acero & 25 & 24/48 & 122 & 1{,}66 & 1{,}29 & 1{,}24\\
+HTD8 PU/acero & 50 & 24/48 & 122 & 3{,}41 & 2{,}58 & 0{,}60\\
+HTD14 vidrio & 25,4 & 28/56 & 250 & 1{,}79 & -- & 0{,}63\\
+HTD14 PU/acero & 25 & 28/56 & 250 & 3{,}78 & 5{,}04 & 0{,}42\\\bottomrule
+\end{tabular}\end{table}
+Las comparaciones de material conservan el perfil y las poleas. En H se conserva también el ancho exacto y en HTD se comparan las medidas nominales de cada catálogo. Los largos de comparación H, HTD8 y HTD14 son $635$, $800$ y $1400\mm$. Cada variante Flex queda por debajo del largo mínimo y de los mínimos respectivos de $18$, $25$ y $32$ dientes en la motriz. La polea A2 de HTD14 supera el espacio del montaje de referencia. Falta encontrar una familia disponible con esos largos, conocer la rigidez de engrane y cerrar el montaje del tensor, el factor de servicio y la vida con el ciclo real.
+
+\textbf{Candidata comercial para el próximo montaje.} Gates Poly Chain GT Carbon 8MGT-640-36, código 9274-2080, con cordón de carbono y poleas propias de 25/50 dientes\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D5.26}{D5.26}]}. Con $C_b=167{,}0\mm$ y $D_{p,e}=127{,}3\mm$, el entrecentro queda cerca del de la L. Engranan $11{,}0$ dientes en la motriz. La tabla de Gates para 36 mm da $2{,}89$ hp a 100 rpm, por debajo de las $105$ rpm del motor en el punto de cálculo.
+\begin{formula}{F5.16}{Capacidad por potencia para el tanteo de Poly Chain GT Carbon}{Gates, \emph{Poly Chain GT Carbon Drive Design Manual}, p.~50, y catálogo 2021, p.~51 del PDF \textit{[Investigación]}}{{\color{nref}Símbolos: \hyperlink{N5.17}{5.17}}}
+\formlin{a)}{P_{\rm cat}=P_{\rm tabla}\,k_{\rm largo}}
+\formlin{b)}{P_{\rm pico}=|M_{t,A2}\,\omega_{2,\rm rel}|}
+\end{formula}
+
+\autofit{P_{\rm cat}=2{,}89\cdot0{,}78\cdot745{,}7\si{W}=1681\si{W}\qquad \dfrac{P_{\rm cat}}{P_{\rm pico}}=\dfrac{1681}{581}=2{,}89}{\begin{aligned}P_{\rm cat}&=2{,}89\cdot0{,}78\cdot745{,}7\si{W}=1681\si{W}\\[5pt]\dfrac{P_{\rm cat}}{P_{\rm pico}}&=\dfrac{1681}{581}=2{,}89\end{aligned}}{\begin{aligned}P_{\rm cat}&=2{,}89\cdot0{,}78\cdot745{,}7\si{W}\\[5pt]&=1681\si{W}\\[5pt]\dfrac{P_{\rm cat}}{P_{\rm pico}}&=\dfrac{1681}{581}\\[5pt]&=2{,}89\end{aligned}}
+
+La comparación de potencia sirve para priorizar la candidata. En el montaje de estudio de Inventor se ubicaron la trayectoria primitiva y las envolventes reservadas de las dos poleas. El plano de la correa es provisional y obliga a revisar el alcance del árbol A2. Queda seleccionar con el ciclo real y el factor de servicio, cerrar la rigidez de cordones y engranes y dimensionar el buje y la corredera.
+
+\textbf{Motor A2:} $T_{mot}=1{,}15\cdot102{,}58/(2\cdot0{,}95)=62{,}09\Nm$ (pico), $\omega=11{,}00\si{rad/s}$ (105 rpm), $P=564\si{W}$.
+\begin{inventor}Módulo de correas síncronas: $Z_m=15$, $Z_e=30$, L, 25,4 mm, 225L100, $564\si{W}$ a 105 rpm.\end{inventor}

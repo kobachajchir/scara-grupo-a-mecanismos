@@ -1,0 +1,30 @@
+﻿Posicion;Archivo;Cantidad;Material CAD;Masa unitaria CAD kg
+01;Soporte_Compacto_6061.ipt;1;Aluminio 6061;0.41083322038749803
+02;Tapa_Brida_Compacta.ipt;1;Aluminio 6061;0.05717664072014479
+03;Guia_Resorte_Corta.ipt;1;Aluminio 6061;0.03275016093586952
+04;AEVUZ_50_25_Cuerpo_Compacto.ipt;1;Aluminio 6061;0.588
+05;Tope_Apertura_6mm.ipt;1;Aluminio 6061;0.02090886990596776
+06;Racor_Codo_G1_8_6.ipt;1;Acero;0.016883745529750218
+07;Manguera_PU_6x4.ipt;1;Poliuretano_representativo;0.0020451600761234286
+08;Reten_Guia_PosY.ipt;2;Aluminio 6061;0.011405570412884673
+09;Reten_Guia_NegY.ipt;2;Aluminio 6061;0.011405570412884683
+10;Mordaza_Aluminio_6061.ipt;2;Aluminio 6061;0.22297542967201128
+11;Zapata_Contacto_Acero.ipt;2;Acero;0.04319482213754491
+12;Lengueta_Acero.ipt;2;Acero;0.01914013527411779
+13;Cono_Bloqueo_Compacto.ipt;1;Acero;0.1839142696475564
+14;Cono_Desbloqueo_Compacto.ipt;1;Acero;0.07494123526330626
+15;Tirante_M8_Compacto.ipt;1;Acero;0.04681030943864919
+16;Tuerca_Apoyo_Cono_M8.ipt;1;Acero;0.015828919506663
+17;Contratuerca_M8.ipt;1;Acero;0.00345530253995182
+18;Arandela_Precarga_Compacta.ipt;1;Aluminio 6061;0.030723569780530514
+19;Acople_M12_M8_Compacto.ipt;1;Aluminio 6061;0.012699699806578075
+20;AEVUZ_50_25_Vastago_Compacto.ipt;1;Acero;0.152
+21;Resorte_Compacto_Cerrado.ipt;1;Acero;0.2847257499659266
+22;Tornillo_M3x25.ipt;8;Acero;0.001882983283168198
+23;Tornillo_M4x12.ipt;4;Acero;0.0022697963365211037
+24;Tornillo_M4x14.ipt;4;Acero;0.0024670883551665347
+25;Tornillo_M5x25.ipt;4;Acero;0.005808669691619681
+26;Tuerca_M5.ipt;4;Acero;0.001284373473350918
+27;Tornillo_M8x85.ipt;4;Acero;0.04089627584105471
+28;Tuerca_M8.ipt;4;Acero;0.005614866627421702
+29;Arandela_M4.ipt;4;Acero;0.0003083181021381731

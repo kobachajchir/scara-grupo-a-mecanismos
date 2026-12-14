@@ -1,0 +1,170 @@
+[
+  {
+    "pieza1": "T_M8_Festo_25_25",
+    "pieza2": "N_M8_Festo_25_25",
+    "volumen_mm3": 90.66636398260525,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "T_M8_Festo_25_-25",
+    "pieza2": "N_M8_Festo_25_-25",
+    "volumen_mm3": 90.66636398260525,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "T_M8_Festo_-25_25",
+    "pieza2": "N_M8_Festo_-25_25",
+    "volumen_mm3": 90.66636398260525,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "T_M8_Festo_-25_-25",
+    "pieza2": "N_M8_Festo_-25_-25",
+    "volumen_mm3": 90.66636398260525,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "T_M5_brida_22.627_22.627",
+    "pieza2": "N_M5_brida_22.627_22.627",
+    "volumen_mm3": 20.451768174870363,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "T_M5_brida_22.627_-22.627",
+    "pieza2": "N_M5_brida_22.627_-22.627",
+    "volumen_mm3": 20.45176817487035,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "T_M5_brida_-22.627_22.627",
+    "pieza2": "N_M5_brida_-22.627_22.627",
+    "volumen_mm3": 20.45176817487035,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "T_M5_brida_-22.627_-22.627",
+    "pieza2": "N_M5_brida_-22.627_-22.627",
+    "volumen_mm3": 20.451768174870363,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_anterior",
+    "pieza2": "T_M5_tapa_45_-45",
+    "volumen_mm3": 38.75550852615081,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_anterior",
+    "pieza2": "T_M5_base_45_-45",
+    "volumen_mm3": 38.75550853658742,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_anterior",
+    "pieza2": "T_M5_tapa_-45_-45",
+    "volumen_mm3": 38.75550852615227,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_anterior",
+    "pieza2": "T_M5_base_-45_-45",
+    "volumen_mm3": 38.75550853658903,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_posterior",
+    "pieza2": "T_M5_tapa_45_45",
+    "volumen_mm3": 38.75550852615112,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_posterior",
+    "pieza2": "T_M5_base_45_45",
+    "volumen_mm3": 38.75550853658732,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_posterior",
+    "pieza2": "T_M5_tapa_-45_45",
+    "volumen_mm3": 38.75550852615112,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Lateral_posterior",
+    "pieza2": "T_M5_base_-45_45",
+    "volumen_mm3": 38.75550853658732,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Placa_cilindro",
+    "pieza2": "T_M5_placa_45_49",
+    "volumen_mm3": 44.52875098004303,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Placa_cilindro",
+    "pieza2": "T_M5_placa_45_-49",
+    "volumen_mm3": 44.52875098004318,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Placa_cilindro",
+    "pieza2": "T_M5_placa_-45_49",
+    "volumen_mm3": 44.528750980043085,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Placa_cilindro",
+    "pieza2": "T_M5_placa_-45_-49",
+    "volumen_mm3": 44.52875098004325,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_46_35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_46_-35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_34_35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_34_-35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_-34_35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_-34_-35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_-46_35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  },
+  {
+    "pieza1": "Asiento_fijo",
+    "pieza2": "T_M4_guia_-46_-35.5",
+    "volumen_mm3": 26.48833845761604,
+    "tipo": "solape_rosca_simplificada"
+  }
+]

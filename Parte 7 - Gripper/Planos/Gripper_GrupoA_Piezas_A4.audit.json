@@ -1,0 +1,1093 @@
+{
+  "sheets": [
+    {
+      "code": "GP-01",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            31.500000000000004,
+            161.199999975,
+            82.5,
+            246.80000002499997
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            127.0,
+            161.199999975,
+            167.0,
+            246.80000002499997
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            31.500000000000004,
+            92.0,
+            82.5,
+            132.0
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.3333333333333333,
+          "bounds_mm": [
+            125.39676578508251,
+            86.03134083316829,
+            168.6032342149175,
+            151.96865916683174
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 102.0,
+          "attached": true
+        },
+        {
+          "model_mm": 171.20000000000005,
+          "attached": true
+        },
+        {
+          "model_mm": 102.0,
+          "attached": true
+        },
+        {
+          "model_mm": 80.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-02",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            37.99999995,
+            202.74999995,
+            76.00000005,
+            205.25000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            127.99999995,
+            202.74999995,
+            166.00000004999998,
+            205.25000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            37.99999995,
+            92.99999995,
+            76.00000005,
+            131.00000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.5,
+          "bounds_mm": [
+            127.99999995,
+            110.29599930725446,
+            166.00000004999998,
+            127.70400069274555
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 75.99999999999999,
+          "attached": true
+        },
+        {
+          "model_mm": 5.0,
+          "attached": true
+        },
+        {
+          "model_mm": 75.99999999999999,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-03",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            31.2499999,
+            184.49999989999998,
+            82.7500001,
+            223.5000001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 1.0,
+          "bounds_mm": [
+            121.24999989999999,
+            184.49999989999998,
+            172.7500001,
+            223.5000001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            31.2499999,
+            86.24999989999999,
+            82.7500001,
+            137.7500001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 1.0,
+          "bounds_mm": [
+            121.24999989999999,
+            90.86691692492127,
+            172.7500001,
+            147.13308307507873
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 51.5,
+          "attached": true
+        },
+        {
+          "model_mm": 38.999999999999986,
+          "attached": true
+        },
+        {
+          "model_mm": 51.5,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-10",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            47.8125,
+            180.390272182925,
+            66.1875,
+            227.60972781707497
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            131.99999995,
+            180.39027215792498,
+            162.00000004999998,
+            227.609727842075
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            47.8125,
+            97.0,
+            66.1875,
+            127.0
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.5,
+          "bounds_mm": [
+            130.5943666591147,
+            90.37862125542435,
+            163.4056333408853,
+            147.62137874457565
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 36.75000000000001,
+          "attached": true
+        },
+        {
+          "model_mm": 94.43891126829996,
+          "attached": true
+        },
+        {
+          "model_mm": 36.75000000000001,
+          "attached": true
+        },
+        {
+          "model_mm": 60.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-11",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            53.02358697678562,
+            198.69027213292736,
+            60.976413023214384,
+            209.3097278670726
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            131.99999995,
+            198.69027213292736,
+            162.00000004999998,
+            209.3097278670726
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            53.02358695178562,
+            96.99999994999999,
+            60.97641304821438,
+            127.00000005
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.5,
+          "bounds_mm": [
+            136.83786363767294,
+            109.06649261193401,
+            157.16213636232706,
+            128.933507388066
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 15.905651992857521,
+          "attached": true
+        },
+        {
+          "model_mm": 21.238911268290508,
+          "attached": true
+        },
+        {
+          "model_mm": 15.905651992857521,
+          "attached": true
+        },
+        {
+          "model_mm": 60.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-12",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 2.0,
+          "bounds_mm": [
+            38.32375564325951,
+            175.99999989999998,
+            75.6762443567405,
+            232.0000001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 2.0,
+          "bounds_mm": [
+            127.0,
+            175.99999999999997,
+            167.0,
+            232.0
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 2.0,
+          "bounds_mm": [
+            38.32375564325951,
+            92.0,
+            75.6762443567405,
+            132.0
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 2.0,
+          "bounds_mm": [
+            122.14544290992771,
+            84.73070910241879,
+            171.8545570900723,
+            153.26929089758121
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 18.67624435674049,
+          "attached": true
+        },
+        {
+          "model_mm": 28.000000000000007,
+          "attached": true
+        },
+        {
+          "model_mm": 18.67624435674049,
+          "attached": true
+        },
+        {
+          "model_mm": 20.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-13",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            42.49999995,
+            196.74999995000002,
+            71.50000005,
+            211.25000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            132.49999995,
+            196.74999995000002,
+            161.50000004999998,
+            211.25000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            42.49999995,
+            97.49999994999999,
+            71.50000005,
+            126.50000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.5,
+          "bounds_mm": [
+            132.49999995,
+            107.0881245937659,
+            161.50000004999998,
+            130.91187540623412
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 58.00000000000001,
+          "attached": true
+        },
+        {
+          "model_mm": 29.000000000000057,
+          "attached": true
+        },
+        {
+          "model_mm": 58.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-14",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            35.9999999,
+            191.99999989999998,
+            78.0000001,
+            216.0000001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 1.0,
+          "bounds_mm": [
+            125.99999989999999,
+            191.99999989999998,
+            168.00000009999997,
+            216.0000001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            35.9999999,
+            90.99999989999999,
+            78.0000001,
+            133.0000001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 1.0,
+          "bounds_mm": [
+            125.99999989999999,
+            101.48489361214678,
+            168.00000009999997,
+            136.51510638785322
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 42.000000000000014,
+          "attached": true
+        },
+        {
+          "model_mm": 24.00000000000002,
+          "attached": true
+        },
+        {
+          "model_mm": 42.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-15",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            53.24722325026744,
+            176.87499997499998,
+            60.75277674973257,
+            231.125000025
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            143.75,
+            176.87499997499998,
+            150.25,
+            231.125000025
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            53.24722325026744,
+            108.75,
+            60.75277674973257,
+            115.24999999999999
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.5,
+          "bounds_mm": [
+            143.53623770230274,
+            92.97500028382686,
+            150.46376229769726,
+            145.02499971617314
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 15.01110699893026,
+          "attached": true
+        },
+        {
+          "model_mm": 108.49999999999994,
+          "attached": true
+        },
+        {
+          "model_mm": 15.01110699893026,
+          "attached": true
+        },
+        {
+          "model_mm": 12.999999999999972,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-16",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 2.0,
+          "bounds_mm": [
+            32.999999800000005,
+            196.7999999,
+            81.00000019999999,
+            211.20000009999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 2.0,
+          "bounds_mm": [
+            122.99999979999998,
+            196.7999999,
+            171.0000002,
+            211.20000009999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 2.0,
+          "bounds_mm": [
+            32.999999800000005,
+            87.99999979999998,
+            81.00000019999999,
+            136.0000002
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 2.0,
+          "bounds_mm": [
+            122.99999979999998,
+            104.66045472490528,
+            171.0000002,
+            133.33954527509474
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 23.999999999999993,
+          "attached": true
+        },
+        {
+          "model_mm": 7.200000000000006,
+          "attached": true
+        },
+        {
+          "model_mm": 24.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-18",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            39.49999995,
+            203.24999995,
+            74.50000005,
+            204.75000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            129.49999995,
+            203.24999995,
+            164.50000004999998,
+            204.75000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            39.49999995,
+            94.49999994999999,
+            74.50000005,
+            129.50000004999998
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.5,
+          "bounds_mm": [
+            129.49999995,
+            111.35136311500597,
+            164.50000004999998,
+            126.64863688499403
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 70.0,
+          "attached": true
+        },
+        {
+          "model_mm": 2.9999999999999716,
+          "attached": true
+        },
+        {
+          "model_mm": 70.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-19",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 2.0,
+          "bounds_mm": [
+            34.9999998,
+            187.99999979999998,
+            79.0000002,
+            220.0000002
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 2.0,
+          "bounds_mm": [
+            124.99999979999998,
+            187.99999979999998,
+            169.0000002,
+            220.0000002
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 2.0,
+          "bounds_mm": [
+            34.9999998,
+            89.99999979999998,
+            79.0000002,
+            134.0000002
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 2.0,
+          "bounds_mm": [
+            124.99999979999998,
+            95.56969363769167,
+            169.0000002,
+            142.43030636230833
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 22.0,
+          "attached": true
+        },
+        {
+          "model_mm": 15.999999999999996,
+          "attached": true
+        },
+        {
+          "model_mm": 22.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-05",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            39.9999999,
+            195.4999999,
+            74.00000010000001,
+            212.50000009999997
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 1.0,
+          "bounds_mm": [
+            129.99999989999998,
+            195.4999999,
+            164.0000001,
+            212.50000009999997
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            39.9999999,
+            94.99999989999999,
+            74.00000010000001,
+            129.0000001
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 1.0,
+          "bounds_mm": [
+            129.99999989999998,
+            104.43963645010085,
+            164.0000001,
+            133.56036354989917
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 34.0,
+          "attached": true
+        },
+        {
+          "model_mm": 16.999999999999993,
+          "attached": true
+        },
+        {
+          "model_mm": 34.0,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-08",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            38.50000000000001,
+            194.79999999999995,
+            75.5,
+            213.2
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 1.0,
+          "bounds_mm": [
+            141.9,
+            194.79999999999995,
+            152.1,
+            213.2
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            38.50000000000001,
+            106.89999999999999,
+            75.5,
+            117.1
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 1.0,
+          "bounds_mm": [
+            129.2015360652081,
+            105.30291989510403,
+            164.7984639347919,
+            132.69708010489597
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 36.99999999999999,
+          "attached": true
+        },
+        {
+          "model_mm": 18.400000000000034,
+          "attached": true
+        },
+        {
+          "model_mm": 36.99999999999999,
+          "attached": true
+        },
+        {
+          "model_mm": 10.199999999999996,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-09",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            38.50000000000001,
+            194.79999999999995,
+            75.5,
+            213.2
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 1.0,
+          "bounds_mm": [
+            141.9,
+            194.79999999999995,
+            152.1,
+            213.2
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            38.50000000000001,
+            106.89999999999999,
+            75.5,
+            117.1
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 1.0,
+          "bounds_mm": [
+            129.2015360652081,
+            104.48102381950021,
+            164.7984639347919,
+            133.5189761804998
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": [
+        {
+          "model_mm": 36.99999999999999,
+          "attached": true
+        },
+        {
+          "model_mm": 18.4,
+          "attached": true
+        },
+        {
+          "model_mm": 36.99999999999999,
+          "attached": true
+        },
+        {
+          "model_mm": 10.199999999999996,
+          "attached": true
+        }
+      ]
+    },
+    {
+      "code": "GP-21",
+      "paper_mm": [
+        210.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            35.3998878145157,
+            189.8482970512924,
+            78.6001121854843,
+            218.15170294870757
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Perfil izquierdo",
+          "scale": 0.5,
+          "bounds_mm": [
+            123.71937061270577,
+            191.26845794084008,
+            170.28062938729423,
+            216.7315420591599
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            39.90596307921741,
+            94.62312353355158,
+            74.09403692078259,
+            129.3768764664484
+          ],
+          "native_section": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.5,
+          "bounds_mm": [
+            126.14667894782326,
+            102.86623136921442,
+            167.85332105217674,
+            135.1337686307856
+          ],
+          "native_section": false
+        }
+      ],
+      "dimensions": []
+    }
+  ],
+  "source": "Inventor 2027 | Revisión compacta | Grupo A",
+  "revision_grafica": "Cotas nativas vinculadas; dimensiones comparadas con envolventes proyectadas; resorte spline documentado con datos funcionales."
+}

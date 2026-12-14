@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Formulario de Fatiga</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<style>
+/* Hoja de examen A4: una columna densa, cajas de fórmulas, tablas compactas */
+:root{
+  --ink:#1b2430; --muted:#55606e; --rule:#c9d1db; --accent:#1f4e79;
+  --tint:#eef3f8; --warn:#8a3b12; --warnbg:#fbf1ea; --ok:#2f6b3a;
+  --body:"Source Sans 3","Segoe UI",Calibri,Arial,sans-serif;
+  --head:"Source Serif 4",Cambria,Georgia,serif;
+  --math:"Cambria Math",Cambria,"Times New Roman",serif;
+}
+@page{size:A4;margin:11mm 11mm 12mm 11mm}
+*{box-sizing:border-box}
+html,body{margin:0;background:#fff;color:var(--ink)}
+body{font-family:var(--body);font-size:9.6pt;line-height:1.32;padding:0 4mm}
+h1{font-family:var(--head);font-size:17pt;margin:0;color:var(--accent);letter-spacing:.2px}
+h2{font-family:var(--head);font-size:12.2pt;color:#fff;background:var(--accent);margin:9px 0 5px;padding:3px 8px;break-after:avoid}
+h3{font-size:10.2pt;margin:7px 0 3px;color:var(--accent);break-after:avoid}
+p{margin:3px 0}
+.sub{color:var(--muted);font-size:9pt;margin-top:2px}
+header{border-bottom:2px solid var(--accent);padding-bottom:5px;margin-bottom:4px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.box{border:1px solid var(--rule);background:var(--tint);padding:5px 8px;margin:4px 0;break-inside:avoid}
+.warn{border-left:4px solid var(--warn);background:var(--warnbg);padding:4px 8px;margin:4px 0;break-inside:avoid}
+.warn b:first-child{color:var(--warn)}
+.eq{font-family:var(--math);font-size:11pt;margin:4px 0;display:block;line-height:2}
+.cols{column-count:2;column-gap:10px}
+.grp{break-inside:avoid;display:block}
+.eq .lbl{font-family:var(--body);font-size:8.6pt;color:var(--muted);display:block;line-height:1.3;margin-top:-2px}
+.f{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 2px}
+.f>span:first-child{border-bottom:1px solid var(--ink);padding:0 2px}
+.f>span:last-child{padding:0 2px}
+table{border-collapse:collapse;width:100%;margin:3px 0 5px;font-size:9pt;break-inside:avoid}
+th,td{border:1px solid var(--rule);padding:2px 5px;vertical-align:top}
+th{background:var(--tint);text-align:left;font-weight:700}
+td.c,th.c{text-align:center}
+.num{font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.grid2>*{min-width:0}
+.m{font-family:var(--math)}
+ol,ul{margin:2px 0 3px 18px;padding:0}
+li{margin:1px 0}
+.small{font-size:8.5pt;color:var(--muted)}
+.pb{break-before:page}
+.tag{display:inline-block;font-size:8pt;font-weight:700;color:var(--accent);border:1px solid var(--accent);padding:0 4px;margin-right:4px}
+.eq sub,.eq sup,.m sub,.m sup{font-family:var(--body);font-size:7.4pt;letter-spacing:0}
+.eq.nw{font-size:10pt;white-space:nowrap}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:4px}
+figure{margin:0;break-inside:avoid;border:1px solid var(--rule);padding:4px;min-width:0}
+figure img{width:100%;display:block}
+figcaption{font-size:8.4pt;margin-top:2px}
+figcaption b{color:var(--accent)}
+
+svg text{font-family:var(--body);font-size:9px;fill:var(--ink)}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Formulario de Fatiga</h1>
+    <div class="sub">Mecanismos y Elementos de Máquinas · Ing. Mecatrónica UNER 2026 · Método de la cátedra (Prof. López – JTP Richard)</div>
+  </div>
+  <div class="small" style="text-align:right">Fuentes: Teoría Clase 3 (2026), Clase 2 (concentración),<br>Abstracto de Fatiga 2026, Shigley 9ª ed. · Imprimir junto a las tablas de materiales</div>
+</header>
+
+<h2>0. Nomenclatura, unidades y conversiones</h2>
+<div class="grid2">
+<table>
+<tr><th>Cátedra</th><th>Shigley</th><th>Tabla materiales</th><th>Qué es</th></tr>
+<tr><td class="m">σr</td><td class="m">Sut</td><td>Rm</td><td>Tensión de <b>rotura</b> (máxima antes de romper)</td></tr>
+<tr><td class="m">σf</td><td class="m">Sy</td><td>R0,2</td><td>Tensión de <b>fluencia</b> (deformación permanente)</td></tr>
+<tr><td class="m">σ′e</td><td class="m">S′e</td><td>—</td><td>Límite de fatiga de la <b>probeta</b> (ensayo)</td></tr>
+<tr><td class="m">σe</td><td class="m">Se</td><td>—</td><td>Límite de fatiga de <b>diseño</b> (pieza real)</td></tr>
+<tr><td class="m">σa , σm</td><td class="m">σa , σm</td><td>—</td><td>Tensión <b>amplitud</b> y tensión <b>media</b></td></tr>
+<tr><td class="m">n</td><td class="m">n</td><td>—</td><td>Coeficiente de seguridad</td></tr>
+</table>
+<table>
+<tr><th>Conversión</th><th>Valor</th></tr>
+<tr><td>1 kgf</td><td class="num">9,81 N</td></tr>
+<tr><td>1 kgf/mm²</td><td class="num">9,81 MPa (N/mm²)</td></tr>
+<tr><td>1 MPa</td><td class="num">1 N/mm² = 0,102 kgf/mm²</td></tr>
+<tr><td>1 N·m</td><td class="num">1000 N·mm</td></tr>
+<tr><td>1 kgf·m (kgm)</td><td class="num">1000 kgf·mm = 9810 N·mm</td></tr>
+<tr><td colspan="2" class="small">Trabajar todo en <b>kgf/mm²</b> (la tabla y las consignas del profe usan esa unidad). <b>Excepción: Ka</b> lleva σr en <b>MPa</b>. N·mm / mm³ → MPa; kgf·mm / mm³ → kgf/mm².</td></tr>
+</table>
+</div>
+
+<h2>1. Ruta de resolución</h2>
+<div class="box">
+<ol>
+<li><b>Sección crítica:</b> donde coinciden el mayor esfuerzo y una discontinuidad (hombro, chavetero, agujero, ranura, rosca). Justificarla (diagramas de Mf, Mt, N, V).</li>
+<li><b>Tensiones nominales</b> máx. y mín. de cada esfuerzo (axial, flexión, corte, torsión) → <span class="m">σa, σm</span> (y <span class="m">τa, τm</span>).</li>
+<li><b>Concentración:</b> Kt / Kts del gráfico → <span class="m">Kf = 1 + q (Kt − 1)</span>.</li>
+<li><b>Límite de fatiga de la probeta</b> <span class="m">σ′e</span> (sección 3).</li>
+<li><b>Límite de fatiga de diseño</b> <span class="m">σe = Ka·Kb·Kc·Kd·Ke·Kf·σ′e</span>, justificando cada factor (sección 4).</li>
+<li><b>Soderberg:</b> <span class="m">σa(adm), σm(adm), σadm</span> (sección 6). Si hay esfuerzos combinados, antes pasar por <b>Von Mises</b> (sección 7).</li>
+<li><b>Diseñar</b> (sacar A, Wx, Wp → d) <b>o verificar</b> (sacar n estático y n a fatiga) (secciones 8 y 9).</li>
+</ol>
+</div>
+<table>
+<tr><th>Situación</th><th>Qué usar</th><th>Kc</th><th>Kb</th><th>Concentración entra en…</th><th>Soderberg con</th></tr>
+<tr><td>Solo axial (tracción/compresión)</td><td><span class="m">σ = F/A</span></td><td class="c">0,85</td><td class="c">1</td><td>Kfσ de Soderberg</td><td class="m">σe, σf</td></tr>
+<tr><td>Solo flexión</td><td><span class="m">σ = Mf/Wx</span></td><td class="c">1</td><td class="c">f(d)</td><td>Kfσ de Soderberg</td><td class="m">σe, σf</td></tr>
+<tr><td>Solo corte (pernos, pasadores)</td><td><span class="m">τ = F/A</span> (doble: F/2A)</td><td class="c">0,5</td><td class="c">1</td><td>Kfτ de Soderberg</td><td class="m">τe, τf</td></tr>
+<tr><td>Solo torsión</td><td><span class="m">τ = Mt/Wp</span></td><td class="c">0,59</td><td class="c">f(d)</td><td>Kfτ de Soderberg</td><td class="m">τe, τf</td></tr>
+<tr><td><b>Combinada</b> (flexión + axial + torsión)</td><td><b>Von Mises</b> <span class="m">σ′a, σ′m</span></td><td class="c"><b>1</b></td><td class="c">f(d)</td><td><b>dentro de Von Mises</b></td><td><span class="m">σe, σf</span> con <b>Kfσ = 1</b></td></tr>
+</table>
+
+<h2>2. Caracterización de la carga</h2>
+<div class="grid2">
+<div class="box">
+<div class="eq">σa = <span class="f"><span>σmax − σmin</span><span>2</span></span>
+&nbsp; σm = <span class="f"><span>σmax + σmin</span><span>2</span></span>
+</div>
+<div class="eq">σmax = σa + σm</div>
+<div class="eq"><span class="f"><span>σm</span><span>σa</span></span> = <span class="f"><span>Fmax + Fmin</span><span>Fmax − Fmin</span></span></div>
+<div class="eq"><span class="f"><span>σa</span><span>σm</span></span> = <span class="f"><span>Fmax − Fmin</span><span>Fmax + Fmin</span></span></div>
+<p class="small">Vale igual con Mf, Mt o Fc en lugar de F: el área o el módulo resistente <b>se cancelan</b>, por eso la relación se calcula antes de conocer d. Para el corte de un perno es la <b>misma</b> relación (no se divide por 2). <b>Respetar el signo</b> de Fmin (compresión = negativa).</p>
+<div class="eq">R = <span class="f"><span>σmin</span><span>σmax</span></span>
+&nbsp;&nbsp; <span class="f"><span>σm</span><span>σa</span></span> = <span class="f"><span>1 + R</span><span>1 − R</span></span></div>
+</div>
+<table>
+<tr><th>Lo que ve un punto de la pieza</th><th class="c">R</th><th class="c">σa</th><th class="c">σm</th></tr>
+<tr><td>Flexión con carga fija y <b>eje que gira</b> (flexión rotativa)</td><td class="c">−1</td><td class="c">σ</td><td class="c"><b>0</b></td></tr>
+<tr><td>Alterna simétrica (+F ↔ −F)</td><td class="c">−1</td><td class="c">σmax</td><td class="c">0</td></tr>
+<tr><td>Pulsante (0 ↔ Fmax)</td><td class="c">0</td><td class="c">σmax/2</td><td class="c">σmax/2</td></tr>
+<tr><td>Fluctuante asimétrica (Fmin ≠ −Fmax)</td><td class="c">—</td><td colspan="2" class="c">fórmulas generales</td></tr>
+<tr><td><b>Torque constante</b> en eje que gira</td><td class="c">+1</td><td class="c">0</td><td class="c">τ</td></tr>
+<tr><td><b>Axial constante</b> en eje que gira</td><td class="c">+1</td><td class="c">0</td><td class="c">σ</td></tr>
+<tr><td>Carga constante, pieza quieta</td><td class="c">+1</td><td class="c">0</td><td class="c">σ (estático)</td></tr>
+<tr><td colspan="4" class="small">La rotación solo alterna la <b>flexión</b> (el punto pasa de abajo a arriba). Torsión y axial son iguales en toda la circunferencia: girar no las alterna.</td></tr>
+</table>
+</div>
+
+<h3>Tensiones nominales por esfuerzo y propiedades de sección</h3>
+<div class="grid2">
+<table>
+<tr><th>Esfuerzo</th><th>Tensión</th><th>Para diseñar</th></tr>
+<tr><td>Axial</td><td class="m">σ = F<sub>N</sub> / A</td><td class="m">A = F<sub>Nmax</sub> / σadm</td></tr>
+<tr><td>Flexión</td><td class="m">σ = Mf / Wx</td><td class="m">Wx = Mf<sub>max</sub> / σadm</td></tr>
+<tr><td>Corte simple</td><td class="m">τ = Fc / A</td><td class="m">A = Fc<sub>max</sub> / τadm</td></tr>
+<tr><td>Corte <b>doble</b></td><td class="m">τ = Fc / (2A)</td><td class="m">A = Fc<sub>max</sub> / (2·τadm)</td></tr>
+<tr><td>Torsión</td><td class="m">τ = Mt / Wp</td><td class="m">Wp = Mt<sub>max</sub> / τadm</td></tr>
+<tr><td colspan="3" class="small">Siempre sobre la sección <b>menor</b> (d chico del escalón, sección neta del agujero). El gráfico de Kt indica sobre qué área se define σ0.</td></tr>
+</table>
+<table>
+<tr><th>Sección</th><th>A</th><th>Wx (flexión)</th><th>Wp (torsión)</th></tr>
+<tr><td>Circular maciza ⌀d</td><td class="m">πd²/4</td><td class="m">πd³/32</td><td class="m">πd³/16</td></tr>
+<tr><td>Tubo ⌀D / ⌀d</td><td class="m">π(D²−d²)/4</td><td class="m">π(D⁴−d⁴)/(32D)</td><td class="m">π(D⁴−d⁴)/(16D)</td></tr>
+<tr><td>Rectangular b × h</td><td class="m">b·h</td><td class="m">b·h²/6</td><td>—</td></tr>
+<tr><td colspan="4" class="small">Despejes: <span class="m">d = √(4A/π) · d = ∛(32Wx/π) · d = ∛(16Wp/π)</span>.
+Viga simplemente apoyada, carga central F: <span class="m">R = F/2, Mf<sub>max</sub> = F·L/4</span>. Voladizo: <span class="m">Mf<sub>max</sub> = F·L</span>. Carga P a distancia a y b de los apoyos: <span class="m">Mf = P·a·b/L</span>.</td></tr>
+</table>
+</div>
+
+<h2>3. Límite de fatiga de la probeta σ′e</h2>
+<div class="grid2">
+<div class="box">
+<p>Ensayo de <b>flexión rotativa</b> (σm = 0) con probeta <b>pulida</b>, chica, a 20 °C. Es la amplitud que aguanta vida infinita.</p>
+<table>
+<tr><th>Material</th><th>σ′e</th></tr>
+<tr><td>Ferroso, σr &lt; 140 kgf/mm²</td><td class="m"><b>σ′e = 0,5 · σr</b></td></tr>
+<tr><td>Ferroso, σr &gt; 140 kgf/mm²</td><td class="m"><b>σ′e = 70 kgf/mm²</b></td></tr>
+<tr><td>No ferroso (Al, Cu, Mg)</td><td>No tienen límite: valor para un nº de ciclos Nc (Tabla A24) o dato del enunciado</td></tr>
+</table>
+</div>
+<div class="warn"><b>Ojo:</b> se usa <b>σr (rotura)</b>, no σf. Si el enunciado <b>da</b> σ′e (por ej. “S′e = 240 MPa”), se usa ese valor y no se calcula. σ′e es el mismo para corte: la conversión a corte la hace <b>Kc</b>, no se aplica otro 0,5.<br><br>
+<b>Datos que no coinciden:</b> si el enunciado y la tabla de la cátedra difieren (por ej. AISI 304: Shigley Sy = 205 MPa, mínimo garantizado; tabla 29 kgf/mm² = 284 MPa, valor medio), usar el dato del enunciado, o el más conservador, y escribir cuál se adoptó.</div>
+</div>
+
+<h2>4. Límite de fatiga de diseño σe</h2>
+<div class="box"><div class="eq"><b>σe = Ka · Kb · Kc · Kd · Ke · Kf · σ′e</b>
+<span class="lbl">Cada factor pasa de la probeta ideal a la pieza real. Si un factor no aplica, vale 1 (escribirlo igual y justificar).</span></div></div>
+
+<div class="cols">
+<div class="grp"><h3>Ka · Superficie <span class="small">(las fisuras nacen en la superficie)</span></h3>
+<div class="eq">Ka = a · σr<sup>b</sup> <span class="lbl">σr en <b>MPa</b> (kgf/mm² × 9,81) · Tabla 6-2 (Marin)</span></div>
+<table>
+<tr><th>Acabado superficial</th><th class="c">a (MPa)</th><th class="c">b</th></tr>
+<tr><td>Esmerilado (rectificado)</td><td class="c num">1,58</td><td class="c num">−0,085</td></tr>
+<tr><td>Maquinado (torneado, fresado) o laminado en frío</td><td class="c num">4,51</td><td class="c num">−0,265</td></tr>
+<tr><td>Laminado en caliente</td><td class="c num">57,7</td><td class="c num">−0,718</td></tr>
+<tr><td>Como sale de la forja</td><td class="c num">272</td><td class="c num">−0,995</td></tr>
+</table>
+<p class="small">Se usa la <b>terminación final</b> (si se cromó y después se esmeriló → esmerilado en Ka y cromado en Kf). Con σr en kgf/mm² el resultado es absurdo (Ka &gt; 1). Más resistente o peor acabado → Ka menor. Ejemplo: σr = 60 kgf/mm² = 588,6 MPa, maquinado → Ka = 4,51·588,6<sup>−0,265</sup> = 0,832.</p>
+</div>
+<div class="grp"><h3>Kb · Tamaño <span class="small">(más volumen bajo tensión alta = más defectos)</span></h3>
+<table>
+<tr><th>Caso</th><th>Kb</th></tr>
+<tr><td>Axial y corte (tensión uniforme en la sección)</td><td class="m"><b>Kb = 1</b></td></tr>
+<tr><td>Flexión, torsión y combinada · barra circular maciza, 2,8 ≤ d ≤ 51 mm</td><td class="m"><b>Kb = 1,24 · d<sup>−0,107</sup></b></td></tr>
+<tr><td>Ídem, 51 &lt; d ≤ 254 mm</td><td class="m"><b>Kb = 1,51 · d<sup>−0,157</sup></b></td></tr>
+<tr><td>Flexión de barra que <b>no gira</b> o rectangular: usar d<sub>e</sub> en la misma fórmula</td><td class="m">circular: d<sub>e</sub> = 0,370·d<br>rectang.: d<sub>e</sub> = 0,808·√(h·b)</td></tr>
+</table>
+<p class="small">d en <b>mm</b>. Como depende de d, al <b>dimensionar</b> en flexión o torsión hay que iterar (sección 8). Valores de control: d = 10 → 0,969 · 15 → 0,928 · 20 → 0,900 · 30 → 0,862 · 40 → 0,836 · 50 → 0,816.</p>
+</div>
+<div class="grp"><h3>Kf · Factores varios <span class="small">(NO es el Kf de concentración)</span></h3>
+<table>
+<tr><th>Efecto</th><th>Caso</th><th class="c">Kf</th></tr>
+<tr><td rowspan="2">Dirección del laminado (barras y placas de acero)</td><td>Longitudinal</td><td class="c">1</td></tr>
+<tr><td>Transversal</td><td class="c">0,8</td></tr>
+<tr><td rowspan="5">Recubrimiento electrolítico<br><span class="small">(tensiones residuales de tracción y microfisuras)</span></td><td>Cromado</td><td class="c"><b>0,5</b></td></tr>
+<tr><td>Niquelado</td><td class="c">0,5</td></tr>
+<tr><td>Cadmiado</td><td class="c">0,5</td></tr>
+<tr><td>Galvanizado</td><td class="c">1</td></tr>
+<tr><td>Oxidación anódica (anodizado)</td><td class="c">0,6</td></tr>
+<tr><td rowspan="2">Corrosión</td><td>Fuerte</td><td class="c">0,24</td></tr>
+<tr><td>Leve</td><td class="c">0,9</td></tr>
+<tr><td>Sin tratamiento ni recubrimiento</td><td>—</td><td class="c">1</td></tr>
+</table>
+<p class="small">Tensiones residuales de <b>compresión</b> (granallado, martillado, laminado o trefilado en frío) <b>mejoran</b> la fatiga. Las de <b>tracción</b> (soldadura, fundición, temple) la empeoran. El tratamiento térmico (temple y revenido, recocido, normalizado) <b>no es un factor</b>: indica qué fila de la tabla de materiales leer.</p>
+</div>
+<div class="grp"><h3>Kc · Tipo de carga <span class="small">(la probeta se ensayó en flexión)</span></h3>
+<table>
+<tr><th>Carga</th><th class="c">Kc</th><th>Por qué</th></tr>
+<tr><td>Flexión</td><td class="c"><b>1</b></td><td>Igual que la probeta</td></tr>
+<tr><td>Axial</td><td class="c"><b>0,85</b></td><td>Toda la sección a tensión máxima (sin gradiente)</td></tr>
+<tr><td>Torsión</td><td class="c"><b>0,59</b></td><td>Pasa a límite de corte (≈ 0,577, Von Mises)</td></tr>
+<tr><td>Corte</td><td class="c"><b>0,5</b></td><td>Pasa a límite de corte → da <b>τe</b></td></tr>
+<tr><td><b>Combinada</b> (Von Mises)</td><td class="c"><b>1</b></td><td>El axial ya se divide por 0,85 dentro de σ′a</td></tr>
+</table>
+</div>
+<div class="grp"><h3>Kd · Temperatura <span class="small">(Tabla 6-4, Kd = S<sub>T</sub>/S<sub>RT</sub>)</span></h3>
+<table class="num">
+<tr><th>T [°C]</th><td>20</td><td>50</td><td>100</td><td>150</td><td>200</td><td>250</td><td>300</td></tr>
+<tr><th>Kd</th><td>1,000</td><td>1,010</td><td>1,020</td><td>1,025</td><td>1,020</td><td>1,000</td><td>0,975</td></tr>
+<tr><th>T [°C]</th><td>350</td><td>400</td><td>450</td><td>500</td><td>550</td><td>600</td><td></td></tr>
+<tr><th>Kd</th><td>0,943</td><td>0,900</td><td>0,843</td><td>0,768</td><td>0,672</td><td>0,549</td><td></td></tr>
+</table>
+<p class="small">Usar el valor de la tabla. La diapositiva escribe σr(20 °C)/σr(T), que está invertido. Para temperaturas intermedias, interpolar.</p>
+</div>
+<div class="grp"><h3>Ke · Confiabilidad <span class="small">(σ′e es un promedio, 50 %)</span></h3>
+<div class="eq">Ke = 1 − 0,08 · Z<sub>a</sub></div>
+<table class="num">
+<tr><th>Confiab.</th><th class="c">Z<sub>a</sub></th><th class="c">Ke</th><th>Confiab.</th><th class="c">Z<sub>a</sub></th><th class="c">Ke</th></tr>
+<tr><td>50 %</td><td class="c">0</td><td class="c">1,000</td><td>99,9 %</td><td class="c">3,091</td><td class="c"><b>0,753</b></td></tr>
+<tr><td>90 %</td><td class="c">1,288</td><td class="c">0,897</td><td>99,99 %</td><td class="c">3,719</td><td class="c"><b>0,702</b></td></tr>
+<tr><td>95 %</td><td class="c">1,645</td><td class="c">0,868</td><td>99,999 %</td><td class="c">4,265</td><td class="c">0,659</td></tr>
+<tr><td>99 %</td><td class="c">2,326</td><td class="c">0,814</td><td>99,9999 %</td><td class="c">4,753</td><td class="c">0,620</td></tr>
+</table>
+<p class="small">Si el enunciado no dice nada → 50 % → Ke = 1. <b>Ojo: 99,9 % ≠ 99,99 %</b>.</p>
+</div>
+</div>
+
+<h2>5. Concentración de tensiones <span style="font-weight:400;font-size:9pt">(gráficos en el Anexo, sección 13)</span></h2>
+<div class="grid2">
+<div class="box">
+<div class="eq">Kt = <span class="f"><span>σmax</span><span>σnom</span></span> &nbsp; Kts = <span class="f"><span>τmax</span><span>τnom</span></span>
+<span class="lbl">Teórico, solo depende de la <b>geometría</b> y del tipo de carga</span></div>
+<div class="eq">Kf = 1 + q (Kt − 1) &nbsp; Kfs = 1 + q (Kts − 1)
+<span class="lbl">Efectivo a fatiga (q = sensibilidad del material)</span></div>
+<table>
+<tr><th>Material</th><th class="c">q</th></tr>
+<tr><td>Acero de 60 HRC</td><td class="c">0,9</td></tr>
+<tr><td>Acero de 40 HRC</td><td class="c">0,8</td></tr>
+<tr><td>Acero de &lt; 40 HRC (acero suave, recocido, LC; la tabla en escala Rockwell B ya es &lt; 40 HRC; 40 HRC ≈ 370 HB)</td><td class="c">0,7</td></tr>
+<tr><td>Aluminio y general: Fig. 6-20 de Shigley (q crece con r y con Sut)</td><td class="c">gráfico</td></tr>
+</table>
+<p class="small">q = 1 → Kf = Kt (sensibilidad total) · q = 0 → Kf = 1. Kt aumenta cuando r/d baja y cuando D/d sube. Una misma geometría tiene un Kt para tracción, otro para flexión y otro (Kts) para torsión.</p>
+</div>
+<div>
+<table>
+<tr><th>Geometría</th><th>Gráfico</th><th>σ0 se calcula con…</th></tr>
+<tr><td>Placa/barra con agujero, tracción</td><td>A-15-1 (d/w)</td><td class="m">F / [(w − d)·t]  (neta)</td></tr>
+<tr><td>Placa con agujero, flexión</td><td>A-15-2</td><td class="m">I = (w − d)h³/12</td></tr>
+<tr><td>Barra plana con muescas, tracción</td><td>A-15-3 (r/d, w/d)</td><td class="m">F / (d·t)</td></tr>
+<tr><td>Barra plana con filete, tracción</td><td>A-15-5 (r/d, D/d)</td><td class="m">F / (d·t)</td></tr>
+<tr><td>Eje con hombro (filete), tracción</td><td>A-15-7 · Peterson 10-1</td><td class="m">4F / (πd²)</td></tr>
+<tr><td>Eje con hombro, <b>torsión</b></td><td>A-15-8 · Peterson 10-1</td><td class="m">16T / (πd³)</td></tr>
+<tr><td>Eje con hombro, <b>flexión</b></td><td>A-15-9 · Peterson 10-1</td><td class="m">32M / (πd³)</td></tr>
+<tr><td>Eje con ranura (groove)</td><td>Peterson 10-3</td><td>sobre d (fondo de la ranura)</td></tr>
+<tr><td>Eje macizo con agujero radial</td><td>Peterson 10-2</td><td class="m">M/(πD³/32 − dD²/6)</td></tr>
+<tr><td>Eje hueco: filete / agujero radial</td><td>Peterson 10-4 / 10-5</td><td>según el gráfico</td></tr>
+</table>
+<p class="small">Si r/d o D/d quedan fuera del gráfico, tomar el borde más desfavorable (Kt mayor) y aclararlo como <b>conservador</b>. Lectura de A-15-1: d/w = 0 → 3,0 · 0,1 → 2,7 · 0,2 → 2,5 · 0,3 → 2,37 · 0,4 → 2,27 · 0,5 → 2,18 · 0,6 → 2,13 · 0,8 → 2,07.</p>
+</div>
+</div>
+<div class="grid2">
+<table>
+<tr><th colspan="4">Estimaciones preliminares (Shigley Tabla 7-1), cuando no hay dimensiones</th></tr>
+<tr><th>Discontinuidad</th><th class="c">Flexión Kt</th><th class="c">Torsión Kts</th><th class="c">Axial Kt</th></tr>
+<tr><td>Hombro agudo (r/d ≈ 0,02)</td><td class="c">2,7</td><td class="c">2,2</td><td class="c">3,0</td></tr>
+<tr><td>Hombro redondeado (r/d ≈ 0,1)</td><td class="c">1,7</td><td class="c">1,5</td><td class="c">1,9</td></tr>
+<tr><td>Chavetero fresado (r/d ≈ 0,02)</td><td class="c">2,14</td><td class="c">3,0</td><td class="c">—</td></tr>
+<tr><td>Ranura de anillo de retención</td><td class="c">5,0</td><td class="c">3,0</td><td class="c">5,0</td></tr>
+<tr><td>Tornillos (Kf directo): rosca laminada / filete de cabeza</td><td colspan="3" class="c">3,0 / 2,3</td></tr>
+</table>
+<div class="box">
+<b>Agujero circular en placa infinita (Kirsch):</b>
+<div class="eq nw">σt = <span class="f"><span>σ0</span><span>2</span></span>(1 +<span class="f"><span>ρ²</span><span>r²</span></span>) − <span class="f"><span>σ0</span><span>2</span></span>(1 + 3<span class="f"><span>ρ⁴</span><span>r⁴</span></span>) cos 2φ</div>
+<p>Borde del agujero (r = ρ): φ = 90° (costado) → <b>σt = 3σ0</b> · φ = 0° (arriba) → <b>σt = −σ0</b> (compresión). Agujero elíptico: <span class="m">σt,max = σ0 (1 + 2a/b)</span>.</p>
+<p class="small"><b>Mecanismo:</b> dúctil y estático → normalmente <b>no</b> se aplica Kt (fluye localmente y redistribuye; verificar con σnom de la sección neta). Frágil → sí se aplica. <b>Fatiga → se aplica Kf.</b> En el ejemplo resuelto del profe (eje escalonado) aplica Kt incluso en estático: es más conservador.</p>
+</div>
+</div>
+
+<h2>6. Criterio de Soderberg</h2>
+<div class="grid2">
+<div>
+<svg viewBox="0 0 330 175" width="100%" role="img" aria-label="Diagrama de Soderberg">
+  <rect x="0" y="0" width="330" height="175" fill="#fff"/>
+  <polygon points="40,150 40,62 205,150" fill="#d8ecd9"/>
+  <polygon points="40,62 40,25 290,150 205,150" fill="#fbf0c4"/>
+  <line x1="40" y1="155" x2="40" y2="10" stroke="#1b2430" stroke-width="1.2"/>
+  <line x1="35" y1="150" x2="315" y2="150" stroke="#1b2430" stroke-width="1.2"/>
+  <path d="M40,25 Q210,40 290,150" fill="none" stroke="#8a3b12" stroke-width="1.2"/>
+  <line x1="40" y1="25" x2="290" y2="150" stroke="#1f4e79" stroke-width="1.4"/>
+  <line x1="40" y1="62" x2="205" y2="150" stroke="#2f6b3a" stroke-width="1.6"/>
+  <line x1="40" y1="150" x2="190" y2="20" stroke="#55606e" stroke-dasharray="3 3"/>
+  <circle cx="103" cy="96" r="3" fill="#1b2430"/>
+  <text x="108" y="93">F (punto admisible)</text>
+  <text x="28" y="28">A</text><text x="28" y="65">G</text>
+  <text x="200" y="163">H</text><text x="286" y="163">B</text>
+  <text x="4" y="22">σe</text><text x="2" y="60">σe/n</text>
+  <text x="192" y="173">σf/n</text><text x="292" y="173">σf</text>
+  <text x="300" y="147">σm</text><text x="44" y="12">σa</text>
+  <text x="196" y="20">recta σa/σm fija</text>
+  <text x="222" y="66" fill="#8a3b12">CS(r) real</text>
+  <text x="222" y="76" fill="#8a3b12">(ASME elíptica)</text>
+  <text x="236" y="114" fill="#1f4e79">CS(t) teórica</text>
+  <text x="60" y="140" fill="#2f6b3a">CS(d) diseño · zona segura</text>
+</svg>
+<p class="small"><b>A</b> = σe (fatiga pura) · <b>B</b> = σf (fluencia pura) · <b>G</b> = σe/n · <b>H</b> = σf/n. Sobre o encima de CS(r): falla (rojo). Entre CS(r) y CS(t): incierto (naranja). Entre CS(t) y CS(d): no falla, pero sin el margen requerido (amarillo). Debajo de CS(d): seguro (verde). El punto de trabajo se mueve por una recta desde el origen (σa/σm fija). F es donde esa recta corta a CS(d).</p>
+</div>
+<div class="box">
+<b>Tensiones normales</b>
+<div class="eq">σa(adm) = <span class="f"><span>σe</span><span>n</span></span> · <span class="f"><span>1</span><span>1 + <span class="f"><span>σe</span><span>σf</span></span>·<span class="f"><span>σm</span><span>σa</span></span>·<span class="f"><span>1</span><span>Kfσ</span></span></span></span></div>
+<div class="eq">σm(adm) = <span class="f"><span>σf</span><span>n</span></span> · <span class="f"><span>1</span><span>1 + <span class="f"><span>σf</span><span>σe</span></span>·<span class="f"><span>σa</span><span>σm</span></span>·Kfσ</span></span></div>
+<div class="eq"><b>σadm = σa(adm) + σm(adm)</b></div>
+<b>Tensiones de corte</b> (idénticas, con τ)
+<div class="eq">τa(adm) = <span class="f"><span>τe</span><span>n</span></span> · <span class="f"><span>1</span><span>1 + <span class="f"><span>τe</span><span>τf</span></span>·<span class="f"><span>τm</span><span>τa</span></span>·<span class="f"><span>1</span><span>Kfτ</span></span></span></span></div>
+<div class="eq">τm(adm) = <span class="f"><span>τf</span><span>n</span></span> · <span class="f"><span>1</span><span>1 + <span class="f"><span>τf</span><span>τe</span></span>·<span class="f"><span>τa</span><span>τm</span></span>·Kfτ</span></span></div>
+<div class="eq"><b>τadm = τa(adm) + τm(adm)</b></div>
+<table>
+<tr><th>Variable</th><th>De dónde sale</th></tr>
+<tr><td class="m">τe</td><td>σe calculado con <b>Kc = 0,5</b> (corte) o <b>0,59</b> (torsión)</td></tr>
+<tr><td class="m">τf</td><td><b>τf = 0,5·σf</b> (Tresca, usado en Clase 6) · Von Mises: 0,577·σf</td></tr>
+<tr><td class="m">Kfσ, Kfτ</td><td>Concentración = 1 + q(Kt − 1). <b>= 1</b> si no hay entalla o si es carga combinada</td></tr>
+</table>
+</div>
+</div>
+<div class="grid2">
+<div class="box"><b>Casos especiales (control rápido)</b>
+<ul>
+<li><b>σm = 0</b> (flexión rotativa, R = −1): <span class="m">σadm = σe/n</span> → <span class="m">n = σe/σa</span>. Con entalla usar <span class="m">n = σe/(Kfσ·σa)</span> (en la fórmula de la cátedra Kfσ se anula cuando σm = 0).</li>
+<li><b>σa = 0</b> (estático): <span class="m">σadm = σf/n</span>.</li>
+<li>σadm siempre queda <b>entre σe/n y σf/n</b>, y σa(adm)/σm(adm) reproduce la relación σa/σm.</li>
+</ul></div>
+<div class="box"><b>Forma compacta</b> (Shigley / ejemplo del abstracto):
+<div class="eq"><span class="f"><span>Kfσ·σa</span><span>σe</span></span> + <span class="f"><span>σm</span><span>σf</span></span> = <span class="f"><span>1</span><span>n</span></span> &nbsp;→&nbsp; n = <span class="f"><span>1</span><span>Kfσ·σa/σe + σm/σf</span></span></div>
+<p class="small">Con Kfσ = 1 da <b>exactamente</b> lo mismo que las fórmulas de la cátedra; sirve para controlar. Con Kfσ ≠ 1 pueden diferir: en el examen, usar las fórmulas de la cátedra.</p></div>
+</div>
+
+<h2>7. Cargas combinadas: Von Mises a fatiga</h2>
+<div class="box">
+<ol>
+<li>Sección crítica · 2. σa y σm de axial y flexión, τa y τm de torsión · 3. Kf(flexión), Kf(axial) y Kf(torsión) con sus Kt / Kts.</li>
+</ol>
+<div class="eq">σ′a = √[ (Kf<sub>flex</sub>·σa<sub>flex</sub> + Kf<sub>ax</sub>·<span class="f"><span>σa<sub>ax</sub></span><span>0,85</span></span>)² + 3·(Kf<sub>tor</sub>·τa<sub>tor</sub>)² ]</div>
+<div class="eq">σ′m = √[ (Kf<sub>flex</sub>·σm<sub>flex</sub> + Kf<sub>ax</sub>·σm<sub>ax</sub>)² + 3·(Kf<sub>tor</sub>·τm<sub>tor</sub>)² ]
+&nbsp;&nbsp; <b>σ′max = σ′a + σ′m</b></div>
+<ol start="4">
+<li><b>σe con Kc = 1</b> (el 0,85 del axial ya está en σ′a; <b>solo en la amplitud</b>) y Kb con el d de la sección.</li>
+<li>Soderberg con <b>σ′a, σ′m</b>, la relación <b>σ′m/σ′a</b> (no la de las fuerzas) y <b>Kfσ = 1</b> → σ′a(adm), σ′m(adm), <b>σ′adm = σ′a(adm) + σ′m(adm)</b>.</li>
+<li>Verificar: <span class="m">n<sub>est</sub> = σf / σ′max</span> · <span class="m">n<sub>fat</sub> = σ′adm / σ′max</span> (σ′adm con n = 1).</li>
+</ol>
+<p class="small">Estático (sin fatiga), un solo punto: <span class="m">σVM = √(σmax² + 3·τmax²)</span>, con <span class="m">σmax = Kt·σnom</span> y <span class="m">τmax = Kts·τnom</span> → <span class="m">n = σf/σVM</span>. El 3 aparece porque el material resiste menos al corte (τf = σf/√3). Eje que gira con polea y motor: flexión → toda en σa, torsión constante → toda en τm.</p>
+</div>
+
+<h2>8. Diseño (dimensionar)</h2>
+<div class="grid2">
+<div class="box">
+<ol>
+<li>Calcular σadm (o τadm) con el <b>n del enunciado</b>.</li>
+<li>Pasar la fuerza a kgf (÷ 9,81) si σadm está en kgf/mm².</li>
+<li><span class="m">A = Fmax/σadm</span> · <span class="m">Wx = Mfmax/σadm</span> · <span class="m">Wp = Mtmax/τadm</span> · corte doble: <span class="m">A = F/(2τadm)</span>.</li>
+<li>Despejar d y <b>redondear hacia arriba</b> a una medida comercial.</li>
+</ol>
+<p class="small">Se usa <b>Fmax</b> porque σadm es el pico admisible del ciclo (σa + σm).</p>
+</div>
+<div class="box">
+<b>Flexión o torsión: Kb depende de d → iterar</b>
+<ol>
+<li>Suponer Kb ≈ 0,9 a 0,95 → σe → d.</li>
+<li>Recalcular Kb(d) → σe → d nuevo. Repetir hasta que no cambie (2 vueltas suelen alcanzar).</li>
+</ol>
+O tabla con varios d (d, Kb, σe, σa, n = σe/σa) e <b>interpolar</b>:
+<div class="eq">d = d₁ + <span class="f"><span>n<sub>buscado</sub> − n₁</span><span>n₂ − n₁</span></span>·(d₂ − d₁)</div>
+<p class="small">Control: si d baja, Kb sube un poco pero σa sube con d³ → n baja. Si una pieza más chica da menos tensión, hay un error.</p>
+</div>
+</div>
+
+<h2>9. Verificación (coeficiente de seguridad)</h2>
+<table>
+<tr><th>Solicitación</th><th>Carga estática</th><th>Fatiga</th><th>Admisible (calcular con <b>n = 1</b>)</th></tr>
+<tr><td>Normal (axial o flexión)</td><td class="m">n = σf / σmax</td><td class="m">n = σadm / σmax</td><td class="m">σadm = σa(adm) + σm(adm)</td></tr>
+<tr><td>Corte o torsión</td><td class="m">n = τf / τmax</td><td class="m">n = τadm / τmax</td><td class="m">τadm = τa(adm) + τm(adm)</td></tr>
+<tr><td>Combinada</td><td class="m">n = σf / σ′max</td><td class="m">n = σ′adm / σ′max</td><td class="m">σ′adm = σ′a(adm) + σ′m(adm)</td></tr>
+<tr><td colspan="4" class="small">σmax = σa + σm (nominal, del ciclo). Verifica si n ≥ n requerido (en general 1,5 a 3). Informar siempre los dos n: estático y fatiga.</td></tr>
+</table>
+
+<h2>10. Trampas frecuentes (checklist antes de entregar)</h2>
+<div class="grid2">
+<ul>
+<li><b>Dos Kf distintos:</b> Kf “varios” (cromado, corrosión…) va en σe; Kfσ / Kfτ de <b>concentración</b> va en Soderberg o en Von Mises.</li>
+<li><b>Ka con σr en MPa</b>; todo lo demás en kgf/mm².</li>
+<li>σ′e con <b>σr</b> (rotura), no con σf.</li>
+<li><b>Kb = 1</b> en axial y corte; en flexión y torsión depende de d.</li>
+<li>Kc: flexión 1 · axial 0,85 · torsión 0,59 · corte 0,5 · <b>combinada 1</b>.</li>
+<li>Confiabilidad: 99,9 % → 0,753; 99,99 % → 0,702.</li>
+<li>Corte: no aplicar el 0,5 dos veces (σ′e = 0,5σr y Kc = 0,5 son cosas distintas). τf = 0,5·σf.</li>
+</ul>
+<ul>
+<li><b>τa/τm = σa/σm</b>: no se divide por 2 por el corte doble. El 2 va recién en el área.</li>
+<li>Signo de Fmin: compresión negativa.</li>
+<li>En verificación, el admisible se calcula con <b>n = 1</b>.</li>
+<li>Combinada: <b>Kfσ = 1</b> en Soderberg (la concentración ya está en σ′a y σ′m) y la relación es σ′m/σ′a.</li>
+<li>Eje que gira: flexión → σm = 0; torsión constante → τa = 0.</li>
+<li>Mt en N·mm (×1000) o kgf·mm. Redondear d hacia arriba.</li>
+<li>Escribir fórmula → reemplazo → resultado con unidades, y justificar cada factor en una línea.</li>
+</ul>
+</div>
+
+<h2>11. Teoría rápida</h2>
+<div class="grid2">
+<div>
+<p><b>Fatiga:</b> falla progresiva por cargas variables o cíclicas, que llega a la fractura tras cierto número de ciclos, sin deformación macroscópica previa. Importan el <b>valor</b> de la tensión, <b>cuántas veces</b> se repite y <b>cómo varía</b> en el tiempo.</p>
+<p><b>Etapas:</b> <b>incubación</b> (deformación plástica acumulada en la red cristalina por tensiones de corte o discontinuidades; un recocido puede regenerarla) → <b>dañado</b> (aparece la fisura y se propaga por la concentración en su borde) → <b>rotura</b> (la sección remanente no soporta la carga y se fractura de golpe).</p>
+<p><b>Superficie de fractura:</b> origen (en la superficie, en una entalla o defecto) → marcas de playa concéntricas (propagación) → zona rugosa de rotura final instantánea.</p>
+</div>
+<div>
+<p><b>Ensayo:</b> probetas iguales en flexión rotativa; la primera a ≈ 80 % de σr, después tensiones decrecientes, registrando los ciclos a la rotura. Se obtiene la <b>curva S-N de Wöhler</b>: bajos ciclos (≲ 10³), vida finita, y en los aceros vida infinita desde ≈ 10⁶–10⁷ ciclos (meseta = σ′e). Los no ferrosos no tienen meseta.</p>
+<p><b>Tipos de carga en el tiempo:</b> pulsaciones de alta frecuencia; no sinusoidal regular o irregular; sinusoidal; sinusoidal <b>pulsante</b>; sinusoidal <b>alterna simétrica</b>.</p>
+<p><b>Coeficiente n:</b> depende del conocimiento de las cargas eventuales y de los riesgos humanos y de capital de la aplicación.</p>
+</div>
+</div>
+
+<h2>12. Resultados de control (ejercicios practicados)</h2>
+<table>
+<tr><th>Ejercicio</th><th>Valores clave</th></tr>
+<tr><td>Actuador neumático (1P 2024): vástago SAE 1030 TyR 540, cromado + esmerilado; F = 15000 / −2100 N; 99,9 %; 150 °C; n = 2</td><td>σ′e = 34,5 · Ka = 0,908 · Kc = 0,85 · Kd = 1,025 · Ke = 0,753 · Kf = 0,5 → <b>σe ≈ 10,3</b> · σm/σa = 0,754 · <b>σadm ≈ 7,83 kgf/mm²</b> → <b>db = 15,8 → 16 mm</b></td></tr>
+<tr><td>Perno del actuador: SAE 4140 LC torneado, corte doble</td><td>σ′e = 47,5 · Ka = 0,737 · Kc = 0,5 → <b>τe ≈ 13,5</b> · τf = 32,5 · <b>τadm ≈ 9,02 kgf/mm²</b> → <b>dp = 10,4 → 12 mm</b></td></tr>
+<tr><td>Eje AISI 304 en flexión rotativa (abstracto): ⌀15, F = 400 N centrada, L = 150, torneado</td><td>Mf = 15000 N·mm · σa = 45,3 MPa, σm = 0 · Ka = 0,862 · Kb = 0,928 · <b>Se = 192 MPa</b> · <b>n = 4,24</b> · d<sub>min</sub> (n = 2) ≈ <b>11,6 → 12 mm</b></td></tr>
+<tr><td>Eje escalonado AISI 304 (abstracto, estático): ⌀40/⌀30, r = 10, N = 30 kN, Mt = 200 N·m</td><td>σnom = 42,44 · τnom = 37,73 MPa · Kt ≈ 1,40 · Kts ≈ 1,15 (gráficos reales; el apunte lee 1,15 y 1,08) → σVM ≈ 95,8 MPa → n ≈ 2,96 (σf = 284) o 2,14 (Sy = 205)</td></tr>
+</table>
+
+
+<h2 class="pb">13. Anexo: gráficos de concentración de tensiones</h2>
+<p class="small">Fuente: Shigley 9ª ed. (Apéndice A-15, reproducido en la Clase 2, págs. 41-44), Fig. 6-20 (TP N°2) y Peterson 1951 (abstracto, págs. 6-9). Leer Kt entrando con la relación geométrica en el eje horizontal y eligiendo la curva de D/d, w/d o d/h. Si el valor queda entre dos curvas, interpolar. Si queda fuera, usar el borde con Kt mayor.</p>
+<div class="figs">
+<figure><img src="graficos_formulario/A15-1.png" alt="A-15-1 · Barra con agujero transversal, tracción o compresión"><figcaption><b>A-15-1 · Barra con agujero transversal, tracción o compresión</b> · Kt vs d/w · σ0 = F/A, A = (w − d)·t (sección neta)</figcaption></figure>
+<figure><img src="graficos_formulario/A15-2.png" alt="A-15-2 · Barra rectangular con agujero transversal, flexión"><figcaption><b>A-15-2 · Barra rectangular con agujero transversal, flexión</b> · Kt vs d/w, curvas d/h · σ0 = Mc/I, I = (w − d)·h³/12</figcaption></figure>
+<figure><img src="graficos_formulario/A15-3.png" alt="A-15-3 · Barra rectangular con muescas, tracción"><figcaption><b>A-15-3 · Barra rectangular con muescas, tracción</b> · Kt vs r/d, curvas w/d · σ0 = F/A, A = d·t</figcaption></figure>
+<figure><img src="graficos_formulario/A15-5.png" alt="A-15-5 · Barra rectangular con filetes, tracción"><figcaption><b>A-15-5 · Barra rectangular con filetes, tracción</b> · Kt vs r/d, curvas D/d · σ0 = F/A, A = d·t</figcaption></figure>
+<figure><img src="graficos_formulario/A15-7.png" alt="A-15-7 · Eje redondo con filete en el hombro, tracción"><figcaption><b>A-15-7 · Eje redondo con filete en el hombro, tracción</b> · Kt vs r/d, curvas D/d · σ0 = F/A, A = πd²/4</figcaption></figure>
+<figure><img src="graficos_formulario/A15-8.png" alt="A-15-8 · Eje redondo con filete en el hombro, torsión"><figcaption><b>A-15-8 · Eje redondo con filete en el hombro, torsión</b> · Kts vs r/d, curvas D/d · τ0 = Tc/J = 16T/(πd³)</figcaption></figure>
+<figure><img src="graficos_formulario/A15-9.png" alt="A-15-9 · Eje redondo con filete en el hombro, flexión"><figcaption><b>A-15-9 · Eje redondo con filete en el hombro, flexión</b> · Kt vs r/d, curvas D/d · σ0 = Mc/I = 32M/(πd³)</figcaption></figure>
+<figure><img src="graficos_formulario/q_Fig6-20.png" alt="Fig. 6-20 · Sensibilidad a la entalla q"><figcaption><b>Fig. 6-20 · Sensibilidad a la entalla q</b> · q vs radio de entalla r (mm arriba, in abajo) · aceros por Sut (GPa) y aluminio (punteada) · luego Kf = 1 + q(Kt − 1)</figcaption></figure>
+</div>
+<h3>Peterson, “Design Factors for Stress Concentration” (1951)</h3>
+<p class="small">f<sub>o</sub> es la tensión nominal (σ0) sobre la que se aplica el factor. Theoretical SCF = Kt. Bending = flexión · Tension = tracción · Torsion = torsión · Fillet = filete · Groove = ranura · Radial hole = agujero radial · Hollow shaft = eje hueco.</p>
+<div class="figs tall">
+<figure><img src="graficos_formulario/Pet10-1.png" alt="Fig. 10-1 · Eje macizo con filete (hombro)"><figcaption><b>Fig. 10-1 · Eje macizo con filete (hombro)</b> · flexión, tracción y torsión · Kt vs r/d, curvas D/d</figcaption></figure>
+<figure><img src="graficos_formulario/Pet10-3.png" alt="Fig. 10-3 · Eje macizo con ranura (groove)"><figcaption><b>Fig. 10-3 · Eje macizo con ranura (groove)</b> · flexión, tracción y torsión · Kt vs r/d, curvas D/d (d = fondo de la ranura)</figcaption></figure>
+<figure><img src="graficos_formulario/Pet10-4_10-2.png" alt="Fig. 10-4 · Eje hueco con filete / Fig. 10-2 · Eje macizo con agujero radial"><figcaption><b>Fig. 10-4 · Eje hueco con filete / Fig. 10-2 · Eje macizo con agujero radial</b> · 10-2: flexión y torsión, Kt vs d/D (d = agujero, D = eje)</figcaption></figure>
+<figure><img src="graficos_formulario/Pet10-5.png" alt="Fig. 10-5 · Eje hueco con agujero radial"><figcaption><b>Fig. 10-5 · Eje hueco con agujero radial</b> · tracción, torsión y flexión · K vs d/D₀, curvas D₁/D₀</figcaption></figure>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,172 @@
+{
+  "project": "SCARA / Eslabones",
+  "date": "02/12/2026",
+  "source": "Diseno R03 en milimetros",
+  "revision": "R03",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R03\\Eslabones_R03.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R03\\Eslabones_R03.pdf",
+  "sheets": [
+    {
+      "code": "BR-01",
+      "title": "Eslabon 1 R03",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-01_Eslabon1_R03.ipt",
+          "position_mm": [
+            100,
+            130
+          ],
+          "scale": 0.3,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-01_Eslabon1_R03.ipt",
+          "position_mm": [
+            100,
+            72
+          ],
+          "scale": 0.3,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isometrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-01_Eslabon1_R03.ipt",
+          "position_mm": [
+            240,
+            110
+          ],
+          "scale": 0.13,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Al 7075-T6. 475 entre ejes, 150 de ancho, 40 de espesor, esquinas R25.",
+        "Asientos: 37 con 62 x 18 en A1; 22 con 47 x 14 en A2. Alivio a 7,885 kg, pared minima 15,0."
+      ]
+    },
+    {
+      "code": "BR-02",
+      "title": "Eslabon 2 R03",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-02_Eslabon2_R03.ipt",
+          "position_mm": [
+            95,
+            130
+          ],
+          "scale": 0.45,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-02_Eslabon2_R03.ipt",
+          "position_mm": [
+            95,
+            70
+          ],
+          "scale": 0.45,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isometrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-02_Eslabon2_R03.ipt",
+          "position_mm": [
+            245,
+            110
+          ],
+          "scale": 0.2,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Al 7075-T6. 275 entre ejes, 125 de ancho, 33 de espesor, esquinas R25.",
+        "Paso 20 en A2; asiento 72 x 12 con paso 62 en el extremo. Alivio a 3,1625 kg, pared minima 15,0."
+      ]
+    }
+  ]
+}

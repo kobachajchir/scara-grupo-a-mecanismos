@@ -1,0 +1,16 @@
+[
+  {
+    "pieza": "Mordaza_1L51090",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Modelo_3D\\Mordaza_1L51090.ipt",
+    "sha256": "15287158513632f3f3f6546733e2b0388d9008d64d5269dfb9b273fa05f374dc",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Verificaciones\\FEM\\Mordaza_1L51090.step",
+    "volumen_mm3": 104177.98939319777
+  },
+  {
+    "pieza": "Arandela_1L51090",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Modelo_3D\\Arandela_1L51090.ipt",
+    "sha256": "3e017ad16e2a8dcc5c27d97b002380984629234c400059b0b534aa8a04852841",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Gripper_1M\\Verificaciones\\FEM\\Arandela_1L51090.step",
+    "volumen_mm3": 6204.8968182521185
+  }
+]

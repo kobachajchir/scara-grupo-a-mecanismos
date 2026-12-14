@@ -1,0 +1,19 @@
+{
+  "video": "Accionamiento_Gripper_Corte_AA.mp4",
+  "revision": "Cámara neumática visible en corte",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "duracion_s": 12,
+  "fotogramas_video": 288,
+  "posiciones_CAD": 61,
+  "vistas_simultaneas": 3,
+  "camara_presurizada": "Lado del vástago, debajo del pistón",
+  "sin_azul": "Descargada a la atmósfera",
+  "decodificacion_completa": "OK",
+  "fuentes_sin_modificar": true,
+  "sha256": "3d199253b2da9b9649d1cb84af60c06c15e12ca2b3c0579b0823bcf1e431db2b",
+  "tamano_bytes": 1193381
+}

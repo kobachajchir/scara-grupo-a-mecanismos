@@ -1,0 +1,24 @@
+{
+ "nota": "Leidas en el cuadro Fuerzas de reaccion de Inventor [N; N.m]. Precarga de 1000 kgf: 01/12/2026 19:24:15; Fz se muestra como 5,901e+04 N.",
+ "cordon": [
+  523.4,
+  -558.2,
+  195.9,
+  276.9,
+  155.1,
+  -368.2
+ ],
+ "corte": [
+  -523.4,
+  558.2,
+  368.2
+ ],
+ "precarga": [
+  523.4,
+  -558.2,
+  59010.0,
+  243.6,
+  136.4,
+  -368.1
+ ]
+}

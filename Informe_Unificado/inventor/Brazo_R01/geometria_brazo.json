@@ -1,0 +1,66 @@
+[
+  {
+    "file": "BR-01_Eslabon1",
+    "length": 475,
+    "width": 150,
+    "height": 40,
+    "mass": 7.885,
+    "left": 46,
+    "right": 38.5,
+    "seats": [
+      [
+        0,
+        37,
+        62,
+        18
+      ],
+      [
+        475,
+        22,
+        47,
+        14
+      ]
+    ],
+    "ruta": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-01_Eslabon1.ipt",
+    "volumen_mm3": 2846577.8743079486,
+    "masa_7075_kg": 7.885020711833018,
+    "alivio_mm": [
+      61,
+      421.5,
+      120,
+      9.206
+    ]
+  },
+  {
+    "file": "BR-02_Eslabon2",
+    "length": 275,
+    "width": 125,
+    "height": 33,
+    "mass": 3.1625,
+    "left": 38.5,
+    "right": 51,
+    "seats": [
+      [
+        0,
+        20,
+        0,
+        0
+      ],
+      [
+        275,
+        62,
+        72,
+        12
+      ]
+    ],
+    "ruta": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-02_Eslabon2.ipt",
+    "volumen_mm3": 1141696.0764543551,
+    "masa_7075_kg": 3.162498131778564,
+    "alivio_mm": [
+      53.5,
+      209,
+      95,
+      16.195
+    ]
+  }
+]

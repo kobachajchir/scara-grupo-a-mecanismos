@@ -1,0 +1,1873 @@
+**
+(informe.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (article.cls
+Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+(size11.clo
+File: size11.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count181
+\c@section=\count182
+\c@subsection=\count183
+\c@subsubsection=\count184
+\c@paragraph=\count185
+\c@subparagraph=\count186
+\c@figure=\count187
+\c@table=\count188
+\abovecaptionskip=\skip47
+\belowcaptionskip=\skip48
+\bibindent=\dimen138
+) (babel.sty
+Package: babel 2022/02/26 3.73 The Babel package
+\babel@savecnt=\count189
+\U@D=\dimen139
+\l@unhyphenated=\language87
+ (xebabel.def (txtbabel.def))
+\bbl@readstream=\read2
+\bbl@dirlevel=\count190
+ (spanish.ldf
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks16
+\es@quotdepth=\count191
+))
+(fontspec.sty (xparse.sty (expl3.sty
+Package: expl3 2022-02-24 L3 programming layer (loader) 
+ (l3backend-xetex.def
+File: l3backend-xetex.def 2022-02-07 L3 backend support: XeTeX
+\c__kernel_sys_dvipdfmx_version_int=\count192
+\l__color_backend_stack_int=\count193
+\g__color_backend_stack_int=\count194
+\g__graphics_track_int=\count195
+\l__pdf_internal_box=\box50
+\g__pdf_backend_object_int=\count196
+\g__pdf_backend_annotation_int=\count197
+\g__pdf_backend_link_int=\count198
+))
+Package: xparse 2022-01-12 L3 Experimental document command parser
+)
+Package: fontspec 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTeX
+
+(fontspec-xetex.sty
+Package: fontspec-xetex 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count199
+\l__fontspec_language_int=\count266
+\l__fontspec_strnum_int=\count267
+\l__fontspec_tmp_int=\count268
+\l__fontspec_tmpa_int=\count269
+\l__fontspec_tmpb_int=\count270
+\l__fontspec_tmpc_int=\count271
+\l__fontspec_em_int=\count272
+\l__fontspec_emdef_int=\count273
+\l__fontspec_strong_int=\count274
+\l__fontspec_strongdef_int=\count275
+\l__fontspec_tmpa_dim=\dimen140
+\l__fontspec_tmpb_dim=\dimen141
+\l__fontspec_tmpc_dim=\dimen142
+ (fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+) (fontspec.cfg))) (amsmath.sty
+Package: amsmath 2021/10/15 v2.17l AMS math features
+\@mathmargin=\skip49
+
+For additional information on amsmath, use the `?' option.
+(amstext.sty
+Package: amstext 2021/08/26 v2.01 AMS text
+ (amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks17
+\ex@=\dimen143
+)) (amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen144
+) (amsopn.sty
+Package: amsopn 2021/08/26 v2.02 operator names
+)
+\inf@bad=\count276
+LaTeX Info: Redefining \frac on input line 234.
+\uproot@=\count277
+\leftroot@=\count278
+LaTeX Info: Redefining \overline on input line 399.
+\classnum@=\count279
+\DOTSCASE@=\count280
+LaTeX Info: Redefining \ldots on input line 496.
+LaTeX Info: Redefining \dots on input line 499.
+LaTeX Info: Redefining \cdots on input line 620.
+\Mathstrutbox@=\box51
+\strutbox@=\box52
+\big@size=\dimen145
+LaTeX Font Info:    Redeclaring font encoding OML on input line 743.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 744.
+\macc@depth=\count281
+\c@MaxMatrixCols=\count282
+\dotsspace@=\muskip16
+\c@parentequation=\count283
+\dspbrk@lvl=\count284
+\tag@help=\toks18
+\row@=\count285
+\column@=\count286
+\maxfields@=\count287
+\andhelp@=\toks19
+\eqnshift@=\dimen146
+\alignsep@=\dimen147
+\tagshift@=\dimen148
+\tagwidth@=\dimen149
+\totwidth@=\dimen150
+\lineht@=\dimen151
+\@envbody=\toks20
+\multlinegap=\skip50
+\multlinetaggap=\skip51
+\mathdisplay@stack=\toks21
+LaTeX Info: Redefining \[ on input line 2938.
+LaTeX Info: Redefining \] on input line 2939.
+) (amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (bm.sty
+Package: bm 2021/04/25 v1.2e Bold Symbol Support (DPC/FMi)
+\symboldoperators=\mathgroup6
+\symboldletters=\mathgroup7
+\symboldsymbols=\mathgroup8
+Package bm Info: No bold for \OMX/cmex/m/n, using \pmb.
+Package bm Info: No bold for \U/msa/m/n, using \pmb.
+Package bm Info: No bold for \U/msb/m/n, using \pmb.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 149.
+) (booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen152
+\lightrulewidth=\dimen153
+\cmidrulewidth=\dimen154
+\belowrulesep=\dimen155
+\belowbottomsep=\dimen156
+\aboverulesep=\dimen157
+\abovetopsep=\dimen158
+\cmidrulesep=\dimen159
+\cmidrulekern=\dimen160
+\defaultaddspace=\dimen161
+\@cmidla=\count288
+\@cmidlb=\count289
+\@aboverulesep=\dimen162
+\@belowrulesep=\dimen163
+\@thisruleclass=\count290
+\@lastruleclass=\count291
+\@thisrulewidth=\dimen164
+) (longtable.sty
+Package: longtable 2021-09-01 v4.17 Multi-page Table package (DPC)
+\LTleft=\skip52
+\LTright=\skip53
+\LTpre=\skip54
+\LTpost=\skip55
+\LTchunksize=\count292
+\LTcapwidth=\dimen165
+\LT@head=\box53
+\LT@firsthead=\box54
+\LT@foot=\box55
+\LT@lastfoot=\box56
+\LT@gbox=\box57
+\LT@cols=\count293
+\LT@rows=\count294
+\c@LT@tables=\count295
+\c@LT@chunks=\count296
+\LT@p@ftn=\toks22
+) (array.sty
+Package: array 2021/10/04 v2.5f Tabular extension package (FMi)
+\col@sep=\dimen166
+\ar@mcellbox=\box58
+\extrarowheight=\dimen167
+\NC@list=\toks23
+\extratabsurround=\skip56
+\backup@length=\skip57
+\ar@cellbox=\box59
+)
+(graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+ (keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks24
+) (graphics.sty
+Package: graphics 2021/03/04 v1.4d Standard LaTeX Graphics (DPC,SPQR)
+ (trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+) (graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 107.
+ (xetex.def
+File: xetex.def 2021/03/18 v5.0k Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen168
+\Gin@req@width=\dimen169
+) (xcolor.sty
+Package: xcolor 2021/10/31 v2.13 LaTeX color extensions (UK)
+ (color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 227.
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1352.
+Package xcolor Info: Model `RGB' extended on input line 1368.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1370.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1372.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1373.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1374.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1375.
+) (float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count297
+\float@exts=\toks25
+\float@box=\box60
+\@float@everytoks=\toks26
+\@floatcapt=\box61
+) (caption.sty
+Package: caption 2022/03/01 v3.6b Customizing captions (AR)
+ (caption3.sty
+Package: caption3 2022/03/17 v2.3b caption3 kernel (AR)
+\caption@tempdima=\dimen170
+\captionmargin=\dimen171
+\caption@leftmargin=\dimen172
+\caption@rightmargin=\dimen173
+\caption@width=\dimen174
+\caption@indent=\dimen175
+\caption@parindent=\dimen176
+\caption@hangindent=\dimen177
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count298
+\c@continuedfloat=\count299
+Package caption Info: float package is loaded.
+Package caption Info: longtable package is loaded.
+
+(ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)) (enumitem.sty
+Package: enumitem 2019/06/20 v3.9 Customized lists
+\labelindent=\skip58
+\enit@outerparindent=\dimen178
+\enit@toks=\toks27
+\enit@inbox=\box62
+\enit@count@id=\count300
+\enitdp@description=\count301
+) (geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+ (ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+ (iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+\Gm@cnth=\count302
+\Gm@cntv=\count303
+\c@Gm@tempcnt=\count304
+\Gm@bindingoffset=\dimen179
+\Gm@wd@mp=\dimen180
+\Gm@odd@mp=\dimen181
+\Gm@even@mp=\dimen182
+\Gm@layoutwidth=\dimen183
+\Gm@layoutheight=\dimen184
+\Gm@layouthoffset=\dimen185
+\Gm@layoutvoffset=\dimen186
+\Gm@dimlist=\toks28
+)
+(fancyhdr.sty
+Package: fancyhdr 2021/01/28 v4.0.1 Extensive control of page headers and foote
+rs
+\f@nch@headwidth=\skip59
+\f@nch@O@elh=\skip60
+\f@nch@O@erh=\skip61
+\f@nch@O@olh=\skip62
+\f@nch@O@orh=\skip63
+\f@nch@O@elf=\skip64
+\f@nch@O@erf=\skip65
+\f@nch@O@olf=\skip66
+\f@nch@O@orf=\skip67
+) (pdflscape.sty
+Package: pdflscape 2019/12/05 v0.12 Display of landscape pages in PDF (HO)
+ (lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: dvipdfm (xetex) on input line 98.
+
+ (atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)) (needspace.sty
+Package: needspace 2010/09/12 v1.3d reserve vertical space
+)
+(pdfpages.sty
+Package: pdfpages 2022/01/29 v0.5u Insert pages of external PDF documents (AM)
+ (ifthen.sty
+Package: ifthen 2020/11/24 v1.1c Standard LaTeX ifthen package (DPC)
+) (calc.sty
+Package: calc 2017/05/25 v4.3 Infix arithmetic (KKT,FJ)
+\calc@Acount=\count305
+\calc@Bcount=\count306
+\calc@Adimen=\dimen187
+\calc@Bdimen=\dimen188
+\calc@Askip=\skip68
+\calc@Bskip=\skip69
+LaTeX Info: Redefining \setlength on input line 80.
+LaTeX Info: Redefining \addtolength on input line 81.
+\calc@Ccount=\count307
+\calc@Cskip=\skip70
+) (eso-pic.sty
+Package: eso-pic 2020/10/14 v3.0a eso-pic (RN)
+\ESO@tempdima=\dimen189
+\ESO@tempdimb=\dimen190
+)
+\AM@pagewidth=\dimen191
+\AM@pageheight=\dimen192
+\AM@fboxrule=\dimen193
+ (ppxetex.def
+File: ppxetex.def 2022/01/29 v0.5u Pdfpages driver for XeTeX (AM)
+)
+\pdfpages@includegraphics@status=\count308
+\AM@pagebox=\box63
+\AM@global@opts=\toks29
+\AM@pagecnt=\count309
+\AM@toc@title=\toks30
+\c@AM@survey=\count310
+\AM@templatesizebox=\box64
+)
+(tcolorbox.sty
+Package: tcolorbox 2022/01/07 version 5.0.2 text color boxes
+ (pgf.sty (pgfrcs.sty (pgfutil-common.tex
+\pgfutil@everybye=\toks31
+\pgfutil@tempdima=\dimen194
+\pgfutil@tempdimb=\dimen195
+
+(pgfutil-common-lists.tex)) (pgfutil-latex.def
+\pgfutil@abb=\box65
+) (pgfrcs.code.tex
+(pgf.revision.tex)
+Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
+))
+Package: pgf 2021/05/15 v3.1.9a (3.1.9a)
+ (pgfcore.sty (pgfsys.sty (pgfsys.code.tex
+Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
+
+(pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks32
+\pgfkeys@temptoks=\toks33
+ (pgfkeysfiltered.code.tex
+\pgfkeys@tmptoks=\toks34
+))
+\pgf@x=\dimen196
+\pgf@y=\dimen197
+\pgf@xa=\dimen198
+\pgf@ya=\dimen199
+\pgf@xb=\dimen256
+\pgf@yb=\dimen257
+\pgf@xc=\dimen258
+\pgf@yc=\dimen259
+\pgf@xd=\dimen260
+\pgf@yd=\dimen261
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count311
+\c@pgf@countb=\count312
+\c@pgf@countc=\count313
+\c@pgf@countd=\count314
+\t@pgf@toka=\toks35
+\t@pgf@tokb=\toks36
+\t@pgf@tokc=\toks37
+\pgf@sys@id@count=\count315
+ (pgf.cfg
+File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
+)
+Driver file for pgf: pgfsys-xetex.def
+ (pgfsys-xetex.def
+File: pgfsys-xetex.def 2021/05/15 v3.1.9a (3.1.9a)
+
+(pgfsys-dvipdfmx.def
+File: pgfsys-dvipdfmx.def 2021/05/15 v3.1.9a (3.1.9a)
+ (pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
+)
+\pgfsys@objnum=\count316
+))) (pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfsyssoftpath@smallbuffer@items=\count317
+\pgfsyssoftpath@bigbuffer@items=\count318
+)
+(pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)) (pgfcore.code.tex
+Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
+ (pgfmath.code.tex
+(pgfmathcalc.code.tex (pgfmathutil.code.tex) (pgfmathparser.code.tex
+\pgfmath@dimen=\dimen262
+\pgfmath@count=\count319
+\pgfmath@box=\box66
+\pgfmath@toks=\toks38
+\pgfmath@stack@operand=\toks39
+\pgfmath@stack@operation=\toks40
+)
+(pgfmathfunctions.code.tex (pgfmathfunctions.basic.code.tex)
+(pgfmathfunctions.trigonometric.code.tex) (pgfmathfunctions.random.code.tex)
+(pgfmathfunctions.comparison.code.tex) (pgfmathfunctions.base.code.tex)
+(pgfmathfunctions.round.code.tex) (pgfmathfunctions.misc.code.tex)
+(pgfmathfunctions.integerarithmetics.code.tex))) (pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count320
+))
+(pgfint.code.tex) (pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@picminx=\dimen263
+\pgf@picmaxx=\dimen264
+\pgf@picminy=\dimen265
+\pgf@picmaxy=\dimen266
+\pgf@pathminx=\dimen267
+\pgf@pathmaxx=\dimen268
+\pgf@pathminy=\dimen269
+\pgf@pathmaxy=\dimen270
+\pgf@xx=\dimen271
+\pgf@xy=\dimen272
+\pgf@yx=\dimen273
+\pgf@yy=\dimen274
+\pgf@zx=\dimen275
+\pgf@zy=\dimen276
+) (pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@path@lastx=\dimen277
+\pgf@path@lasty=\dimen278
+)
+(pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@shorten@end@additional=\dimen279
+\pgf@shorten@start@additional=\dimen280
+) (pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfpic=\box67
+\pgf@hbox=\box68
+\pgf@layerbox@main=\box69
+\pgf@picture@serial@count=\count321
+)
+(pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgflinewidth=\dimen281
+) (pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@pt@x=\dimen282
+\pgf@pt@y=\dimen283
+\pgf@pt@temp=\dimen284
+)
+(pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfarrowsep=\dimen285
+)
+(pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@max=\dimen286
+\pgf@sys@shading@range@num=\count322
+\pgf@shadingcount=\count323
+) (pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+ (pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfexternal@startupbox=\box70
+))
+(pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)
+(pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))) (pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfnodeparttextbox=\box71
+)
+(pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+) (pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@nodesepstart=\dimen287
+\pgf@nodesepend=\dimen288
+) (pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2021/05/15 v3.1.9a (3.1.9a)
+)) (verbatim.sty
+Package: verbatim 2020-07-07 v1.5u LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks41
+\verbatim@line=\toks42
+\verbatim@in@stream=\read4
+) (environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+ (trimspaces.sty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+)) (etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count324
+)
+\tcb@titlebox=\box72
+\tcb@upperbox=\box73
+\tcb@lowerbox=\box74
+\tcb@phantombox=\box75
+\c@tcbbreakpart=\count325
+\c@tcblayer=\count326
+\c@tcolorbox@number=\count327
+\tcb@temp=\box76
+\tcb@temp=\box77
+\tcb@temp=\box78
+\tcb@temp=\box79
+
+(tcbraster.code.tex
+Library (tcolorbox): 'tcbraster.code.tex' version '5.0.2'
+\c@tcbrastercolumn=\count328
+\c@tcbrasterrow=\count329
+\c@tcbrasternum=\count330
+\c@tcbraster=\count331
+) (tcbskins.code.tex
+Library (tcolorbox): 'tcbskins.code.tex' version '5.0.2'
+(tikz.sty (pgffor.sty (pgfkeys.sty (pgfkeys.code.tex)) (pgfmath.sty
+(pgfmath.code.tex)) (pgffor.code.tex
+Package: pgffor 2021/05/15 v3.1.9a (3.1.9a)
+ (pgfmath.code.tex)
+\pgffor@iter=\dimen289
+\pgffor@skip=\dimen290
+\pgffor@stack=\toks43
+\pgffor@toks=\toks44
+)) (tikz.code.tex
+Package: tikz 2021/05/15 v3.1.9a (3.1.9a)
+
+(pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgf@plot@mark@count=\count332
+\pgfplotmarksize=\dimen291
+)
+\tikz@lastx=\dimen292
+\tikz@lasty=\dimen293
+\tikz@lastxsaved=\dimen294
+\tikz@lastysaved=\dimen295
+\tikz@lastmovetox=\dimen296
+\tikz@lastmovetoy=\dimen297
+\tikzleveldistance=\dimen298
+\tikzsiblingdistance=\dimen299
+\tikz@figbox=\box80
+\tikz@figbox@bg=\box81
+\tikz@tempbox=\box82
+\tikz@tempbox@bg=\box83
+\tikztreelevel=\count333
+\tikznumberofchildren=\count334
+\tikznumberofcurrentchild=\count335
+\tikz@fig@count=\count336
+ (pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+\pgfmatrixcurrentrow=\count337
+\pgfmatrixcurrentcolumn=\count338
+\pgf@matrix@numberofcolumns=\count339
+)
+\tikz@expandcount=\count340
+
+(tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+)))
+\tcb@waterbox=\box84
+ (tcbskinsjigsaw.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '5.0.2'
+)) (tcbbreakable.code.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '5.0.2'
+(pdfcol.sty
+Package: pdfcol 2019/12/29 v1.6 Handle new color stacks for pdfTeX (HO)
+ (ltxcmds.sty
+Package: ltxcmds 2020-05-10 v1.25 LaTeX kernel commands for general use (HO)
+) (infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdfcol Info: Interface disabled because of missing PDF mode of pdfTeX.
+)
+Package pdfcol Info: pdfTeX's color stacks are not available.
+\tcb@testbox=\box85
+\tcb@totalupperbox=\box86
+\tcb@totallowerbox=\box87
+) (tcbhooks.code.tex
+Library (tcolorbox): 'tcbhooks.code.tex' version '5.0.2'
+) (tcbtheorems.code.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '5.0.2'
+) (tcbfitting.code.tex
+Library (tcolorbox): 'tcbfitting.code.tex' version '5.0.2'
+\tcbfitdim=\dimen300
+\tcb@lowerfitdim=\dimen301
+\tcb@upperfitdim=\dimen302
+\tcb@cur@hbadness=\count341
+) (tcbxparse.code.tex
+Library (tcolorbox): 'tcbxparse.code.tex' version '5.0.2'
+) (tcblistingsutf8.code.tex
+Library (tcolorbox): 'tcblistingsutf8.code.tex' version '5.0.2'
+(tcblistings.code.tex
+Library (tcolorbox): 'tcblistings.code.tex' version '5.0.2'
+(listings.sty
+\lst@mode=\count342
+\lst@gtempboxa=\box88
+\lst@token=\toks45
+\lst@length=\count343
+\lst@currlwidth=\dimen303
+\lst@column=\count344
+\lst@pos=\count345
+\lst@lostspace=\dimen304
+\lst@width=\dimen305
+\lst@newlines=\count346
+\lst@lineno=\count347
+\lst@maxwidth=\dimen306
+ (lstmisc.sty
+File: lstmisc.sty 2020/03/24 1.8d (Carsten Heinz)
+\c@lstnumber=\count348
+\lst@skipnumbers=\count349
+\lst@framebox=\box89
+) (listings.cfg
+File: listings.cfg 2020/03/24 1.8d listings configuration
+))
+Package: listings 2020/03/24 1.8d (Carsten Heinz)
+ (tcblistingscore.code.tex
+Library (tcolorbox): 'tcblistingscore.code.tex' version '5.0.2'
+(tcbprocessing.code.tex
+Library (tcolorbox): 'tcbprocessing.code.tex' version '5.0.2'
+(pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+) (shellesc.sty
+Package: shellesc 2019/11/08 v1.0c unified shell escape interface for LaTeX
+
+
+Package shellesc Warning: Shell escape disabled on input line 73.
+
+))
+\c@tcblisting=\count350
+))
+Package tcolorbox Info: Library `listingsutf8' is compatible with pdftex only. 
+Library `listings` is loaded instead. on input line 29.
+) (tcbexternal.code.tex
+Library (tcolorbox): 'tcbexternal.code.tex' version '5.0.2'
+) (tcbmagazine.code.tex
+Library (tcolorbox): 'tcbmagazine.code.tex' version '5.0.2'
+) (tcbvignette.code.tex
+Library (tcolorbox): 'tcbvignette.code.tex' version '5.0.2'
+(tikzlibraryfadings.code.tex
+File: tikzlibraryfadings.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+ (pgflibraryfadings.code.tex
+File: pgflibraryfadings.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+))) (tcbposter.code.tex
+Library (tcolorbox): 'tcbposter.code.tex' version '5.0.2'
+)) (hyperref.sty
+Package: hyperref 2022-02-21 v7.00n Hypertext links for LaTeX
+ (kvsetkeys.sty
+Package: kvsetkeys 2019/12/15 v1.18 Key value parser (HO)
+) (kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+) (pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+)
+(hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (letltxmacro.sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+) (auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+) (kvoptions.sty
+Package: kvoptions 2020-10-07 v3.14 Key value format for package options (HO)
+)
+\@linkdim=\dimen307
+\Hy@linkcounter=\count351
+\Hy@pagecounter=\count352
+ (pd1enc.def
+File: pd1enc.def 2022-02-21 v7.00n Hyperref: PDFDocEncoding definition (HO)
+)
+(intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+) (etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+\Hy@SavedSpaceFactor=\count353
+ (puenc.def
+File: puenc.def 2022-02-21 v7.00n Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4137.
+Package hyperref Info: Link nesting OFF on input line 4142.
+Package hyperref Info: Hyper index ON on input line 4145.
+Package hyperref Info: Plain pages OFF on input line 4152.
+Package hyperref Info: Backreferencing OFF on input line 4157.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4390.
+\c@Hy@tempcnt=\count354
+ (url.sty
+\Urlmuskip=\muskip17
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4749.
+\XeTeXLinkMargin=\dimen308
+ (bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+ (bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count355
+\Field@Width=\dimen309
+\Fld@charsize=\dimen310
+Package hyperref Info: Hyper figures OFF on input line 6027.
+Package hyperref Info: Link nesting OFF on input line 6032.
+Package hyperref Info: Hyper index ON on input line 6035.
+Package hyperref Info: backreferencing OFF on input line 6042.
+Package hyperref Info: Link coloring OFF on input line 6047.
+Package hyperref Info: Link coloring with OCG OFF on input line 6052.
+Package hyperref Info: PDF/A mode OFF on input line 6057.
+LaTeX Info: Redefining \ref on input line 6097.
+LaTeX Info: Redefining \pageref on input line 6101.
+\Hy@abspage=\count356
+\c@Item=\count357
+\c@Hfootnote=\count358
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+ (hxetex.def
+File: hxetex.def 2022-02-21 v7.00n Hyperref driver for XeTeX
+ (stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\pdfm@box=\box90
+\c@Hy@AnnotLevel=\count359
+\HyField@AnnotCount=\count360
+\Fld@listcount=\count361
+\c@bookmark@seq@number=\count362
+ (rerunfilecheck.sty
+Package: rerunfilecheck 2019/12/05 v1.9 Rerun checks for auxiliary files (HO)
+ (atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+(uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+86.
+)
+\Hy@SectionHShift=\skip71
+)
+\bxf=\box91
+\bxa=\box92
+ (informe.aux
+LaTeX Info: Redefining \. on input line 21.
+LaTeX Info: Redefining \% on input line 21.
+)
+\openout1 = `informe.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 36.
+LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 3
+6.
+ (ts1cmr.fd
+File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
+)
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 36.
+LaTeX Font Info:    ... okay on input line 36.
+LaTeX Info: Redefining \. on input line 36.
+LaTeX Info: Redefining \% on input line 36.
+
+Package fontspec Info: Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup9
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 36.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 36.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 36.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 36.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 36.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 36.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 36.
+LaTeX Font Info:    Redeclaring math accent \check on input line 36.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 36.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 36.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 36.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 36.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 36.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 36.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 36.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 36.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 36.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 36.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 36.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 36.
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(65.44142pt, 472.3155pt, 59.75095pt)
+* v-part:(T,H,B)=(65.44142pt, 717.00946pt, 62.59596pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=472.3155pt
+* \textheight=717.00946pt
+* \oddsidemargin=-6.82857pt
+* \evensidemargin=-6.82857pt
+* \topmargin=-46.82857pt
+* \headheight=15.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+\c@lstlisting=\count363
+Package hyperref Info: Link coloring OFF on input line 36.
+(nameref.sty
+Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
+ (refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+) (gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count364
+)
+LaTeX Info: Redefining \ref on input line 36.
+LaTeX Info: Redefining \pageref on input line 36.
+LaTeX Info: Redefining \nameref on input line 36.
+ (informe.out) (informe.out)
+\@outlinefile=\write4
+\openout4 = `informe.out'.
+
+
+[1
+
+] (informe.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
+ (umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
+ (umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) [1] [2] [3])
+\tf@toc=\write5
+\openout5 = `informe.toc'.
+
+ [4] (e0) [5
+
+] (e1 [6
+
+] [7]
+[8]
+File: ../../figuras//f11_cinematica.pdf Graphic file (type pdf)
+<use ../../figuras//f11_cinematica.pdf>
+ [9] [10] [11]
+File: ../../figuras//f12_dinamica.pdf Graphic file (type pdf)
+<use ../../figuras//f12_dinamica.pdf>
+ [12] [13] [14]
+File: ../../figuras//f13_estado.pdf Graphic file (type pdf)
+<use ../../figuras//f13_estado.pdf>
+File: ../../figuras//f13_estado.pdf Graphic file (type pdf)
+<use ../../figuras//f13_estado.pdf>
+) [15] (e2 [16
+
+] [17]
+File: ../../figuras//f21_cordon.pdf Graphic file (type pdf)
+<use ../../figuras//f21_cordon.pdf>
+ [18] [19] (fem_cordon
+[20]
+File: ../../inventor/FEM_Inventor/Capturas/F1_cordon_general_malla_r.jpg Graphi
+c file (type bmp)
+<../../inventor/FEM_Inventor/Capturas/F1_cordon_general_malla_r.jpg>
+File: ../../inventor/FEM_Inventor/Capturas/F1_cordon_detalle_malla_r.jpg Graphi
+c file (type bmp)
+<../../inventor/FEM_Inventor/Capturas/F1_cordon_detalle_malla_r.jpg>
+File: ../../inventor/FEM_Inventor/Capturas/G1_corte_garganta.png Graphic file (
+type bmp)
+<../../inventor/FEM_Inventor/Capturas/G1_corte_garganta.png>
+ [21]
+File: ../../inventor/FEM_Inventor/Capturas/G2_garganta_por_angulo.png Graphic f
+ile (type bmp)
+<../../inventor/FEM_Inventor/Capturas/G2_garganta_por_angulo.png>
+) [22] [23]
+File: ../../figuras//f22_agujeros.pdf Graphic file (type pdf)
+<use ../../figuras//f22_agujeros.pdf>
+ (fem_agujeros [24]
+File: ../../inventor/FEM_Inventor/Capturas/F2_agujeros_general_h1_r.jpg Graphic
+ file (type bmp)
+<../../inventor/FEM_Inventor/Capturas/F2_agujeros_general_h1_r.jpg>
+File: ../../inventor/FEM_Inventor/Capturas/F2_agujero2_malla_h1_r.jpg Graphic f
+ile (type bmp)
+<../../inventor/FEM_Inventor/Capturas/F2_agujero2_malla_h1_r.jpg>
+)) [25] (e3 [26
+
+]
+File: ../../figuras//f31_juntas.pdf Graphic file (type pdf)
+<use ../../figuras//f31_juntas.pdf>
+ [27] [28] [29]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 116.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 116.
+
+[30] [31] [32]
+File: ../../figuras//f32_diagrama.pdf Graphic file (type pdf)
+<use ../../figuras//f32_diagrama.pdf>
+ [33] (fem_precarga [34]
+File: ../../inventor/FEM_Inventor/Capturas/F3_precarga_1000_malla_r.jpg Graphic
+ file (type bmp)
+<../../inventor/FEM_Inventor/Capturas/F3_precarga_1000_malla_r.jpg>
+File: ../../inventor/FEM_Inventor/Capturas/G3_contacto_D1.png Graphic file (typ
+e bmp)
+<../../inventor/FEM_Inventor/Capturas/G3_contacto_D1.png>
+) [35] [36] [37]) [38] (e4 [39
+
+]
+File: ../../figuras//f41_rodamientos.pdf Graphic file (type pdf)
+<use ../../figuras//f41_rodamientos.pdf>
+ [40]
+[41] [42]
+File: ../../figuras//f44_eje_solar_cargas.pdf Graphic file (type pdf)
+<use ../../figuras//f44_eje_solar_cargas.pdf>
+File: ../../figuras//f44_eje_solar_cargas.pdf Graphic file (type pdf)
+<use ../../figuras//f44_eje_solar_cargas.pdf>
+ [43]) [44] (e5 [45
+
+] [46] [47] [48]
+File: ../../figuras//f51_planetario.pdf Graphic file (type pdf)
+<use ../../figuras//f51_planetario.pdf>
+File: ../../figuras//f52_perno_planeta.pdf Graphic file (type pdf)
+<use ../../figuras//f52_perno_planeta.pdf>
+ [49] [50]
+File: ../../figuras//inv_PG01_emerg.jpg Graphic file (type bmp)
+<../../figuras//inv_PG01_emerg.jpg>
+File: ../../figuras//inv_PG01_emerg.jpg Graphic file (type bmp)
+<../../figuras//inv_PG01_emerg.jpg>
+File: ../../figuras//inv_PG02_emerg.jpg Graphic file (type bmp)
+<../../figuras//inv_PG02_emerg.jpg>
+File: ../../figuras//inv_PG02_emerg.jpg Graphic file (type bmp)
+<../../figuras//inv_PG02_emerg.jpg>
+ [51] [52]
+File: ../../figuras//inv_PG02_iter.jpg Graphic file (type bmp)
+<../../figuras//inv_PG02_iter.jpg>
+File: ../../figuras//inv_PG02_iter.jpg Graphic file (type bmp)
+<../../figuras//inv_PG02_iter.jpg>
+ [53]
+File: ../../figuras//inv_PG01_4340.jpg Graphic file (type bmp)
+<../../figuras//inv_PG01_4340.jpg>
+File: ../../figuras//inv_PG01_4340.jpg Graphic file (type bmp)
+<../../figuras//inv_PG01_4340.jpg>
+ [54]
+File: ../../figuras//inv_PG02_4340.jpg Graphic file (type bmp)
+<../../figuras//inv_PG02_4340.jpg>
+File: ../../figuras//inv_PG02_4340.jpg Graphic file (type bmp)
+<../../figuras//inv_PG02_4340.jpg>
+
+[55] [56] [57]
+File: ../../figuras//inv_reductor_interior.png Graphic file (type bmp)
+<../../figuras//inv_reductor_interior.png>
+File: ../../figuras//inv_reductor_interior.png Graphic file (type bmp)
+<../../figuras//inv_reductor_interior.png>
+ [58] [59]
+File: ../../figuras//inv_chaveta_a.jpg Graphic file (type bmp)
+<../../figuras//inv_chaveta_a.jpg>
+File: ../../figuras//inv_chaveta_a.jpg Graphic file (type bmp)
+<../../figuras//inv_chaveta_a.jpg>
+File: ../../figuras//inv_chaveta_b.jpg Graphic file (type bmp)
+<../../figuras//inv_chaveta_b.jpg>
+File: ../../figuras//inv_chaveta_b.jpg Graphic file (type bmp)
+<../../figuras//inv_chaveta_b.jpg>
+ [60]
+File: ../../figuras//inv_eje_solar_calculo.jpg Graphic file (type bmp)
+<../../figuras//inv_eje_solar_calculo.jpg>
+File: ../../figuras//inv_eje_solar_calculo.jpg Graphic file (type bmp)
+<../../figuras//inv_eje_solar_calculo.jpg>
+File: ../../figuras//inv_eje_solar_momento.jpg Graphic file (type bmp)
+<../../figuras//inv_eje_solar_momento.jpg>
+ [61]
+File: ../../figuras//inv_eje_solar_tension.jpg Graphic file (type bmp)
+<../../figuras//inv_eje_solar_tension.jpg>
+ [62] [63] [64]
+File: ../../figuras//f52_correa.pdf Graphic file (type pdf)
+<use ../../figuras//f52_correa.pdf>
+ [65] [66]
+File: ../../figuras//inv_correa_calculo.jpg Graphic file (type bmp)
+<../../figuras//inv_correa_calculo.jpg>
+File: ../../figuras//inv_correa_calculo.jpg Graphic file (type bmp)
+<../../figuras//inv_correa_calculo.jpg>
+File: ../../figuras//inv_correa_poleas.jpg Graphic file (type bmp)
+<../../figuras//inv_correa_poleas.jpg>
+File: ../../figuras//inv_correa_poleas.jpg Graphic file (type bmp)
+<../../figuras//inv_correa_poleas.jpg>
+File: ../../figuras//inv_correa_iso.png Graphic file (type bmp)
+<../../figuras//inv_correa_iso.png>
+File: ../../figuras//inv_correa_iso.png Graphic file (type bmp)
+<../../figuras//inv_correa_iso.png>
+ [67] [68] [69]
+[70] [71]) [72] (e6 [73
+
+] [74]
+File: ../../figuras//f60_bns.png Graphic file (type bmp)
+<../../figuras//f60_bns.png>
+File: ../../figuras//f60_thk.png Graphic file (type bmp)
+<../../figuras//f60_thk.png>
+ [75]
+File: ../../figuras//f60_guia6.png Graphic file (type bmp)
+<../../figuras//f60_guia6.png>
+ [76] [77]
+File: ../../figuras//f61_modelo.pdf Graphic file (type pdf)
+<use ../../figuras//f61_modelo.pdf>
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 88.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\theta' on input line 88.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 88.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 88.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 88.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\theta' on input line 88.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 88.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 88.
+
+[78] [79] [80]
+File: ../../figuras//f63_diagramas_eslabon1.pdf Graphic file (type pdf)
+<use ../../figuras//f63_diagramas_eslabon1.pdf>
+File: ../../figuras//f63_diagramas_eslabon1.pdf Graphic file (type pdf)
+<use ../../figuras//f63_diagramas_eslabon1.pdf>
+File: ../../figuras//f63_diagramas_eslabon2.pdf Graphic file (type pdf)
+<use ../../figuras//f63_diagramas_eslabon2.pdf>
+File: ../../figuras//f63_diagramas_eslabon2.pdf Graphic file (type pdf)
+<use ../../figuras//f63_diagramas_eslabon2.pdf>
+ [81] [82] [83]
+File: ../../figuras//f64_arboles_cargas.pdf Graphic file (type pdf)
+<use ../../figuras//f64_arboles_cargas.pdf>
+File: ../../figuras//f64_arboles_cargas.pdf Graphic file (type pdf)
+<use ../../figuras//f64_arboles_cargas.pdf>
+ [84]
+File: ../../figuras//inv_arbol_A2_calculo.jpg Graphic file (type bmp)
+<../../figuras//inv_arbol_A2_calculo.jpg>
+File: ../../figuras//inv_arbol_A2_calculo.jpg Graphic file (type bmp)
+<../../figuras//inv_arbol_A2_calculo.jpg>
+File: ../../figuras//inv_arbol_A2_momento.jpg Graphic file (type bmp)
+<../../figuras//inv_arbol_A2_momento.jpg>
+ [85]
+File: ../../figuras//inv_arbol_A2_tension.jpg Graphic file (type bmp)
+<../../figuras//inv_arbol_A2_tension.jpg>
+ [86] [87] [88]
+File: ../../figuras//inv_modal_F1.png Graphic file (type bmp)
+<../../figuras//inv_modal_F1.png>
+File: ../../figuras//inv_modal_F1.png Graphic file (type bmp)
+<../../figuras//inv_modal_F1.png>
+File: ../../figuras//inv_modal_F2.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_F2.jpg>
+File: ../../figuras//inv_modal_F2.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_F2.jpg>
+File: ../../figuras//inv_modal_F2_planta.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_F2_planta.jpg>
+File: ../../figuras//inv_modal_F2_planta.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_F2_planta.jpg>
+ [89]
+File: ../../figuras//inv_modal_F3.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_F3.jpg>
+File: ../../figuras//inv_modal_F3.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_F3.jpg>
+ [90]
+File: ../../figuras//inv_modal_iter_F1.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_iter_F1.jpg>
+File: ../../figuras//inv_modal_iter_F1.jpg Graphic file (type bmp)
+<../../figuras//inv_modal_iter_F1.jpg>
+ [91]
+File: ../../figuras//inv_estatico_Y.jpg Graphic file (type bmp)
+<../../figuras//inv_estatico_Y.jpg>
+File: ../../figuras//inv_estatico_Y.jpg Graphic file (type bmp)
+<../../figuras//inv_estatico_Y.jpg>
+File: ../../figuras//inv_estatico_Z.jpg Graphic file (type bmp)
+<../../figuras//inv_estatico_Z.jpg>
+File: ../../figuras//inv_estatico_Z.jpg Graphic file (type bmp)
+<../../figuras//inv_estatico_Z.jpg>
+ [92]
+[93]
+File: ../../figuras//f62_flechas.pdf Graphic file (type pdf)
+<use ../../figuras//f62_flechas.pdf>
+) [94] [95] (e7 [96
+
+]
+File: ../../inventor/Figuras_R01/gripper_1m_AA_cerrado_R01.png Graphic file (ty
+pe bmp)
+<../../inventor/Figuras_R01/gripper_1m_AA_cerrado_R01.png>
+File: ../../inventor/Figuras_R01/gripper_1m_AA_abierto_R01.png Graphic file (ty
+pe bmp)
+<../../inventor/Figuras_R01/gripper_1m_AA_abierto_R01.png>
+File: ../../inventor/Figuras_R01/gripper_1m_BB_horizontal_R01.png Graphic file 
+(type bmp)
+<../../inventor/Figuras_R01/gripper_1m_BB_horizontal_R01.png>
+ [97]
+File: ../../figuras//f73_triangulo.pdf Graphic file (type pdf)
+<use ../../figuras//f73_triangulo.pdf>
+ [98] [99]
+File: ../../figuras//f72_fuerzas.pdf Graphic file (type pdf)
+<use ../../figuras//f72_fuerzas.pdf>
+File: ../../figuras//f72_fuerzas.pdf Graphic file (type pdf)
+<use ../../figuras//f72_fuerzas.pdf>
+ [100] [101] [102] [103]) [104] (e8
+Underfull \hbox (badness 2932) in paragraph at lines 6--6
+[]|$\OML/cmm/m/it/10.95 P[] \OT1/cmr/m/n/10.95 = 1000 [] \OMS/cmsy/m/n/10.95 ^^
+F \OT1/cmr/m/n/10.95 30 []$\TU/lmr/m/n/10.95 ; deslizamiento
+ []
+
+
+Underfull \hbox (badness 1484) in paragraph at lines 6--6
+\OT1/cmr/m/n/10.95 1[]72/1[]62$ \TU/lmr/m/n/10.95 (mínimo); $\OML/cmm/m/it/10.9
+5 n[] \OT1/cmr/m/n/10.95 = 4[]4/2[]6$ \TU/lmr/m/n/10.95 y
+ []
+
+
+Underfull \hbox (badness 3302) in paragraph at lines 11--11
+[]|\TU/lmr/m/n/10.95 Rodamiento de agujas
+ []
+
+
+Underfull \hbox (badness 5091) in paragraph at lines 17--17
+\TU/lmr/m/n/10.95 reemplazada por Poly
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 17--17
+\TU/lmr/m/n/10.95 Chain GT Carbon
+ []
+
+
+Underfull \hbox (badness 3668) in paragraph at lines 17--18
+[]|\TU/lmr/m/n/10.95 Verifica con la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--26
+[]|\TU/lmr/m/n/10.95 Verifica (fatiga
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--26
+\TU/lmr/m/n/10.95 en el límite
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 25--26
+\TU/lmr/m/n/10.95 con factores
+ []
+
+[105
+
+] [106] [107]) [108] (anexos [109
+
+] [110] [111] [112] [113] [114
+
+] [115]
+[116] [117] [118] [119] [120
+
+] [121] [122] [123] [124] [125] [126] [127]
+[128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138
+
+] [139]
+Underfull \hbox (badness 1132) in paragraph at lines 759--759
+[]|\TU/lmr/m/n/10.95 Eslabones: alargamiento y fle-
+ []
+
+[140
+
+] [141] [142] (anexo_planos [143
+
+]
+File: ../../planos/01_SC-00.pdf Graphic file (type pdf)
+<use ../../planos/01_SC-00.pdf>
+File: ../../planos/01_SC-00.pdf Graphic file (type pdf)
+<use ../../planos/01_SC-00.pdf>
+File: ../../planos/01_SC-00.pdf Graphic file (type pdf)
+<use ../../planos/01_SC-00.pdf, page 1>
+File: ../../planos/01_SC-00.pdf Graphic file (type pdf)
+<use ../../planos/01_SC-00.pdf, page 1>
+File: ../../planos/01_SC-00.pdf Graphic file (type pdf)
+<use ../../planos/01_SC-00.pdf, page 1>
+File: ../../planos/01_SC-00.pdf Graphic file (type pdf)
+<use ../../planos/01_SC-00.pdf, page 1>
+File: ../../planos/01_SC-00.pdf Graphic file (type pdf)
+<use ../../planos/01_SC-00.pdf, page 1>
+ [144
+
+]
+File: ../../planos/02_CL-00.pdf Graphic file (type pdf)
+<use ../../planos/02_CL-00.pdf>
+File: ../../planos/02_CL-00.pdf Graphic file (type pdf)
+<use ../../planos/02_CL-00.pdf>
+File: ../../planos/02_CL-00.pdf Graphic file (type pdf)
+<use ../../planos/02_CL-00.pdf, page 1>
+File: ../../planos/02_CL-00.pdf Graphic file (type pdf)
+<use ../../planos/02_CL-00.pdf, page 1>
+File: ../../planos/02_CL-00.pdf Graphic file (type pdf)
+<use ../../planos/02_CL-00.pdf, page 1>
+File: ../../planos/02_CL-00.pdf Graphic file (type pdf)
+<use ../../planos/02_CL-00.pdf, page 1>
+File: ../../planos/02_CL-00.pdf Graphic file (type pdf)
+<use ../../planos/02_CL-00.pdf, page 1>
+ [145]
+File: ../../planos/03_CL-01.pdf Graphic file (type pdf)
+<use ../../planos/03_CL-01.pdf>
+File: ../../planos/03_CL-01.pdf Graphic file (type pdf)
+<use ../../planos/03_CL-01.pdf>
+File: ../../planos/03_CL-01.pdf Graphic file (type pdf)
+<use ../../planos/03_CL-01.pdf, page 1>
+File: ../../planos/03_CL-01.pdf Graphic file (type pdf)
+<use ../../planos/03_CL-01.pdf, page 1>
+File: ../../planos/03_CL-01.pdf Graphic file (type pdf)
+<use ../../planos/03_CL-01.pdf, page 1>
+File: ../../planos/03_CL-01.pdf Graphic file (type pdf)
+<use ../../planos/03_CL-01.pdf, page 1>
+File: ../../planos/03_CL-01.pdf Graphic file (type pdf)
+<use ../../planos/03_CL-01.pdf, page 1>
+ [146]
+File: ../../planos/04_CL-02.pdf Graphic file (type pdf)
+<use ../../planos/04_CL-02.pdf>
+File: ../../planos/04_CL-02.pdf Graphic file (type pdf)
+<use ../../planos/04_CL-02.pdf>
+File: ../../planos/04_CL-02.pdf Graphic file (type pdf)
+<use ../../planos/04_CL-02.pdf, page 1>
+File: ../../planos/04_CL-02.pdf Graphic file (type pdf)
+<use ../../planos/04_CL-02.pdf, page 1>
+File: ../../planos/04_CL-02.pdf Graphic file (type pdf)
+<use ../../planos/04_CL-02.pdf, page 1>
+File: ../../planos/04_CL-02.pdf Graphic file (type pdf)
+<use ../../planos/04_CL-02.pdf, page 1>
+File: ../../planos/04_CL-02.pdf Graphic file (type pdf)
+<use ../../planos/04_CL-02.pdf, page 1>
+ [147]
+File: ../../planos/05_CL-03.pdf Graphic file (type pdf)
+<use ../../planos/05_CL-03.pdf>
+File: ../../planos/05_CL-03.pdf Graphic file (type pdf)
+<use ../../planos/05_CL-03.pdf>
+File: ../../planos/05_CL-03.pdf Graphic file (type pdf)
+<use ../../planos/05_CL-03.pdf, page 1>
+File: ../../planos/05_CL-03.pdf Graphic file (type pdf)
+<use ../../planos/05_CL-03.pdf, page 1>
+File: ../../planos/05_CL-03.pdf Graphic file (type pdf)
+<use ../../planos/05_CL-03.pdf, page 1>
+File: ../../planos/05_CL-03.pdf Graphic file (type pdf)
+<use ../../planos/05_CL-03.pdf, page 1>
+File: ../../planos/05_CL-03.pdf Graphic file (type pdf)
+<use ../../planos/05_CL-03.pdf, page 1>
+ [148]
+File: ../../planos/06_CL-04.pdf Graphic file (type pdf)
+<use ../../planos/06_CL-04.pdf>
+File: ../../planos/06_CL-04.pdf Graphic file (type pdf)
+<use ../../planos/06_CL-04.pdf>
+File: ../../planos/06_CL-04.pdf Graphic file (type pdf)
+<use ../../planos/06_CL-04.pdf, page 1>
+File: ../../planos/06_CL-04.pdf Graphic file (type pdf)
+<use ../../planos/06_CL-04.pdf, page 1>
+File: ../../planos/06_CL-04.pdf Graphic file (type pdf)
+<use ../../planos/06_CL-04.pdf, page 1>
+File: ../../planos/06_CL-04.pdf Graphic file (type pdf)
+<use ../../planos/06_CL-04.pdf, page 1>
+File: ../../planos/06_CL-04.pdf Graphic file (type pdf)
+<use ../../planos/06_CL-04.pdf, page 1>
+ [149]
+File: ../../planos/07_PG-20.pdf Graphic file (type pdf)
+<use ../../planos/07_PG-20.pdf>
+File: ../../planos/07_PG-20.pdf Graphic file (type pdf)
+<use ../../planos/07_PG-20.pdf>
+File: ../../planos/07_PG-20.pdf Graphic file (type pdf)
+<use ../../planos/07_PG-20.pdf, page 1>
+File: ../../planos/07_PG-20.pdf Graphic file (type pdf)
+<use ../../planos/07_PG-20.pdf, page 1>
+File: ../../planos/07_PG-20.pdf Graphic file (type pdf)
+<use ../../planos/07_PG-20.pdf, page 1>
+File: ../../planos/07_PG-20.pdf Graphic file (type pdf)
+<use ../../planos/07_PG-20.pdf, page 1>
+File: ../../planos/07_PG-20.pdf Graphic file (type pdf)
+<use ../../planos/07_PG-20.pdf, page 1>
+
+[150]
+File: ../../planos/08_PG-03.pdf Graphic file (type pdf)
+<use ../../planos/08_PG-03.pdf>
+File: ../../planos/08_PG-03.pdf Graphic file (type pdf)
+<use ../../planos/08_PG-03.pdf>
+File: ../../planos/08_PG-03.pdf Graphic file (type pdf)
+<use ../../planos/08_PG-03.pdf, page 1>
+File: ../../planos/08_PG-03.pdf Graphic file (type pdf)
+<use ../../planos/08_PG-03.pdf, page 1>
+File: ../../planos/08_PG-03.pdf Graphic file (type pdf)
+<use ../../planos/08_PG-03.pdf, page 1>
+File: ../../planos/08_PG-03.pdf Graphic file (type pdf)
+<use ../../planos/08_PG-03.pdf, page 1>
+File: ../../planos/08_PG-03.pdf Graphic file (type pdf)
+<use ../../planos/08_PG-03.pdf, page 1>
+ [151]
+File: ../../planos/09_PG-04.pdf Graphic file (type pdf)
+<use ../../planos/09_PG-04.pdf>
+File: ../../planos/09_PG-04.pdf Graphic file (type pdf)
+<use ../../planos/09_PG-04.pdf>
+File: ../../planos/09_PG-04.pdf Graphic file (type pdf)
+<use ../../planos/09_PG-04.pdf, page 1>
+File: ../../planos/09_PG-04.pdf Graphic file (type pdf)
+<use ../../planos/09_PG-04.pdf, page 1>
+File: ../../planos/09_PG-04.pdf Graphic file (type pdf)
+<use ../../planos/09_PG-04.pdf, page 1>
+File: ../../planos/09_PG-04.pdf Graphic file (type pdf)
+<use ../../planos/09_PG-04.pdf, page 1>
+File: ../../planos/09_PG-04.pdf Graphic file (type pdf)
+<use ../../planos/09_PG-04.pdf, page 1>
+ [152]
+File: ../../planos/10_PG-05.pdf Graphic file (type pdf)
+<use ../../planos/10_PG-05.pdf>
+File: ../../planos/10_PG-05.pdf Graphic file (type pdf)
+<use ../../planos/10_PG-05.pdf>
+File: ../../planos/10_PG-05.pdf Graphic file (type pdf)
+<use ../../planos/10_PG-05.pdf, page 1>
+File: ../../planos/10_PG-05.pdf Graphic file (type pdf)
+<use ../../planos/10_PG-05.pdf, page 1>
+File: ../../planos/10_PG-05.pdf Graphic file (type pdf)
+<use ../../planos/10_PG-05.pdf, page 1>
+File: ../../planos/10_PG-05.pdf Graphic file (type pdf)
+<use ../../planos/10_PG-05.pdf, page 1>
+File: ../../planos/10_PG-05.pdf Graphic file (type pdf)
+<use ../../planos/10_PG-05.pdf, page 1>
+ [153]
+File: ../../planos/11_PG-06.pdf Graphic file (type pdf)
+<use ../../planos/11_PG-06.pdf>
+File: ../../planos/11_PG-06.pdf Graphic file (type pdf)
+<use ../../planos/11_PG-06.pdf>
+File: ../../planos/11_PG-06.pdf Graphic file (type pdf)
+<use ../../planos/11_PG-06.pdf, page 1>
+File: ../../planos/11_PG-06.pdf Graphic file (type pdf)
+<use ../../planos/11_PG-06.pdf, page 1>
+File: ../../planos/11_PG-06.pdf Graphic file (type pdf)
+<use ../../planos/11_PG-06.pdf, page 1>
+File: ../../planos/11_PG-06.pdf Graphic file (type pdf)
+<use ../../planos/11_PG-06.pdf, page 1>
+File: ../../planos/11_PG-06.pdf Graphic file (type pdf)
+<use ../../planos/11_PG-06.pdf, page 1>
+ [154]
+File: ../../planos/12_PG-07.pdf Graphic file (type pdf)
+<use ../../planos/12_PG-07.pdf>
+File: ../../planos/12_PG-07.pdf Graphic file (type pdf)
+<use ../../planos/12_PG-07.pdf>
+File: ../../planos/12_PG-07.pdf Graphic file (type pdf)
+<use ../../planos/12_PG-07.pdf, page 1>
+File: ../../planos/12_PG-07.pdf Graphic file (type pdf)
+<use ../../planos/12_PG-07.pdf, page 1>
+File: ../../planos/12_PG-07.pdf Graphic file (type pdf)
+<use ../../planos/12_PG-07.pdf, page 1>
+File: ../../planos/12_PG-07.pdf Graphic file (type pdf)
+<use ../../planos/12_PG-07.pdf, page 1>
+File: ../../planos/12_PG-07.pdf Graphic file (type pdf)
+<use ../../planos/12_PG-07.pdf, page 1>
+ [155]
+File: ../../planos/13_PG-08.pdf Graphic file (type pdf)
+<use ../../planos/13_PG-08.pdf>
+File: ../../planos/13_PG-08.pdf Graphic file (type pdf)
+<use ../../planos/13_PG-08.pdf>
+File: ../../planos/13_PG-08.pdf Graphic file (type pdf)
+<use ../../planos/13_PG-08.pdf, page 1>
+File: ../../planos/13_PG-08.pdf Graphic file (type pdf)
+<use ../../planos/13_PG-08.pdf, page 1>
+File: ../../planos/13_PG-08.pdf Graphic file (type pdf)
+<use ../../planos/13_PG-08.pdf, page 1>
+File: ../../planos/13_PG-08.pdf Graphic file (type pdf)
+<use ../../planos/13_PG-08.pdf, page 1>
+File: ../../planos/13_PG-08.pdf Graphic file (type pdf)
+<use ../../planos/13_PG-08.pdf, page 1>
+ [156]
+File: ../../planos/14_PG-09.pdf Graphic file (type pdf)
+<use ../../planos/14_PG-09.pdf>
+File: ../../planos/14_PG-09.pdf Graphic file (type pdf)
+<use ../../planos/14_PG-09.pdf>
+File: ../../planos/14_PG-09.pdf Graphic file (type pdf)
+<use ../../planos/14_PG-09.pdf, page 1>
+File: ../../planos/14_PG-09.pdf Graphic file (type pdf)
+<use ../../planos/14_PG-09.pdf, page 1>
+File: ../../planos/14_PG-09.pdf Graphic file (type pdf)
+<use ../../planos/14_PG-09.pdf, page 1>
+File: ../../planos/14_PG-09.pdf Graphic file (type pdf)
+<use ../../planos/14_PG-09.pdf, page 1>
+File: ../../planos/14_PG-09.pdf Graphic file (type pdf)
+<use ../../planos/14_PG-09.pdf, page 1>
+ [157]
+File: ../../planos/15_PG-10.pdf Graphic file (type pdf)
+<use ../../planos/15_PG-10.pdf>
+File: ../../planos/15_PG-10.pdf Graphic file (type pdf)
+<use ../../planos/15_PG-10.pdf>
+File: ../../planos/15_PG-10.pdf Graphic file (type pdf)
+<use ../../planos/15_PG-10.pdf, page 1>
+File: ../../planos/15_PG-10.pdf Graphic file (type pdf)
+<use ../../planos/15_PG-10.pdf, page 1>
+File: ../../planos/15_PG-10.pdf Graphic file (type pdf)
+<use ../../planos/15_PG-10.pdf, page 1>
+File: ../../planos/15_PG-10.pdf Graphic file (type pdf)
+<use ../../planos/15_PG-10.pdf, page 1>
+File: ../../planos/15_PG-10.pdf Graphic file (type pdf)
+<use ../../planos/15_PG-10.pdf, page 1>
+ [158]
+File: ../../planos/16_PG-11.pdf Graphic file (type pdf)
+<use ../../planos/16_PG-11.pdf>
+File: ../../planos/16_PG-11.pdf Graphic file (type pdf)
+<use ../../planos/16_PG-11.pdf>
+File: ../../planos/16_PG-11.pdf Graphic file (type pdf)
+<use ../../planos/16_PG-11.pdf, page 1>
+File: ../../planos/16_PG-11.pdf Graphic file (type pdf)
+<use ../../planos/16_PG-11.pdf, page 1>
+File: ../../planos/16_PG-11.pdf Graphic file (type pdf)
+<use ../../planos/16_PG-11.pdf, page 1>
+File: ../../planos/16_PG-11.pdf Graphic file (type pdf)
+<use ../../planos/16_PG-11.pdf, page 1>
+File: ../../planos/16_PG-11.pdf Graphic file (type pdf)
+<use ../../planos/16_PG-11.pdf, page 1>
+ [159]
+File: ../../planos/17_BR-00.pdf Graphic file (type pdf)
+<use ../../planos/17_BR-00.pdf>
+File: ../../planos/17_BR-00.pdf Graphic file (type pdf)
+<use ../../planos/17_BR-00.pdf>
+File: ../../planos/17_BR-00.pdf Graphic file (type pdf)
+<use ../../planos/17_BR-00.pdf, page 1>
+File: ../../planos/17_BR-00.pdf Graphic file (type pdf)
+<use ../../planos/17_BR-00.pdf, page 1>
+File: ../../planos/17_BR-00.pdf Graphic file (type pdf)
+<use ../../planos/17_BR-00.pdf, page 1>
+File: ../../planos/17_BR-00.pdf Graphic file (type pdf)
+<use ../../planos/17_BR-00.pdf, page 1>
+File: ../../planos/17_BR-00.pdf Graphic file (type pdf)
+<use ../../planos/17_BR-00.pdf, page 1>
+ [160]
+File: ../../planos/18_BR-01.pdf Graphic file (type pdf)
+<use ../../planos/18_BR-01.pdf>
+File: ../../planos/18_BR-01.pdf Graphic file (type pdf)
+<use ../../planos/18_BR-01.pdf>
+File: ../../planos/18_BR-01.pdf Graphic file (type pdf)
+<use ../../planos/18_BR-01.pdf, page 1>
+File: ../../planos/18_BR-01.pdf Graphic file (type pdf)
+<use ../../planos/18_BR-01.pdf, page 1>
+File: ../../planos/18_BR-01.pdf Graphic file (type pdf)
+<use ../../planos/18_BR-01.pdf, page 1>
+File: ../../planos/18_BR-01.pdf Graphic file (type pdf)
+<use ../../planos/18_BR-01.pdf, page 1>
+File: ../../planos/18_BR-01.pdf Graphic file (type pdf)
+<use ../../planos/18_BR-01.pdf, page 1>
+ [161]
+File: ../../planos/19_BR-02.pdf Graphic file (type pdf)
+<use ../../planos/19_BR-02.pdf>
+File: ../../planos/19_BR-02.pdf Graphic file (type pdf)
+<use ../../planos/19_BR-02.pdf>
+File: ../../planos/19_BR-02.pdf Graphic file (type pdf)
+<use ../../planos/19_BR-02.pdf, page 1>
+File: ../../planos/19_BR-02.pdf Graphic file (type pdf)
+<use ../../planos/19_BR-02.pdf, page 1>
+File: ../../planos/19_BR-02.pdf Graphic file (type pdf)
+<use ../../planos/19_BR-02.pdf, page 1>
+File: ../../planos/19_BR-02.pdf Graphic file (type pdf)
+<use ../../planos/19_BR-02.pdf, page 1>
+File: ../../planos/19_BR-02.pdf Graphic file (type pdf)
+<use ../../planos/19_BR-02.pdf, page 1>
+
+[162]
+File: ../../planos/20_BR-03.pdf Graphic file (type pdf)
+<use ../../planos/20_BR-03.pdf>
+File: ../../planos/20_BR-03.pdf Graphic file (type pdf)
+<use ../../planos/20_BR-03.pdf>
+File: ../../planos/20_BR-03.pdf Graphic file (type pdf)
+<use ../../planos/20_BR-03.pdf, page 1>
+File: ../../planos/20_BR-03.pdf Graphic file (type pdf)
+<use ../../planos/20_BR-03.pdf, page 1>
+File: ../../planos/20_BR-03.pdf Graphic file (type pdf)
+<use ../../planos/20_BR-03.pdf, page 1>
+File: ../../planos/20_BR-03.pdf Graphic file (type pdf)
+<use ../../planos/20_BR-03.pdf, page 1>
+File: ../../planos/20_BR-03.pdf Graphic file (type pdf)
+<use ../../planos/20_BR-03.pdf, page 1>
+ [163]
+File: ../../planos/21_BR-04.pdf Graphic file (type pdf)
+<use ../../planos/21_BR-04.pdf>
+File: ../../planos/21_BR-04.pdf Graphic file (type pdf)
+<use ../../planos/21_BR-04.pdf>
+File: ../../planos/21_BR-04.pdf Graphic file (type pdf)
+<use ../../planos/21_BR-04.pdf, page 1>
+File: ../../planos/21_BR-04.pdf Graphic file (type pdf)
+<use ../../planos/21_BR-04.pdf, page 1>
+File: ../../planos/21_BR-04.pdf Graphic file (type pdf)
+<use ../../planos/21_BR-04.pdf, page 1>
+File: ../../planos/21_BR-04.pdf Graphic file (type pdf)
+<use ../../planos/21_BR-04.pdf, page 1>
+File: ../../planos/21_BR-04.pdf Graphic file (type pdf)
+<use ../../planos/21_BR-04.pdf, page 1>
+ [164]
+File: ../../planos/22_BM-01.pdf Graphic file (type pdf)
+<use ../../planos/22_BM-01.pdf>
+File: ../../planos/22_BM-01.pdf Graphic file (type pdf)
+<use ../../planos/22_BM-01.pdf>
+File: ../../planos/22_BM-01.pdf Graphic file (type pdf)
+<use ../../planos/22_BM-01.pdf, page 1>
+File: ../../planos/22_BM-01.pdf Graphic file (type pdf)
+<use ../../planos/22_BM-01.pdf, page 1>
+File: ../../planos/22_BM-01.pdf Graphic file (type pdf)
+<use ../../planos/22_BM-01.pdf, page 1>
+File: ../../planos/22_BM-01.pdf Graphic file (type pdf)
+<use ../../planos/22_BM-01.pdf, page 1>
+File: ../../planos/22_BM-01.pdf Graphic file (type pdf)
+<use ../../planos/22_BM-01.pdf, page 1>
+ [165]
+File: ../../planos/23_Z-10.pdf Graphic file (type pdf)
+<use ../../planos/23_Z-10.pdf>
+File: ../../planos/23_Z-10.pdf Graphic file (type pdf)
+<use ../../planos/23_Z-10.pdf>
+File: ../../planos/23_Z-10.pdf Graphic file (type pdf)
+<use ../../planos/23_Z-10.pdf, page 1>
+File: ../../planos/23_Z-10.pdf Graphic file (type pdf)
+<use ../../planos/23_Z-10.pdf, page 1>
+File: ../../planos/23_Z-10.pdf Graphic file (type pdf)
+<use ../../planos/23_Z-10.pdf, page 1>
+File: ../../planos/23_Z-10.pdf Graphic file (type pdf)
+<use ../../planos/23_Z-10.pdf, page 1>
+File: ../../planos/23_Z-10.pdf Graphic file (type pdf)
+<use ../../planos/23_Z-10.pdf, page 1>
+ [166]
+File: ../../planos/24_GR-00.pdf Graphic file (type pdf)
+<use ../../planos/24_GR-00.pdf>
+File: ../../planos/24_GR-00.pdf Graphic file (type pdf)
+<use ../../planos/24_GR-00.pdf>
+File: ../../planos/24_GR-00.pdf Graphic file (type pdf)
+<use ../../planos/24_GR-00.pdf, page 1>
+File: ../../planos/24_GR-00.pdf Graphic file (type pdf)
+<use ../../planos/24_GR-00.pdf, page 1>
+File: ../../planos/24_GR-00.pdf Graphic file (type pdf)
+<use ../../planos/24_GR-00.pdf, page 1>
+File: ../../planos/24_GR-00.pdf Graphic file (type pdf)
+<use ../../planos/24_GR-00.pdf, page 1>
+File: ../../planos/24_GR-00.pdf Graphic file (type pdf)
+<use ../../planos/24_GR-00.pdf, page 1>
+ [167]
+File: ../../planos/25_GR-01.pdf Graphic file (type pdf)
+<use ../../planos/25_GR-01.pdf>
+File: ../../planos/25_GR-01.pdf Graphic file (type pdf)
+<use ../../planos/25_GR-01.pdf>
+File: ../../planos/25_GR-01.pdf Graphic file (type pdf)
+<use ../../planos/25_GR-01.pdf, page 1>
+File: ../../planos/25_GR-01.pdf Graphic file (type pdf)
+<use ../../planos/25_GR-01.pdf, page 1>
+File: ../../planos/25_GR-01.pdf Graphic file (type pdf)
+<use ../../planos/25_GR-01.pdf, page 1>
+File: ../../planos/25_GR-01.pdf Graphic file (type pdf)
+<use ../../planos/25_GR-01.pdf, page 1>
+File: ../../planos/25_GR-01.pdf Graphic file (type pdf)
+<use ../../planos/25_GR-01.pdf, page 1>
+ [168]
+File: ../../planos/26_GR-02.pdf Graphic file (type pdf)
+<use ../../planos/26_GR-02.pdf>
+File: ../../planos/26_GR-02.pdf Graphic file (type pdf)
+<use ../../planos/26_GR-02.pdf>
+File: ../../planos/26_GR-02.pdf Graphic file (type pdf)
+<use ../../planos/26_GR-02.pdf, page 1>
+File: ../../planos/26_GR-02.pdf Graphic file (type pdf)
+<use ../../planos/26_GR-02.pdf, page 1>
+File: ../../planos/26_GR-02.pdf Graphic file (type pdf)
+<use ../../planos/26_GR-02.pdf, page 1>
+File: ../../planos/26_GR-02.pdf Graphic file (type pdf)
+<use ../../planos/26_GR-02.pdf, page 1>
+File: ../../planos/26_GR-02.pdf Graphic file (type pdf)
+<use ../../planos/26_GR-02.pdf, page 1>
+ [169]
+File: ../../planos/27_GR-03.pdf Graphic file (type pdf)
+<use ../../planos/27_GR-03.pdf>
+File: ../../planos/27_GR-03.pdf Graphic file (type pdf)
+<use ../../planos/27_GR-03.pdf>
+File: ../../planos/27_GR-03.pdf Graphic file (type pdf)
+<use ../../planos/27_GR-03.pdf, page 1>
+File: ../../planos/27_GR-03.pdf Graphic file (type pdf)
+<use ../../planos/27_GR-03.pdf, page 1>
+File: ../../planos/27_GR-03.pdf Graphic file (type pdf)
+<use ../../planos/27_GR-03.pdf, page 1>
+File: ../../planos/27_GR-03.pdf Graphic file (type pdf)
+<use ../../planos/27_GR-03.pdf, page 1>
+File: ../../planos/27_GR-03.pdf Graphic file (type pdf)
+<use ../../planos/27_GR-03.pdf, page 1>
+ [170]
+File: ../../planos/28_GR-04.pdf Graphic file (type pdf)
+<use ../../planos/28_GR-04.pdf>
+File: ../../planos/28_GR-04.pdf Graphic file (type pdf)
+<use ../../planos/28_GR-04.pdf>
+File: ../../planos/28_GR-04.pdf Graphic file (type pdf)
+<use ../../planos/28_GR-04.pdf, page 1>
+File: ../../planos/28_GR-04.pdf Graphic file (type pdf)
+<use ../../planos/28_GR-04.pdf, page 1>
+File: ../../planos/28_GR-04.pdf Graphic file (type pdf)
+<use ../../planos/28_GR-04.pdf, page 1>
+File: ../../planos/28_GR-04.pdf Graphic file (type pdf)
+<use ../../planos/28_GR-04.pdf, page 1>
+File: ../../planos/28_GR-04.pdf Graphic file (type pdf)
+<use ../../planos/28_GR-04.pdf, page 1>
+ [171]
+File: ../../planos/29_GR-05.pdf Graphic file (type pdf)
+<use ../../planos/29_GR-05.pdf>
+File: ../../planos/29_GR-05.pdf Graphic file (type pdf)
+<use ../../planos/29_GR-05.pdf>
+File: ../../planos/29_GR-05.pdf Graphic file (type pdf)
+<use ../../planos/29_GR-05.pdf, page 1>
+File: ../../planos/29_GR-05.pdf Graphic file (type pdf)
+<use ../../planos/29_GR-05.pdf, page 1>
+File: ../../planos/29_GR-05.pdf Graphic file (type pdf)
+<use ../../planos/29_GR-05.pdf, page 1>
+File: ../../planos/29_GR-05.pdf Graphic file (type pdf)
+<use ../../planos/29_GR-05.pdf, page 1>
+File: ../../planos/29_GR-05.pdf Graphic file (type pdf)
+<use ../../planos/29_GR-05.pdf, page 1>
+ [172]
+File: ../../planos/30_GR-06.pdf Graphic file (type pdf)
+<use ../../planos/30_GR-06.pdf>
+File: ../../planos/30_GR-06.pdf Graphic file (type pdf)
+<use ../../planos/30_GR-06.pdf>
+File: ../../planos/30_GR-06.pdf Graphic file (type pdf)
+<use ../../planos/30_GR-06.pdf, page 1>
+File: ../../planos/30_GR-06.pdf Graphic file (type pdf)
+<use ../../planos/30_GR-06.pdf, page 1>
+File: ../../planos/30_GR-06.pdf Graphic file (type pdf)
+<use ../../planos/30_GR-06.pdf, page 1>
+File: ../../planos/30_GR-06.pdf Graphic file (type pdf)
+<use ../../planos/30_GR-06.pdf, page 1>
+File: ../../planos/30_GR-06.pdf Graphic file (type pdf)
+<use ../../planos/30_GR-06.pdf, page 1>
+ [173]
+File: ../../planos/31_GR-07.pdf Graphic file (type pdf)
+<use ../../planos/31_GR-07.pdf>
+File: ../../planos/31_GR-07.pdf Graphic file (type pdf)
+<use ../../planos/31_GR-07.pdf>
+File: ../../planos/31_GR-07.pdf Graphic file (type pdf)
+<use ../../planos/31_GR-07.pdf, page 1>
+File: ../../planos/31_GR-07.pdf Graphic file (type pdf)
+<use ../../planos/31_GR-07.pdf, page 1>
+File: ../../planos/31_GR-07.pdf Graphic file (type pdf)
+<use ../../planos/31_GR-07.pdf, page 1>
+File: ../../planos/31_GR-07.pdf Graphic file (type pdf)
+<use ../../planos/31_GR-07.pdf, page 1>
+File: ../../planos/31_GR-07.pdf Graphic file (type pdf)
+<use ../../planos/31_GR-07.pdf, page 1>
+
+[174]
+File: ../../planos/32_GR-08.pdf Graphic file (type pdf)
+<use ../../planos/32_GR-08.pdf>
+File: ../../planos/32_GR-08.pdf Graphic file (type pdf)
+<use ../../planos/32_GR-08.pdf>
+File: ../../planos/32_GR-08.pdf Graphic file (type pdf)
+<use ../../planos/32_GR-08.pdf, page 1>
+File: ../../planos/32_GR-08.pdf Graphic file (type pdf)
+<use ../../planos/32_GR-08.pdf, page 1>
+File: ../../planos/32_GR-08.pdf Graphic file (type pdf)
+<use ../../planos/32_GR-08.pdf, page 1>
+File: ../../planos/32_GR-08.pdf Graphic file (type pdf)
+<use ../../planos/32_GR-08.pdf, page 1>
+File: ../../planos/32_GR-08.pdf Graphic file (type pdf)
+<use ../../planos/32_GR-08.pdf, page 1>
+ [175]
+File: ../../planos/33_GR-09.pdf Graphic file (type pdf)
+<use ../../planos/33_GR-09.pdf>
+File: ../../planos/33_GR-09.pdf Graphic file (type pdf)
+<use ../../planos/33_GR-09.pdf>
+File: ../../planos/33_GR-09.pdf Graphic file (type pdf)
+<use ../../planos/33_GR-09.pdf, page 1>
+File: ../../planos/33_GR-09.pdf Graphic file (type pdf)
+<use ../../planos/33_GR-09.pdf, page 1>
+File: ../../planos/33_GR-09.pdf Graphic file (type pdf)
+<use ../../planos/33_GR-09.pdf, page 1>
+File: ../../planos/33_GR-09.pdf Graphic file (type pdf)
+<use ../../planos/33_GR-09.pdf, page 1>
+File: ../../planos/33_GR-09.pdf Graphic file (type pdf)
+<use ../../planos/33_GR-09.pdf, page 1>
+ [176]
+File: ../../planos/34_GR-10.pdf Graphic file (type pdf)
+<use ../../planos/34_GR-10.pdf>
+File: ../../planos/34_GR-10.pdf Graphic file (type pdf)
+<use ../../planos/34_GR-10.pdf>
+File: ../../planos/34_GR-10.pdf Graphic file (type pdf)
+<use ../../planos/34_GR-10.pdf, page 1>
+File: ../../planos/34_GR-10.pdf Graphic file (type pdf)
+<use ../../planos/34_GR-10.pdf, page 1>
+File: ../../planos/34_GR-10.pdf Graphic file (type pdf)
+<use ../../planos/34_GR-10.pdf, page 1>
+File: ../../planos/34_GR-10.pdf Graphic file (type pdf)
+<use ../../planos/34_GR-10.pdf, page 1>
+File: ../../planos/34_GR-10.pdf Graphic file (type pdf)
+<use ../../planos/34_GR-10.pdf, page 1>
+ [177]
+File: ../../planos/35_GR-11.pdf Graphic file (type pdf)
+<use ../../planos/35_GR-11.pdf>
+File: ../../planos/35_GR-11.pdf Graphic file (type pdf)
+<use ../../planos/35_GR-11.pdf>
+File: ../../planos/35_GR-11.pdf Graphic file (type pdf)
+<use ../../planos/35_GR-11.pdf, page 1>
+File: ../../planos/35_GR-11.pdf Graphic file (type pdf)
+<use ../../planos/35_GR-11.pdf, page 1>
+File: ../../planos/35_GR-11.pdf Graphic file (type pdf)
+<use ../../planos/35_GR-11.pdf, page 1>
+File: ../../planos/35_GR-11.pdf Graphic file (type pdf)
+<use ../../planos/35_GR-11.pdf, page 1>
+File: ../../planos/35_GR-11.pdf Graphic file (type pdf)
+<use ../../planos/35_GR-11.pdf, page 1>
+ [178]
+File: ../../planos/36_GR-12.pdf Graphic file (type pdf)
+<use ../../planos/36_GR-12.pdf>
+File: ../../planos/36_GR-12.pdf Graphic file (type pdf)
+<use ../../planos/36_GR-12.pdf>
+File: ../../planos/36_GR-12.pdf Graphic file (type pdf)
+<use ../../planos/36_GR-12.pdf, page 1>
+File: ../../planos/36_GR-12.pdf Graphic file (type pdf)
+<use ../../planos/36_GR-12.pdf, page 1>
+File: ../../planos/36_GR-12.pdf Graphic file (type pdf)
+<use ../../planos/36_GR-12.pdf, page 1>
+File: ../../planos/36_GR-12.pdf Graphic file (type pdf)
+<use ../../planos/36_GR-12.pdf, page 1>
+File: ../../planos/36_GR-12.pdf Graphic file (type pdf)
+<use ../../planos/36_GR-12.pdf, page 1>
+ [179]
+File: ../../planos/37_GR-13.pdf Graphic file (type pdf)
+<use ../../planos/37_GR-13.pdf>
+File: ../../planos/37_GR-13.pdf Graphic file (type pdf)
+<use ../../planos/37_GR-13.pdf>
+File: ../../planos/37_GR-13.pdf Graphic file (type pdf)
+<use ../../planos/37_GR-13.pdf, page 1>
+File: ../../planos/37_GR-13.pdf Graphic file (type pdf)
+<use ../../planos/37_GR-13.pdf, page 1>
+File: ../../planos/37_GR-13.pdf Graphic file (type pdf)
+<use ../../planos/37_GR-13.pdf, page 1>
+File: ../../planos/37_GR-13.pdf Graphic file (type pdf)
+<use ../../planos/37_GR-13.pdf, page 1>
+File: ../../planos/37_GR-13.pdf Graphic file (type pdf)
+<use ../../planos/37_GR-13.pdf, page 1>
+ [180]
+File: ../../planos/38_GR-14.pdf Graphic file (type pdf)
+<use ../../planos/38_GR-14.pdf>
+File: ../../planos/38_GR-14.pdf Graphic file (type pdf)
+<use ../../planos/38_GR-14.pdf>
+File: ../../planos/38_GR-14.pdf Graphic file (type pdf)
+<use ../../planos/38_GR-14.pdf, page 1>
+File: ../../planos/38_GR-14.pdf Graphic file (type pdf)
+<use ../../planos/38_GR-14.pdf, page 1>
+File: ../../planos/38_GR-14.pdf Graphic file (type pdf)
+<use ../../planos/38_GR-14.pdf, page 1>
+File: ../../planos/38_GR-14.pdf Graphic file (type pdf)
+<use ../../planos/38_GR-14.pdf, page 1>
+File: ../../planos/38_GR-14.pdf Graphic file (type pdf)
+<use ../../planos/38_GR-14.pdf, page 1>
+ [181]
+File: ../../planos/39_GR-15.pdf Graphic file (type pdf)
+<use ../../planos/39_GR-15.pdf>
+File: ../../planos/39_GR-15.pdf Graphic file (type pdf)
+<use ../../planos/39_GR-15.pdf>
+File: ../../planos/39_GR-15.pdf Graphic file (type pdf)
+<use ../../planos/39_GR-15.pdf, page 1>
+File: ../../planos/39_GR-15.pdf Graphic file (type pdf)
+<use ../../planos/39_GR-15.pdf, page 1>
+File: ../../planos/39_GR-15.pdf Graphic file (type pdf)
+<use ../../planos/39_GR-15.pdf, page 1>
+File: ../../planos/39_GR-15.pdf Graphic file (type pdf)
+<use ../../planos/39_GR-15.pdf, page 1>
+File: ../../planos/39_GR-15.pdf Graphic file (type pdf)
+<use ../../planos/39_GR-15.pdf, page 1>
+ [182])) (informe.aux
+LaTeX Info: Redefining \. on input line 21.
+LaTeX Info: Redefining \% on input line 21.
+)
+Package rerunfilecheck Info: File `informe.out' has not changed.
+(rerunfilecheck)             Checksum: DBE3E362360FDAD7ACBD24CE5F9587AE;26363.
+ )
+Output written on informe.xdv (183 pages, 2823784 bytes).

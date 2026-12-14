@@ -1,0 +1,85 @@
+\section{Etapa 3: Juntas atornilladas D1 y D2}
+\textbf{Objetivo.} Desarrollar los incisos a) a l) de la Guía N.º~3 y fijar una precarga que soporte los momentos. Unidades: kgf y mm.
+
+@INICIO3@
+\begin{hip}\begin{itemize}
+\item \textbf{Agarre D1:} $L=L_4+L_3+L_{ar}=25+15+2=42\mm$. \textbf{Agarre D2:} la cabeza Allen va embutida (Guía N.º~3, p.~3), por lo que agarra $L_b=L_1-k=17-10=7\mm$ y no los 17 mm: $L=7+13+2=22\mm$.
+\item Arandela y placas del mismo módulo, por lo que alcanzan dos conos iguales de altura $t_x=L/2$ (Clase 7, p.~10).
+\item La columna R01 tiene pasos D1 sin cajeado. En D2 el cajeado de 10 mm corresponde a la brida de la caja planetaria de 17 mm.
+
+\item La Tabla 8-16 llega a la clase 10.9; para 12.9 se usa su valor más alto ($K_f=3{,}0$ rosca laminada; $2{,}3$ filete).
+\item Como el dibujo de D1 no muestra tuerca, se asume rosca en la placa de fundación al final del agarre. A confirmar con la cátedra.
+\end{itemize}\end{hip}
+\fig{f31_juntas}{1.0}{Esquema de las juntas, con medidas en mm, y conos de presión.}
+
+\subsection{Cargas sobre cada tornillo}
+El reparto elástico se deduce por equilibrio de un grupo simétrico de seis fijaciones de igual rigidez. Con tracción positiva, $\sum W_i=-F_z$, $\sum y_i W_i=M_x$ y $-\sum x_i W_i=M_y$. Por simetría, $\sum x_i^2=\sum y_i^2=N_bR^2/2$ y $\sum x_i=\sum y_i=\sum x_iy_i=0$. El procedimiento de cargas en grupos de fijaciones de NASA RP-1228 se aplica a esta geometría en \fr{2.9} y \fr{2.10}.
+
+En D1 se traslada $\vec F_R$ <<hD1|0>> mm desde D2. Resultan $(M_x,M_y)=(<<MD1x|2>>,<<MD1y|2>>)\Nm$ en D1 y $(<<Mvx|2>>,<<Mvy|2>>)\Nm$ en D2. La misma fuerza entra como corte $\vec F_R/N_b$. En el FEM de conjunto se aplica una vez en el plano superior. La rigidez de la unión fija qué parte de $W_i$ aumenta la tensión del tornillo y qué parte descarga el apriete de las placas.
+
+\begin{table}[H]\centering\caption{Cargas por posición. $W>0$ equivale a separación y $W<0$ a compresión.}\begin{tabular}{rrrrr}\toprule
+Perno & $W_{D1}$ [N] & $|\vec V_{D1}|$ [N] & $W_{D2}$ [N] & $|\vec V_{D2}|$ [N]\\\midrule
+1 & <<D1_1_w|1>> & <<D1_1_v|1>> & <<D2_1_w|1>> & <<D2_1_v|1>>\\
+2 & <<D1_2_w|1>> & <<D1_2_v|1>> & <<D2_2_w|1>> & <<D2_2_v|1>>\\
+3 & <<D1_3_w|1>> & <<D1_3_v|1>> & <<D2_3_w|1>> & <<D2_3_v|1>>\\
+4 & <<D1_4_w|1>> & <<D1_4_v|1>> & <<D2_4_w|1>> & <<D2_4_v|1>>\\
+5 & <<D1_5_w|1>> & <<D1_5_v|1>> & <<D2_5_w|1>> & <<D2_5_v|1>>\\
+6 & <<D1_6_w|1>> & <<D1_6_v|1>> & <<D2_6_w|1>> & <<D2_6_v|1>>\\
+\bottomrule\end{tabular}\end{table}
+\[W_{D1,\max}\text{\nm{3.11}}=<<jWj1|3>>\kgf\qquad W_{D2,\max}=<<jWj2|3>>\kgf\]
+
+\subsection{Geometría de la rosca}
+@F3.1@
+\[d_m\text{\nm{3.1}}=10-\tfrac{3\sqrt3}{8}\cdot1{,}5=<<dm|4>>\mm\qquad\psi\text{\nm{3.2}}=\arctan\frac{1{,}5}{\pi\cdot<<dm|4>>}=<<phhg|3>>^\circ=<<phh|5>>\si{rad}\]
+@F3.13@
+$0{,}15/\cos30^\circ=<<irrev|4>>>\tan\psi=<<tanphi|4>>$: el tornillo es irreversible y no se afloja solo.
+
+\subsection{a) Rigideces}
+@F3.2@
+Datos: $E_{pl}=19\,500\si{kgf/mm^2}$\dt{3.7}, $d_e=10\mm$, $\alpha_k$\nm{3.4}$=30^\circ$ (Clase 7, p.~7), $S=17$ y $16\mm$\dt{3.12}.
+\begin{align*}\text{D1: }K_x&=\frac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\frac{(2\cdot21\tan30^\circ+17-10)(17+10)}{(2\cdot21\tan30^\circ+17+10)(17-10)}\right]}=<<jKc1|0>>\si{kgf/mm}&K_P&=<<jKP1|0>>\si{kgf/mm}\\
+\text{D2: }K_x&=\frac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\frac{(2\cdot11\tan30^\circ+16-10)(16+10)}{(2\cdot11\tan30^\circ+16+10)(16-10)}\right]}=<<jKc2|0>>\si{kgf/mm}&K_P&=<<jKP2|0>>\si{kgf/mm}\end{align*}
+@F3.3@
+Datos: $A_T=58\si{mm^2}$\dt{3.15}; $E_T=20\,500$ (12.9)\dt{3.8} y $19\,500\si{kgf/mm^2}$ (8.8)\dt{3.7}.
+\begin{align*}\text{D1: }K_T&=\frac{58\cdot20\,500}{42}=<<jKT1|0>>&K_S&=<<jKT1|0>>+<<jKP1|0>>=<<jKS1|0>>\si{kgf/mm}\\\text{D2: }K_T&=\frac{58\cdot19\,500}{22}=<<jKT2|0>>&K_S&=<<jKT2|0>>+<<jKP2|0>>=<<jKS2|0>>\si{kgf/mm}\end{align*}
+
+\subsection{b) y c) Precarga mínima por $W$ y reparto}
+@F3.4@
+Dato: $x=0{,}3$ (fijación mecánica; Clase 7, p.~13).
+\begin{align*}\text{D1: }r&=\tfrac{<<jKT1|0>>}{<<jKP1|0>>}=<<jr1|4>>&P_i&=<<jWj1|3>>\left(0{,}3+\tfrac{1}{1{+}<<jr1|4>>}\right)=<<jPi1|3>>\kgf&W_T&=<<jWT1|3>>&W_P&=<<jWP1|3>>\\
+\text{D2: }r&=\tfrac{<<jKT2|0>>}{<<jKP2|0>>}=<<jr2|4>>&P_i&=<<jWj2|3>>\left(0{,}3+\tfrac{1}{1{+}<<jr2|4>>}\right)=<<jPi2|3>>\kgf&W_T&=<<jWT2|3>>&W_P&=<<jWP2|3>>\end{align*}
+
+\subsection{Ajuste de la precarga por los momentos}
+Clase 7, pp.~12--13, da $P_i=W(x+1/(1+r))$, con $x=0{,}3$, $r=K_T/K_P$ y $W_P=W/(1+r)$. Cada término del reparto tiene unidades de fuerza. Con $C=K_T/(K_T+K_P)$, se usa como cota conservadora de compresión residual $P_a-(1-C)\max(W_i,0)$. La condición local compara $\mu$ por esa compresión con el corte del mismo perno.
+@F3.7@
+\begin{align*}P_{req,D1}\text{\nm{3.12}}&=<<jPr1|1>>\kgf\quad\text{(perno <<jiper1|0>>)}\\
+P_{req,D2}&=<<jPr2|1>>\kgf\quad\text{(perno <<jiper2|0>>)}\end{align*}
+Se adopta $P_a=500\kgf$ por tornillo (4\,903 N) y $\mu=0{,}15$. Los factores de deslizamiento son <<jnfr1|2>> (D1) y <<jnfr2|2>> (D2). Para cualquier orientación de este mismo estado respecto de los pernos, la cota que combina los máximos de corte y separación es <<jPenv1|1>> kgf en D1 y <<jPenv2|1>> kgf en D2. Se mantienen como supuestos el contacto sin apertura apreciable, el rozamiento y el control de precarga en montaje. Para un estudio de contacto, aplicar primero la precarga y luego el estado de cargas de la Etapa 1.
+
+\fig{f32_diagrama}{1.0}{Diagrama carga--deformación de las dos juntas con la precarga adoptada.}
+
+\subsection{d) a h) Deformaciones, rozamiento y momentos de apriete}
+@F3.5@
+@F3.6@
+@F3.8@
+\[\frac{\cos30^\circ\operatorname{sen}<<phhg|2>>^\circ+0{,}15\cos<<phhg|2>>^\circ}{\cos30^\circ\cos<<phhg|2>>^\circ-0{,}15\operatorname{sen}<<phhg|2>>^\circ}=<<kap|4>>\qquad M_{t(AP)}(P_a)=\frac{500\cdot<<dm|4>>}{2}\cdot<<kap|4>>=<<jMapa1|1>>\si{kgf\,mm}\]
+@F3.9@
+\[\text{D1: }M_{t(C)}=0{,}15\cdot500\cdot\frac{2}{3}\cdot\frac{8{,}5^3-5^3}{8{,}5^2-5^2}=0{,}15\cdot500\cdot<<jrmc1|3>>=<<jMtca1|1>>\si{kgf\,mm}\quad M_{t(T)}=<<jMtta1|1>>\si{kgf\,mm}=\mathbf{<<jMttNa1|2>>}\Nm\]
+\[\text{D2: }M_{t(C)}=0{,}15\cdot500\cdot\frac{2}{3}\cdot\frac{8^3-5^3}{8^2-5^2}=0{,}15\cdot500\cdot<<jrmc2|3>>=<<jMtca2|1>>\si{kgf\,mm}\quad M_{t(T)}=<<jMtta2|1>>\si{kgf\,mm}=\mathbf{<<jMttNa2|2>>}\Nm\]
+
+\subsection{i) a l) Fatiga y coeficientes de seguridad}
+@F3.10@
+Datos: $K_b=1$ y $K_c=0{,}85$ (axial), $K_d=1{,}020$ a 100~°C\dt{3.5} (Tabla 6-4), $K_e=0{,}753$ para 99,9\,\%; $\sigma_r=<<jsr1|1>>$\dt{3.9} y $<<jsr2|1>>\si{kgf/mm^2}$\dt{3.10}.
+\begin{align*}\text{D1: }K_a&=4{,}51\cdot1220^{-0{,}265}=<<jKa1|4>>&\sigma'_e&=<<jsep1|2>>&\sigma_e&=<<jKa1|4>>\cdot1\cdot0{,}85\cdot1{,}020\cdot0{,}753\cdot<<jsep1|2>>=<<jse1|2>>\si{kgf/mm^2}\\\text{D2: }K_a&=4{,}51\cdot800^{-0{,}265}=<<jKa2|4>>&\sigma'_e&=<<jsep2|2>>&\sigma_e&=<<jse2|2>>\si{kgf/mm^2}\end{align*}
+@F3.11@
+@F3.12@
+@F3.14@
+Desarrollo para D1, rosca ($K_f=3{,}0$\dt{3.14}) con $P_a$:
+\begin{align*}\sigma_a&=\frac{<<jWT1|3>>}{2\cdot58}=<<jsgaa1|4>>\si{kgf/mm^2}&\sigma_m&=\frac{500+<<jWT1|3>>/2}{58}=<<jsgma1|3>>\si{kgf/mm^2}\\
+\sigma_{a(adm)}&=<<jsaara1|2>>\si{kgf/mm^2}&\sigma_{m(adm)}&=<<jsmara1|2>>\si{kgf/mm^2}\\
+\sigma_{adm}&=<<jsadra1|2>>\si{kgf/mm^2}&n_{fat}&=\frac{<<jsadra1|2>>}{<<jsgaa1|4>>+<<jsgma1|3>>}=<<jnfkra1|2>>\\
+n_{est}&=\frac{<<jSp1|1>>\cdot58}{<<jPTa1|1>>}=<<jnea1|2>>\end{align*}
+
+\begin{table}[H]\centering\caption{Resultados de las juntas con la precarga mínima y con la adoptada.}\begin{tabular}{llrrrr}\toprule&&\multicolumn{2}{c}{D1 (12.9)}&\multicolumn{2}{c}{D2 (8.8)}\\\cmidrule(lr){3-4}\cmidrule(lr){5-6}Magnitud&Unidad&$P_i$&$P_a$&$P_i$&$P_a$\\\midrule
+Precarga&kgf&$<<jPi1|2>>$&$500$&$<<jPi2|2>>$&$500$\\$P_T$&kgf&$<<jPTi1|2>>$&$<<jPTa1|2>>$&$<<jPTi2|2>>$&$<<jPTa2|2>>$\\$P_P$&kgf&$<<jPPi1|2>>$&$<<jPPa1|2>>$&$<<jPPi2|2>>$&$<<jPPa2|2>>$\\$W_s$&kgf&$<<jWsi1|2>>$&$<<jWsa1|2>>$&$<<jWsi2|2>>$&$<<jWsa2|2>>$\\$\delta_T$&µm&$<<jdTi1|3*1000>>$&$<<jdTa1|3*1000>>$&$<<jdTi2|3*1000>>$&$<<jdTa2|3*1000>>$\\$\delta_P$&µm&$<<jdPi1|3*1000>>$&$<<jdPa1|3*1000>>$&$<<jdPi2|3*1000>>$&$<<jdPa2|3*1000>>$\\$\delta$&µm&$<<jdl1|3*1000>>$&$<<jdl1|3*1000>>$&$<<jdl2|3*1000>>$&$<<jdl2|3*1000>>$\\$\delta_S$&µm&$<<jdSi1|3*1000>>$&$<<jdSa1|3*1000>>$&$<<jdSi2|3*1000>>$&$<<jdSa2|3*1000>>$\\$F_{r(i)}$&kgf&$<<jFri1|2>>$&$<<jFra1|2>>$&$<<jFri2|2>>$&$<<jFra2|2>>$\\$F_{r(P)}$&kgf&$<<jFrPi1|2>>$&$<<jFrPa1|2>>$&$<<jFrPi2|2>>$&$<<jFrPa2|2>>$\\$M_{r(i)}$&kgf·mm&$<<jMri1|0>>$&$<<jMra1|0>>$&$<<jMri2|0>>$&$<<jMra2|0>>$\\$M_{t(AP)}$&kgf·mm&$<<jMapi1|1>>$&$<<jMapa1|1>>$&$<<jMapi2|1>>$&$<<jMapa2|1>>$\\$M_{t(C)}$&kgf·mm&$<<jMtci1|1>>$&$<<jMtca1|1>>$&$<<jMtci2|1>>$&$<<jMtca2|1>>$\\$M_{t(T)}$&kgf·mm&$<<jMtti1|1>>$&$<<jMtta1|1>>$&$<<jMtti2|1>>$&$<<jMtta2|1>>$\\$\sigma_{adm}$ rosca&kgf/mm$^2$&$<<jsadri1|2>>$&$<<jsadra1|2>>$&$<<jsadri2|2>>$&$<<jsadra2|2>>$\\$\sigma_{adm}$ filete&kgf/mm$^2$&$<<jsadci1|2>>$&$<<jsadca1|2>>$&$<<jsadci2|2>>$&$<<jsadca2|2>>$\\\textbf{$n_{est}$}&--&$<<jnei1|1>>$&$\mathbf{<<jnea1|2>>}$&$<<jnei2|1>>$&$\mathbf{<<jnea2|2>>}$\\\textbf{$n_{fat}$ rosca}&--&$<<jnfkri1|1>>$&$\mathbf{<<jnfkra1|2>>}$&$<<jnfkri2|1>>$&$\mathbf{<<jnfkra2|2>>}$\\$n_{fat}$ filete&--&$<<jnfkci1|1>>$&$<<jnfkca1|2>>$&$<<jnfkci2|1>>$&$<<jnfkca2|2>>$\\\bottomrule\end{tabular}\end{table}
+\begin{verif}\textbf{Resultado.} Con $P_a=500\kgf$ y un apriete de unos 10~N·m, ambas juntas transmiten $M_{z,e}$ y $F_R$ por fricción y verifican a estática y fatiga.\end{verif}

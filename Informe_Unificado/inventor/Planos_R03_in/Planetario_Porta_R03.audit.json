@@ -1,0 +1,150 @@
+{
+  "source": "Geometria nativa de Design Accelerator",
+  "sheets": [
+    {
+      "code": "PG-00",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            37.2489999698,
+            101.24899996980002,
+            110.7510000302,
+            174.7510000302
+          ],
+          "reserved_mm": [
+            36.2489999698,
+            95.24899996980002,
+            111.7510000302,
+            175.7510000302
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.3,
+          "bounds_mm": [
+            57.94939998188,
+            66.29999996849817,
+            102.05060001812001,
+            89.70000003150183
+          ],
+          "reserved_mm": [
+            56.94939998188,
+            60.29999996849817,
+            103.05060001812001,
+            90.70000003150183
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.51,
+          "bounds_mm": [
+            187.513979969196,
+            88.79609512069652,
+            262.486020030804,
+            147.20390487930348
+          ],
+          "reserved_mm": [
+            186.513979969196,
+            82.79609512069652,
+            263.486020030804,
+            148.20390487930348
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        }
+      ],
+      "dimensions": 0
+    },
+    {
+      "code": "PG-06",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.68,
+          "bounds_mm": [
+            65.919999932,
+            85.89999993199999,
+            74.080000068,
+            164.100000068
+          ],
+          "reserved_mm": [
+            64.919999932,
+            74.89999993199999,
+            75.080000068,
+            173.100000068
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 12.00000000000001
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-06_Porta_Planetas_R02.ipt"
+        },
+        {
+          "id": "Perno",
+          "scale": 1.05,
+          "bounds_mm": [
+            187.124999895,
+            96.12249988975,
+            202.875000105,
+            151.87750011025
+          ],
+          "reserved_mm": [
+            178.124999895,
+            90.12249988975,
+            203.875000105,
+            160.87750011025
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 53.100000009999995
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-07_Perno_Planeta_R02.ipt"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.4,
+          "bounds_mm": [
+            242.56746200510116,
+            87.08751393471324,
+            267.43253799489884,
+            132.91248606528677
+          ],
+          "reserved_mm": [
+            241.56746200510116,
+            81.08751393471324,
+            268.43253799489884,
+            133.91248606528677
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-06_Porta_Planetas_R02.ipt"
+        }
+      ],
+      "dimensions": 2
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

@@ -1,0 +1,7 @@
+Dim s As Double = Carrera_Apertura
+If s < 0 Or s > 12 Then
+    Carrera_Apertura = Math.Max(0, Math.Min(12, s))
+    s = Carrera_Apertura
+End If
+Parameter("Resorte_compresion", "Carrera_Resorte") = s
+InventorVb.DocumentUpdate()

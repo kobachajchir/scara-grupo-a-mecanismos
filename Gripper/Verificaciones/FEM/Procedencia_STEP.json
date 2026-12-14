@@ -1,0 +1,134 @@
+[
+  {
+    "pieza": "Mordaza_Aluminio_6061",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+    "sha256": "8cb972850dc7ee7dcf07278e89d01d4b1e689356f6cc86fc3526c9bf941999ae",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Verificaciones\\FEM\\Mordaza_Aluminio_6061.step",
+    "volumen_mm3": 82583.49247111529,
+    "volumen_mm3_precision_previa": 82583.49247111529,
+    "precision": "kVeryHigh",
+    "material": "Aluminio 6061",
+    "bbox_mm": [
+      [
+        19.0,
+        -30.0,
+        -21.2389112683
+      ],
+      [
+        55.75,
+        30.0,
+        73.20000000000002
+      ]
+    ]
+  },
+  {
+    "pieza": "Lengueta_Acero",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+    "sha256": "9a9e7c7dbee60bcaa681e9d02a8abf4562af8ea83c442d8d11daa5d5b0611b39",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Verificaciones\\FEM\\Lengueta_Acero.step",
+    "volumen_mm3": 2438.233792881247,
+    "volumen_mm3_precision_previa": 2438.233792881247,
+    "precision": "kVeryHigh",
+    "material": "Acero",
+    "bbox_mm": [
+      [
+        16.323755643259506,
+        -10.0,
+        67.2
+      ],
+      [
+        35.0,
+        10.0,
+        95.20000000000003
+      ]
+    ]
+  },
+  {
+    "pieza": "Soporte_Compacto_6061",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Soporte_Compacto_6061.ipt",
+    "sha256": "adb4a6661e5be69aed53b82e63c6eeffe4f1b4a98a015c7c0ca5164528e97dbf",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Verificaciones\\FEM\\Soporte_Compacto_6061.step",
+    "volumen_mm3": 152160.45199536963,
+    "volumen_mm3_precision_previa": 152160.45199536963,
+    "precision": "kVeryHigh",
+    "material": "Aluminio 6061",
+    "bbox_mm": [
+      [
+        -51.0,
+        -40.0,
+        55.0
+      ],
+      [
+        51.0,
+        40.0,
+        226.20000000000002
+      ]
+    ]
+  },
+  {
+    "pieza": "Arandela_Precarga_Compacta",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_Precarga_Compacta.ipt",
+    "sha256": "902ef61e72601ea128a924b8f2b543f8dc4c6e5298f35560566f1f383a283641",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Verificaciones\\FEM\\Arandela_Precarga_Compacta.step",
+    "volumen_mm3": 11379.099918715005,
+    "volumen_mm3_precision_previa": 11379.099918715005,
+    "precision": "kVeryHigh",
+    "material": "Aluminio 6061",
+    "bbox_mm": [
+      [
+        -35.0,
+        -35.0,
+        7.000000000000001
+      ],
+      [
+        35.0,
+        35.0,
+        10.0
+      ]
+    ]
+  },
+  {
+    "pieza": "Cono_Bloqueo_Compacto",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Bloqueo_Compacto.ipt",
+    "sha256": "94c64c0ee791f2404b51476d5e85cd6e9529b8aae9652cf15521035ada9066e9",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Verificaciones\\FEM\\Cono_Bloqueo_Compacto.step",
+    "volumen_mm3": 23428.569381854315,
+    "volumen_mm3_precision_previa": 23428.569381854315,
+    "precision": "kVeryHigh",
+    "material": "Acero",
+    "bbox_mm": [
+      [
+        -29.0,
+        -29.0,
+        73.2
+      ],
+      [
+        29.0,
+        29.0,
+        102.2
+      ]
+    ]
+  },
+  {
+    "pieza": "Cono_Desbloqueo_Compacto",
+    "fuente": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Desbloqueo_Compacto.ipt",
+    "sha256": "7c3e231571b27611afe18782c8edcbfba72585e193438d51bce20e13ce5b3868",
+    "step": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\gripper\\Verificaciones\\FEM\\Cono_Desbloqueo_Compacto.step",
+    "volumen_mm3": 9546.654173669587,
+    "volumen_mm3_precision_previa": 9546.654173669587,
+    "precision": "kVeryHigh",
+    "material": "Acero",
+    "bbox_mm": [
+      [
+        -21.0,
+        -21.0,
+        73.2
+      ],
+      [
+        21.0,
+        21.0,
+        97.2
+      ]
+    ]
+  }
+]

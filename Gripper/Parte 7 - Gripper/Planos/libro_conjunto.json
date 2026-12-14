@@ -1,0 +1,641 @@
+{
+  "project": "SCARA - Gripper Grupo A",
+  "date": "10/11/2026",
+  "revision": "C",
+  "source": "Inventor 2027 | Revisión compacta | Grupo A",
+  "projection": "Primer diedro",
+  "status": "PRELIMINAR - COMPLETAR TOLERANCIAS",
+  "page": {
+    "format": "A4",
+    "orientation": "portrait",
+    "margin_mm": 10,
+    "footer_mm": 30,
+    "notes_mm": 22
+  },
+  "idw": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Gripper_GrupoA_Conjunto_A4.idw",
+  "pdf": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Gripper_GrupoA_Conjunto_A4.pdf",
+  "sheets": [
+    {
+      "code": "GA-01",
+      "title": "Conjunto - vistas generales",
+      "views": [
+        {
+          "id": "Alzado",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Carga_Tomada.iam",
+          "position_mm": [
+            57,
+            200
+          ],
+          "scale": 0.4,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "Perfil izquierdo",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Carga_Tomada.iam",
+          "position_mm": [
+            147,
+            200
+          ],
+          "scale": 0.4,
+          "eye": [
+            -100,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Planta",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Carga_Tomada.iam",
+          "position_mm": [
+            57,
+            100
+          ],
+          "scale": 0.4,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "position_mm": [
+            118,
+            102
+          ],
+          "text": "Carga Grupo A\nØ87,5 mm / 3 kg\nAltura 63,717 mm"
+        }
+      ],
+      "notes": [
+        "Masa CAD gripper sin carga: 2,800 kg; eje Z + gripper: 3,418 kg.",
+        "Unidades mm; cotas generales asociativas. Resorte de diseño a medida."
+      ]
+    },
+    {
+      "code": "GA-02",
+      "title": "Ensamble completo - isométrica",
+      "views": [
+        {
+          "id": "Ensamble completo",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Carga_Tomada.iam",
+          "position_mm": [
+            105,
+            175
+          ],
+          "scale": 0.5,
+          "eye": [
+            42,
+            -55,
+            30
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "style": 32259
+        }
+      ],
+      "annotations": [
+        {
+          "position_mm": [
+            23,
+            91
+          ],
+          "text": "Cierre por resorte; apertura por tracción neumática.\nAEVUZ-50-25; regulación adoptada 7 bar.\nRacor G1/8 y tubo PU 6 × 4 mm."
+        }
+      ],
+      "notes": [
+        "Cuerpo y dedos: Al 6061-T6; zapatas, lengüetas y conos: acero.",
+        "Carga de 3 kg representada únicamente para mostrar el agarre."
+      ]
+    },
+    {
+      "code": "GA-03",
+      "title": "Mecanismo - corte A-A",
+      "views": [
+        {
+          "id": "Alzado",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Carga_Tomada.iam",
+          "position_mm": [
+            57,
+            177
+          ],
+          "scale": 0.4,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "Corte A-A",
+          "section_of": "Alzado",
+          "section_name": "A",
+          "position_mm": [
+            147,
+            177
+          ],
+          "scale": 0.4
+        }
+      ],
+      "annotations": [
+        {
+          "position_mm": [
+            22,
+            97
+          ],
+          "text": "β = 12°\nCarrera axial útil: 6 mm\nApertura por lado: 1,275 mm"
+        }
+      ],
+      "notes": [
+        "Sin aire: el resorte tira del tirante y el cono exterior cierra las mordazas.",
+        "Con aire: suben vástago y conos; el cono interior abre las lengüetas."
+      ]
+    },
+    {
+      "code": "GA-04",
+      "title": "Despiece documental - isométrica",
+      "views": [
+        {
+          "id": "Despiece",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Despiece_Documental.iam",
+          "position_mm": [
+            105,
+            177
+          ],
+          "scale": 0.32,
+          "eye": [
+            42,
+            -55,
+            30
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "style": 32258
+        }
+      ],
+      "notes": [
+        "Desplazamientos de documentación; no son trayectorias de desmontaje validadas.",
+        "Posiciones de piezas según lista GA-05/06. La carga no integra el gripper."
+      ],
+      "balloons": [
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            0.0,
+            0.0,
+            140.6
+          ],
+          "position_mm": [
+            20,
+            252
+          ],
+          "id": "01"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            0.0,
+            0.0,
+            313.7
+          ],
+          "position_mm": [
+            190,
+            252
+          ],
+          "id": "02"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            -130.0,
+            0.0,
+            266.45
+          ],
+          "position_mm": [
+            20,
+            225
+          ],
+          "id": "04"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            0.0,
+            0.0,
+            137.7
+          ],
+          "position_mm": [
+            190,
+            225
+          ],
+          "id": "13"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            0.0,
+            0.0,
+            95.19999999999999
+          ],
+          "position_mm": [
+            20,
+            198
+          ],
+          "id": "14"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            122.375,
+            0.0,
+            25.980544365850005
+          ],
+          "position_mm": [
+            190,
+            198
+          ],
+          "id": "10"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            124.79717400357124,
+            0.0,
+            -10.619455634154718
+          ],
+          "position_mm": [
+            20,
+            171
+          ],
+          "id": "11"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            110.66187782162976,
+            0.0,
+            81.20000000000002
+          ],
+          "position_mm": [
+            190,
+            171
+          ],
+          "id": "12"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            110.0,
+            1.1102230246251565e-15,
+            10.949999999999998
+          ],
+          "position_mm": [
+            20,
+            144
+          ],
+          "id": "15"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            0.0,
+            80.0,
+            22.5
+          ],
+          "position_mm": [
+            190,
+            144
+          ],
+          "id": "03"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            0.0,
+            0.0,
+            2.5
+          ],
+          "position_mm": [
+            20,
+            117
+          ],
+          "id": "21"
+        },
+        {
+          "view": "Despiece",
+          "model_point_mm": [
+            0.0,
+            0.0,
+            -61.5
+          ],
+          "position_mm": [
+            190,
+            117
+          ],
+          "id": "18"
+        }
+      ]
+    },
+    {
+      "code": "GA-05",
+      "title": "Lista de piezas",
+      "table": {
+        "position_mm": [
+          20,
+          260
+        ],
+        "width_mm": 170,
+        "row_mm": 10,
+        "columns_mm": [
+          0,
+          18,
+          157
+        ],
+        "rows": [
+          [
+            "POS.",
+            "DESCRIPCIÓN",
+            "CANT."
+          ],
+          [
+            "01",
+            "Bastidor Al 6061-T6",
+            "1"
+          ],
+          [
+            "02",
+            "Tapa de brida",
+            "1"
+          ],
+          [
+            "03",
+            "Guía de resorte",
+            "1"
+          ],
+          [
+            "04",
+            "AEVUZ - cuerpo (*)",
+            "1"
+          ],
+          [
+            "05",
+            "Tope axial de apertura",
+            "1"
+          ],
+          [
+            "06",
+            "Racor G1/8 - tubo 6",
+            "1"
+          ],
+          [
+            "07",
+            "Tubo PU 6 × 4",
+            "1"
+          ],
+          [
+            "08",
+            "Guía positiva",
+            "2"
+          ],
+          [
+            "09",
+            "Guía negativa",
+            "2"
+          ],
+          [
+            "10",
+            "Dedo de aluminio",
+            "2"
+          ],
+          [
+            "11",
+            "Zapata de acero",
+            "2"
+          ],
+          [
+            "12",
+            "Lengüeta de acero",
+            "2"
+          ],
+          [
+            "13",
+            "Cono de bloqueo",
+            "1"
+          ],
+          [
+            "14",
+            "Cono de desbloqueo",
+            "1"
+          ],
+          [
+            "15",
+            "Tirante M8",
+            "1"
+          ]
+        ]
+      },
+      "notes": [
+        "(*) Cuerpo y móvil representan un único cilindro comercial AEVUZ-50-25.",
+        "Cantidades del CAD; tornillos y roscas representados de forma simplificada."
+      ]
+    },
+    {
+      "code": "GA-06",
+      "title": "Lista de piezas - continuación",
+      "table": {
+        "position_mm": [
+          20,
+          260
+        ],
+        "width_mm": 170,
+        "row_mm": 10,
+        "columns_mm": [
+          0,
+          18,
+          157
+        ],
+        "rows": [
+          [
+            "POS.",
+            "DESCRIPCIÓN",
+            "CANT."
+          ],
+          [
+            "16",
+            "Tuerca de apoyo con brida",
+            "1"
+          ],
+          [
+            "17",
+            "Contratuerca M8",
+            "1"
+          ],
+          [
+            "18",
+            "Arandela de precarga",
+            "1"
+          ],
+          [
+            "19",
+            "Acople M12-M8",
+            "1"
+          ],
+          [
+            "20",
+            "AEVUZ - móvil (*)",
+            "1"
+          ],
+          [
+            "21",
+            "Resorte de cierre calculado",
+            "1"
+          ],
+          [
+            "22",
+            "Tornillo M3x25",
+            "8"
+          ],
+          [
+            "23",
+            "Tornillo M4x12",
+            "4"
+          ],
+          [
+            "24",
+            "Tornillo M4x14",
+            "4"
+          ],
+          [
+            "25",
+            "Tornillo M5x25",
+            "4"
+          ],
+          [
+            "26",
+            "Tuerca M5",
+            "4"
+          ],
+          [
+            "27",
+            "Tornillo M8x85",
+            "4"
+          ],
+          [
+            "28",
+            "Tuerca M8",
+            "4"
+          ],
+          [
+            "29",
+            "Arandela M4",
+            "4"
+          ]
+        ]
+      },
+      "notes": [
+        "(*) Cuerpo y móvil representan un único cilindro comercial AEVUZ-50-25.",
+        "Cantidades del CAD; tornillos y roscas representados de forma simplificada."
+      ]
+    },
+    {
+      "code": "GA-07",
+      "title": "Funcionamiento - abierto / carga tomada",
+      "views": [
+        {
+          "id": "Abierto antes de tomar",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Abierto_Antes_De_Tomar.iam",
+          "position_mm": [
+            58,
+            177
+          ],
+          "scale": 0.4,
+          "eye": [
+            42,
+            -55,
+            30
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "style": 32259
+        },
+        {
+          "id": "Carga tomada",
+          "model": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Carga_Tomada.iam",
+          "position_mm": [
+            148,
+            177
+          ],
+          "scale": 0.4,
+          "eye": [
+            42,
+            -55,
+            30
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "style": 32259
+        }
+      ],
+      "annotations": [
+        {
+          "position_mm": [
+            23,
+            91
+          ],
+          "text": "AIRE: 7 bar\ns = 6 mm\nAproximación vertical"
+        },
+        {
+          "position_mm": [
+            123,
+            91
+          ],
+          "text": "ESCAPE\ns = 0 mm\nCarga de 3 kg"
+        }
+      ],
+      "notes": [
+        "La pinza se muestra abierta sobre la carga y cerrada en el tercio superior.",
+        "Estados cinemáticos documentales; no representan una simulación de esfuerzos."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "archivo": "Accionamiento_Gripper_1M_Corte_AA.mp4",
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "duracion_s": 12,
+  "fotogramas": 288,
+  "posiciones_cad": 31,
+  "vistas": 3,
+  "decodificacion": "OK",
+  "sha256": "394ed60dde46bdcb67371d8bf83882cd9b916a06f25baf91b1b537f8d23602e8",
+  "resorte": "Envolvente de 1L51090; no geometría real",
+  "nota": "Cinemática ilustrativa, sin validación de presión ni fatiga"
+}

@@ -1,0 +1,509 @@
+{
+  "version": "2027 (Build 310192000, 192)",
+  "hwnd": 789222,
+  "documentos": 35,
+  "comandos": [
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationDynamicEventSimulation",
+      "nombre": "Simulación\r\ndinámica de eventos",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationElectronicsCooling",
+      "nombre": "Refrigeración\r\nelectrónica",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationModalFrequencies",
+      "nombre": "Frecuencias\r\nmodales",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationNonlinearStaticStress",
+      "nombre": "Tensión\r\nnolineal",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationPlasticInjectionMolding",
+      "nombre": "Moldeado\r\npor inyección de plástico",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationQuasiStaticEventSimulation",
+      "nombre": "Simulación\r\ncuasiestática de eventos",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationShapeOptimization",
+      "nombre": "Optimización\r\nde formas",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationStaticStress",
+      "nombre": "Tensión\r\nestática",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationStructuralBuckling",
+      "nombre": "Pandeo\r\nestructural",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationThermal",
+      "nombre": "Térmico",
+      "habilitado": true
+    },
+    {
+      "interno": "Autodesk:MFGInterop:SendToFusionWorkspaceCmd:SimulationThermalStress",
+      "nombre": "Tensión\r\ntérmica",
+      "habilitado": true
+    },
+    {
+      "interno": "DragAndDrop.Popup.EditExtent",
+      "nombre": "Editar extensión...",
+      "habilitado": false
+    },
+    {
+      "interno": "DrawingCenterMarkExtensionLinesCtxCmd",
+      "nombre": "",
+      "habilitado": false
+    },
+    {
+      "interno": "DrawingHideExtensionLineCtxCmd",
+      "nombre": "",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_ADD_FORCE",
+      "nombre": "Fuerza",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_ADD_JOINT",
+      "nombre": "Insertar unión",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_ADD_JOINT_CONTINUE",
+      "nombre": "Continuar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_ADD_REFERENCE_FRAME",
+      "nombre": "Marco de referencia",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_ADD_TORQUE",
+      "nombre": "Par de torsión",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_ADD_TRACE",
+      "nombre": "Trazo",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_AVI",
+      "nombre": "Publicar película",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_CONVERT_CONTRAINTS",
+      "nombre": "Convertir restricciones de ensamblaje",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_DYNAMIC_MOTION",
+      "nombre": "Movimiento dinámico",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_FIND_IN_BROWSER",
+      "nombre": "Buscar en navegador",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_GRAPHER",
+      "nombre": "Gráfico de salida de datos",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_IGNORE_DOF",
+      "nombre": "Ignorar grado de libertad",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MECHANISM_STATUS",
+      "nombre": "Estado de mecanismo y redundancias",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_ADD_FORCE",
+      "nombre": "Añadir fuerza",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_ADD_JOINT",
+      "nombre": "Añadir una unión",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_ADD_TORQUE",
+      "nombre": "Añadir par de torsión",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_ADD_TRACE",
+      "nombre": "Añadir trazo",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_BURST_WELD",
+      "nombre": "Separar conjunto soldado",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_CAD_PROPERTIES",
+      "nombre": "&Propiedades del cuerpo",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_COLOR_MOBILE_GROUPS",
+      "nombre": "Colorear grupos móviles",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DEBUG_PROPERTIES",
+      "nombre": "Propiedades de depuración",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_ACTUATOR",
+      "nombre": "&Suprimir",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_ALL_JOINTS",
+      "nombre": "Suprimir todas las uniones",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_FORCE",
+      "nombre": "&Suprimir",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_FROM_FEA",
+      "nombre": "Suprimir",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_JOINT",
+      "nombre": "&Suprimir",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_JOINTS",
+      "nombre": "&Suprimir uniones",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_REFERENCE_FRAME",
+      "nombre": "Suprimir marco de referencia",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_TORQUE",
+      "nombre": "&Suprimir",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_DELETE_TRACE",
+      "nombre": "Suprimir",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EDIT_ACTUATOR",
+      "nombre": "Editar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EDIT_FORCE",
+      "nombre": "Editar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EDIT_JOINT",
+      "nombre": "Editar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EDIT_LOAD_BEARING_FACES",
+      "nombre": "Editar caras de soporte de carga",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EDIT_REFERENCE_FRAME",
+      "nombre": "Editar marco de referencia",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EDIT_TORQUE",
+      "nombre": "Editar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EDIT_TRACE",
+      "nombre": "Editar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EXPORT_TO_SKETCH",
+      "nombre": "Exportar a boceto",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_EXTRACT_FROM_WELD",
+      "nombre": "Extraer del conjunto soldado",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_FEA_EXPORT",
+      "nombre": "Exportar a CEF",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_FIND_IN_TREE",
+      "nombre": "Buscar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_GRAVITY",
+      "nombre": "Definir gravedad",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_HELP_TOPICS",
+      "nombre": "&Temas de ayuda",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_LOCK_JOINT",
+      "nombre": "Bloquear grados de libertad",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_LOCK_JOINTS",
+      "nombre": "Bloquear todos los grados de libertad",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_PROPERTIES",
+      "nombre": "&Propiedades",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SIMULATION_PANEL",
+      "nombre": "Simulador",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SOLVE_HYPERSTAT_JOINT",
+      "nombre": "Reparar redundancias",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SOLVE_HYPERSTAT_ROOT ",
+      "nombre": "Reparar redundancias",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SUPPRESS_ACTUATOR",
+      "nombre": "Desactivar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SUPPRESS_FORCE",
+      "nombre": "Desactivar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SUPPRESS_JOINT",
+      "nombre": "Desactivar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SUPPRESS_JOINTS",
+      "nombre": "Desactivar uniones",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_SUPPRESS_TORQUE",
+      "nombre": "Desactivar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_VISIBILITY",
+      "nombre": "Visibilidad",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_WELD",
+      "nombre": "&Piezas de soldadura",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_MENU_WELD_REBUILD",
+      "nombre": "Volver a crear conjunto soldado",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_OPTIONS",
+      "nombre": "Configuración de simulación dinámica",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_REFRESH",
+      "nombre": "Actualizar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_RETAIN_DOF",
+      "nombre": "Conservar grado de libertad",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_SELECT_PARTS",
+      "nombre": "Exportar a CEF",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_STUDIO_SYNCHRO",
+      "nombre": "Publicar en Studio",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_SUPPRESS_FROM_FEA",
+      "nombre": "Desactivar",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulation_IDS_CMD_UNKNOWN_EFFORT",
+      "nombre": "Fuerza desconocida",
+      "habilitado": false
+    },
+    {
+      "interno": "DynamicSimulationEnvironmentInternalName",
+      "nombre": "Simulación dinámica",
+      "habilitado": true
+    },
+    {
+      "interno": "FDBellevilleSpring",
+      "nombre": "Muelle cónico",
+      "habilitado": true
+    },
+    {
+      "interno": "FDCompressSpringButton",
+      "nombre": "Muelle de compresión",
+      "habilitado": true
+    },
+    {
+      "interno": "FDTensionSpringButton",
+      "nombre": "Muelle de extensión",
+      "habilitado": true
+    },
+    {
+      "interno": "FDTorsionSpringButton",
+      "nombre": "Muelle de torsión",
+      "habilitado": true
+    },
+    {
+      "interno": "FeaSimulateCancelCmd",
+      "nombre": "&Cancelar el estudio",
+      "habilitado": false
+    },
+    {
+      "interno": "FeaSimulateCmd",
+      "nombre": "&Simular",
+      "habilitado": false
+    },
+    {
+      "interno": "FeaSimulateCtxCmd",
+      "nombre": "&Simular",
+      "habilitado": false
+    },
+    {
+      "interno": "FeaSimulateEndCmd",
+      "nombre": "&Terminar el estudio",
+      "habilitado": false
+    },
+    {
+      "interno": "FeaSimulateStartCmd",
+      "nombre": "&Iniciar el estudio",
+      "habilitado": false
+    },
+    {
+      "interno": "FeaSimulationCopyCmd",
+      "nombre": "Copia del estudio",
+      "habilitado": false
+    },
+    {
+      "interno": "FeaSimulationLogCmd",
+      "nombre": "&Registro del estudio",
+      "habilitado": false
+    },
+    {
+      "interno": "FeaSimulationSettingsCmd",
+      "nombre": "&Configuración de análisis de tensión",
+      "habilitado": false
+    },
+    {
+      "interno": "FrameAnalysisCreateSimulationCmd",
+      "nombre": "Crear simulación",
+      "habilitado": false
+    },
+    {
+      "interno": "FrameAnalysisSimulateCmd",
+      "nombre": "Simular",
+      "habilitado": false
+    },
+    {
+      "interno": "GddToptSimulationSettingsCmd",
+      "nombre": "Configuración del generador de forma",
+      "habilitado": false
+    },
+    {
+      "interno": "Sketch3Spline3dTensionCtxCmd",
+      "nombre": "Tensión de spline",
+      "habilitado": false
+    },
+    {
+      "interno": "SketchSplineTensionCtxCmd",
+      "nombre": "Tensión de spline",
+      "habilitado": false
+    }
+  ],
+  "complementos": [
+    {
+      "nombre": "Simulación: simulación dinámica",
+      "id": "{24307C2D-2E7F-486F-94A0-0B45E11CB3F6}",
+      "activo": true
+    },
+    {
+      "nombre": "Simulación: análisis de la estructura",
+      "id": "{4E7C0152-6140-419F-B677-0466F03F013D}",
+      "activo": true
+    },
+    {
+      "nombre": "Design Accelerator",
+      "id": "{BB8FE430-83BF-418D-8DF9-9B323D3DB9B9}",
+      "activo": true
+    },
+    {
+      "nombre": "Simulación: análisis de tensión",
+      "id": "{B3D04494-EDD2-4FDC-9EC2-30BAF8D6B77B}",
+      "activo": true
+    }
+  ]
+}

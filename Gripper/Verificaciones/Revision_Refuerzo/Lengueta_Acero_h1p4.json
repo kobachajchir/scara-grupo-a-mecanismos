@@ -1,0 +1,37 @@
+{
+  "pieza": "Lengueta_Acero",
+  "h_mm": 1.4,
+  "nodos_lineales": 3221,
+  "tetraedros": 13120,
+  "grados_libertad_P2": 64965,
+  "volumen_CAD_mm3": 4039.285472598015,
+  "volumen_malla_mm3": 4039.484980598957,
+  "error_volumen_pct": 0.004939190416108907,
+  "area_cargada_mm2": 355.8006644470304,
+  "fuerza_aplicada_N": [
+    -967.7348792099285,
+    0.0,
+    -309.0407503858024
+  ],
+  "reaccion_N": [
+    967.7348792103312,
+    -1.1613821015998838e-11,
+    309.0407503859059
+  ],
+  "residuo_relativo": 2.2382985710120877e-11,
+  "desplazamiento_max_mm": 0.03589081299340697,
+  "energia_N_mm": 7.451315319831396,
+  "von_mises_max_cuadratura_MPa": 194.64353789593622,
+  "von_mises_max_media_elemento_MPa": 138.346702294249,
+  "von_mises_region_MPa": 120.49883342511598,
+  "seguridad_region_fluencia": 2.572639013909206,
+  "material": {
+    "E": 210000,
+    "nu": 0.3,
+    "Sy": 310
+  },
+  "apoyo": "Cara inferior del pie Z=67,2; unión rígida idealizada al carro",
+  "carga": "Superficie cónica exterior; resultante radial y axial del cierre",
+  "duracion_s": 68.19438886642456,
+  "nota": "Elasticidad lineal; apoyo rígido idealizado. Picos en aristas/apoyos deben analizarse por convergencia, sin asumir su aprobación."
+}

@@ -1,0 +1,158 @@
+\section{Etapa 2: Soldadura de la columna y sección crítica}
+\textbf{Objetivo.} Verificar el cordón tubo--brida inferior, el tubo y los agujeros de la brida con el estado de cargas de la Etapa 1.
+
+\subsection{Nomenclatura y datos de la etapa}
+Los números en color son la referencia que se usa en todo el informe: los de nomenclatura (por ejemplo \textsuperscript{\color{nref}\scriptsize[2.1]}) van al Anexo A, los de datos (D) al Anexo B y los de fórmulas (F) al Anexo C.
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.48\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+2.1 & $h_w$ & cateto del filete & mm\\
+2.2 & $a_w$ & garganta del filete & mm\\
+2.3 & $r_i,r_e$ & radios interior y exterior de la sección resistente & mm\\
+2.4 & $A_w$ & área resistente del cordón & mm$^2$\\
+2.5 & $J_{p,w},J_{x,w}$ & momentos de inercia polar y axial del cordón & mm$^4$\\
+2.6 & $\tau_t,\tau_c$ & tensiones de corte por torsión y por corte directo & MPa\\
+2.7 & $\sigma_{fl},\sigma_{ax}$ & tensiones normales por flexión y axial & MPa\\
+2.8 & $\sigma'_w$ & tensión equivalente de Von Mises en el cordón & MPa\\
+2.9 & $\sigma_{f(s)},\sigma_{f(e)}$ & fluencia en la ZAC y del electrodo & MPa\\
+2.10 & $n_{ZAC},n_{MA}$ & coeficientes de seguridad en ZAC y metal de aporte & --\\
+2.11 & $R_{bc},N_b$ & radio del círculo de pernos y cantidad de tornillos & mm; --\\
+2.12 & $V_{M_z},V_{F_R},V_b$ & cortes por tornillo: por $M_{z,e}$, por $F_R$ y total & N\\
+2.13 & $d_a,w_a,t_b$ & diámetro del agujero, ancho del ligamento y espesor de brida & mm\\
+2.14 & $K_{t}$ & factor teórico de concentración en el agujero & --\\
+2.15 & $\sigma_{nom},\sigma_{\text{máx}},\sigma_{apl}$ & tensiones nominal, máxima local y de aplastamiento & MPa\\
+2.16 & $A_{tb},J_{p,tb}$ & área y momento polar del tubo & mm$^2$; mm$^4$\\
+\end{longtable}}{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+D2.1 & Tubo: diámetros exterior / interior & 203 / 183 mm & Medido en el CAD\\
+D2.2 & Cateto del filete $h_w$ & 6 mm & Decisión del grupo\\
+D2.3 & Brida inferior: diámetro y espesor $t_b$ & 300 mm; 25 mm & Medido en el CAD\\
+D2.4 & Agujeros: cantidad, $d_a$, $R_{bc}$ & 6; 11 mm; 130 mm (D1) y 120 mm (D2) & Medido en el CAD\\
+D2.5 & Fluencia SAE 1020 LC & 21 kgf/mm$^2$ = 205,9 MPa & Clase 7, pp.~23--24\\
+D2.6 & Rotura SAE 1020 LC & 38 kgf/mm$^2$ = 372,7 MPa & Clase 7, pp.~23--24\\
+D2.7 & Fluencia SAE 1045 LC & 33 kgf/mm$^2$ = 323,6 MPa & Clase 7, pp.~23--24\\
+D2.8 & Fluencia electrodo E7018-1, $\sigma_{f(e)}$ & 499 MPa & Clase 6, p.~22 (Conarco 18)\\
+D2.9 & Factor $K_{fs}$ filete, extremo & 2,7 & Clase 6, p.~18 (Tabla 9-5)\\
+D2.10 & Reducción en ZAC, flexión en filete & $0{,}6\,\sigma_f$ & Clase 6, p.~16 (tabla AISC)\\
+\end{longtable}}
+\begin{hip}\begin{itemize}
+\item El cálculo del cordón supone que \textbf{toda} la carga pasa por la garganta del filete y nada por el apoyo del tubo sobre la brida. Es la hipótesis de Clase 6 y es conservadora.
+\item Tubo de SAE 1020 laminado en caliente (decisión del grupo) y brida de SAE 1045 (guía).
+\item El cordón superior está menos solicitado ($M_f=M_v$) y se verifica con el inferior.
+\item La columna R01 usa $6\times$M10 con pasos $\varnothing11$. Los anclajes al piso están por definir.
+\item Se desprecia la temperatura en la soldadura; sólo se considera en las juntas, donde la guía la indica.
+\end{itemize}\end{hip}
+
+\subsection{Cordón inferior: sección resistente}
+\begin{formula}{F2.1}{Garganta del filete}{Clase 6, pp.~11--14 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N2.1}{2.1}, \hyperlink{N2.2}{2.2}}}
+\formlin{}{a_w=h_w\cos45^\circ=0{,}707\,h_w}
+\end{formula}
+Dato: $h_w$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.1}{2.1}]}$=6\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.2}{D2.2}]}. \quad $a_w$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.2}{2.2}]}$=0{,}707\cdot6=4{,}242\mm$
+\begin{formula}{F2.2}{Sección resistente anular}{Clase 6, pp.~11--14 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N2.2}{2.2}, \hyperlink{N2.3}{2.3}, \hyperlink{N2.4}{2.4}, \hyperlink{N2.5}{2.5}}}
+\formlin{a)}{r_e=r_i+a_w}
+\formlin{b)}{A_w=\pi(r_e^2-r_i^2)}
+\formlin{c)}{J_{p,w}=\dfrac{\pi(r_e^4-r_i^4)}{2}}
+\formlin{d)}{J_{x,w}=\dfrac{J_{p,w}}{2}}
+\end{formula}
+Dato: tubo $\varnothing203/183\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.1}{D2.1}]}, con pared radial de 10 mm.
+
+\autofit{\begin{aligned}r_e\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.3}{2.3}]}}&=101{,}5+4{,}242=105{,}742\mm&A_w\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.4}{2.4}]}}&=\pi(105{,}742^2-101{,}5^2)=2761{,}84\si{mm^2}\\[5pt]J_{p,w}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.5}{2.5}]}}&=\dfrac{\pi}{2}(105{,}742^4-101{,}5^4)=29\,667\,147\si{mm^4}&J_{x,w}&=J_{p,w}/2=14\,833\,574\si{mm^4}\end{aligned}}{\begin{aligned}r_e\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.3}{2.3}]}}&=101{,}5+4{,}242=105{,}742\mm\\[5pt]A_w\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.4}{2.4}]}}&=\pi(105{,}742^2-101{,}5^2)=2761{,}84\si{mm^2}\\[5pt]J_{p,w}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.5}{2.5}]}}&=\dfrac{\pi}{2}(105{,}742^4-101{,}5^4)=29\,667\,147\si{mm^4}\\[5pt]J_{x,w}&=J_{p,w}/2=14\,833\,574\si{mm^4}\end{aligned}}{\begin{aligned}r_e\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.3}{2.3}]}}&=101{,}5+4{,}242\\[5pt]&=105{,}742\mm\\[5pt]A_w\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.4}{2.4}]}}&=\pi(105{,}742^2-101{,}5^2)\\[5pt]&=2761{,}84\si{mm^2}\\[5pt]J_{p,w}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.5}{2.5}]}}&=\dfrac{\pi}{2}(105{,}742^4-101{,}5^4)\\[5pt]&=29\,667\,147\si{mm^4}\\[5pt]J_{x,w}&=J_{p,w}/2\\[5pt]&=14\,833\,574\si{mm^4}\end{aligned}}
+
+\fig{f21_cordon}{1.0}{a) Filete y garganta, medidas en mm. b) Sección resistente y suma vectorial de las tensiones de corte.}
+
+\subsection{Cordón inferior: tensiones}
+\begin{formula}{F2.3}{Corte en la garganta (suma vectorial)}{Clase 6, pp.~11--14 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.16}{1.16}, \hyperlink{N2.4}{2.4}, \hyperlink{N2.5}{2.5}, \hyperlink{N2.6}{2.6}}}
+\formlin{a)}{\tau_t=\dfrac{M_{z,e}\,r_e}{J_{p,w}}}
+\formlin{b)}{\tau_c=\dfrac{F_R}{A_w}}
+\formlin{c)}{\vec\tau_{\text{máx}}=\vec\tau_t+\vec\tau_c}
+\end{formula}
+
+\autofit{\begin{aligned}\tau_t\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.6}{2.6}]}}&=\dfrac{368\,150{,}39\Nw\mm\cdot105{,}742\mm}{29\,667\,147\si{mm^4}}=1{,}312\MPa&\tau_c&=\dfrac{765{,}22\Nw}{2761{,}84\si{mm^2}}=0{,}277\MPa\end{aligned}}{\begin{aligned}\tau_t\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.6}{2.6}]}}&=\dfrac{368\,150{,}39\Nw\mm\cdot105{,}742\mm}{29\,667\,147\si{mm^4}}=1{,}312\MPa\\[5pt]\tau_c&=\dfrac{765{,}22\Nw}{2761{,}84\si{mm^2}}=0{,}277\MPa\end{aligned}}{\begin{aligned}\tau_t\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.6}{2.6}]}}&=\dfrac{368\,150{,}39\Nw\mm\cdot105{,}742\mm}{29\,667\,147\si{mm^4}}\\[5pt]&=1{,}312\MPa\\[5pt]\tau_c&=\dfrac{765{,}22\Nw}{2761{,}84\si{mm^2}}\\[5pt]&=0{,}277\MPa\end{aligned}}
+
+\begin{formula}{F2.4}{Tensiones normales en la garganta}{Clase 6, pp.~11--14 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.21}{1.21}, \hyperlink{N1.24}{1.24}, \hyperlink{N2.4}{2.4}, \hyperlink{N2.5}{2.5}, \hyperlink{N2.7}{2.7}}}
+\formlin{a)}{\sigma_{fl}=\dfrac{M_{f,b}\,r_e}{J_{x,w}}}
+\formlin{b)}{\sigma_{ax}=\dfrac{F_z}{A_w}}
+\end{formula}
+
+\autofit{\begin{aligned}\sigma_{fl}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.7}{2.7}]}}&=\dfrac{255\,438\Nw\mm\cdot105{,}742\mm}{14\,833\,574\si{mm^4}}=1{,}821\MPa&\sigma_{ax}&=\dfrac{195{,}87}{2761{,}84}=0{,}071\MPa\end{aligned}}{\begin{aligned}\sigma_{fl}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.7}{2.7}]}}&=\dfrac{255\,438\Nw\mm\cdot105{,}742\mm}{14\,833\,574\si{mm^4}}=1{,}821\MPa\\[5pt]\sigma_{ax}&=\dfrac{195{,}87}{2761{,}84}=0{,}071\MPa\end{aligned}}{\begin{aligned}\sigma_{fl}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.7}{2.7}]}}&=\dfrac{255\,438\Nw\mm\cdot105{,}742\mm}{14\,833\,574\si{mm^4}}\\[5pt]&=1{,}821\MPa\\[5pt]\sigma_{ax}&=\dfrac{195{,}87}{2761{,}84}\\[5pt]&=0{,}071\MPa\end{aligned}}
+
+\begin{formula}{F2.5}{Tensión equivalente}{Clase 6, p.~18 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N2.7}{2.7}, \hyperlink{N2.8}{2.8}}}
+\formlin{}{\sigma'_w=\sqrt{(\sigma_{fl}+\sigma_{ax})^2+3\,\tau^2}}
+\end{formula}
+\textbf{Punto por punto} (Fig.~anterior). En A la flexión es máxima y $\tau_t\perp\tau_c$; en B$'$ la flexión es nula y $\tau_t\parallel\tau_c$:
+
+\autofit{\begin{aligned}\sigma'_w(A)&=\sqrt{(1{,}821+0{,}071)^2+3(1{,}312^2+0{,}277^2)}=2{,}996\MPa\\[5pt]\sigma'_w(B')&=\sqrt{0{,}071^2+3(1{,}312+0{,}277)^2}=2{,}754\MPa\end{aligned}}{\begin{aligned}\sigma'_w(A)&=\sqrt{(1{,}821+0{,}071)^2+3(1{,}312^2+0{,}277^2)}=2{,}996\MPa\\[5pt]\sigma'_w(B')&=\sqrt{0{,}071^2+3(1{,}312+0{,}277)^2}=2{,}754\MPa\end{aligned}}{\begin{aligned}\sigma'_w(A)&=\sqrt{(1{,}821+0{,}071)^2+3(1{,}312^2+0{,}277^2)}\\[5pt]&=2{,}996\MPa\\[5pt]\sigma'_w(B')&=\sqrt{0{,}071^2+3(1{,}312+0{,}277)^2}\\[5pt]&=2{,}754\MPa\end{aligned}}
+
+\textbf{Valor de diseño.} Para no depender de la orientación instantánea del brazo, se combinan los máximos como si ocurrieran en el mismo punto:
+
+\autofit{\sigma'_w\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.8}{2.8}]}}=\sqrt{(1{,}821+0{,}071)^2+3(1{,}312+0{,}277)^2}=\mathbf{3{,}340}\MPa}{\begin{aligned}\sigma'_w\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.8}{2.8}]}}&=\sqrt{(1{,}821+0{,}071)^2+3(1{,}312+0{,}277)^2}=\mathbf{3{,}340}\MPa\end{aligned}}{\begin{aligned}\sigma'_w\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.8}{2.8}]}}&=\sqrt{(1{,}821+0{,}071)^2+3(1{,}312+0{,}277)^2}\\[5pt]&=\mathbf{3{,}340}\MPa\end{aligned}}
+
+\begin{formula}{F2.6}{Seguridad estática}{Clase 6, pp.~16 y 21 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N2.8}{2.8}, \hyperlink{N2.9}{2.9}, \hyperlink{N2.10}{2.10}}}
+\formlin{a)}{n_{ZAC}=\dfrac{\sigma_{f(s)}}{\sigma'_w}}
+\formlin{b)}{n_{MA}=\dfrac{\sigma_{f(e)}}{\sigma'_w}}
+\end{formula}
+Datos: $\sigma_{f(s)}$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.9}{2.9}]}$=205{,}9\MPa$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.5}{D2.5}]}; electrodo E7018-1, $\sigma_{f(e)}=499\MPa$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.8}{D2.8}]}.
+
+\autofit{n_{ZAC,\text{tubo}}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.10}{2.10}]}}=\dfrac{205{,}9}{3{,}340}=61{,}7\qquad n_{MA}=\dfrac{499}{3{,}340}=149{,}4}{\begin{aligned}n_{ZAC,\text{tubo}}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.10}{2.10}]}}&=\dfrac{205{,}9}{3{,}340}=61{,}7\\[5pt]n_{MA}&=\dfrac{499}{3{,}340}=149{,}4\end{aligned}}{\begin{aligned}n_{ZAC,\text{tubo}}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.10}{2.10}]}}&=\dfrac{205{,}9}{3{,}340}\\[5pt]&=61{,}7\\[5pt]n_{MA}&=\dfrac{499}{3{,}340}\\[5pt]&=149{,}4\end{aligned}}
+
+\textbf{Lado de la brida.} La brida es SAE 1045 (Guía N.º~3) y la exención de reducir la fluencia en la ZAC sólo vale hasta SAE 1020 (Clase 6, p.~16). Se aplica la reducción de la tabla AISC\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.10}{D2.10}]}: $\sigma_{f(s)}=0{,}6\cdot323{,}6=194{,}2\MPa$.
+
+\autofit{n_{ZAC,\text{brida}}=\dfrac{194{,}2}{3{,}340}=\mathbf{58{,}1}\quad\text{(gobierna)}}{\begin{aligned}n_{ZAC,\text{brida}}&=\dfrac{194{,}2}{3{,}340}=\mathbf{58{,}1}\\[5pt]\text{(gobierna)}\end{aligned}}{\begin{aligned}n_{ZAC,\text{brida}}&=\dfrac{194{,}2}{3{,}340}\\[5pt]&=\mathbf{58{,}1}\\[5pt]\text{(gobierna)}\end{aligned}}
+
+\subsection{Cordón inferior: fatiga}
+\begin{formula}{F2.7}{Fatiga del cordón (Soderberg)}{Clase 6, pp.~16--18 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N2.9}{2.9}}}
+\formlin{a)}{\sigma_{e(s)}=K_aK_bK_cK_dK_e\,(0{,}9\cdot0{,}5\,\sigma_r)}
+\formlin{b)}{n_{fat,w}=\left(\dfrac{\sigma'_a}{\sigma_{e(s)}}+\dfrac{\sigma'_m}{\sigma_{f(s)}}\right)^{-1}}
+\end{formula}
+Ciclo de 0 al máximo en cada frenado: amplitud y media iguales a $\sigma_{fl}/2$ y $\tau/2$; el peso es constante. Datos: $\sigma_r=372{,}7\MPa$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.6}{D2.6}]}, laminado en caliente ($a=57{,}7$; $b=-0{,}718$, Tabla 6-2), $K_{fs}=2{,}7$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.9}{D2.9}]}, confiabilidad 99,9\,\% ($K_e=0{,}753$), cargas combinadas ($K_c=1$), diámetro equivalente $d_{eq}=0{,}370\cdot2r_e=78{,}25\mm$.
+
+\autofit{\begin{aligned}K_a&=57{,}7\cdot372{,}7^{-0{,}718}=0{,}822&K_b&=1{,}24\cdot78{,}25^{-0{,}107}=0{,}778\\[5pt]\sigma_{e(s)}&=0{,}822\cdot0{,}778\cdot1\cdot1\cdot0{,}753\cdot0{,}9\cdot0{,}5\cdot372{,}7=80{,}7\MPa\\[5pt]\sigma'_a&=2{,}7\sqrt{(1{,}821/2)^2+3(1{,}589/2)^2}=4{,}46\MPa&\sigma'_m&=4{,}56\MPa\end{aligned}}{\begin{aligned}K_a&=57{,}7\cdot372{,}7^{-0{,}718}=0{,}822\\[5pt]K_b&=1{,}24\cdot78{,}25^{-0{,}107}=0{,}778\\[5pt]\sigma_{e(s)}&=0{,}822\cdot0{,}778\cdot1\cdot1\cdot0{,}753\cdot0{,}9\cdot0{,}5\cdot372{,}7=80{,}7\MPa\\[5pt]\sigma'_a&=2{,}7\sqrt{(1{,}821/2)^2+3(1{,}589/2)^2}=4{,}46\MPa\\[5pt]\sigma'_m&=4{,}56\MPa\end{aligned}}{\begin{aligned}K_a&=57{,}7\cdot372{,}7^{-0{,}718}\\[5pt]&=0{,}822\\[5pt]K_b&=1{,}24\cdot78{,}25^{-0{,}107}\\[5pt]&=0{,}778\\[5pt]\sigma_{e(s)}&=0{,}822\cdot0{,}778\cdot1\cdot1\cdot0{,}753\cdot0{,}9\cdot0{,}5\cdot372{,}7\\[5pt]&=80{,}7\MPa\\[5pt]\sigma'_a&=2{,}7\sqrt{(1{,}821/2)^2+3(1{,}589/2)^2}\\[5pt]&=4{,}46\MPa\\[5pt]\sigma'_m&=4{,}56\MPa\end{aligned}}
+
+
+\autofit{n_{fat,w}=\left(\dfrac{4{,}46}{80{,}7}+\dfrac{4{,}56}{194{,}2}\right)^{-1}=\mathbf{12{,}71}}{\begin{aligned}n_{fat,w}&=\left(\dfrac{4{,}46}{80{,}7}+\dfrac{4{,}56}{194{,}2}\right)^{-1}=\mathbf{12{,}71}\end{aligned}}{\begin{aligned}n_{fat,w}&=\left(\dfrac{4{,}46}{80{,}7}+\dfrac{4{,}56}{194{,}2}\right)^{-1}\\[5pt]&=\mathbf{12{,}71}\end{aligned}}
+
+\subsection{Tubo en la sección del cordón inferior}
+\begin{formula}{F2.8}{Tensiones en el tubo}{Clase 2, p.~13 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N1.21}{1.21}, \hyperlink{N2.16}{2.16}}}
+\formlin{a)}{A_{tb}=\pi(r_o^2-r_{in}^2)}
+\formlin{b)}{J_{p,tb}=\dfrac{\pi(r_o^4-r_{in}^4)}{2}}
+\formlin{c)}{\tau=\dfrac{M_t\,r_o}{J_{p,tb}}+\dfrac{F_R}{A_{tb}}}
+\formlin{d)}{\sigma=\dfrac{2M_f\,r_o}{J_{p,tb}}+\dfrac{F_z}{A_{tb}}}
+\end{formula}
+
+\autofit{\begin{aligned}A_{tb}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.16}{2.16}]}}&=\pi(101{,}5^2-91{,}5^2)=6063{,}3\si{mm^2}&J_{p,tb}&=\dfrac\pi2(101{,}5^4-91{,}5^4)=56\,614\,303\si{mm^4}\\[5pt]\tau&=\dfrac{368\,150\cdot101{,}5}{56\,614\,303}+\dfrac{765{,}2}{6063{,}3}=0{,}660+0{,}126&\sigma&=\dfrac{255\,438\cdot101{,}5}{56\,614\,303/2}+\dfrac{195{,}9}{6063{,}3}=0{,}916+0{,}032\end{aligned}}{\begin{aligned}A_{tb}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.16}{2.16}]}}&=\pi(101{,}5^2-91{,}5^2)=6063{,}3\si{mm^2}\\[5pt]J_{p,tb}&=\dfrac\pi2(101{,}5^4-91{,}5^4)=56\,614\,303\si{mm^4}\\[5pt]\tau&=\dfrac{368\,150\cdot101{,}5}{56\,614\,303}+\dfrac{765{,}2}{6063{,}3}=0{,}660+0{,}126\\[5pt]\sigma&=\dfrac{255\,438\cdot101{,}5}{56\,614\,303/2}+\dfrac{195{,}9}{6063{,}3}=0{,}916+0{,}032\end{aligned}}{\begin{aligned}A_{tb}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.16}{2.16}]}}&=\pi(101{,}5^2-91{,}5^2)\\[5pt]&=6063{,}3\si{mm^2}\\[5pt]J_{p,tb}&=\dfrac\pi2(101{,}5^4-91{,}5^4)\\[5pt]&=56\,614\,303\si{mm^4}\\[5pt]\tau&=\dfrac{368\,150\cdot101{,}5}{56\,614\,303}+\dfrac{765{,}2}{6063{,}3}\\[5pt]&=0{,}660+0{,}126\\[5pt]\sigma&=\dfrac{255\,438\cdot101{,}5}{56\,614\,303/2}+\dfrac{195{,}9}{6063{,}3}\\[5pt]&=0{,}916+0{,}032\end{aligned}}
+
+
+\autofit{\sigma'=\sqrt{0{,}948^2+3(0{,}660+0{,}126)^2}=\mathbf{1{,}659}\MPa\qquad n=\dfrac{205{,}9}{1{,}659}=\mathbf{124{,}1}}{\begin{aligned}\sigma'&=\sqrt{0{,}948^2+3(0{,}660+0{,}126)^2}=\mathbf{1{,}659}\MPa\\[5pt]n&=\dfrac{205{,}9}{1{,}659}=\mathbf{124{,}1}\end{aligned}}{\begin{aligned}\sigma'&=\sqrt{0{,}948^2+3(0{,}660+0{,}126)^2}\\[5pt]&=\mathbf{1{,}659}\MPa\\[5pt]n&=\dfrac{205{,}9}{1{,}659}\\[5pt]&=\mathbf{124{,}1}\end{aligned}}
+
+\subsection{Agujeros de la brida inferior}
+\textbf{Por qué es crítica.} El agujero reduce la sección y concentra tensiones en el borde. Se supone, conservadoramente, que el tornillo transmite el corte por contacto, aunque en servicio lo hace la fricción (Etapa 3).
+\begin{formula}{F2.9}{Corte resultante en la fijación i}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N1.19}{1.19}, \hyperlink{N2.11}{2.11}}}
+\formlin{}{\vec V_i=\dfrac{\vec F_R}{N_b}+\dfrac{M_z}{N_bR^2}(-y_i,x_i)}
+\end{formula}
+Datos: $N_b=6$, $R_{bc}=130\mm$, $d_a=11\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.4}{D2.4}]}.
+
+\autofit{V_{M_z}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.12}{2.12}]}}=472{,}0\Nw\qquad V_{F_R}=127{,}5\Nw\qquad \max_i|\vec V_i|=595{,}2\Nw}{\begin{aligned}V_{M_z}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.12}{2.12}]}}&=472{,}0\Nw\\[5pt]V_{F_R}&=127{,}5\Nw\\[5pt]\max_i|\vec V_i|&=595{,}2\Nw\end{aligned}}{\begin{aligned}V_{M_z}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.12}{2.12}]}}&=472{,}0\Nw\\[5pt]V_{F_R}&=127{,}5\Nw\\[5pt]\max_i|\vec V_i|&=595{,}2\Nw\end{aligned}}
+
+El corte directo conserva dirección en los seis tornillos. El corte torsional es tangente al círculo. Se suman vectorialmente en cada posición.
+\begin{formula}{F2.10}{Separación en la fijación i por equilibrio, con peso positivo hacia abajo}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N1.21}{1.21}, \hyperlink{N2.11}{2.11}}}
+\formlin{}{W_i=-\dfrac{F_z}{N_b}+\dfrac{M_x y_i-M_y x_i}{N_bR^2/2}}
+\end{formula}
+
+\autofit{\max_i W_i=668{,}3\Nw\qquad W_{\rm envolv}=2M_{f,D1}/(N_bR_{bc})=701{,}9\Nw}{\begin{aligned}\max_i W_i&=668{,}3\Nw\\[5pt]W_{\rm envolv}&=2M_{f,D1}/(N_bR_{bc})=701{,}9\Nw\end{aligned}}{\begin{aligned}\max_i W_i&=668{,}3\Nw\\[5pt]W_{\rm envolv}&=2M_{f,D1}/(N_bR_{bc})\\[5pt]&=701{,}9\Nw\end{aligned}}
+
+\begin{formula}{F2.11}{Concentración en agujero}{Heywood, ajuste de Shigley Fig.~A-15-1, p.~990 \textit{[Conocimiento propio]}}{{\color{nref}Símbolos: \hyperlink{N2.13}{2.13}}}
+\formlin{}{K_t=2+\left(1-\dfrac{d_a}{w_a}\right)^{3}}
+\end{formula}
+\begin{formula}{F2.12}{Tensiones en el agujero}{Clase 2, pp.~9 y 12 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N2.12}{2.12}, \hyperlink{N2.13}{2.13}, \hyperlink{N2.15}{2.15}}}
+\formlin{a)}{\sigma_{nom}=\dfrac{V_b}{(w_a-d_a)\,t_b}}
+\formlin{b)}{\sigma_{\text{máx}}=K_t\,\sigma_{nom}}
+\formlin{c)}{\sigma_{apl}=\dfrac{V_b}{d_a\,t_b}}
+\end{formula}
+Datos: borde a 20 mm del centro del agujero, $w_a$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.13}{2.13}]}$=40\mm$; $t_b=25\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.3}{D2.3}]}; SAE 1045, $\sigma_f=323{,}6\MPa$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D2.7}{D2.7}]}.
+
+\autofit{\begin{aligned}K_t\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.14}{2.14}]}}&=2+(1-0{,}275)^3=2{,}381&\sigma_{nom}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.15}{2.15}]}}&=\dfrac{595{,}2}{(40-11)\cdot25}=0{,}821\MPa\\[5pt]\sigma_{\text{máx}}&=2{,}381\cdot0{,}821=\mathbf{1{,}955}\MPa&\sigma_{apl}&=\dfrac{595{,}2}{11\cdot25}=2{,}164\MPa\\[5pt]n_{ag}&=323{,}6/1{,}955=\mathbf{166}&n_{apl}&=323{,}6/2{,}164=150\end{aligned}}{\begin{aligned}K_t\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.14}{2.14}]}}&=2+(1-0{,}275)^3=2{,}381\\[5pt]\sigma_{nom}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.15}{2.15}]}}&=\dfrac{595{,}2}{(40-11)\cdot25}=0{,}821\MPa\\[5pt]\sigma_{\text{máx}}&=2{,}381\cdot0{,}821=\mathbf{1{,}955}\MPa\\[5pt]\sigma_{apl}&=\dfrac{595{,}2}{11\cdot25}=2{,}164\MPa\\[5pt]n_{ag}&=323{,}6/1{,}955=\mathbf{166}\\[5pt]n_{apl}&=323{,}6/2{,}164=150\end{aligned}}{\begin{aligned}K_t\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.14}{2.14}]}}&=2+(1-0{,}275)^3\\[5pt]&=2{,}381\\[5pt]\sigma_{nom}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N2.15}{2.15}]}}&=\dfrac{595{,}2}{(40-11)\cdot25}\\[5pt]&=0{,}821\MPa\\[5pt]\sigma_{\text{máx}}&=2{,}381\cdot0{,}821\\[5pt]&=\mathbf{1{,}955}\MPa\\[5pt]\sigma_{apl}&=\dfrac{595{,}2}{11\cdot25}\\[5pt]&=2{,}164\MPa\\[5pt]n_{ag}&=323{,}6/1{,}955\\[5pt]&=\mathbf{166}\\[5pt]n_{apl}&=323{,}6/2{,}164\\[5pt]&=150\end{aligned}}
+
+\fig{f22_agujeros}{1.0}{Distribución de cortes en los tornillos y ligamento considerado.}
+
+\begin{verif}\textbf{Resultado.} Verifican el cordón ($n_{ZAC}=58{,}1$, fatiga 12{,}7), el tubo (124{,}1) y los agujeros (166).\end{verif}
+
+\begin{inventor}Cargas en D2 a $z=270\mm$: $\vec F=(-523{,}41,558{,}21,-195{,}87)\,\mathrm N$, $\vec M=(-101{,}62,9{,}27,368{,}15)\,\mathrm{N\,m}$. El caso de garganta aísla el apoyo directo del tubo sobre la brida. El caso D1 usa las fuerzas por tornillo de la Etapa 3 y precarga de 500 kgf por tornillo.\end{inventor}

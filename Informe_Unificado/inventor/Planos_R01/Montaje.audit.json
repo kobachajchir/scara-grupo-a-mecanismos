@@ -1,0 +1,148 @@
+{
+  "source": "Montaje documental R01",
+  "sheets": [
+    {
+      "code": "SC-00",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.115,
+          "bounds_mm": [
+            19.132499994249983,
+            84.73749998849999,
+            132.86750000575,
+            169.26250001149998
+          ],
+          "reserved_mm": [
+            18.132499994249983,
+            78.73749998849999,
+            133.86750000575,
+            170.26250001149998
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R01_Montaje_documental.iam"
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.115,
+          "bounds_mm": [
+            163.67970263297553,
+            91.39100201468,
+            274.3202973670244,
+            160.60899798532
+          ],
+          "reserved_mm": [
+            162.67970263297553,
+            85.39100201468,
+            275.3202973670244,
+            161.60899798532
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R01_Montaje_documental.iam"
+        }
+      ],
+      "dimensions": 0
+    },
+    {
+      "code": "SC-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "A1 Eje",
+          "scale": 0.5,
+          "bounds_mm": [
+            42.499999949999996,
+            86.49999995,
+            63.50000005,
+            161.50000004999998
+          ],
+          "reserved_mm": [
+            33.499999949999996,
+            75.49999995,
+            64.50000005,
+            170.50000004999998
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 41.99999999999999
+            },
+            {
+              "axis": "y",
+              "model_mm": 149.99999999999997
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A1_Eje_Estudio.ipt"
+        },
+        {
+          "id": "A2 Perno",
+          "scale": 0.75,
+          "bounds_mm": [
+            132.624999925,
+            98.62499992500003,
+            151.375000075,
+            147.375000075
+          ],
+          "reserved_mm": [
+            123.624999925,
+            87.62499992500003,
+            152.375000075,
+            156.375000075
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 25.0
+            },
+            {
+              "axis": "y",
+              "model_mm": 65.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2_Perno_Estudio.ipt"
+        },
+        {
+          "id": "Z-00 Alojamiento y eje",
+          "scale": 0.22,
+          "bounds_mm": [
+            220.879999978,
+            81.499999978,
+            241.12000002200003,
+            158.500000022
+          ],
+          "reserved_mm": [
+            211.879999978,
+            70.499999978,
+            242.12000002200003,
+            167.500000022
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 92.00000000000004
+            },
+            {
+              "axis": "y",
+              "model_mm": 350.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam"
+        }
+      ],
+      "dimensions": 6
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

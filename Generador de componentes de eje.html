@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/USUARI~1/AppData/Local/Temp/DA/SHAFT.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Generador de componentes de eje</title>
+
+<style>
+body,p,table,th,td,h1,h2,h3,h4,h5{font-weight: normal; font-size: 10pt; font-family: Tahoma, Arial, Helvetica, sans-serif}
+body{color: #000000; background-color: #ffffff}
+h1{font-weight: bold; font-size: 145%; margin-bottom: 1em}
+h2{font-weight: bold; font-size: 130%; margin-bottom: 0.6em}
+h3{font-weight: bold; font-size: 120%; margin-bottom: 0.5em}
+h4{font-weight: bold; font-size: 110%; margin-bottom: 0.5em}
+h5{font-weight: bold; font-size: 100%; margin-bottom: 0.5em}
+p{margin: 0.5em 0em 0.3em 0em; line-height: 100%}
+blockquote{margin: 0em 0em 0em 1em; font-size: 100%; line-height: 100%; direction: ltr}
+.ta{border: dodgerblue 1px solid; border-collapse: collapse; background-color: #d9e6ff}
+.ta td,.ta th{border: dodgerblue 1px solid; padding: 2pt; valign: top}
+.ta0{border: 0px; margin-top: -4px; margin-bottom: -4px}
+.ta0 td{border: 0px; valign: top}
+.collapsed{background: url("data:image/gif;base64,R0lGODlhCQAJAIAAAAAAAP///yH5BAEAAAEALAAAAAAJAAkAAAIRhI+hG7bwoJINIktzjizeUwAAOw==") left center no-repeat; display: block; padding: 0 0 0 14px; cursor: pointer}
+.expanded{background: url("data:image/gif;base64,R0lGODlhCQAJAIAAAAAAAP///yH5BAEAAAEALAAAAAAJAAkAAAIQhI+hG8brXgPzTHllfKiDAgA7") left center no-repeat; display: block; padding: 0 0 0 14px; cursor: pointer}
+</style>
+<script type="text/javascript">
+var toggle = function(e) {
+	var elem = e.target;
+	var elemNext = elem.nextElementSibling;
+	if (elemNext){
+		var st = elemNext.style;
+		if (st)
+			if (st.display == "none"){
+				elem.className = "expanded";
+				st.removeProperty("display");
+			}else{
+				elem.className = "collapsed";
+				st.display = "none";
+			}
+	}
+}
+window.onload = function() {
+	var elems = document.getElementsByClassName("expanded");
+	for(var i = 0; i < elems.length; i++) {
+		var elem = elems[i]
+		elem.onclick = toggle;
+		var elemNext = elem.nextElementSibling;
+		if (elemNext){
+			var st = elemNext.style;
+			if (st)
+				st.removeProperty("display");
+		}
+	}
+	elems = document.getElementsByClassName("collapsed");
+	for(var i = 0; i < elems.length; i++) {
+		var elem = elems[i]
+		elem.onclick = toggle;
+		var elemNext = elem.nextElementSibling;
+		if (elemNext){
+			var st = elemNext.style;
+			if (st)
+				st.display = "none";
+		}
+	}
+}</script>
+</head>
+<body>
+<h1>Generador de componentes de eje (Versión: 2026 (Build 300175000, 175))</h1>
+<p>23/10/2026</p>
+<hr>
+<h3 class="collapsed">Información de proyecto (iProperties)</h3>
+<blockquote style="display: none;">
+	<h5 class="collapsed">Resumen</h5>
+	<blockquote style="display: none;">
+	<table class="ta">
+		<tbody><tr>
+		<td>Título</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Asunto</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Autor</td>
+		<td>Usuario Principal</td>
+		</tr>
+		<tr>
+		<td>Supervisor</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Empresa</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Categoría</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Palabras clave</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Comentarios</td>
+		<td></td>
+		</tr>
+	</tbody></table>
+	</blockquote>
+	<h5 class="collapsed">Proyecto</h5>
+	<blockquote style="display: none;">
+	<table class="ta">
+		<tbody><tr>
+		<td>Nº de pieza</td>
+		<td>Caja_Planetaria</td>
+		</tr>
+		<tr>
+		<td>Nº de almacenamiento</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Descripción</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Nº de revisión</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Proyecto</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Diseñador</td>
+		<td>Usuario Principal</td>
+		</tr>
+		<tr>
+		<td>Ingeniero</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Responsible</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Centro de costes</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Coste estimado</td>
+		<td>$ 0,00</td>
+		</tr>
+		<tr>
+		<td>Fecha de creación</td>
+		<td>23/10/2026</td>
+		</tr>
+		<tr>
+		<td>Proveedor</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Vínculo web</td>
+		<td></td>
+		</tr>
+	</tbody></table>
+	</blockquote>
+	<h5 class="collapsed">Estado</h5>
+	<blockquote style="display: none;">
+	<table class="ta">
+		<tbody><tr>
+		<td>Estado</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Estado del diseño</td>
+		<td>1</td>
+		</tr>
+		<tr>
+		<td>Guardado por última vez por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Comprobado por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Aprobado en ingeniería por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Fecha de aprobación en ingeniería</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Nombre del tipo de pieza</td>
+		<td>Assembly</td>
+		</tr>
+		<tr>
+		<td>Aprobado en fabricación por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Fecha de aprobación en fabricación</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Norma</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Fabricante</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Organismo de normalización</td>
+		<td></td>
+		</tr>
+	</tbody></table>
+	</blockquote>
+</blockquote>
+<h3 class="expanded">Cálculo</h3>
+<blockquote>
+<h5 class="expanded">Material</h5>
+<blockquote>
+<table class="ta">
+	<tbody><tr>
+		<td>Material</td>
+		<td></td>
+		<td align="middle"><font color="magenta">SAE 4140</font></td>
+	</tr>
+	<tr>
+		<td>Módulo de elasticidad</td>
+		<td align="middle">E</td>
+		<td align="middle"><font color="black">206000 MPa</font></td>
+	</tr>
+	<tr>
+		<td>Módulo de rigidez</td>
+		<td align="middle">G</td>
+		<td align="middle"><font color="black">80000 MPa</font></td>
+	</tr>
+	<tr>
+		<td>Densidad</td>
+		<td align="middle">ρ</td>
+		<td align="middle"><font color="black">7850 kg/m^3</font></td>
+	</tr>
+</tbody></table>
+</blockquote>
+<h5 class="expanded">Propiedades del cálculo</h5>
+<blockquote>
+<table class="ta">
+	<tbody><tr>
+		<td align="middle">Incluir</td>
+		<td></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td align="middle">Sí</td>
+		<td>Densidad</td>
+		<td align="middle">ρ</td>
+		<td align="middle"><font color="black">7850 kg/m^3</font></td>
+	</tr>
+	<tr>
+		<td align="middle">Sí</td>
+		<td>Coeficiente de desplazamiento cortante</td>
+		<td align="middle">β</td>
+		<td align="middle"><font color="magenta">1,188 su</font></td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Número de divisiones</td>
+		<td></td>
+		<td align="middle"><font color="magenta">1000 su</font></td>
+	</tr>
+	<tr>
+		<td></td>
+		<td>Modo de tensión reducida</td>
+		<td></td>
+		<td align="middle">HMH</td>
+	</tr>
+</tbody></table>
+</blockquote>
+
+<h5 class="expanded">Cargas</h5>
+<blockquote>
+<table class="ta">
+	<tbody><tr>
+		<td align="middle" rowspan="2">Índice</td>
+		<td align="middle" rowspan="2">Ubicación</td>
+		<td align="middle" colspan="4">Fuerza radial</td>
+		<td align="middle" colspan="4">Momento flector</td>
+		<td align="middle" colspan="5">Carga continua</td>
+		<td align="middle" rowspan="2">Fuerza axial</td>
+		<td align="middle" rowspan="2">Par de torsión</td>
+		<td align="middle" colspan="4">Flexión</td>
+		<td align="middle" rowspan="2">Ángulo de flexión</td>
+	</tr>
+	<tr>
+		<td align="middle">Y</td>
+		<td align="middle">X</td>
+		<td align="middle">Tamaño</td>
+		<td align="middle">Dirección</td>
+
+		<td align="middle">Y</td>
+		<td align="middle">X</td>
+		<td align="middle">Tamaño</td>
+		<td align="middle">Dirección</td>
+
+		<td align="middle">Y</td>
+		<td align="middle">X</td>
+		<td align="middle">Tamaño</td>
+		<td align="middle">Dirección</td>
+		<td align="middle">Longitud</td>
+
+		<td align="middle">Y</td>
+		<td align="middle">X</td>
+		<td align="middle">Tamaño</td>
+		<td align="middle">Dirección</td>
+	</tr>
+	<tr><td>1</td>
+<td>0,5 mm</td>
+<td>372,200 N</td>
+<td></td>
+<td>372,200 N</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,00 gr</td>
+</tr>
+<tr><td>2</td>
+<td>0,5 mm</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>157,400 N</td>
+<td></td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,00 gr</td>
+</tr>
+<tr><td>3</td>
+<td>0,5 mm</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>73,600 N m</td>
+<td></td>
+<td>73,600 N m</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,00 gr</td>
+</tr>
+<tr><td>4</td>
+<td>0,5 mm</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>225,400 N m</td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,035 µm</td>
+<td></td>
+<td>0,00 gr</td>
+</tr>
+<tr><td>5</td>
+<td>111,5 mm</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>-225,400 N m</td>
+<td>1,195 µm</td>
+<td></td>
+<td>1,195 µm</td>
+<td></td>
+<td>0,00 gr</td>
+</tr>
+
+</tbody></table>
+</blockquote>
+
+<h5 class="expanded">Soportes</h5>
+<blockquote>
+<table class="ta">
+	<tbody><tr>
+		<td align="middle" rowspan="2">Índice</td>
+		<td align="middle" rowspan="2">Tipo</td>
+		<td align="middle" rowspan="2">Ubicación</td>
+		<td align="middle" colspan="5">Fuerza de reacción</td>
+		<td align="middle" rowspan="2">Elasticidad</td>
+		<td align="middle" rowspan="2">Tipo</td>
+		<td align="middle" colspan="4">Flexión</td>
+		<td align="middle" rowspan="2">Ángulo de flexión</td>
+	</tr>
+	<tr>
+		<td align="middle">Y</td>
+		<td align="middle">X</td>
+		<td align="middle">Tamaño</td>
+		<td align="middle">Dirección</td>
+		<td align="middle">Fuerza axial</td>
+
+		<td align="middle">Y</td>
+		<td align="middle">X</td>
+		<td align="middle">Tamaño</td>
+		<td align="middle">Dirección</td>
+	</tr>
+	<tr><td>1</td><td>Libre</td>
+<td>0 mm</td>
+<td>3034,544 N</td>
+<td></td>
+<td>3034,544 N</td>
+<td></td>
+<td></td>
+<td></td>
+<td>Usuario</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>0,01 gr</td>
+</tr><tr><td>2</td><td>Fijo</td>
+<td>27,5 mm</td>
+<td>-2655,600 N</td>
+<td></td>
+<td>2655,600 N</td>
+<td>180,00 gr</td>
+<td>157,400 N</td>
+<td></td>
+<td>Usuario</td>
+<td>-0,000 µm</td>
+<td></td>
+<td>0,000 µm</td>
+<td>180,00 gr</td>
+<td>0,00 gr</td>
+
+</tr></tbody></table>
+</blockquote>
+
+<h5 class="expanded">Resultados</h5>
+<blockquote>
+<table class="ta">
+	<tbody><tr>
+		<td>Longitud</td>
+		<td align="middle">L</td>
+		<td align="middle"><font color="black">112,000 mm</font></td>
+	</tr>
+	<tr>
+		<td>Masa</td>
+		<td align="middle">Masa</td>
+		<td align="middle"><font color="black">0,688 kg</font></td>
+	</tr>
+	<tr>
+		<td>Tensión de plegado máxima</td>
+		<td align="middle">σ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">B</span></td>
+		<td align="middle"><font color="black">27,193 MPa</font></td>
+	</tr>
+	<tr>
+		<td>Tensión de corte máxima</td>
+		<td align="middle">τ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">S</span></td>
+		<td align="middle"><font color="black">4,293 MPa</font></td>
+	</tr>
+	<tr>
+		<td>Tensión de torsión máxima</td>
+		<td align="middle">τ</td>
+		<td align="middle"><font color="black">83,041 MPa</font></td>
+	</tr>
+	<tr>
+		<td>Tensión máxima</td>
+		<td align="middle">σ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">T</span></td>
+		<td align="middle"><font color="black">0,223 MPa</font></td>
+	</tr>
+	<tr>
+		<td>Tensión reducida máxima</td>
+		<td align="middle">σ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">red</span></td>
+		<td align="middle"><font color="black">143,830 MPa</font></td>
+	</tr>
+	<tr>
+		<td>Flexión máxima</td>
+		<td align="middle">f<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">máx</span></td>
+		<td align="middle"><font color="black">1,202 µm</font></td>
+	</tr>
+		<tr><td>Ángulo de torsión</td>
+		<td align="middle">φ</td>
+		<td align="middle"><font color="black">0,22 gr</font></td>
+	</tr>
+</tbody></table>
+</blockquote>
+<h5 class="expanded">Vista preliminar</h5><blockquote><img src="./Generador de componentes de eje_files/ShaftPreview.png"></blockquote>
+<h5 class="expanded">Fuerza de corte</h5><blockquote><img src="./Generador de componentes de eje_files/Graph3.png"></blockquote>
+<h5 class="expanded">Fuerza de corte, Plano YZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph1.png"></blockquote>
+<h5 class="expanded">Fuerza de corte, Plano XZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph2.png"></blockquote>
+<h5 class="expanded">Momento flector</h5><blockquote><img src="./Generador de componentes de eje_files/Graph7.png"></blockquote>
+<h5 class="expanded">Momento flector, Plano YZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph5.png"></blockquote>
+<h5 class="expanded">Momento flector, Plano XZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph6.png"></blockquote>
+<h5 class="expanded">Ángulo de flexión</h5><blockquote><img src="./Generador de componentes de eje_files/Graph11.png"></blockquote>
+<h5 class="expanded">Ángulo de flexión, Plano YZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph9.png"></blockquote>
+<h5 class="expanded">Ángulo de flexión, Plano XZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph10.png"></blockquote>
+<h5 class="expanded">Flexión</h5><blockquote><img src="./Generador de componentes de eje_files/Graph15.png"></blockquote>
+<h5 class="expanded">Flexión, Plano YZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph13.png"></blockquote>
+<h5 class="expanded">Flexión, Plano XZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph14.png"></blockquote>
+<h5 class="expanded">Tensión de plegado</h5><blockquote><img src="./Generador de componentes de eje_files/Graph19.png"></blockquote>
+<h5 class="expanded">Tensión de plegado, Plano YZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph17.png"></blockquote>
+<h5 class="expanded">Tensión de plegado, Plano XZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph18.png"></blockquote>
+<h5 class="expanded">Tensión de corte</h5><blockquote><img src="./Generador de componentes de eje_files/Graph23.png"></blockquote>
+<h5 class="expanded">Tensión de corte, Plano YZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph21.png"></blockquote>
+<h5 class="expanded">Tensión de corte, Plano XZ</h5><blockquote><img src="./Generador de componentes de eje_files/Graph22.png"></blockquote>
+<h5 class="expanded">Tensión de torsión</h5><blockquote><img src="./Generador de componentes de eje_files/Graph24.png"></blockquote>
+<h5 class="expanded">Tensión</h5><blockquote><img src="./Generador de componentes de eje_files/Graph25.png"></blockquote>
+<h5 class="expanded">Tensión reducida</h5><blockquote><img src="./Generador de componentes de eje_files/Graph26.png"></blockquote>
+<h5 class="expanded">Diámetro ideal</h5><blockquote><img src="./Generador de componentes de eje_files/Graph27.png"></blockquote>
+<h5 class="expanded">Resumen de mensajes</h5>
+<blockquote>
+<table class="ta">
+<tbody><tr><td><p><font color="blue">21:10:53 Cálculo: Calculado.</font></p></td></tr>
+</tbody></table>
+</blockquote>
+</blockquote>
+
+</body></html>

@@ -1,0 +1,11 @@
+{
+  "metodo": "ANSI/AGMA 2001-D04:2005 (Design Accelerator, Inventor 2027.2), factores por defecto",
+  "material": "Acero con s_at=301,5 MPa, s_ac=1088 MPa, E=201036 MPa, mu=0,30 (valores del informe); ancho de cara 40 mm en el modelo, m=2, alpha=20 gr, Lh=10000 h",
+  "PG-01_solar_planeta": {"z": [13, 26], "n_rpm_rel_portador": 241.67,
+    "nominal": {"P_W": 205.8, "Ft_lbf": 140.626, "kf": [1.585, 1.648], "kn": [12.246, 5.961]},
+    "emergencia": {"P_W": 517.5, "Ft_lbf": 353.614, "kf": [1.000, 1.039], "kn": [4.870, 2.371]}},
+  "PG-02_planeta_corona": {"z": [26, 65], "n_rpm_planeta_rel": 120.83,
+    "nominal": {"P_W": 205.8, "Ft_lbf": 140.631, "kf": [3.322, 3.496], "kn": [2.178, 1.365]},
+    "emergencia": {"P_W": 517.5, "Ft_lbf": 353.628, "kf": [2.095, 2.205], "kn": [0.866, 0.543]}},
+  "nota": "kf = coeficiente de seguridad a flexion; kn = coeficiente de seguridad a contacto (menor que 1 = no verifica). Capturas: ver informe."
+}

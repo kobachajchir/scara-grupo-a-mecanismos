@@ -1,0 +1,37 @@
+{
+  "pieza": "Mordaza_Aluminio_6061",
+  "h_mm": 4.0,
+  "nodos_lineales": 4621,
+  "tetraedros": 18284,
+  "grados_libertad_P2": 92175,
+  "volumen_CAD_mm3": 82577.74922148626,
+  "volumen_malla_mm3": 82623.14698860106,
+  "error_volumen_pct": 0.05497578650761614,
+  "area_cargada_mm2": 1346.0313923140866,
+  "fuerza_aplicada_N": [
+    967.7348792099284,
+    63.837046250573025,
+    -29.715
+  ],
+  "reaccion_N": [
+    -967.7348792130731,
+    -63.837046249911964,
+    29.715000000202824
+  ],
+  "residuo_relativo": 1.6600341983045088e-10,
+  "desplazamiento_max_mm": 0.2974141129271571,
+  "energia_N_mm": 116.84056935702858,
+  "von_mises_max_cuadratura_MPa": 80.46938558301623,
+  "von_mises_max_media_elemento_MPa": 62.20011070805733,
+  "von_mises_region_MPa": 62.20011070805733,
+  "seguridad_region_fluencia": 3.8585140326592806,
+  "material": {
+    "E": 69000,
+    "nu": 0.33,
+    "Sy": 240
+  },
+  "apoyo": "Cara superior del carro, Z=73,2; empotramiento idealizado",
+  "carga": "Asiento curvo de zapata R47,75, más cortantes equivalentes por mordaza",
+  "duracion_s": 127.53219819068909,
+  "nota": "Elasticidad lineal; apoyo rígido idealizado. Picos en aristas/apoyos deben analizarse por convergencia, sin asumir su aprobación."
+}

@@ -1,0 +1,54 @@
+{
+  "source": "Vista del estudio de montaje y trayectoria primitiva",
+  "sheets": [
+    {
+      "code": "SC-04",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta del montaje",
+          "scale": 0.105,
+          "bounds_mm": [
+            27.077499994749992,
+            107.6249999895,
+            130.92250000525001,
+            144.3750000105
+          ],
+          "reserved_mm": [
+            26.077499994749992,
+            101.6249999895,
+            131.92250000525001,
+            145.3750000105
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2-00_Estudio_PolyChain_640.iam"
+        },
+        {
+          "id": "Envolventes y recorrido",
+          "scale": 0.37,
+          "bounds_mm": [
+            166.56523610791857,
+            100.578409963,
+            267.4347638920814,
+            151.421590037
+          ],
+          "reserved_mm": [
+            165.56523610791857,
+            94.578409963,
+            268.4347638920814,
+            152.421590037
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2-01_Envolventes_PolyChain_640.ipt"
+        }
+      ],
+      "dimensions": 0
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

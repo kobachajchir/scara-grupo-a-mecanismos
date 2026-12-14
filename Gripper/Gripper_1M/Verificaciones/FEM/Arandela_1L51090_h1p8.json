@@ -1,0 +1,37 @@
+{
+  "pieza": "Arandela_1L51090",
+  "h_mm": 1.8,
+  "nodos_lineales": 6618,
+  "tetraedros": 27062,
+  "grados_libertad_P2": 133863,
+  "volumen_CAD_mm3": 6204.896818252129,
+  "volumen_malla_mm3": 6201.707940619385,
+  "error_volumen_pct": -0.05139291959479486,
+  "area_cargada_mm2": 1462.2528367439245,
+  "fuerza_aplicada_N": [
+    0.0,
+    0.0,
+    -1026.1859999999997
+  ],
+  "reaccion_N": [
+    4.678146537279203e-11,
+    -4.777998718449492e-11,
+    1026.1860000000086
+  ],
+  "residuo_relativo": 3.4557780279465005e-11,
+  "desplazamiento_max_mm": 0.022128778471289343,
+  "energia_N_mm": 6.97150043156735,
+  "von_mises_max_cuadratura_MPa": 284.66493437351284,
+  "von_mises_max_media_elemento_MPa": 158.6335085007693,
+  "von_mises_region_MPa": 49.799028126491336,
+  "seguridad_region_fluencia": 6.225021082993603,
+  "material": {
+    "E": 210000,
+    "nu": 0.3,
+    "Sy": 310
+  },
+  "apoyo": "Apoyo inferior central R<=7,5 mm, Z=-25,693",
+  "carga": "Banda de asiento supuesta R12,5..25 mm, Z=-22,693, carga máxima 1026,186 N",
+  "duracion_s": 689.4904277324677,
+  "nota": "Elasticidad lineal; apoyo rígido idealizado. Picos en aristas/apoyos deben analizarse por convergencia, sin asumir su aprobación."
+}

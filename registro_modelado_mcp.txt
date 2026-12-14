@@ -1,0 +1,6 @@
+
+ETAPA cierre_09_contactos.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\cierre_09_contactos.py'

@@ -1,0 +1,279 @@
+{
+  "project": "SCARA / Articulaciones",
+  "date": "01/12/2026",
+  "source": "Geometría nativa y envolventes de catálogo",
+  "revision": "R02",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Articulaciones_y_Montaje_R02.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Articulaciones_y_Montaje_R02.pdf",
+  "sheets": [
+    {
+      "code": "SC-00",
+      "title": "Conjunto extendido con planetario",
+      "views": [
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R02_Montaje_Con_Planetario.iam",
+          "position_mm": [
+            76,
+            129
+          ],
+          "scale": 0.108,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "Isométrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R02_Montaje_Con_Planetario.iam",
+          "position_mm": [
+            218,
+            129
+          ],
+          "scale": 0.108,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Montaje de estudio con columna Ø203, planetario R02, brazos BR-01/02, BNS 2525 y gripper actual.",
+        "La correa Poly Chain y sus poleas figuran como envolventes de estudio."
+      ]
+    },
+    {
+      "code": "SC-01",
+      "title": "Árboles A1 y A2",
+      "views": [
+        {
+          "id": "A1 nominal",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A1_Eje_Estudio.ipt",
+          "position_mm": [
+            53,
+            124
+          ],
+          "scale": 0.59,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "A2 nominal",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2_Perno_Estudio.ipt",
+          "position_mm": [
+            143,
+            124
+          ],
+          "scale": 0.73,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "A2 Ø35 propuesto",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2-02_Eje35_Estudio.ipt",
+          "position_mm": [
+            233,
+            124
+          ],
+          "scale": 0.56,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Acero de cálculo SAE 4140 LC. A1 asiento Ø35. A2 actual Ø20; propuesta nominal Ø35.",
+        "La propuesta A2 es un sólido liso de estudio; hombros, radios, chaveta y apoyos por definir."
+      ]
+    },
+    {
+      "code": "SC-02",
+      "title": "Rodamientos de articulación",
+      "views": [
+        {
+          "id": "FAG 32007X",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\FAG_32007X_Envolvente.ipt",
+          "position_mm": [
+            58,
+            123
+          ],
+          "scale": 0.83,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "FAG 7204B",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\FAG_7204B_Envolvente.ipt",
+          "position_mm": [
+            143,
+            123
+          ],
+          "scale": 0.91,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "SKF 7307 BECBP",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\SKF_7307_BECBP_Envolvente.ipt",
+          "position_mm": [
+            229,
+            123
+          ],
+          "scale": 0.77,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        }
+      ],
+      "notes": [
+        "Envolventes de catálogo de los rodamientos. El 7204B se conserva como referencia de la guía.",
+        "El 7307 BECBP es candidato para A2. Falta dimensionar su alojamiento y precarga."
+      ]
+    },
+    {
+      "code": "SC-03",
+      "title": "Eje Z y conjunto de tuercas",
+      "views": [
+        {
+          "id": "Alzado BNS 2525",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam",
+          "position_mm": [
+            76,
+            124
+          ],
+          "scale": 0.29,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isométrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam",
+          "position_mm": [
+            221,
+            124
+          ],
+          "scale": 0.29,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Referencia comercial THK BNS 2525. Ranuras y tuercas simplificadas.",
+        "Se conserva la configuración existente para el cálculo y el montaje."
+      ]
+    }
+  ]
+}

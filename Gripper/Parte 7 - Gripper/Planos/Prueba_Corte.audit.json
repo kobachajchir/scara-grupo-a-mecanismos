@@ -1,0 +1,49 @@
+{
+  "source": "Inventor 2027 - revisión compacta",
+  "sheets": [
+    {
+      "code": "PR-01",
+      "paper_mm": [
+        297.0,
+        297.0
+      ],
+      "views": [
+        {
+          "id": "Frente",
+          "scale": 0.4,
+          "bounds_mm": [
+            32.77999996,
+            119.53021772634,
+            81.22000004,
+            230.46978227366
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 121.1
+            },
+            {
+              "axis": "y",
+              "model_mm": 304.71673380489995
+            }
+          ],
+          "section": false
+        },
+        {
+          "id": "AA",
+          "scale": 0.4,
+          "bounds_mm": [
+            121.24999998,
+            117.10821772633999,
+            172.75000002,
+            228.04778227366
+          ],
+          "dimensions": [],
+          "section": true
+        }
+      ],
+      "dimensions": 2
+    }
+  ],
+  "status": "PRELIMINAR"
+}

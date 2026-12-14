@@ -1,0 +1,170 @@
+{
+  "project": "SCARA / Planetario",
+  "date": "01/12/2026",
+  "source": "Inventor. Referencia anterior a la corrección de perfil",
+  "revision": "REF",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Planetario_Referencia.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Planetario_Referencia.pdf",
+  "sheets": [
+    {
+      "code": "PL-00",
+      "title": "Reductor y componentes de referencia",
+      "views": [
+        {
+          "id": "Porta planetarios",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Porta_Planetarios.ipt",
+          "position_mm": [
+            72,
+            123
+          ],
+          "scale": 0.38,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Caja reductora",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Caja_Reductora.ipt",
+          "position_mm": [
+            197,
+            122
+          ],
+          "scale": 0.36,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Geometría de origen. Quedan por definir ancho, perfil y brida para D2."
+      ]
+    },
+    {
+      "code": "PL-01",
+      "title": "Ruedas dentadas del modelo de origen",
+      "views": [
+        {
+          "id": "Engranaje recto11",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranaje recto11.ipt",
+          "position_mm": [
+            51,
+            126
+          ],
+          "scale": 0.24,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Engranaje recto12",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranaje recto12.ipt",
+          "position_mm": [
+            115,
+            126
+          ],
+          "scale": 0.24,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Engranaje recto22",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranaje recto22.ipt",
+          "position_mm": [
+            181,
+            126
+          ],
+          "scale": 0.24,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Engranaje recto23",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Caja_Planetaria\\Design Accelerator\\Engranaje recto23.ipt",
+          "position_mm": [
+            247,
+            126
+          ],
+          "scale": 0.24,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        }
+      ],
+      "notes": [
+        "Nombres de archivos del Design Accelerator. Dentado anterior a la corrección propuesta."
+      ]
+    }
+  ]
+}

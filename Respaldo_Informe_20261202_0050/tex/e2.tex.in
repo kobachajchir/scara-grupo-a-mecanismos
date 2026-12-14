@@ -1,0 +1,69 @@
+\section{Etapa 2: Soldadura de la columna y sección crítica}
+\textbf{Objetivo.} Verificar el cordón tubo--brida inferior, el tubo y los agujeros de la brida con el estado de cargas de la Etapa 1.
+
+@INICIO2@
+\begin{hip}\begin{itemize}
+\item El cálculo del cordón supone que \textbf{toda} la carga pasa por la garganta del filete y nada por el apoyo del tubo sobre la brida. Es la hipótesis de Clase 6 y es conservadora.
+\item Tubo de SAE 1020 laminado en caliente (decisión del grupo) y brida de SAE 1045 (guía).
+\item El cordón superior está menos solicitado ($M_f=<<Mbsup|1>>\Nm$ contra $<<Mb|1>>\Nm$) y se verifica con el inferior.
+\item La columna R01 usa $6\times$M10 con pasos $\varnothing11$. Los anclajes al piso están por definir.
+\item Se desprecia la temperatura en la soldadura; sólo se considera en las juntas, donde la guía la indica.
+\end{itemize}\end{hip}
+
+\subsection{Cordón inferior: sección resistente}
+@F2.1@
+Dato: $h_w$\nm{2.1}$=6\mm$\dt{2.2}. \quad $a_w$\nm{2.2}$=0{,}707\cdot6=<<aw|3>>\mm$
+@F2.2@
+Dato: tubo $\varnothing203/183\mm$\dt{2.1}, con pared radial de 10 mm.
+\begin{align*}r_e\text{\nm{2.3}}&=<<rt_o|1>>+<<aw|3>>=<<rew|3>>\mm&A_w\text{\nm{2.4}}&=\pi(<<rew|3>>^2-<<rt_o|1>>^2)=<<Aw|2>>\si{mm^2}\\J_{p,w}\text{\nm{2.5}}&=\tfrac{\pi}{2}(<<rew|3>>^4-<<rt_o|1>>^4)=<<Jpw|0>>\si{mm^4}&J_{x,w}&=J_{p,w}/2=<<Jxw|0>>\si{mm^4}\end{align*}
+\fig{f21_cordon}{1.0}{a) Filete y garganta, medidas en mm. b) Sección resistente y suma vectorial de las tensiones de corte.}
+
+\subsection{Cordón inferior: tensiones}
+@F2.3@
+\begin{align*}\tau_t\text{\nm{2.6}}&=\frac{<<Mz|2*1000>>\Nw\mm\cdot<<rew|3>>\mm}{<<Jpw|0>>\si{mm^4}}=<<tau_t|3>>\MPa&\tau_c&=\frac{<<Frv|2>>\Nw}{<<Aw|2>>\si{mm^2}}=<<tau_c|3>>\MPa\end{align*}
+@F2.4@
+\begin{align*}\sigma_{fl}\text{\nm{2.7}}&=\frac{<<Mb|0*1000>>\Nw\mm\cdot<<rew|3>>\mm}{<<Jxw|0>>\si{mm^4}}=<<sig_f|3>>\MPa&\sigma_{ax}&=\frac{<<Fz|2>>}{<<Aw|2>>}=<<sig_a|3>>\MPa\end{align*}
+@F2.5@
+\textbf{Punto por punto} (Fig.~anterior). En A la flexión es máxima y $\tau_t\perp\tau_c$; en B$'$ la flexión es nula y $\tau_t\parallel\tau_c$:
+\begin{align*}\sigma'_w(A)&=\sqrt{(<<sig_f|3>>+<<sig_a|3>>)^2+3(<<tau_t|3>>^2+<<tau_c|3>>^2)}=<<VMwA|3>>\MPa\\\sigma'_w(B')&=\sqrt{<<sig_a|3>>^2+3(<<tau_t|3>>+<<tau_c|3>>)^2}=<<VMwB|3>>\MPa\end{align*}
+\textbf{Valor de diseño.} Para no depender de la orientación instantánea del brazo, se combinan los máximos como si ocurrieran en el mismo punto:
+\[\sigma'_w\text{\nm{2.8}}=\sqrt{(<<sig_f|3>>+<<sig_a|3>>)^2+3(<<tau_t|3>>+<<tau_c|3>>)^2}=\mathbf{<<VMw|3>>}\MPa\]
+@F2.6@
+Datos: $\sigma_{f(s)}$\nm{2.9}$=<<sfb|1>>\MPa$\dt{2.5}; electrodo E7018-1, $\sigma_{f(e)}=499\MPa$\dt{2.8}.
+\[n_{ZAC,\text{tubo}}\text{\nm{2.10}}=\frac{<<sfb|1>>}{<<VMw|3>>}=<<nZAC|1>>\qquad n_{MA}=\frac{499}{<<VMw|3>>}=<<nMA|1>>\]
+\textbf{Lado de la brida.} La brida es SAE 1045 (Guía N.º~3) y la exención de reducir la fluencia en la ZAC sólo vale hasta SAE 1020 (Clase 6, p.~16). Se aplica la reducción de la tabla AISC\dt{2.10}: $\sigma_{f(s)}=0{,}6\cdot<<sf45|1>>=<<sfb45|1>>\MPa$.
+\[n_{ZAC,\text{brida}}=\frac{<<sfb45|1>>}{<<VMw|3>>}=\mathbf{<<nZ45|1>>}\quad\text{(gobierna)}\]
+
+\subsection{Cordón inferior: fatiga}
+@F2.7@
+Ciclo de 0 al máximo en cada frenado: amplitud y media iguales a $\sigma_{fl}/2$ y $\tau/2$; el peso es constante. Datos: $\sigma_r=<<sr20|1>>\MPa$\dt{2.6}, laminado en caliente ($a=57{,}7$; $b=-0{,}718$, Tabla 6-2), $K_{fs}=2{,}7$\dt{2.9}, confiabilidad 99,9\,\% ($K_e=0{,}753$), cargas combinadas ($K_c=1$), diámetro equivalente $d_{eq}=0{,}370\cdot2r_e=<<dew|2>>\mm$.
+\begin{align*}K_a&=57{,}7\cdot<<sr20|1>>^{-0{,}718}=<<Kaw|3>>&K_b&=1{,}24\cdot<<dew|2>>^{-0{,}107}=<<Kbw|3>>\\\sigma_{e(s)}&=<<Kaw|3>>\cdot<<Kbw|3>>\cdot1\cdot1\cdot0{,}753\cdot0{,}9\cdot0{,}5\cdot<<sr20|1>>=<<sew|1>>\MPa\\\sigma'_a&=2{,}7\sqrt{(<<sig_f|3>>/2)^2+3(<<tauw|3>>/2)^2}=<<sa_w|2>>\MPa&\sigma'_m&=<<sm_w|2>>\MPa\end{align*}
+\[n_{fat,w}=\left(\frac{<<sa_w|2>>}{<<sew|1>>}+\frac{<<sm_w|2>>}{<<sfb45|1>>}\right)^{-1}=\mathbf{<<nfw45|2>>}\]
+
+\subsection{Tubo en la sección del cordón inferior}
+@F2.8@
+\begin{align*}A_{tb}\text{\nm{2.16}}&=\pi(<<rt_o|1>>^2-<<rt_i|1>>^2)=<<Atub|1>>\si{mm^2}&J_{p,tb}&=\tfrac\pi2(<<rt_o|1>>^4-<<rt_i|1>>^4)=<<Jtub|0>>\si{mm^4}\\\tau&=\frac{<<Mz|0*1000>>\cdot<<rt_o|1>>}{<<Jtub|0>>}+\frac{<<Frv|1>>}{<<Atub|1>>}=<<tt|3>>+<<tct|3>>&\sigma&=\frac{<<Mb|0*1000>>\cdot<<rt_o|1>>}{<<Jtub|0>>/2}+\frac{<<Fz|1>>}{<<Atub|1>>}=<<stf|3>>+<<sta|3>>\end{align*}
+\[\sigma'=\sqrt{<<st|3>>^2+3(<<tt|3>>+<<tct|3>>)^2}=\mathbf{<<VMt|3>>}\MPa\qquad n=\frac{<<sfb|1>>}{<<VMt|3>>}=\mathbf{<<nt|1>>}\]
+
+\input{fem_cordon}
+
+\subsection{Agujeros de la brida inferior}
+\textbf{Por qué es crítica.} El agujero reduce la sección y concentra tensiones en el borde. Se supone, conservadoramente, que el tornillo transmite el corte por contacto, aunque en servicio lo hace la fricción (Etapa 3).
+@F2.9@
+Datos: $N_b=6$, $R_{bc}=<<R_D1|0>>\mm$, $d_a=11\mm$\dt{2.4}.
+\[V_{M_z}\text{\nm{2.12}}=<<VMzb|1>>\Nw\qquad V_{F_R}=<<VFhb|1>>\Nw\qquad \max_i|\vec V_i|=<<Vb|1>>\Nw\]
+El corte directo conserva dirección en los seis tornillos. El corte torsional es tangente al círculo. Se suman vectorialmente en cada posición.
+@F2.10@
+\[\max_i W_i=<<Tb|1>>\Nw\qquad W_{\rm envolv}=2M_{f,D1}/(N_bR_{bc})=<<D1_W_envolvente|1>>\Nw\]
+@F2.11@
+@F2.12@
+Datos: borde a <<D1_borde|0>> mm del centro del agujero, $h_b$\nm{2.17}$=<<D1_borde|0>>\mm$; $w_a$\nm{2.13}$=2h_b=<<D1_lig_ancho|0>>\mm$; $t_b=25\mm$\dt{2.3}; SAE 1045, $\sigma_f=<<sf45|1>>\MPa$\dt{2.7}; $K_t$\dt{2.11}; $k_h$\nm{2.18}$=<<khol|1>>$\dt{2.12}.
+
+\textbf{Por qué esta gráfica.} El perno empuja la pared del agujero: es una placa cargada por un pasador (Fig.~A-15-12). El factor de una placa traccionada a distancia con un agujero libre (Fig.~A-15-1, $K_t\approx2{,}4$) no corresponde y daba tensiones menores a la mitad. El M10 en $\varnothing11$ tiene 1 mm de holgura y la figura pide aumentar $K_t$ de 35 a 50\,\%: se toma el mayor. Sin holgura sería $\sigma_{\text{máx}}=<<smax0|3>>\MPa$ ($n=<<nag0|0>>$).
+\begin{align*}\frac{d_a}{w_a}&=<<dw|3>>,\quad\frac{h_b}{w_a}=<<hbw|2>>\ \Rightarrow\ K_t\text{\nm{2.14}}=<<Kth|2>>&\sigma_{nom}\text{\nm{2.15}}&=\frac{<<Vb|1>>}{(<<D1_lig_ancho|0>>-11)\cdot25}=<<snom|3>>\MPa\\\sigma_{\text{máx}}&=<<khol|1>>\cdot<<Kth|2>>\cdot<<snom|3>>=\mathbf{<<smax|3>>}\MPa&\sigma_{apl}&=\frac{<<Vb|1>>}{11\cdot25}=<<sapl|3>>\MPa\\n_{ag}&=<<sf45|1>>/<<smax|3>>=\mathbf{<<nag|0>>}&n_{apl}&=<<sf45|1>>/<<sapl|3>>=<<napl|0>>\end{align*}
+\fig{f22_agujeros}{1.0}{Distribución de cortes en los tornillos y ligamento considerado.}
+
+\input{fem_agujeros}
+
+\begin{verif}\textbf{Resultado.} Verifican el cordón ($n_{ZAC}=<<nZ45|1>>$, fatiga <<nfw45|1>>), el tubo (<<nt|1>>) y los agujeros (<<nag|0>>).\end{verif}
+

@@ -1,0 +1,12 @@
+{
+  "posiciones": 31,
+  "cortes": "Y=0",
+  "paso_mm": 0.2,
+  "comprobaciones": [
+    {
+      "carrera_mm": 6.0,
+      "desplazamiento_por_lado_mm": 1.275339370020133
+    }
+  ],
+  "nota": "El resorte es una envolvente; la presion es indicativa."
+}

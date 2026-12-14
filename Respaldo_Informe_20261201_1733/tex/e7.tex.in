@@ -1,0 +1,67 @@
+\section{Etapa 7: Gripper}
+\textbf{Principio.} Dos mordazas enfrentadas, como en el corte de la Guía N.º~7, cerradas por un resorte y abiertas por un cilindro de simple efecto que tira. El resorte aplica el cierre cuando se pierde el aire. En el frenado revisado, la reserva de agarre calculada es inferior a la meta.
+
+@INICIO7@
+\begin{hip}\begin{itemize}\item Modelo adoptado: \texttt{Gripper\_1\_millon\_Refuerzo\_Experimental} con resorte comercial Bordignon 1L51090.
+\item Aceleración vertical $a_z=4\si{m/s^2}$, la misma de la Etapa 6. Se informa también el resultado con 10.
+\item Se toma el peor caso simultáneo: brazo extendido, velocidades máximas y frenado de emergencia.
+\item No se acredita como ayuda al agarre la fuerza del resorte interno del cilindro.
+\item El cono es simétrico y reparte $F_r$ por igual entre las dos lengüetas; se desprecia el peso de las piezas móviles.\end{itemize}\end{hip}
+
+\subsection{Funcionamiento}
+\begin{enumerate}\item \textbf{Cerrado (sin aire).} El resorte, comprimido entre el asiento fijo y la arandela móvil, empuja la arandela hacia abajo y tira del tirante M8. El \emph{cono de bloqueo} baja y su cavidad cónica empuja las lengüetas hacia el eje: las mordazas aprietan.
+\item \textbf{Apertura.} Entra aire en la cámara del lado del vástago: el pistón sube, vence al resorte y levanta los dos conos. El \emph{cono de desbloqueo} empuja las lengüetas hacia afuera.
+\item \textbf{Cierre.} Se descarga el aire y el resorte vuelve a cerrar.\end{enumerate}
+\begin{figure}[H]\centering
+\includegraphics[width=.44\linewidth]{../../inventor/Figuras_R01/gripper_1m_AA_cerrado_R01}\hfill
+\includegraphics[width=.44\linewidth]{../../inventor/Figuras_R01/gripper_1m_AA_abierto_R01}
+\caption{Corte A--A extraído de Inventor. Cerrado a 0 mm y abierto a 6 mm de carrera. El resorte se representa por su envolvente.}\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=.50\linewidth]{../../inventor/Figuras_R01/gripper_1m_BB_horizontal_R01}
+\caption{Corte horizontal B--B a $z=110$ mm, a la altura de los conos y las lengüetas. Véase lámina GR-00 para la posición de la línea de corte.}\end{figure}
+
+\subsection{A) Fuerza de sujeción}
+@F7.1@
+Datos\dt{7.1}: $h_c$\nm{7.1}$=\frac{4\cdot3000}{7{,}83\cdot\pi\cdot8{,}75^2}=<<hp|2*0.1>>\si{cm}=<<hp|2>>\mm$; zona de agarre\dt{7.3} $h_c/3=<<hg|2>>\mm$.
+@F7.2@
+\begin{align*}a_h\text{\nm{7.2}}&=\sqrt{(<<w1|3>>^2\cdot0{,}475+<<w2|3>>^2\cdot0{,}275)^2+(<<ae|2>>\cdot0{,}75)^2}=\sqrt{<<gan|2>>^2+<<gat|2>>^2}=<<gah|2>>\si{m/s^2}\\F_{h,g}\text{\nm{7.3}}&=3\cdot<<gah|2>>=<<gFh|2>>\Nw\qquad F_{v,g}=3(9{,}81+4)=<<gFv|2>>\Nw\qquad F_g=\mathbf{<<gF|2>>}\Nw\end{align*}
+@F7.3@
+Datos: $\mu_g=0{,}15$\dt{7.4}, $S_g=2$\dt{7.5}. \quad $N_{req}$\nm{7.5}$=\dfrac{2\cdot<<gF|2>>}{2\cdot0{,}15}=\mathbf{<<Nreq|1>>}\Nw$ por mordaza (con $a_z=10$: <<Nreq10|1>> N).
+\fig{f73_triangulo}{1.0}{a) Triángulo de fuerzas en una lengüeta. b) Diagrama de cuerpo libre de la carga, medidas en mm.}
+
+\subsection{B) Cómo la fuerza del resorte se convierte en apriete}
+\textbf{Cono de bloqueo.} Sobre él actúan el resorte ($F_r$\nm{7.6}, hacia abajo) y las dos lengüetas. El contacto está inclinado $\beta_c$\nm{7.7} respecto del eje, y como el cono tiende a bajar, el roce inclina la reacción un ángulo $\varphi_c$\nm{7.8} más. Por simetría las componentes horizontales se equilibran entre sí y las verticales equilibran a $F_r$.
+@F7.4@
+Datos: $F_r=640\Nw$\dt{7.9}, $\beta_c=12^\circ$\dt{7.6}, $\mu_c=0{,}10$\dt{7.7}. $\varphi_c=\arctan0{,}10=<<phic|3>>^\circ$; $\beta_c+\varphi_c=<<brg|3>>^\circ$.
+\[R_c\text{\nm{7.9}}=\frac{640}{2\operatorname{sen}<<brg|3>>^\circ}=\mathbf{<<Rc|1>>}\Nw\]
+@F7.5@
+\begin{align*}N_n&=<<Rc|1>>\cos<<phic|2>>^\circ=<<Nn|1>>\Nw&f_c&=0{,}10\cdot<<Nn|1>>=<<fco|1>>\Nw\\V_c\text{\nm{7.10}}&=640/2=\mathbf{<<Vc|0>>}\Nw&N_h&=\frac{640}{2\tan<<brg|3>>^\circ}=\mathbf{<<Nh|1>>}\Nw\end{align*}
+\textbf{Lectura.} Cada lengüeta recibe media fuerza del resorte en vertical (320 N, que toma la guía) y \textbf{<<Nh|0>> N en horizontal}, que es el apriete: la cuña amplifica <<amp|2>> veces. Sin roce serían $640/(2\tan12^\circ)=<<Nid|0>>\Nw$; el roce deja el <<etac|1>>\,\%. Como $\beta_c=12^\circ>\varphi_c=<<phic|2>>^\circ$, el cono \textbf{no es autotrabante}: lo que retiene la pieza es el resorte.
+\fig{f72_fuerzas}{1.0}{Fuerzas de cierre sobre la lengüeta derecha y cotas nominales de la cuña, anotadas sobre el corte A--A de Inventor. $N_h$ y $V_c$ son componentes calculadas antes de descontar el roce de la guía.}
+\textbf{Roce de la guía.} La componente vertical $V_c$ apoya la lengüeta contra la guía de la mordaza, y ese roce resta apriete:
+@F7.9@
+\begin{align*}\frac{0{,}99\cdot640}{2\tan<<brg|3>>^\circ}&=<<Nmin0|1>>\Nw&N_g\text{\nm{7.18}}&=0{,}10\cdot\frac{0{,}99\cdot640}{2}=<<Ngui|1>>\Nw\\N_{\text{mín}}&=<<Nmin0|1>>-<<Ngui|1>>=\mathbf{<<Nmin|1>>}\Nw&S_g\text{ real}&=\frac{2\cdot0{,}15\cdot<<Nmin|1>>}{<<gF|2>>}=\mathbf{<<Sreal|2>>}\end{align*}
+$<<Nmin|1>>\Nw < <<Nreq|1>>\Nw$. Falta reserva de agarre para $S_g=2$. Con $a_z=10\si{m/s^2}$, resulta $S_g=<<Sreal10|2>>$.
+
+\subsection{Resorte}
+@F7.6@
+Datos: $k_r$\nm{7.11}$=56{,}6\si{N/mm}$, $L_0=89\mm$\dt{7.8}; carrera 6 mm\dt{7.10}.
+\begin{align*}x_1&=640/56{,}6=<<x1|2>>\mm\ (L=<<L1r|2>>)&x_2&=<<x2|2>>\mm\ (L=<<L2r|2>>)&F&=640+56{,}6\cdot6=<<F2|1>>\Nw\\F_{r,\text{máx}}\text{\nm{7.13}}&=1{,}01\cdot640+1{,}1\cdot56{,}6\cdot6{,}1=\mathbf{<<F2max|1>>}\Nw&\frac{x_2}{L_0}&=<<pdef|1>>\,\%<35\,\%\end{align*}
+El fabricante identifica 35\,\% como deflexión para larga duración y 50\,\% como máximo de trabajo. Para el 1L51090 publica alojamiento de 50 mm, guía de 25 mm, longitud libre de 89 mm y rigidez de 56,6 N/mm. El valor de 640 N es un objetivo de ajuste que debe medirse en montaje.
+@F7.7@
+$\Delta r$\nm{7.12}$=6\tan12^\circ=<<dr|3>>\mm$ por mordaza.
+
+\subsection{C) Presión de apertura}
+@F7.8@
+Datos: $\varnothing50/16\mm$\dt{7.13}, $F_{ret}$\nm{7.15}$=60\Nw$\dt{7.12}, $\eta_p=0{,}95$\dt{7.16}.
+\[A_{an}\text{\nm{7.14}}=\tfrac\pi4(50^2-16^2)=<<Aan|1>>\si{mm^2}\qquad p_{req}\text{\nm{7.16}}=\frac{<<F2max|1>>+60}{0{,}95\cdot<<Aan|1>>}=<<preq|4*0.1>>\MPa=\mathbf{<<preq|2>>\si{bar}}<7\si{bar}\]
+\textbf{Coherencia con el catálogo.} $0{,}6\MPa\cdot<<Aan|1>>\si{mm^2}=<<F6|1>>\Nw$ y Festo publica 999 N a 6 bar\dt{7.11}. La diferencia, <<Fret0|1>> N, coincide con el resorte interno de la curva\dt{7.12}: los 999 N ya lo tienen descontado, por lo que se usa el área real y se resta $F_{ret}$ una sola vez. Margen hasta los 7 bar: <<mpre|2>> bar.
+\begin{noverif}\textbf{Resultado.} Con la precarga objetivo de 640 N, $S_g=<<Sreal|2>>$ y la apertura requiere <<preq|2>> bar. Para recuperar $S_g=2$ sólo mediante precarga se necesitarían <<grip_F1_req|0>> N y <<grip_p_for_req|2>> bar. El límite de apertura a 7 bar admite hasta <<grip_F1_max|0>> N con las mismas hipótesis. La versión documentada necesita revisar la geometría de la cuña, la interfaz de fricción o el actuador para cerrar los dos requisitos.\end{noverif}
+
+\subsection{Masa del gripper: por qué no cumple y qué hay que recalcular}\label{s:masa}
+Masas obtenidas de los volúmenes del modelo 3D ($\rho_{al}=2{,}70$; $\rho_{ac}=7{,}85\si{g/cm^3}$):
+\begin{table}[H]\centering\caption{Masa de eje Z + gripper.}\begin{tabular}{lrl}\toprule Componente&Masa [kg]&Origen\\\midrule Piezas de aluminio&$<<mal|3>>$&$<<Val|1>>\si{cm^3}$ del CAD\\Piezas de acero y tornillería&$<<mac|3>>$&$<<Vac|1>>\si{cm^3}$ del CAD\\Cilindro AEVUZ-50-25&$<<mcil|3>>$&Festo: $0{,}560+2{,}5\cdot0{,}072$\dt{7.14}\\Racor y manguera&$<<macc|3>>$&lista de masas del modelo\\Resorte 1L51090&$\approx<<mres|2>>$&\textbf{estimado}, el CAD sólo tiene la envolvente\\\textbf{Gripper}&$\mathbf{<<mgr|2>>}$&\\THK BNS 2525&$<<mBNS|2>>$&catálogo, sin motores\\\midrule\textbf{Eje Z + gripper}&$\mathbf{<<mZG|2>>}$&dato de la guía: 2 kg (exceso <<excm|2>> kg)\\\bottomrule\end{tabular}\end{table}
+\textbf{Justificación.} El exceso es constructivo. El cilindro impuesto por la guía pesa 0,74 kg. El resorte debe dar 640 N en 11 mm y seguir por debajo del 35\,\% de compresión, lo que obliga a un $\varnothing50$ de 89 mm. Las zapatas, conos y lengüetas tienen que ser de acero porque trabajan por contacto y roce. Todo lo demás ya es aluminio. Los 2 kg de la tabla son una estimación previa al diseño y no contemplan además el husillo estriado.
+
+\textbf{Efecto sobre el brazo.} El caso de 2 kg de la guía arroja $F_R=<<guia.Frv|1>>\Nw$ y $M_{t,A2}=<<guia.T2|1>>\Nm$. La estimación constructiva lleva estos valores a <<Frv|1>> N y <<T2|1>> N·m. El mismo cambio se propaga a las Etapas 1 a 6. La masa del resorte se estima a falta de su modelo real. El peso de los motores se excluyó por decisión del grupo.
+\begin{inventor}Completar la correlación entre mordaza y lengüeta con el contacto real, fatiga del tirante y sus uniones, y ensayos de la precarga y de la presión en el puerto. La geometría 1L51090 queda identificada en las láminas GR-00 a GR-04.\end{inventor}

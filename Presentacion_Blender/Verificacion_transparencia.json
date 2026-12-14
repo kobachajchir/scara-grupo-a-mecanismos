@@ -1,0 +1,290 @@
+[
+  {
+    "archivo": "01_Conjunto_montado_Camara_Frontal.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "01_Conjunto_montado_Camara_Isometrica.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "01_Conjunto_montado_Camara_Posterior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "01_Conjunto_montado_Camara_Superior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "02_Gripper_sujetando_Camara_Frontal.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "02_Gripper_sujetando_Camara_Isometrica.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "02_Gripper_sujetando_Camara_Posterior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "02_Gripper_sujetando_Camara_Superior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "03_Gripper_abierto_Camara_Frontal.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "03_Gripper_abierto_Camara_Isometrica.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "03_Gripper_abierto_Camara_Posterior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "03_Gripper_abierto_Camara_Superior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "04_Gripper_por_agarrar_Camara_Frontal.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "04_Gripper_por_agarrar_Camara_Isometrica.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "04_Gripper_por_agarrar_Camara_Posterior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "04_Gripper_por_agarrar_Camara_Superior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "05_Planetario_en_corte_Camara_Frontal.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "05_Planetario_en_corte_Camara_Isometrica.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "05_Planetario_en_corte_Camara_Posterior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "05_Planetario_en_corte_Camara_Superior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "06_Planetario_despiece_Camara_Frontal.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "06_Planetario_despiece_Camara_Isometrica.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "06_Planetario_despiece_Camara_Posterior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  {
+    "archivo": "06_Planetario_despiece_Camara_Superior.png",
+    "modo": "RGBA",
+    "resolucion": [
+      1400,
+      1400
+    ],
+    "alpha": [
+      0,
+      255
+    ]
+  }
+]

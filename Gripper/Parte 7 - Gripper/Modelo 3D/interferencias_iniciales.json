@@ -1,0 +1,22 @@
+[
+  {
+    "pieza1": "Placa_cilindro",
+    "pieza2": "Lateral_anterior",
+    "volumen_mm3": 1090.9998359783478
+  },
+  {
+    "pieza1": "Placa_cilindro",
+    "pieza2": "Lateral_posterior",
+    "volumen_mm3": 1090.9998359783492
+  },
+  {
+    "pieza1": "Mordaza_izquierda",
+    "pieza2": "Asiento_fijo",
+    "volumen_mm3": 3959.999999999963
+  },
+  {
+    "pieza1": "Mordaza_derecha",
+    "pieza2": "Asiento_fijo",
+    "volumen_mm3": 3959.9999999999595
+  }
+]

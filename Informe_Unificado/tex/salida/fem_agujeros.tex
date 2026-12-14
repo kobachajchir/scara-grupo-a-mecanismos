@@ -1,0 +1,14 @@
+\paragraph{Contraste con elementos finitos (Inventor).} El FEM aplica presión cosenoidal, es decir, sin holgura: se compara con $K_t\,\sigma_{nom}=3{,}57\MPa$. La tensión circunferencial en el borde da $3{,}37\MPa$ (percentil 99) y $3{,}71\MPa$ (máximo nodal): $-5{,}6\,\%$ y $+3{,}8\,\%$. El detalle del modelo sigue a continuación.
+
+
+
+\paragraph{Verificación por elementos finitos (Inventor): corte en los agujeros.}
+
+\textbf{Modelo.} Brida $\varnothing300\times25\mm$ de SAE 1045 con seis pasos $\varnothing11$ en $R_{bc}=130\mm$. Arandelas de $\varnothing21\times2\mm$ y pie del cordón modelados como resaltos. \textbf{Carga:} de rodamiento en la pared de cada agujero, opuesta al $\vec V_i$ de la Etapa 3. \textbf{Apoyo:} pie del cordón fijo y base sin fricción. Representa la junta ya deslizada, el caso desfavorable para el agujero. Reacción nativa: $(-523{,}4;\,558{,}2)\,\mathrm N$ y $368{,}2\,\mathrm{N\,m}$, iguales a las cargas (malla de 2 mm).
+
+\begin{table}[H]\centering\setlength{\tabcolsep}{4pt}\caption{Tensión circunferencial en el borde, MPa. Entre paréntesis, la malla en mm (184\,727 y 830\,288 nodos). Desv.: $p_{99}$ (1) contra el cálculo. En la de 2 mm el agujero 5 quedó sin control local.}\begin{tabular}{rrrrrrrr}\toprule Ag.&$V_i$ [N]&$K_t\sigma_{nom}$&$p_{99}$ (2)&$p_{99}$ (1)&máx. (1)&V. Mises&Desv.\\\midrule 1&$571{,}7$&$3{,}43$&$3{,}30$&$3{,}43$&$3{,}76$&$3{,}46$&$-0{,}1\,\%$\\2&$595{,}2$&$3{,}57$&$3{,}35$&$3{,}37$&$3{,}71$&$3{,}45$&$-5{,}6\,\%$\\3&$516{,}2$&$3{,}10$&$2{,}62$&$2{,}80$&$3{,}00$&$2{,}92$&$-9{,}5\,\%$\\4&$388{,}9$&$2{,}33$&$2{,}01$&$2{,}09$&$2{,}30$&$2{,}22$&$-10{,}4\,\%$\\5&$351{,}9$&$2{,}11$&$2{,}00$&$2{,}11$&$2{,}25$&$2{,}17$&$0{,}0\,\%$\\6&$460{,}0$&$2{,}76$&$2{,}70$&$2{,}88$&$3{,}06$&$2{,}83$&$+4{,}3\,\%$\\\bottomrule\end{tabular}\end{table}
+
+Los agujeros 1 y 2, los más cargados, difieren $-0{,}1\,\%$ y $-5{,}6\,\%$. Sólo supera el $10\,\%$ el agujero 4 ($-10{,}4\,\%$): está menos cargado y ahí el cálculo queda por encima, del lado seguro. El máximo nodal es algo mayor que el percentil 99 por dispersión local de la malla.
+
+\begin{figure}[!htb]\centering\includegraphics[width=.49\linewidth]{../../inventor/FEM_Inventor/Capturas/F2_agujeros_general_h1_r.jpg}\hfill\includegraphics[width=.49\linewidth]{../../inventor/FEM_Inventor/Capturas/F2_agujero2_malla_h1_r.jpg}\caption{Agujeros D1, corte: Von Mises general y detalle del agujero 2 con la malla de 1 mm.}\end{figure}
+

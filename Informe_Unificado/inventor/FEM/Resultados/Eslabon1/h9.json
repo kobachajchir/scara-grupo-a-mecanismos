@@ -1,0 +1,30 @@
+{
+  "pieza": "Eslabon1",
+  "h_mm": 9.0,
+  "tetraedros": 23864,
+  "gdl_P2": 120618,
+  "E_MPa": 70608.0,
+  "poisson": 0.33,
+  "area_cargada_mm2": 3847.587576737531,
+  "F_N": [
+    516.6916131410509,
+    521.7569561723124,
+    -231.58473499437608
+  ],
+  "reaccion_N": [
+    -516.691613141703,
+    -521.7569561694908,
+    231.58473498973822
+  ],
+  "residuo_relativo": 1.4520401340646665e-08,
+  "desplazamiento_max_mm": 0.33623281161620905,
+  "desplazamiento_medio_en_carga_mm": [
+    0.002339690412825558,
+    0.05445140987132271,
+    -0.2858781171668556
+  ],
+  "von_mises_pico_gauss_MPa": 9.344683942997692,
+  "von_mises_media_region_MPa": 1.5101034060317393,
+  "von_mises_p95_region_MPa": 3.8803289652552424,
+  "elementos_region": 23864
+}

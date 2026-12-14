@@ -1,0 +1,30 @@
+{
+  "pieza": "Columna",
+  "h_mm": 2.2,
+  "tetraedros": 90496,
+  "gdl_P2": 455712,
+  "E_MPa": 191230.0,
+  "poisson": 0.29,
+  "area_cargada_mm2": 30942.718804221495,
+  "F_N": [
+    -523.4075335844913,
+    558.2113811362821,
+    -195.86776472999992
+  ],
+  "reaccion_N": [
+    523.4075335844842,
+    -558.2113811364895,
+    195.86776472999458
+  ],
+  "residuo_relativo": 1.872008749437757e-08,
+  "desplazamiento_max_mm": 0.005296397616904564,
+  "desplazamiento_medio_en_carga_mm": [
+    -0.0010532110864118686,
+    0.0020667148358431762,
+    -9.568916213949112e-05
+  ],
+  "von_mises_pico_gauss_MPa": 10.592063698636958,
+  "von_mises_media_region_MPa": 1.832873617214525,
+  "von_mises_p95_region_MPa": 2.412538221446476,
+  "elementos_region": 3496
+}

@@ -1,0 +1,111 @@
+{
+  "ocurrencias": [
+    "Soporte_Aluminio",
+    "Tapa_brida",
+    "Guia_resorte",
+    "Festo_cuerpo",
+    "Tope_6mm",
+    "Racor_entrada_aire",
+    "Manguera_entrada_aire",
+    "Guia_trasera_derecha",
+    "Guia_trasera_izquierda",
+    "Guia_delantera_derecha",
+    "Guia_delantera_izquierda",
+    "Dedo_aluminio_derecho",
+    "Dedo_aluminio_izquierdo",
+    "Zapata_acero_derecho",
+    "Zapata_acero_izquierdo",
+    "Lengueta_acero_derecho",
+    "Lengueta_acero_izquierdo",
+    "Cono_bloqueo",
+    "Cono_desbloqueo",
+    "Tirante_M8",
+    "Tuerca_apoyo_diafragma",
+    "Contratuerca_apoyo",
+    "Arandela_movil",
+    "Acople",
+    "Festo_vastago",
+    "Resorte_compresion",
+    "Carga_GrupoA",
+    "T_Guia_-46_-32.7",
+    "T_Guia_-46_32.7",
+    "T_Guia_-34_-32.7",
+    "T_Guia_-34_32.7",
+    "T_Guia_34_-32.7",
+    "T_Guia_34_32.7",
+    "T_Guia_46_-32.7",
+    "T_Guia_46_32.7",
+    "T_Lengueta_-1_-6",
+    "T_Lengueta_-1_6",
+    "T_Zapata_-1_-20",
+    "T_Zapata_-1_20",
+    "T_Lengueta_1_-6",
+    "T_Lengueta_1_6",
+    "T_Zapata_1_-20",
+    "T_Zapata_1_20",
+    "T_Brida_32_0",
+    "N_Brida_32_0",
+    "T_Brida_0_32",
+    "N_Brida_0_32",
+    "T_Brida_-32_0",
+    "N_Brida_-32_0",
+    "T_Brida_0_-32",
+    "N_Brida_0_-32",
+    "T_Festo_-25_-25",
+    "N_Festo_-25_-25",
+    "T_Festo_-25_25",
+    "N_Festo_-25_25",
+    "T_Festo_25_-25",
+    "N_Festo_25_-25",
+    "T_Festo_25_25",
+    "N_Festo_25_25",
+    "W_Zapata_-1_-15",
+    "W_Zapata_-1_15",
+    "W_Zapata_1_-15",
+    "W_Zapata_1_15"
+  ],
+  "interferencias": [
+    {
+      "carrera_mm": 0,
+      "a": "Guia_resorte",
+      "b": "Resorte_compresion",
+      "volumen_cm3": 1.8849555921539585
+    },
+    {
+      "carrera_mm": 1,
+      "a": "Guia_resorte",
+      "b": "Resorte_compresion",
+      "volumen_cm3": 1.8849555921539585
+    },
+    {
+      "carrera_mm": 2,
+      "a": "Guia_resorte",
+      "b": "Resorte_compresion",
+      "volumen_cm3": 1.8849555921539585
+    },
+    {
+      "carrera_mm": 3,
+      "a": "Guia_resorte",
+      "b": "Resorte_compresion",
+      "volumen_cm3": 1.8849555921539585
+    },
+    {
+      "carrera_mm": 4,
+      "a": "Guia_resorte",
+      "b": "Resorte_compresion",
+      "volumen_cm3": 1.8849555921539585
+    },
+    {
+      "carrera_mm": 5,
+      "a": "Guia_resorte",
+      "b": "Resorte_compresion",
+      "volumen_cm3": 1.8849555921539585
+    },
+    {
+      "carrera_mm": 6,
+      "a": "Guia_resorte",
+      "b": "Resorte_compresion",
+      "volumen_cm3": 1.8849555921539585
+    }
+  ]
+}

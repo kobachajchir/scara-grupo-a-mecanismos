@@ -1,0 +1,486 @@
+{
+ "CL-00": {
+  "codigo": "CL-00",
+  "escala": "1:5",
+  "globos": 5,
+  "superpos": [
+   0,
+   0,
+   0
+  ],
+  "filas": [
+   [
+    1,
+    1,
+    "Tubo de columna",
+    "CL-01",
+    "SAE 1020"
+   ],
+   [
+    2,
+    1,
+    "Brida D1 (inferior)",
+    "CL-02",
+    "SAE 1045"
+   ],
+   [
+    3,
+    1,
+    "Brida D2 (superior)",
+    "CL-03",
+    "SAE 1045"
+   ],
+   [
+    4,
+    1,
+    "Placa de fundación",
+    "CL-04",
+    "SAE 1045"
+   ],
+   [
+    5,
+    2,
+    "Cordón de soldadura en filete 6 mm",
+    "E7018 (AWS A5.1)",
+    "-"
+   ]
+  ],
+  "sin_catalogo": []
+ },
+ "PG-20": {
+  "codigo": "PG-20",
+  "escala": "1:2,5",
+  "globos": 10,
+  "superpos": [
+   0,
+   0,
+   0
+  ],
+  "filas": [
+   [
+    1,
+    1,
+    "Solar con eje (z = 13)",
+    "PG-03",
+    "SAE 4340 (400 HB)"
+   ],
+   [
+    2,
+    3,
+    "Planeta (z = 26)",
+    "PG-04",
+    "SAE 4340 (400 HB)"
+   ],
+   [
+    3,
+    1,
+    "Corona interna (z = 65)",
+    "PG-05",
+    "SAE 4340 (400 HB)"
+   ],
+   [
+    4,
+    1,
+    "Porta-planetas, placa inferior",
+    "PG-06",
+    "SAE 4140"
+   ],
+   [
+    5,
+    3,
+    "Perno de planeta",
+    "PG-07",
+    "SAE 4140 LC"
+   ],
+   [
+    6,
+    1,
+    "Carcasa centradora del reductor",
+    "PG-08",
+    "SAE 1045"
+   ],
+   [
+    7,
+    1,
+    "Porta-planetas, placa superior",
+    "PG-09",
+    "SAE 4140"
+   ],
+   [
+    8,
+    1,
+    "Tapa del reductor",
+    "PG-10",
+    "Al 6061-T6"
+   ],
+   [
+    9,
+    3,
+    "Puente del porta-planetas",
+    "PG-11",
+    "SAE 4140"
+   ],
+   [
+    10,
+    9,
+    "Rodamiento de agujas NA 6903-XL",
+    "INA",
+    "-"
+   ],
+   [
+    11,
+    1,
+    "Rodamiento rígido de bolas 6206",
+    "FAG",
+    "-"
+   ]
+  ],
+  "sin_catalogo": []
+ },
+ "BR-00": {
+  "codigo": "BR-00",
+  "escala": "1:5",
+  "globos": 5,
+  "superpos": [
+   0,
+   0,
+   0
+  ],
+  "filas": [
+   [
+    1,
+    1,
+    "Eslabón 1",
+    "BR-01",
+    "Al 7075-T6"
+   ],
+   [
+    2,
+    1,
+    "Eslabón 2",
+    "BR-02",
+    "Al 7075-T6"
+   ],
+   [
+    3,
+    1,
+    "Eje de la articulación A1",
+    "BR-03",
+    "SAE 4140"
+   ],
+   [
+    4,
+    1,
+    "Eje de la articulación A2",
+    "BR-04",
+    "SAE 4140"
+   ],
+   [
+    5,
+    1,
+    "Correa y poleas Poly Chain GT Carbon 8MGT-640-36",
+    "Gates",
+    "-"
+   ]
+  ],
+  "sin_catalogo": []
+ },
+ "GR-00": {
+  "codigo": "GR-00",
+  "escala": "1:2,5",
+  "globos": 22,
+  "superpos": [
+   0,
+   0,
+   0
+  ],
+  "filas": [
+   [
+    1,
+    1,
+    "Soporte del gripper",
+    "GR-01",
+    "Al 6061-T6"
+   ],
+   [
+    2,
+    1,
+    "Tapa brida",
+    "GR-02",
+    "Al 6061-T6"
+   ],
+   [
+    3,
+    1,
+    "Guía del resorte",
+    "GR-03",
+    "Al 6061-T6"
+   ],
+   [
+    4,
+    1,
+    "Tope de apertura",
+    "GR-04",
+    "Al 6061-T6"
+   ],
+   [
+    5,
+    2,
+    "Retén de guía (lado +Y)",
+    "GR-05",
+    "Al 6061-T6"
+   ],
+   [
+    6,
+    2,
+    "Retén de guía (lado -Y)",
+    "GR-06",
+    "Al 6061-T6"
+   ],
+   [
+    7,
+    2,
+    "Mordaza",
+    "GR-07",
+    "Al 6061-T6"
+   ],
+   [
+    8,
+    2,
+    "Zapata de contacto",
+    "GR-08",
+    "SAE 1045"
+   ],
+   [
+    9,
+    2,
+    "Lengüeta",
+    "GR-09",
+    "SAE 1045"
+   ],
+   [
+    10,
+    1,
+    "Cono de bloqueo",
+    "GR-10",
+    "SAE 1045"
+   ],
+   [
+    11,
+    1,
+    "Cono de desbloqueo",
+    "GR-11",
+    "SAE 1045"
+   ],
+   [
+    12,
+    1,
+    "Tirante M8",
+    "GR-12",
+    "SAE 1045"
+   ],
+   [
+    13,
+    1,
+    "Tuerca de apoyo del cono M8",
+    "GR-13",
+    "SAE 1045"
+   ],
+   [
+    14,
+    1,
+    "Arandela móvil del resorte",
+    "GR-14",
+    "SAE 1045"
+   ],
+   [
+    15,
+    1,
+    "Acople M12 - M8",
+    "GR-15",
+    "Al 6061-T6"
+   ],
+   [
+    16,
+    4,
+    "Arandela 4",
+    "ISO 7089",
+    "Acero"
+   ],
+   [
+    17,
+    1,
+    "Cilindro AEVUZ-50-25 (vástago)",
+    "FESTO",
+    "-"
+   ],
+   [
+    18,
+    1,
+    "Cilindro compacto AEVUZ-50-25 (cuerpo)",
+    "FESTO",
+    "-"
+   ],
+   [
+    19,
+    1,
+    "Contratuerca M8",
+    "ISO 4035",
+    "Acero 04"
+   ],
+   [
+    20,
+    1,
+    "Manguera PU 6 x 4",
+    "-",
+    "PU"
+   ],
+   [
+    21,
+    1,
+    "Pieza a manipular (referencia, 3 kg)",
+    "-",
+    "Acero"
+   ],
+   [
+    22,
+    1,
+    "Racor codo G1/8 - tubo 6",
+    "FESTO",
+    "-"
+   ],
+   [
+    23,
+    1,
+    "Resorte de matriz 1L51090",
+    "ISO 10243 / Bordignon",
+    "Cr-Si"
+   ],
+   [
+    24,
+    8,
+    "Tornillo M3 x 25",
+    "ISO 4762",
+    "Acero 8.8"
+   ],
+   [
+    25,
+    4,
+    "Tornillo M4 x 12",
+    "ISO 4762",
+    "Acero 8.8"
+   ],
+   [
+    26,
+    4,
+    "Tornillo M4 x 14",
+    "ISO 4762",
+    "Acero 8.8"
+   ],
+   [
+    27,
+    4,
+    "Tornillo M5 x 25",
+    "ISO 4762",
+    "Acero 8.8"
+   ],
+   [
+    28,
+    4,
+    "Tornillo M8 x 85",
+    "ISO 4762",
+    "Acero 8.8"
+   ],
+   [
+    29,
+    4,
+    "Tuerca M5",
+    "ISO 4032",
+    "Acero 8"
+   ],
+   [
+    30,
+    4,
+    "Tuerca M8",
+    "ISO 4032",
+    "Acero 8"
+   ]
+  ],
+  "sin_catalogo": []
+ },
+ "Z-10": {
+  "codigo": "Z-10",
+  "escala": "1:5",
+  "globos": 2,
+  "superpos": [
+   0,
+   0,
+   0
+  ],
+  "filas": [
+   [
+    1,
+    1,
+    "Gripper neumático 1L51090",
+    "GR-00",
+    "Según GR-00"
+   ],
+   [
+    2,
+    1,
+    "Husillo de bolas con estriado BNS 2525",
+    "THK",
+    "-"
+   ]
+  ],
+  "sin_catalogo": []
+ },
+ "SC-00": {
+  "codigo": "SC-00",
+  "escala": "1:10",
+  "globos": 5,
+  "superpos": [
+   0,
+   0,
+   0
+  ],
+  "filas": [
+   [
+    1,
+    1,
+    "Brazo (eslabones, ejes y correa)",
+    "BR-00",
+    "Según BR-00"
+   ],
+   [
+    2,
+    1,
+    "Columna soldada",
+    "CL-00",
+    "Según CL-00"
+   ],
+   [
+    3,
+    1,
+    "Gripper neumático 1L51090",
+    "GR-00",
+    "Según GR-00"
+   ],
+   [
+    4,
+    1,
+    "Reductor planetario 6:1 completo",
+    "PG-20",
+    "Según PG-20"
+   ],
+   [
+    5,
+    1,
+    "Husillo de bolas con estriado BNS 2525",
+    "THK",
+    "-"
+   ]
+  ],
+  "sin_catalogo": []
+ }
+}

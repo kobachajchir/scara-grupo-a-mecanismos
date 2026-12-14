@@ -1,0 +1,78 @@
+\section{Nomenclatura}
+@ANEXO_NOM@
+\clearpage
+\section{Datos y su procedencia}
+@ANEXO_DAT@
+\clearpage
+\section{Fórmulas: de dónde salen y para qué se usan}
+``Equilibrio / derivación propia'' indica que se obtiene planteando equilibrio sobre el diagrama de cuerpo libre correspondiente, en la misma etapa.
+@ANEXO_FOR@
+\subsection*{Investigación, bibliografía y desarrollo propio}
+Entre corchetes, al lado de cada fuente, se indica el origen: \textbf{Cátedra} (clases y guías), \textbf{Bibliografía} (Shigley), \textbf{Investigación} (catálogos y normas buscados por el grupo), \textbf{Conocimiento propio} (fórmulas generales que no están en la teoría de la materia) y \textbf{Desarrollo propio} (deducidas por el grupo a partir de un diagrama). Todo lo que no es de la cátedra es:
+@ANEXO_INV@
+\clearpage
+\section{Fichas de catálogo}
+\subsection*{Rodamientos (catálogo FAG de la cátedra)}
+\begin{tabular}{lrrrrrl}\toprule Rodamiento&$d$ [mm]&$D$ [mm]&$B$ [mm]&$C$ [kN]&$C_0$ [kN]&Observaciones\\\midrule 32007X&35&62&18&46,5&58,5&$e=0{,}45$; $Y=1{,}32$; $Y_0=0{,}73$\\7204B.TVP&20&47&14&13,4&7,65&$\alpha=40^\circ$\\6206&30&62&16&19,3&11,2&\\NA 6902&15&28&23&19,5&25,5&INA, agujas\\\bottomrule\end{tabular}
+\par La tabla de precargas (Clase 8, p.~30) corresponde a la serie 72~C ($\alpha=15^\circ$); se usa para el 7204 porque es la que entrega la cátedra. A confirmar.
+\subsection*{Tornillos (ISO 898-1; Clase 7)}
+\begin{tabular}{lrrrl}\toprule Clase&$S_p$ [MPa]&$\sigma_r$ [MPa]&$\sigma_f$ [MPa]&Uso\\\midrule 8.8&580&800&640&D2, M10 DIN 912 ($k=10$, $d_k=16$)\\12.9&970&1220&1100&D1, M10 ISO 8765 ($s=17$)\\\bottomrule\end{tabular}
+\par ISO 8765 / DIN 960 es de paso \emph{fino} (M10$\times$1 o $\times$1,25); la guía pide M10$\times$1,5, que corresponde a ISO 4014 / DIN 931. A consultar.
+\subsection*{Correas Gates (17611-T), ancho 1 in}
+\begin{tabular}{lrrr}\toprule Tipo&Tensión de trabajo [N]&Rotura, 2 ramales [N]&Módulo [lbf/(in/in)]\\\midrule L Timing&218&9786&29\,500\\H Timing&600&17\,800&88\,000\\5M PowerGrip GT2&712&19\,573&86\,000\\8M PowerGrip GT2&1690&22\,700&110\,000\\14M PowerGrip GT2&2890&34\,700&121\,000\\\bottomrule\end{tabular}
+\par Válido a menos de 300 rpm y con diámetros de polea próximos al mínimo recomendado. Disponible en: \url{https://fab.cba.mit.edu/classes/865.21/topics/mechanical_design/reference/BeltTensileProperties.pdf}
+\subsection*{Husillo estriado THK BNS (515-1E, A15-306/307)}
+\begin{tabular}{lrrrrrrr}\toprule Modelo&$d/d_b$&$P_h$&$C_{0a}$ [kN]&$C_0$ [kN]&$M_A$ [N·m]&$C_{0T}$ [N·m]&rpm\\\midrule BNS 1616&16/11&16&7,2&12,6&67,6&34,3&4200\\BNS 2020&20/14&20&12,3&17,8&118&55,8&3370\\BNS 2525&25/18&25&19,3&25,8&210&103&2690\\\bottomrule\end{tabular}
+\subsection*{Cilindro Festo AEVUZ-50-25-A-P-A (157285)}
+Émbolo 50, vástago 16, carrera 25 mm; 999 N a 6 bar; resorte interno 60 a 45 N; masa 0,560 + 0,072 kg cada 10 mm.
+\subsection*{Resorte Bordignon 1L51090}
+Alojamiento $\varnothing50$, guía $\varnothing25$, $L_0=89\mm$, $k_r=56{,}6\si{N/mm}\pm10\,\%$; larga duración hasta 35\,\% de $L_0$.
+\clearpage
+\section{Respuesta a las correcciones de la cátedra}
+{\begin{longtable}{@{}p{.33\linewidth}p{.38\linewidth}>{\raggedright\arraybackslash}p{.23\linewidth}@{}}\toprule\textbf{Corrección}&\textbf{Qué se hizo}&\textbf{Estado}\\\midrule\endhead\bottomrule\endfoot
+Suma vectorial en el plano superior&Etapa 1: componentes, polígono y resultante&Hecho\\
+Pasos salteados&Cada cálculo: fórmula, datos, reemplazo y resultado&Hecho\\
+Unidades y fórmulas&Unidades en todos los resultados; fórmula general antes de usarla&Hecho\\
+Consideraciones y cargas despreciadas&Recuadro de hipótesis en cada etapa&Hecho\\
+Medidas en los esquemas&Esquemas nuevos acotados&Hecho\\
+Momento de vuelco ($\approx126$), gráfico&Composición vectorial del peso y $\vec F_R$; $<<Mb|1>>\Nm$&Hecho\\
+Aproximación del estado de cargas&Reducción al plano superior, diagrama de flectores y comparación de criterios&Hecho\\
+Características del FEM; desviación $\le10\,\%$; malla fina en la soldadura&Etapas 2 y 3: cordón, agujeros y precarga nominal de D1 resueltos en Inventor, con equilibrio, convergencia y comparación&Hecho / Inventor\\
+Nomenclatura&Tabla por etapa y Anexo A; símbolos únicos&Hecho\\
+Esquemas de juntas&Etapa 3&Hecho\\
+Precargas por los momentos&F3.7 y F3.15 a F3.17: $P_a=<<jPa1|0>>\kgf$ con dispersión de apriete&Hecho\\
+Valores cambiados ($M_v$)&Motor de cálculo único; tres flectores con símbolos distintos&Hecho\\
+Trazabilidad&Numeración N, D y F&Hecho\\
+Unificar flechas&Un único valor de flecha total en 6.6, la tabla y la figura de~\ref{sec:mejora} y la Síntesis (<<esl_flecha_xy_cota|2>> / <<esl_flecha_z_cota|2>> mm), con los eslabones del modelo de 6.7&Hecho\\
+Video o esquema del gripper&Cortes, secuencia y video existente&Hecho / Inventor\\
+Verificar engranajes con Inventor&Analítico y AGMA 2001-D04 de Inventor, nominal y emergencia, ambos pares (Etapa 5, I)&Hecho: con 90 mm verifica el analítico ($n_H=<<nHsp90e|2>>$) y verifica Inventor con SAE 4340 (mínimo 1,71 con $L_h=10\si{h}$ en emergencia)\\
+No mezclar variables (aceleraciones)&$\alpha_n$, $\alpha_e$, $a_z$, $\alpha_r$, $\alpha_k$, $\alpha_{en}$ separadas&Hecho\\
+Correas: cálculo y constantes&Datos Gates, par con los dos eslabones y alternativas; Poly Chain: tensión de instalación, alargamiento y rigidez (Etapa 5)&Hecho\\
+Referencias de datos&Anexo B&Hecho\\
+Sección de anexos&Anexos A a E&Hecho\\
+Modal en Inventor&Estudio modal MOD-00 con 8 modos y variantes de rigidización (Etapa 6)&Hecho; la variante directa A1 $\varnothing100$ / A2 $\varnothing60$ da 25,31 Hz; formas de los modos 1 a 3 capturadas e identificadas (Etapa 6)\\
+Flecha total en Inventor&Estudio estático del brazo con las cargas de punta y la gravedad (Etapa 6)&Hecho; 20,65 / 8,49 mm, no verifica\\
+Eje solar en Inventor y esquema de cargas&Generador de ejes de Inventor y esquema isostático con reacciones y momento (Etapas 4 y 5)&Hecho; verifica\\
+Correa L en el generador de Inventor&225L100 con poleas de 15 y 30 dientes (Etapa 5)&Hecho; confirma que no verifica\\
+Detalles del reductor&Fijación de la corona, tapa PG-10, puentes PG-11, retención de pernos, asiento del 6206 y ajustes (Etapa 5)&Hecho; planos PG-20 y PG-03 a PG-11 en el Anexo F\\
+Árbol A2 y chavetas en Inventor&Generador de ejes (A2 $\varnothing25$) y de chavetas paralelas (a) y (b) (Etapas 5 y 6)&Hecho; verifican\\
+Resorte del gripper: tensiones y fatiga&Sección del alambre de catálogo y cálculo por Clase 5 (Etapa 7)&Hecho; verifica\\
+De dónde salen las fórmulas / anexo de fórmulas&Recuadro F con página y Anexo C&Hecho\\
+Eslabones: alargamiento y flexión&Etapa 6; CAD R03 de BR-01/02 con masa de cálculo&Hecho (CAD en la Etapa 6; planos BR-00 a BR-02 en el Anexo F)\\
+Bujes de motor $\ge15$ mm&Buje BM-01 con pared radial 17,85 mm sobre motor genérico de catálogo (hipótesis)&Hecho para A1 (CAD en la Etapa 5 J; plano BM-01 en el Anexo F); los motores de A2 y del eje Z no se modelan en esta entrega, por decisión del grupo\\
+Planos individuales y de subconjuntos&Láminas A4 en mm en el tema de cada pieza (entrega anterior)&Reemplazado por la carpeta de planos IRAM del Anexo F\\
+Carpeta de planos IRAM en los anexos (observación de la revisión final)&Un plano A4 por pieza fabricada (tres vistas por el método ISO E, perspectiva, ejes, cotas, material, tolerancias y rótulo IRAM 4508); planos A3 de los subconjuntos columna, reductor planetario, brazo, gripper y eje Z, y del robot completo, con globos y lista de piezas; índice de planos con código y denominación&Hecho; Anexo F\\
+Justificar actuador Z&Comparación, THK BNS 2525 y vistas&Hecho\\
+\end{longtable}}
+
+\subsection*{Conclusiones}
+Se atendieron todas las correcciones de la cátedra. Por decisión del grupo no se modelan los motores ni sus bujes de A2 y del eje Z; el árbol A2 y las chavetas se verificaron también en Inventor.
+
+\textbf{Lo que verifica.} El cordón, el tubo y los agujeros de D1 (Etapa 2); las juntas D1 y D2 (Etapa 3); los rodamientos 32007X, 6206 y NA 6903-XL; el planetario con 90~mm de cara, tanto en el cálculo analítico como en Inventor con el SAE 4340 adoptado; el porta-planetario de dos placas, con el perno biapoyado y el 6206 reubicado; el reductor cerrado (corona por rozamiento, $n=<<cor_n|2>>$); el eje solar y el árbol A2, también en el generador de ejes de Inventor; las chavetas, también en el generador de chavetas; la correa Poly Chain GT Carbon, por potencia, tensión y rigidez; y el gripper, por agarre ($S_g=<<Sreal|2>>$), apertura y resorte (Clase 5, $n=<<rs_nest|2>>$ estático).
+
+\textbf{Lo que no verifica.} El rodamiento 7204B de A2, el momento admisible del BNS 2525, las flechas en la punta, las frecuencias naturales y la masa del gripper. Todos se declaran en la Síntesis y en~\ref{sec:pendientes}.
+
+\textbf{Causa común.} La masa de punta, de <<mZG|2>> kg frente a los 2 kg de la guía, y la rigidez torsional de A1, A2 y la transmisión. Con la Poly Chain, la flecha horizontal baja de <<esl_flecha_xy_cota|2>> a <<pc.esl_flecha_xy_cota|2>> mm; ahora gobierna la torsión de A1. La próxima iteración empieza por el gripper (masa y motores del eje Z), sigue con la rigidización de A1, A2 y los eslabones, y repite el cálculo en el orden de~\ref{sec:pendientes}.
+\clearpage
+\section{Carpeta de planos}\label{sec:planos}
+\input{anexo_planos}

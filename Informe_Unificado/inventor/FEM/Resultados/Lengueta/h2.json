@@ -1,0 +1,30 @@
+{
+  "pieza": "Lengueta",
+  "h_mm": 2.0,
+  "tetraedros": 6927,
+  "gdl_P2": 35826,
+  "E_MPa": 210000.0,
+  "poisson": 0.3,
+  "area_cargada_mm2": 355.7592101601406,
+  "F_N": [
+    -1012.0733675743038,
+    0.0,
+    -323.2
+  ],
+  "reaccion_N": [
+    1012.073367574214,
+    9.224621067005501e-11,
+    323.20000000005314
+  ],
+  "residuo_relativo": 8.15554633256821e-12,
+  "desplazamiento_max_mm": 0.037034020460427454,
+  "desplazamiento_medio_en_carga_mm": [
+    -0.01635224197251096,
+    -1.0729362531933831e-07,
+    0.00023394940855490037
+  ],
+  "von_mises_pico_gauss_MPa": 188.2234791370501,
+  "von_mises_media_region_MPa": 23.279746633457076,
+  "von_mises_p95_region_MPa": 58.206858278280784,
+  "elementos_region": 1188
+}

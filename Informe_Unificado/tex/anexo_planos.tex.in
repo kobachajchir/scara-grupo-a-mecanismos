@@ -1,0 +1,84 @@
+La carpeta reúne los planos del robot según las normas IRAM de dibujo técnico: formatos IRAM 4504 (A4 vertical para piezas y A3 horizontal para conjuntos, con margen de archivo de 25~mm), rótulo y lista de piezas IRAM 4508, escalas IRAM 4505, líneas IRAM 4502, vistas por el método ISO~E (primer diedro, IRAM 4501) y acotación IRAM 4513, en milímetros. Cada pieza fabricada tiene su plano con tres vistas, perspectiva isométrica, ejes y cotas; las ruedas dentadas llevan vista frontal, corte A-A y vista lateral, con los datos del dentado. Los subconjuntos y el conjunto general muestran el montaje en tres vistas (corte o alzado, vista lateral y planta) y perspectiva, con globos de posición y la lista de piezas. Los elementos comerciales (rodamientos, tornillería, cilindro neumático, resorte, husillo BNS y correa) no llevan plano propio: se designan por norma o catálogo en la lista de piezas del subconjunto.
+
+\subsection*{Índice de planos}
+{\small\begin{longtable}{rllllll}\toprule N.º&Plano&Denominación&Tipo&Formato&Escala&Pág.\\\midrule\endhead
+1&SC-00&Robot SCARA RRPR - conjunto general&Conjunto&A3&1:10&\pageref{plano:SC-00}\\
+2&CL-00&Columna soldada&Subconjunto&A3&1:5&\pageref{plano:CL-00}\\
+3&CL-01&Tubo de columna&Pieza&A4&1:5&\pageref{plano:CL-01}\\
+4&CL-02&Brida D1 (inferior)&Pieza&A4&1:5&\pageref{plano:CL-02}\\
+5&CL-03&Brida D2 (superior)&Pieza&A4&1:2,5&\pageref{plano:CL-03}\\
+6&CL-04&Placa de fundación&Pieza&A4&1:5&\pageref{plano:CL-04}\\
+7&PG-20&Reductor planetario 6:1 completo&Subconjunto&A3&1:2,5&\pageref{plano:PG-20}\\
+8&PG-03&Solar con eje (z = 13)&Pieza&A4&1:2&\pageref{plano:PG-03}\\
+9&PG-04&Planeta (z = 26)&Pieza&A4&1:1&\pageref{plano:PG-04}\\
+10&PG-05&Corona interna (z = 65)&Pieza&A4&1:2,5&\pageref{plano:PG-05}\\
+11&PG-06&Porta-planetas, placa inferior&Pieza&A4&1:2&\pageref{plano:PG-06}\\
+12&PG-07&Perno de planeta&Pieza&A4&1:1&\pageref{plano:PG-07}\\
+13&PG-08&Carcasa centradora del reductor&Pieza&A4&1:5&\pageref{plano:PG-08}\\
+14&PG-09&Porta-planetas, placa superior&Pieza&A4&1:2&\pageref{plano:PG-09}\\
+15&PG-10&Tapa del reductor&Pieza&A4&1:2&\pageref{plano:PG-10}\\
+16&PG-11&Puente del porta-planetas&Pieza&A4&1:1&\pageref{plano:PG-11}\\
+17&BR-00&Brazo (eslabones, ejes y correa)&Subconjunto&A3&1:5&\pageref{plano:BR-00}\\
+18&BR-01&Eslabón 1&Pieza&A4&1:5&\pageref{plano:BR-01}\\
+19&BR-02&Eslabón 2&Pieza&A4&1:2,5&\pageref{plano:BR-02}\\
+20&BR-03&Eje de la articulación A1&Pieza&A4&1:2&\pageref{plano:BR-03}\\
+21&BR-04&Eje de la articulación A2&Pieza&A4&1:1&\pageref{plano:BR-04}\\
+22&BM-01&Buje de alojamiento del motor A1&Pieza&A4&1:5&\pageref{plano:BM-01}\\
+23&Z-10&Eje Z con gripper&Subconjunto&A3&1:5&\pageref{plano:Z-10}\\
+24&GR-00&Gripper neumático 1L51090&Subconjunto&A3&1:2,5&\pageref{plano:GR-00}\\
+25&GR-01&Soporte del gripper&Pieza&A4&1:2&\pageref{plano:GR-01}\\
+26&GR-02&Tapa brida&Pieza&A4&1:1&\pageref{plano:GR-02}\\
+27&GR-03&Guía del resorte&Pieza&A4&1:1&\pageref{plano:GR-03}\\
+28&GR-04&Tope de apertura&Pieza&A4&2:1&\pageref{plano:GR-04}\\
+29&GR-05&Retén de guía (lado +Y)&Pieza&A4&2:1&\pageref{plano:GR-05}\\
+30&GR-06&Retén de guía (lado -Y)&Pieza&A4&2:1&\pageref{plano:GR-06}\\
+31&GR-07&Mordaza&Pieza&A4&1:2&\pageref{plano:GR-07}\\
+32&GR-08&Zapata de contacto&Pieza&A4&2:1&\pageref{plano:GR-08}\\
+33&GR-09&Lengüeta&Pieza&A4&2:1&\pageref{plano:GR-09}\\
+34&GR-10&Cono de bloqueo&Pieza&A4&1:1&\pageref{plano:GR-10}\\
+35&GR-11&Cono de desbloqueo&Pieza&A4&2:1&\pageref{plano:GR-11}\\
+36&GR-12&Tirante M8&Pieza&A4&1:1&\pageref{plano:GR-12}\\
+37&GR-13&Tuerca de apoyo del cono M8&Pieza&A4&2:1&\pageref{plano:GR-13}\\
+38&GR-14&Arandela móvil del resorte&Pieza&A4&2:1&\pageref{plano:GR-14}\\
+39&GR-15&Acople M12 - M8&Pieza&A4&2:1&\pageref{plano:GR-15}\\
+\bottomrule\end{longtable}}
+\clearpage
+\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano SC-00: Robot SCARA RRPR - conjunto general},plano:SC-00}]{../../planos/01_SC-00.pdf}
+\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano CL-00: Columna soldada},plano:CL-00}]{../../planos/02_CL-00.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano CL-01: Tubo de columna},plano:CL-01}]{../../planos/03_CL-01.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano CL-02: Brida D1 (inferior)},plano:CL-02}]{../../planos/04_CL-02.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano CL-03: Brida D2 (superior)},plano:CL-03}]{../../planos/05_CL-03.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano CL-04: Placa de fundación},plano:CL-04}]{../../planos/06_CL-04.pdf}
+\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-20: Reductor planetario 6:1 completo},plano:PG-20}]{../../planos/07_PG-20.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-03: Solar con eje (z = 13)},plano:PG-03}]{../../planos/08_PG-03.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-04: Planeta (z = 26)},plano:PG-04}]{../../planos/09_PG-04.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-05: Corona interna (z = 65)},plano:PG-05}]{../../planos/10_PG-05.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-06: Porta-planetas, placa inferior},plano:PG-06}]{../../planos/11_PG-06.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-07: Perno de planeta},plano:PG-07}]{../../planos/12_PG-07.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-08: Carcasa centradora del reductor},plano:PG-08}]{../../planos/13_PG-08.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-09: Porta-planetas, placa superior},plano:PG-09}]{../../planos/14_PG-09.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-10: Tapa del reductor},plano:PG-10}]{../../planos/15_PG-10.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano PG-11: Puente del porta-planetas},plano:PG-11}]{../../planos/16_PG-11.pdf}
+\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano BR-00: Brazo (eslabones, ejes y correa)},plano:BR-00}]{../../planos/17_BR-00.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano BR-01: Eslabón 1},plano:BR-01}]{../../planos/18_BR-01.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano BR-02: Eslabón 2},plano:BR-02}]{../../planos/19_BR-02.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano BR-03: Eje de la articulación A1},plano:BR-03}]{../../planos/20_BR-03.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano BR-04: Eje de la articulación A2},plano:BR-04}]{../../planos/21_BR-04.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano BM-01: Buje de alojamiento del motor A1},plano:BM-01}]{../../planos/22_BM-01.pdf}
+\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano Z-10: Eje Z con gripper},plano:Z-10}]{../../planos/23_Z-10.pdf}
+\includepdf[pages=-,fitpaper=true,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-00: Gripper neumático 1L51090},plano:GR-00}]{../../planos/24_GR-00.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-01: Soporte del gripper},plano:GR-01}]{../../planos/25_GR-01.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-02: Tapa brida},plano:GR-02}]{../../planos/26_GR-02.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-03: Guía del resorte},plano:GR-03}]{../../planos/27_GR-03.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-04: Tope de apertura},plano:GR-04}]{../../planos/28_GR-04.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-05: Retén de guía (lado +Y)},plano:GR-05}]{../../planos/29_GR-05.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-06: Retén de guía (lado -Y)},plano:GR-06}]{../../planos/30_GR-06.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-07: Mordaza},plano:GR-07}]{../../planos/31_GR-07.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-08: Zapata de contacto},plano:GR-08}]{../../planos/32_GR-08.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-09: Lengüeta},plano:GR-09}]{../../planos/33_GR-09.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-10: Cono de bloqueo},plano:GR-10}]{../../planos/34_GR-10.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-11: Cono de desbloqueo},plano:GR-11}]{../../planos/35_GR-11.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-12: Tirante M8},plano:GR-12}]{../../planos/36_GR-12.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-13: Tuerca de apoyo del cono M8},plano:GR-13}]{../../planos/37_GR-13.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-14: Arandela móvil del resorte},plano:GR-14}]{../../planos/38_GR-14.pdf}
+\includepdf[pages=-,pagecommand={\thispagestyle{empty}},addtotoc={1,subsection,2,{Plano GR-15: Acople M12 - M8},plano:GR-15}]{../../planos/39_GR-15.pdf}

@@ -1,0 +1,104 @@
+\section{Etapa 1: Cinemática, dinámica y estado de cargas}
+\textbf{Objetivo.} Obtener las fuerzas y momentos que el brazo transmite a la columna en el frenado de emergencia, que es la condición más severa. Todas las etapas siguientes toman sus cargas de acá.
+
+@INICIO1@
+\begin{hip}\begin{itemize}
+\item Caso A confirmado por el grupo. Los ángulos de la pose son absolutos. Los $315\,^\circ/\mathrm{s}$ de A2 se interpretan como velocidad relativa de la segunda articulación. Los dos motores frenan a la vez. Se conserva la aceleración angular absoluta de la guía para cada barra, pendiente de confirmar el perfil de frenado del controlador.
+\item Los eslabones son barras homogéneas; eje Z, gripper y carga se concentran en $P$.
+\item Se usan 3 kg de carga y una estimación de <<m_zg|2>> kg para el eje Z con gripper. La Etapa 7 desglosa la estimación y conserva los 2 kg de la guía como caso de comparación. Por decisión del grupo se excluye la masa de los motores.
+\item Se desprecian la resistencia del aire, la masa de cables y la inercia propia de la carga alrededor de su eje ($\approx0{,}003\si{kg\,m^2}$ frente a <<It|2>>$\si{kg\,m^2}$, menos del 0,1\,\%).
+\item La fricción en las articulaciones se desprecia en el frenado porque ayuda a frenar; en la selección de motores (Etapa 5) sí se agrega.
+\item \textbf{Pose de cálculo:} la asignada al Grupo A. Al final de la etapa se compara con el brazo extendido, que es el peor caso geométrico según Clase 4, p.~9.
+\end{itemize}\end{hip}
+
+\subsection{Geometría y masas}
+\textbf{Qué se busca y por qué.} La guía da el alcance, no los largos. Con el brazo estirado el alcance es $L_1+L_2$ y con el brazo plegado es $L_1-L_2$; de esas dos condiciones salen los eslabones.
+@F1.1@
+Datos: $R_{\text{máx}}=750\mm$\dt{1.2} y $R_{\text{mín}}=200\mm$\dt{1.3}.
+\[L_1=\frac{750+200}{2}=<<L1|0>>\mm\qquad L_2=\frac{750-200}{2}=<<L2|0>>\mm\]
+@F1.2@
+Datos: $\lambda_1=16{,}6\si{kg/m}$\dt{1.5}, $\lambda_2=11{,}5\si{kg/m}$\dt{1.6}, $m_c=3\si{kg}$\dt{1.1}, $m_{Zg}=2\si{kg}$\dt{1.7}.
+\begin{align*}m_1\text{\nm{1.7}}&=16{,}6\si{kg/m}\cdot0{,}475\si{m}=<<m1|3>>\si{kg}& m_2&=11{,}5\si{kg/m}\cdot0{,}275\si{m}=<<m2|4>>\si{kg}\\ m_P\text{\nm{1.3}}&=3+<<m_zg|2>>=<<mp|2>>\si{kg}\end{align*}
+
+\subsection{Velocidades y aceleraciones}
+@F1.3@
+Datos: $290\,^\circ/\mathrm s$\dt{1.8}, $315\,^\circ/\mathrm s$\dt{1.9}, $950\,^\circ/\mathrm s^2$\dt{1.10} y factor 3 para emergencia\dt{1.11}.
+\begin{align*}\omega_1&=290\cdot\tfrac{\pi}{180}=<<w1|4>>\si{rad/s}\ (n_1=<<n1|2>>\si{rpm})\\
+\omega_{2/1}&=315\cdot\tfrac{\pi}{180}=<<w2rel|4>>\si{rad/s}\ (n_{2/1}=<<n2|2>>\si{rpm})\\
+\omega_2&=\omega_1+\omega_{2/1}=<<w2|4>>\si{rad/s}\ (n_{2,\mathrm{abs}}=<<n2abs|2>>\si{rpm})\\
+\alpha_n\text{\nm{1.9}}&=950\cdot\tfrac{\pi}{180}=<<an|4>>\si{rad/s^2}&\alpha_e\text{\nm{1.10}}&=3\,\alpha_n=<<ae|4>>\si{rad/s^2}\end{align*}
+
+Si $950\,^\circ/\mathrm{s^2}$ especificara la desaceleración de cada motor en su coordenada de articulación, la desaceleración absoluta del segundo eslabón sería la suma. Con esa lectura, la resultante de emergencia subiría a <<alternativa_alpha_F|1>> N y los pares de A1 y A2 a <<alternativa_alpha_Mz|1>> y <<alternativa_alpha_T2|1>> N·m. La revisión R01 usa la lectura de aceleraciones absolutas que da <<guia.T2|1>> N·m en A2 con la masa de la guía. Los estudios numéricos corresponden a esa lectura.
+
+\subsection{Posiciones}
+@F1.4@
+Datos: $\phi_1=80^\circ$\dt{1.12}, $\phi_2=97{,}5^\circ$\dt{1.13}.
+\begin{align*}\vec r_{A_2}&=475\,(\cos80^\circ,\operatorname{sen}80^\circ)=(<<P2x|2>>;\ <<P2y|2>>)\mm\\
+\vec r_{G_1}&=(<<G1x|2>>;\ <<G1y|2>>)\mm&d_1&=|\vec r_{G_1}|=<<d1|2>>\mm\\
+\vec r_{G_2}&=(<<P2x|2>>+137{,}5\cos97{,}5^\circ;\ <<P2y|2>>+137{,}5\operatorname{sen}97{,}5^\circ)=(<<G2x|2>>;\ <<G2y|2>>)\mm&d_2&=<<d2|2>>\mm\\
+\vec r_{P}&=(<<P2x|2>>+275\cos97{,}5^\circ;\ <<P2y|2>>+275\operatorname{sen}97{,}5^\circ)=(<<Px|2>>;\ <<Py|2>>)\mm&d_P&=<<dp|2>>\mm\end{align*}
+\fig{f11_cinematica}{.8}{Modelo de barras en planta, pose del Grupo A, con sus medidas.}
+
+\subsection{Inercia respecto de A1 y par de frenado}
+\textbf{Por qué Steiner.} Cada cuerpo gira alrededor de A1 y no de su propio centro, así que a su inercia propia se le suma la masa por el cuadrado de la distancia.
+@F1.5@
+\begin{align*}I_1&=\tfrac{1}{12}\,<<m1|3>>\cdot0{,}475^2+<<m1|3>>\cdot0{,}2375^2=<<I1cm|4>>+<<I1st|4>>=<<I1|4>>\si{kg\,m^2}\\
+I_2&=\tfrac{1}{12}\,<<m2|4>>\cdot0{,}275^2+<<m2|4>>\cdot<<d2|5*0.001>>^2=<<I2cm|4>>+<<I2st|4>>=<<I2|4>>\si{kg\,m^2}\\
+I_P&=<<mp|2>>\cdot<<dp|5*0.001>>^2=<<Ip|4>>\si{kg\,m^2}\\
+I_{A1}\text{\nm{1.14}}&=<<I1|4>>+<<I2|4>>+<<Ip|4>>=\mathbf{<<It|4>>}\si{kg\,m^2}\end{align*}
+@F1.6@
+\begin{align*}M_{z,n}\text{\nm{1.15}}&=I_{A1}\alpha_n+M_{z,c}=<<Mnt|2>>+<<Mzc|2>>=<<Mn|2>>\Nm\\
+M_{z,e}\text{\nm{1.16}}&=I_{A1}\alpha_e+M_{z,c}=<<Mzt|2>>+<<Mzc|2>>=\mathbf{<<Mz|2>>}\Nm\end{align*}
+
+\subsection{Suma vectorial de fuerzas en el plano superior}
+\textbf{Sentidos.} El brazo gira en sentido antihorario y frena. La inercia se opone a la desaceleración, por lo que cada $\vec F_{t,i}$ apunta en el sentido en que el brazo se venía moviendo. La centrífuga apunta hacia afuera.
+@F1.7@
+\[F_{t,1}=<<m1|3>>\cdot<<ae|4>>\cdot0{,}2375=<<Ft1|2>>\Nw\quad F_{t,2}=<<m2|4>>\cdot<<ae|4>>\cdot<<d2|5*0.001>>=<<Ft2|2>>\Nw\quad F_{t,P}=<<mp|1>>\cdot<<ae|4>>\cdot<<dp|5*0.001>>=<<Ftp|2>>\Nw\]
+@F1.8@
+@F1.9@
+\begin{table}[H]\centering\caption{Componentes en planta [N].}\begin{tabular}{lrrrrrr}\toprule&\multicolumn{3}{c}{Tangencial}&\multicolumn{3}{c}{Centrífuga}\\\cmidrule(lr){2-4}\cmidrule(lr){5-7}Masa&$X$&$Y$&módulo&$X$&$Y$&módulo\\\midrule
+Eslabón 1&$<<Ft1x|2>>$&$<<Ft1y|2>>$&$<<Ft1|2>>$&$<<Fc1x|2>>$&$<<Fc1y|2>>$&$<<Fc1|2>>$\\
+Eslabón 2&$<<Ft2x|2>>$&$<<Ft2y|2>>$&$<<Ft2|2>>$&$<<Fc2x|2>>$&$<<Fc2y|2>>$&$<<Fc2|2>>$\\
+Punta $P$&$<<Ftpx|2>>$&$<<Ftpy|2>>$&$<<Ftp|2>>$&$<<Fcpx|2>>$&$<<Fcpy|2>>$&$<<Fcp|2>>$\\\midrule
+Suma vectorial&$<<Ftx|2>>$&$<<Fty|2>>$&$\mathbf{<<Ftv|2>>}$&$<<Fcx|2>>$&$<<Fcy|2>>$&$\mathbf{<<Fcv|2>>}$\\\bottomrule\end{tabular}\end{table}
+\begin{align*}|\vec F_t|&=\sqrt{(<<Ftx|2>>)^2+<<Fty|2>>^2}=<<Ftv|2>>\Nw&\text{ángulo }&<<angFt|2>>^\circ\\
+|\vec F_c|&=\sqrt{<<Fcx|2>>^2+<<Fcy|2>>^2}=<<Fcv|2>>\Nw\\
+|\vec F_R|&=\sqrt{(<<Frx|2>>)^2+<<Fry|2>>^2}=\mathbf{<<Frv|2>>}\Nw&\text{ángulo }&<<angFr|2>>^\circ\end{align*}
+\fig{f12_dinamica}{1}{a) Fuerzas de inercia en cada masa (sobre el dibujo del brazo, 1 mm equivale a 1 N). b) Suma vectorial en el plano superior, a escala, con sus componentes.}
+\textbf{Componentes en el plano superior.} $F_{R,x}=<<Frx|2>>\Nw$ y $F_{R,y}=<<Fry|2>>\Nw$. Para el caso de 2 kg de la guía, la misma cinemática da $|\vec F_R|=<<guia.Frv|2>>\Nw$.
+
+\begin{hip}\textbf{Qué fuerza se usa en cada cálculo.}\begin{itemize}
+\item $F_h$\nm{1.20}$=\sum|F_{t,i}|=<<Fh|2>>\Nw$ es la suma escalar tangencial de referencia.
+\item $\vec F_R=\vec F_t+\vec F_c$ es la carga horizontal simultánea que produce el corte y, con su brazo respecto de cada sección, el vuelco adicional. Al comenzar el frenado la velocidad puede ser máxima.
+\end{itemize}\end{hip}
+@F1.12@
+\[M_{z,c}=(m_2\cdot0{,}1375+m_P\cdot0{,}275)\cdot0{,}475\operatorname{sen}17{,}5^\circ(\omega_2^2-\omega_1^2)=<<Mzc|2>>\Nm\]
+Las centrífugas producen un par neto de <<pMzc|2>>\,\% del par tangencial de emergencia en esta pose. Se incorpora a la torsión de la columna y a la carga del reductor A1.
+
+\subsection{Cargas por peso}
+@F1.10@
+\begin{align*}F_z\text{\nm{1.21}}&=(<<m1|3>>+<<m2|4>>+<<mp|2>>)\cdot9{,}81=\mathbf{<<Fz|2>>}\Nw\\
+(M_{v,x},M_{v,y})&=\sum_i(-y_i W_i,\ x_i W_i)=(<<Mvx|2>>,<<Mvy|2>>)\Nm\\
+M_v\text{\nm{1.22}}&=\sqrt{M_{v,x}^2+M_{v,y}^2}=\mathbf{<<Mv|2>>}\Nm\end{align*}
+
+\subsection{Estado de cargas en la columna}
+\textbf{Punto de aplicación.} La Guía N.º~4, p.~2, dibuja $\vec F_R$ sobre el eje del brazo, a $L_v=60\mm$\dt{4.4} de la cara \emph{inferior} del rodamiento superior. La cara superior de ese rodamiento está al ras de la caja. Con el ancho del 32007X, $B_b$\nm{1.28}$=18\mm$\dt{1.19}, y el plato de la caja, $L_1=17\mm$\dt{3.3}, la altura sobre el plano D2 es:
+\[h_F\text{\nm{1.27}}=L_v-B_b+L_1=60-18+17=<<hF|0>>\mm\]
+Es el mismo punto que usa la Etapa 4, de modo que la fuerza actúa en un único lugar en todo el informe. $M_v$ no depende de esta altura, porque es el momento de cargas verticales.
+
+\textbf{Traslado a cada plano.} El origen vertical está en el fondo de la fundación: D1 en $z=15\mm$, raíz del cordón en $<<z_cordon|0>>\mm$, D2 en $<<z_carga|0>>\mm$ y $\vec F_R$ en $z_F=<<z_F|0>>\mm$. Se trasladan las dos componentes de la fuerza horizontal mediante el producto vectorial.
+@F1.11@
+El tubo mide <<h|0>> mm\dt{1.17}. El brazo $d$ desde $\vec F_R$ vale <<hF|0>> mm para D2, $<<hF|0>>+13+<<h|0>>=<<h_weld|0>>\mm$ para el cordón y $<<h_weld|0>>+25=<<hD1|0>>\mm$ para D1.
+\begin{align*}(M_x,M_y)(d)&=(M_{v,x}-dF_{R,y},\,M_{v,y}+dF_{R,x})\qquad[d]=\mathrm m\\
+M_{f,b}\text{\nm{1.24}}&=|(<<Mbx|2>>,<<Mby|2>>)|=\mathbf{<<Mb|2>>}\Nm\\
+M_{f,D1}\text{\nm{1.25}}&=|(<<MD1x|2>>,<<MD1y|2>>)|=\mathbf{<<MD1|2>>}\Nm\\
+M_{f,D2}&=|(<<MD2x|2>>,<<MD2y|2>>)|=\mathbf{<<MD2|2>>}\Nm\end{align*}
+\textbf{Composición del vuelco.} El vuelco del peso y el de la fuerza horizontal giran hacia el mismo lado. En el cálculo vigente se componen las componentes de ambos momentos en cada plano, con la fuerza horizontal aplicada en el eje del brazo.
+\fig{f13_estado}{1.0}{Columna R01. Punto de aplicación de $\vec F_R$ en el eje del brazo y momento flector en cada plano.}
+
+\subsection{Comparación con el brazo extendido}
+Con $\phi_2=\phi_1$: $I_{A1}=<<Ix|4>>\si{kg\,m^2}$, $M_{z,e}=<<Mzx|1>>\Nm$ y $M_v=<<Mvxt|2>>\Nm$. La pose asignada está prácticamente extendida: el par crece sólo <<difx|2>>\,\%. Clase 4, p.~9, pide usar la pose extendida; la tabla de la guía fija otra para el Grupo A. Se mantiene la de la guía y se usa el brazo extendido en las flechas (Etapa 6), donde la guía lo dibuja así.
+
+\needspace{7\baselineskip}
+\begin{verif}\textbf{Cargas que pasan a las etapas siguientes:}\par $|\vec F_R|=<<Frv|2>>\Nw$ (cortes)\par 
+\begin{tabular}{@{}llll@{}}$F_h=<<Fh|2>>\Nw$&$F_z=<<Fz|2>>\Nw$&$M_{z,e}=<<Mz|2>>\Nm$&$M_{z,n}=<<Mn|2>>\Nm$\\$M_v=<<Mv|2>>\Nm$&$M_{f,b}=<<Mb|1>>\Nm$&$M_{f,D1}=<<MD1|1>>\Nm$&$M_{f,D2}=<<MD2|1>>\Nm$\end{tabular}\end{verif}

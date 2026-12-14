@@ -1,0 +1,399 @@
+{
+  "project": "SCARA / Planetario",
+  "date": "01/12/2026",
+  "source": "Pares nativos de Design Accelerator y montaje PG-00",
+  "revision": "R02",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Planetario_R02.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Planetario_R02.pdf",
+  "sheets": [
+    {
+      "code": "PG-00",
+      "title": "Conjunto planetario 6:1",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam",
+          "position_mm": [
+            74,
+            118
+          ],
+          "scale": 0.52,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "Isométrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam",
+          "position_mm": [
+            218,
+            118
+          ],
+          "scale": 0.51,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Módulo 2 mm; entrecentro 39 mm; 3 planetas a 120°; dentado recto.",
+        "1 solar, 1 corona, 3 planetas, 1 porta, 3 pernos, 3 NA6902-XL y apoyo solar 6206."
+      ]
+    },
+    {
+      "code": "PG-01",
+      "title": "Solar con eje integral",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt",
+          "position_mm": [
+            54,
+            126
+          ],
+          "scale": 1.1,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt",
+          "position_mm": [
+            139,
+            123
+          ],
+          "scale": 0.9,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isométrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt",
+          "position_mm": [
+            231,
+            122
+          ],
+          "scale": 0.83,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "13 dientes, ancho 40 mm, x = +0,25. Material previsto: SAE 4340.",
+        "Asiento nominal Ø30 para 6206. Ajuste, ranurado del acople y radios pendientes."
+      ]
+    },
+    {
+      "code": "PG-02",
+      "title": "Planeta y asiento del rodamiento",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt",
+          "position_mm": [
+            61,
+            123
+          ],
+          "scale": 1.0,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [],
+          "functional_dimensions": [
+            {
+              "id": "Paso rodamiento",
+              "kind": "diameter",
+              "position_mm": [
+                62,
+                162
+              ],
+              "geometry": [
+                {
+                  "center_model_mm": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "diameter_model_mm": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt",
+          "position_mm": [
+            150,
+            124
+          ],
+          "scale": 0.9,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isométrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt",
+          "position_mm": [
+            232,
+            123
+          ],
+          "scale": 0.75,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "26 dientes, ancho 40 mm, x = -0,25. Cantidad 3. Material previsto: SAE 4340.",
+        "Alojamiento nominal Ø28 para INA NA6902-XL (15 × 28 × 23 mm). Retención por definir."
+      ]
+    },
+    {
+      "code": "PG-03",
+      "title": "Corona interna",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-05_Corona_R02.ipt",
+          "position_mm": [
+            70,
+            122
+          ],
+          "scale": 0.59,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-05_Corona_R02.ipt",
+          "position_mm": [
+            219,
+            121
+          ],
+          "scale": 0.5,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "65 dientes internos, ancho 40 mm, x = -0,25. Material previsto: SAE 4340.",
+        "Dentado generado en Inventor. Fijación de la corona a la carcasa pendiente."
+      ]
+    },
+    {
+      "code": "PG-04",
+      "title": "Porta planetas y perno",
+      "views": [
+        {
+          "id": "Porta planetas",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-06_Porta_Planetas_R02.ipt",
+          "position_mm": [
+            71,
+            121
+          ],
+          "scale": 0.68,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Perno de planeta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-07_Perno_Planeta_R02.ipt",
+          "position_mm": [
+            196,
+            121
+          ],
+          "scale": 1.05,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Porta derivado del componente de origen. 3 pernos lisos Ø15 nominales.",
+        "Perno en SAE 4140 LC a flexión. Ajuste en el porta y retención axial por definir."
+      ]
+    },
+    {
+      "code": "PG-05",
+      "title": "Caja centradora sobre junta D2",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-08_Caja_Centradora_R02.ipt",
+          "position_mm": [
+            68,
+            122
+          ],
+          "scale": 0.34,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-08_Caja_Centradora_R02.ipt",
+          "position_mm": [
+            207,
+            124
+          ],
+          "scale": 0.32,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "Brida de referencia de D2 Ø270 con 6 pasos Ø11 en Ø240. Cuerpo Ø181 × 100.",
+        "Envolvente centradora de estudio. Definir tapa, fijación de corona y ajustes de montaje."
+      ]
+    }
+  ]
+}

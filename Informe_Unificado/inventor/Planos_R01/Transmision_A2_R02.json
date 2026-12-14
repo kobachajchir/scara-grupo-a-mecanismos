@@ -1,0 +1,70 @@
+{
+  "project": "SCARA / Transmisión A2",
+  "date": "01/12/2026",
+  "source": "Vista del estudio de montaje y trayectoria primitiva",
+  "revision": "R02",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Transmision_A2_R02.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Transmision_A2_R02.pdf",
+  "sheets": [
+    {
+      "code": "SC-04",
+      "title": "Estudio de poleas y espacio de montaje",
+      "views": [
+        {
+          "id": "Planta del montaje",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2-00_Estudio_PolyChain_640.iam",
+          "position_mm": [
+            79,
+            126
+          ],
+          "scale": 0.105,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "Envolventes y recorrido",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2-01_Envolventes_PolyChain_640.ipt",
+          "position_mm": [
+            217,
+            126
+          ],
+          "scale": 0.37,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": []
+        }
+      ],
+      "notes": [
+        "Gates Poly Chain GT Carbon 8MGT-640-36. Poleas de 25 y 50 dientes; entrecentro 166,96 mm.",
+        "Envolventes de estudio. Faltan el dentado CAD, la posición axial definitiva y el tensor."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+
+ETAPA revisar_referencias_inventor.py
+REFERENCIAS 60 FALTANTES [] EXTERNAS []

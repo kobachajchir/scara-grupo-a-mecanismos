@@ -1,0 +1,662 @@
+
+ETAPA cad_01_base.py
+ERROR:
+Traceback (most recent call last):
+  File "D:\MCP Inventor\inventor-mcp\src\server.py", line 61, in execute_python
+    exec(compile(code, "<mcp>", "exec"), _exec_ns)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<mcp>", line 2, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\cad_01_base.py", line 2, in <module>
+    newpart('Carga_GrupoA')
+    ~~~~~~~^^^^^^^^^^^^^^^^
+pywintypes.com_error: (-2147352571, 'Type mismatch.', None, 1)
+
+
+ETAPA cad_01_base.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\cad_01_base.py", line 3, in <module>
+    ring('D_carga',0,'-h_carga','h_carga','Carga_cilindrica')
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "cad_common.py", line 119, in ring
+  File "cad_common.py", line 100, in circle
+  File "<COMObject <unknown>>", line 2, in AddCoincident
+pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147467259), None)
+
+ETAPA cad_01_base.py
+Carga_GrupoA solidos 1 masa 3.0 sketch status [51714]
+Placa_Asiento_Resorte solidos 1 masa 0.2168 sketch status [51713, 51714, 51713]
+Arandela_Asiento_Precarga solidos 1 masa 0.0449 sketch status [51714]
+Guia_Resorte solidos 1 masa 0.1994 sketch status [51714]
+
+ETAPA cad_inspect_api.py
+DOCUMENTOS [('Robot_GrupoA.iam', False), ('Base_Fundacion.ipt', False), ('Tubo_Bridas_Soldado.iam', False), ('Tubo.ipt', False), ('Brida_Inf.ipt', False), ('Brida_Sup.ipt', False), ('Caja_Reductora.ipt', False), ('Carga_GrupoA', True), ('Carga_GrupoA', True)]
+CoilFeatures
+Sketch
+
+ETAPA cad_02_conos.py
+Cono_Bloqueo solidos 1 masa 0.6363 sketch status [51713]
+Cono_Desbloqueo solidos 1 masa 0.4246 sketch status [51713]
+Tirante_Precarga_M8 solidos 1 masa 0.0839 sketch status [51714, 51714, 51713]
+Acople_Vastago_M12_M8 solidos 1 masa 0.0476 sketch status [51714, 51714]
+Tope_Apertura_12mm solidos 1 masa 0.0627 sketch status [51714]
+
+ETAPA cad_03_mordaza.py
+Mordaza_GrupoA solidos 1 masa 1.0251 sketch status [51713, 51713, 51714, 51713, 51713]
+
+ETAPA cad_04_soporte.py
+Lateral_Soporte solidos 1 masa 0.1222 sketch status [51713, 51713]
+Placa_Actuador solidos 1 masa 0.2055 sketch status [51713, 51714, 51713, 51713]
+Reten_Guia_Mordaza solidos 1 masa 0.0181 sketch status [51713, 51713, 51713]
+Adaptador_Brida_Z solidos 1 masa 0.2531 sketch status [51713, 51714, 51713, 51713]
+Tapa_Captura_Brida_Z solidos 1 masa 0.0686 sketch status [51714, 51713]
+
+ETAPA cad_05_actuador_resorte.py
+Actuador_AEVUZ_50_25_Cuerpo solidos 1 masa 0.588 sketch status [51713, 51714, 51714, 51713]
+Actuador_AEVUZ_50_25_Vastago solidos 1 masa 0.152 sketch status [51714, 51714, 51714]
+Resorte_Bloqueo_Cerrado solidos 1 masa 0.4092 sketch status [51713, 51713, 51713]
+Resorte_Bloqueo_Abierto solidos 1 masa 0.4092 sketch status [51713, 51713, 51713]
+Resorte_Bloqueo_Libre solidos 1 masa 0.4092 sketch status [51713, 51713, 51713]
+
+ETAPA cad_06_ajustes.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\cad_06_ajustes.py", line 2, in <module>
+    editpart('Guia_Resorte',True)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "cad_common.py", line 58, in editpart
+  File "<COMObject Open>", line 2, in Activate
+pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147467259), None)
+
+ETAPA cad_06_ajustes.py
+Guia_Resorte solidos 1 masa 0.0532 sketch status [51714]
+Placa_Asiento_Resorte solidos 1 masa 0.2093 sketch status [51713, 51714, 51713, 51714, 51713]
+Tirante_Precarga_M8 solidos 1 masa 0.08 sketch status [51714, 51714, 51713]
+Cono_Bloqueo solidos 1 masa 0.3085 sketch status [51713]
+Cono_Desbloqueo solidos 1 masa 0.164 sketch status [51713]
+Acople_Vastago_M12_M8 solidos 1 masa 0.046 sketch status [51714, 51714, 51714]
+Reten_Guia_Mordaza_NegY solidos 1 masa 0.0181 sketch status [51713, 51713, 51713]
+Reten_Guia_Mordaza solidos 1 masa 0.0181 sketch status [51713, 51713, 51713]
+
+ETAPA cad_07_ensamble.py
+CONSTRAINTS 27
+POS_ABIERTO Mordaza_derecha [2.55068, 0.0, 0.0]
+POS_ABIERTO Mordaza_izquierda [-2.55068, 0.0, 0.0]
+POS_ABIERTO Cono_exterior [0.0, 0.0, 12.0]
+GUARDADO C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Modelo 3D\Gripper_GrupoA.iam componentes 23
+
+ETAPA cad_08_validar.py
+INTERFERENCIAS [{"pieza1": "Placa_cilindro", "pieza2": "Lateral_anterior", "volumen_mm3": 1090.9998359783478}, {"pieza1": "Placa_cilindro", "pieza2": "Lateral_posterior", "volumen_mm3": 1090.9998359783492}, {"pieza1": "Mordaza_izquierda", "pieza2": "Asiento_fijo", "volumen_mm3": 3959.999999999963}, {"pieza1": "Mordaza_derecha", "pieza2": "Asiento_fijo", "volumen_mm3": 3959.9999999999595}]
+BOCETO_ARANDELA 51714 puntos 2
+PUNTO 1 0.0 0.0 restricciones 2
+PUNTO 2 0.0 0.0 restricciones 2
+
+ETAPA cad_09_fijaciones.py
+Placa_Asiento_Resorte solidos 1 masa 0.1873 sketch status [51713, 51714, 51713, 51714, 51713, 51713, 51713]
+Placa_Actuador solidos 1 masa 0.1793 sketch status [51713, 51714, 51713, 51713, 51713, 51713, 51713, 51713]
+Lateral_Soporte solidos 1 masa 0.1203 sketch status [51713, 51713, 51713, 51713, 51713]
+Adaptador_Brida_Z solidos 1 masa 0.2825 sketch status [51713, 51713, 51713, 51713]
+Tornillo_M4x25_ISO4762 solidos 1 masa 0.0036 sketch status [51714, 51714, 51713]
+Tornillo_M5x16_ISO4762 solidos 1 masa 0.0044 sketch status [51714, 51714, 51713]
+Tornillo_M5x14_ISO4762 solidos 1 masa 0.0041 sketch status [51714, 51714, 51713]
+Tornillo_M5x30_ISO4762 solidos 1 masa 0.0066 sketch status [51714, 51714, 51713]
+Tornillo_M8x90_ISO4762 solidos 1 masa 0.0429 sketch status [51714, 51714, 51713]
+Tuerca_M5_ISO4032 solidos 1 masa 0.0013 sketch status [51713, 51714]
+Tuerca_M8_ISO4032 solidos 1 masa 0.0056 sketch status [51713, 51714]
+
+ETAPA cad_10_movimiento_acabado.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\cad_10_movimiento_acabado.py", line 9, in <module>
+    cd.Features.CoilFeatures.Item(1).Definition.Extent.Height.Expression='L1_resorte - Carrera_Resorte - d_alambre'
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\client\dynamic.py", line 631, in __getattr__
+    raise AttributeError(f"{self._username_}.{attr}")
+AttributeError: Item.Definition
+
+ETAPA cad_diagnostico.py
+READY True DOCUMENTOS 36 ACTIVO Gripper_GrupoA
+Gripper_GrupoA True C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Modelo 3D\Gripper_GrupoA.iam
+OCCS 59
+Resorte_Bloqueo_Cerrado False C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Modelo 3D\Resorte_Bloqueo_Cerrado.ipt
+PARAMS [('L0_resorte', '130 mm'), ('Carrera_Resorte', '0 mm')]
+
+ETAPA cad_diagnostico.py
+READY True DOCUMENTOS 36 ACTIVO Gripper_GrupoA
+Gripper_GrupoA True C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Modelo 3D\Gripper_GrupoA.iam
+OCCS 59 ASSETS 8
+COLORES ['Acero_mecanizado', 'Carga_GrupoA', 'Conos', 'Estructura_azul', 'Resorte', 'Tornilleria']
+Resorte_Bloqueo_Cerrado False C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Modelo 3D\Resorte_Bloqueo_Cerrado.ipt
+PARAMS [('L0_resorte', '130 mm'), ('Carrera_Resorte', '0 mm')]
+
+ETAPA cad_terminar_actualizacion.py
+APARIENCIAS [('Asiento_fijo', 'Estructura_azul'), ('Guia_der_trasera', 'Estructura_azul'), ('Acople_M12_M8', 'Acero_mecanizado'), ('T_M4_guia_46_-35.5', 'Tornilleria'), ('T_M5_base_45_45', 'Tornilleria'), ('T_M5_brida_22.627_22.627', 'Tornilleria'), ('N_M8_Festo_25_25', 'Tornilleria')]
+UPDATE_REQUIRED False
+
+ETAPA cad_10_movimiento_acabado.py
+Resorte_Bloqueo_Cerrado solidos 1 masa 0.4419 sketch status [51713, 51713, 51713]
+Resorte_Bloqueo_Abierto solidos 1 masa 0.4419 sketch status [51713, 51713, 51713]
+Resorte_Bloqueo_Libre solidos 1 masa 0.4419 sketch status [51713, 51713, 51713]
+ILOGIC_AUTOMATICO_OK
+COMPONENTES 59 MASA_KG 5.32772272805754
+
+ETAPA cad_11_verificacion_final.py
+RADIO_CODO_R2 1
+Mordaza_GrupoA solidos 1 masa 1.0255 sketch status [51713, 51713, 51714, 51713, 51713]
+Placa_Asiento_Resorte solidos 1 masa 0.1821 sketch status [51713, 51714, 51713, 51714, 51713, 51713, 51713, 51713, 51713]
+CARRERA 0 INTERFERENCIAS [] L_RESORTE 104.0928724822804
+CARRERA 3 INTERFERENCIAS [{"pieza1": "Mordaza_izquierda", "pieza2": "Cono_interior", "volumen_mm3": 0.696907161959096}, {"pieza1": "Mordaza_derecha", "pieza2": "Cono_interior", "volumen_mm3": 0.6970419585820588}] L_RESORTE 101.0928724822804
+CARRERA 6 INTERFERENCIAS [{"pieza1": "Mordaza_izquierda", "pieza2": "Cono_interior", "volumen_mm3": 1.1902484065558123}, {"pieza1": "Mordaza_derecha", "pieza2": "Cono_interior", "volumen_mm3": 1.1902484065557581}] L_RESORTE 98.09287248228038
+CARRERA 9 INTERFERENCIAS [{"pieza1": "Acople_M12_M8", "pieza2": "Placa_cilindro", "volumen_mm3": 244.65152789832334}, {"pieza1": "Mordaza_izquierda", "pieza2": "Cono_interior", "volumen_mm3": 1.5003270407964875}, {"pieza1": "Mordaza_derecha", "pieza2": "Cono_interior", "volumen_mm3": 1.5003270407961038}] L_RESORTE 95.09287248228037
+CARRERA 12 INTERFERENCIAS [{"pieza1": "Acople_M12_M8", "pieza2": "Placa_cilindro", "volumen_mm3": 611.6288197457975}, {"pieza1": "Mordaza_izquierda", "pieza2": "Cono_interior", "volumen_mm3": 1.6463744795844881}, {"pieza1": "Mordaza_derecha", "pieza2": "Cono_interior", "volumen_mm3": 1.6463744795841468}] L_RESORTE 92.09287248228037
+GUARDADO_FINAL C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Modelo 3D\Gripper_GrupoA.iam
+
+ETAPA cad_12_corregir_recorrido.py
+Placa_Actuador solidos 1 masa 0.1745 sketch status [51713, 51714, 51713, 51713, 51713, 51713, 51713, 51713, 51714]
+Mordaza_GrupoA solidos 1 masa 1.025 sketch status [51713, 51713, 51714, 51713, 51713, 51713]
+CARRERA 0 INTERFERENCIAS [] ALTURA_RESORTE 104.0928724822804
+CARRERA 3 INTERFERENCIAS [] ALTURA_RESORTE 101.0928724822804
+CARRERA 6 INTERFERENCIAS [] ALTURA_RESORTE 98.09287248228038
+CARRERA 9 INTERFERENCIAS [] ALTURA_RESORTE 95.09287248228037
+CARRERA 12 INTERFERENCIAS [] ALTURA_RESORTE 92.09287248228037
+
+ETAPA cad_13_entrega.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\cad_13_entrega.py", line 27, in <module>
+    iso.SaveCamera()
+    ^^^^^^^^^^^^^^
+  File "C:\Users\kobac\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\client\dynamic.py", line 631, in __getattr__
+    raise AttributeError(f"{self._username_}.{attr}")
+AttributeError: <unknown>.SaveCamera. Did you mean: 'AutoSaveCamera'?
+
+ETAPA cad_13_entrega.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\cad_13_entrega.py", line 30, in <module>
+    section.SetSectionView(110850,tg.CreatePlane(tg.CreatePoint(0,0,0),tg.CreateUnitVector(0,-1,0)))
+                                  ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<COMObject <unknown>>", line 2, in CreatePlane
+pywintypes.com_error: (-2147352571, 'Type mismatch.', None, 2)
+
+ETAPA cad_13_entrega.py
+MASA_GRIPPER_SIN_CARGA 5.317437608119993 COMPONENTES 59
+STEP_EXPORTADO
+ROBOT_COMPONENTES [('Base_Fundacion:1', False), ('Tubo_Bridas_Soldado:1', False), ('Caja_Reductora:1', False), ('ISO 4017 M10 x 30:4', False), ('ISO 4017 M10 x 30:3', False), ('ISO 4017 M10 x 30:5', False), ('ISO 4017 M10 x 30:6', False), ('ISO 4017 M10 x 30:2', False), ('ISO 4017 M10 x 30:1', False), ('DIN 126 11:1', False), ('DIN 126 11:2', False), ('DIN 126 11:3', False), ('DIN 126 11:4', False), ('DIN 126 11:5', False), ('DIN 126 11:6', False), ('ISO 8673 M10x1:2', False), ('ISO 8673 M10x1:3', False), ('ISO 8673 M10x1:4', False), ('ISO 8673 M10x1:5', False), ('ISO 8673 M10x1:6', False), ('ISO 8673 M10x1:7', False), ('M 10x20:5', False), ('M 10x20:2', False), ('M 10x20:1', False), ('M 10x20:6', False), ('M 10x20:4', False), ('M 10x20:3', False), ('DIN 126 11:7', False), ('DIN 126 11:8', False), ('DIN 126 11:9', False), ('DIN 126 11:10', False), ('DIN 126 11:11', False), ('DIN 126 11:12', False), ('ISO 8673 M8x1:1', False), ('ISO 8673 M8x1:2', False), ('ISO 8673 M8x1:3', False), ('ISO 8673 M8x1:4', False), ('ISO 8673 M8x1:5', False), ('ISO 8673 M8x1:6', False)]
+
+ETAPA cad_14_cortes.py
+CORTES_ACTUALIZADOS
+
+ETAPA cad_15_montaje_y_fijaciones.py
+INTERFERENCIAS_FIJACIONES [{"pieza1": "T_M8_Festo_25_25", "pieza2": "N_M8_Festo_25_25", "volumen_mm3": 90.66636398260525, "incluye_fijacion": true}, {"pieza1": "T_M8_Festo_25_-25", "pieza2": "N_M8_Festo_25_-25", "volumen_mm3": 90.66636398260525, "incluye_fijacion": true}, {"pieza1": "T_M8_Festo_-25_25", "pieza2": "N_M8_Festo_-25_25", "volumen_mm3": 90.66636398260525, "incluye_fijacion": true}, {"pieza1": "T_M8_Festo_-25_-25", "pieza2": "N_M8_Festo_-25_-25", "volumen_mm3": 90.66636398260525, "incluye_fijacion": true}, {"pieza1": "N_M5_brida_22.627_22.627", "pieza2": "T_M8_Festo_25_25", "volumen_mm3": 77.67333916575372, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_22.627_22.627", "pieza2": "T_M8_Festo_25_25", "volumen_mm3": 79.24163505897836, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_22.627_22.627", "pieza2": "N_M5_brida_22.627_22.627", "volumen_mm3": 20.45176817487035, "incluye_fijacion": true}, {"pieza1": "N_M5_brida_22.627_-22.627", "pieza2": "T_M8_Festo_25_-25", "volumen_mm3": 77.67333916575376, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_22.627_-22.627", "pieza2": "T_M8_Festo_25_-25", "volumen_mm3": 79.24163505897874, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_22.627_-22.627", "pieza2": "N_M5_brida_22.627_-22.627", "volumen_mm3": 20.45176817487035, "incluye_fijacion": true}, {"pieza1": "N_M5_brida_-22.627_22.627", "pieza2": "T_M8_Festo_-25_25", "volumen_mm3": 77.67333916575383, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_-22.627_22.627", "pieza2": "T_M8_Festo_-25_25", "volumen_mm3": 79.24163505897819, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_-22.627_22.627", "pieza2": "N_M5_brida_-22.627_22.627", "volumen_mm3": 20.45176817487035, "incluye_fijacion": true}, {"pieza1": "N_M5_brida_-22.627_-22.627", "pieza2": "T_M8_Festo_-25_-25", "volumen_mm3": 77.67333916575379, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_-22.627_-22.627", "pieza2": "T_M8_Festo_-25_-25", "volumen_mm3": 79.24163505897837, "incluye_fijacion": true}, {"pieza1": "T_M5_brida_-22.627_-22.627", "pieza2": "N_M5_brida_-22.627_-22.627", "volumen_mm3": 20.45176817487035, "incluye_fijacion": true}, {"pieza1": "Lateral_anterior", "pieza2": "T_M5_tapa_45_-45", "volumen_mm3": 38.75550852615081, "incluye_fijacion": true}, {"pieza1": "Lateral_anterior", "pieza2": "T_M5_base_45_-45", "volumen_mm3": 38.75550853658742, "incluye_fijacion": true}, {"pieza1": "Lateral_anterior", "pieza2": "T_M5_tapa_-45_-45", "volumen_mm3": 38.75550852615227, "incluye_fijacion": true}, {"pieza1": "Lateral_anterior", "pieza2": "T_M5_base_-45_-45", "volumen_mm3": 38.75550853658903, "incluye_fijacion": true}, {"pieza1": "Lateral_posterior", "pieza2": "T_M5_tapa_45_45", "volumen_mm3": 38.75550852615112, "incluye_fijacion": true}, {"pieza1": "Lateral_posterior", "pieza2": "T_M5_base_45_45", "volumen_mm3": 38.75550853658732, "incluye_fijacion": true}, {"pieza1": "Lateral_posterior", "pieza2": "T_M5_tapa_-45_45", "volumen_mm3": 38.75550852615112, "incluye_fijacion": true}, {"pieza1": "Lateral_posterior", "pieza2": "T_M5_base_-45_45", "volumen_mm3": 38.75550853658732, "incluye_fijacion": true}, {"pieza1": "Placa_cilindro", "pieza2": "T_M5_placa_45_49", "volumen_mm3": 44.52875098004303, "incluye_fijacion": true}, {"pieza1": "Placa_cilindro", "pieza2": "T_M5_placa_45_-49", "volumen_mm3": 44.52875098004318, "incluye_fijacion": true}, {"pieza1": "Placa_cilindro", "pieza2": "T_M5_placa_-45_49", "volumen_mm3": 44.528750980043085, "incluye_fijacion": true}, {"pieza1": "Placa_cilindro", "pieza2": "T_M5_placa_-45_-49", "volumen_mm3": 44.52875098004325, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_46_35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_46_-35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_34_35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_34_-35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_-34_35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_-34_-35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_-46_35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}, {"pieza1": "Asiento_fijo", "pieza2": "T_M4_guia_-46_-35.5", "volumen_mm3": 26.48833845761604, "incluye_fijacion": true}]
+INTERFERENCIA_MONTAJE_EJE_Z 36
+
+ETAPA cad_16_ajustar_patron_brida.py
+Adaptador_Brida_Z solidos 1 masa 0.2825 sketch status [51713, 51713, 51713, 51713]
+Tapa_Captura_Brida_Z solidos 1 masa 0.0686 sketch status [51714, 51713]
+SOLAPES_ROSCAS 28 INTERFERENCIAS_NO_PREVISTAS []
+INTERFERENCIA_ENTRE_GRIPPER_Y_EJE_Z 0
+
+ETAPA cad_17_parametros_publicados.py
+PARAMETROS_PUBLICADOS 86.5836151865427 144.91232811642564 130
+
+ETAPA cad_13_entrega.py
+MASA_GRIPPER_SIN_CARGA 5.317437608119993 COMPONENTES 59
+STEP_EXPORTADO
+ROBOT_COMPONENTES [('Base_Fundacion:1', False), ('Tubo_Bridas_Soldado:1', False), ('Caja_Reductora:1', False), ('ISO 4017 M10 x 30:4', False), ('ISO 4017 M10 x 30:3', False), ('ISO 4017 M10 x 30:5', False), ('ISO 4017 M10 x 30:6', False), ('ISO 4017 M10 x 30:2', False), ('ISO 4017 M10 x 30:1', False), ('DIN 126 11:1', False), ('DIN 126 11:2', False), ('DIN 126 11:3', False), ('DIN 126 11:4', False), ('DIN 126 11:5', False), ('DIN 126 11:6', False), ('ISO 8673 M10x1:2', False), ('ISO 8673 M10x1:3', False), ('ISO 8673 M10x1:4', False), ('ISO 8673 M10x1:5', False), ('ISO 8673 M10x1:6', False), ('ISO 8673 M10x1:7', False), ('M 10x20:5', False), ('M 10x20:2', False), ('M 10x20:1', False), ('M 10x20:6', False), ('M 10x20:4', False), ('M 10x20:3', False), ('DIN 126 11:7', False), ('DIN 126 11:8', False), ('DIN 126 11:9', False), ('DIN 126 11:10', False), ('DIN 126 11:11', False), ('DIN 126 11:12', False), ('ISO 8673 M8x1:1', False), ('ISO 8673 M8x1:2', False), ('ISO 8673 M8x1:3', False), ('ISO 8673 M8x1:4', False), ('ISO 8673 M8x1:5', False), ('ISO 8673 M8x1:6', False)]
+
+ETAPA cad_18_auditoria_entrega.py
+Gripper_GrupoA.iam {'componentes': 59, 'restricciones': 27, 'salud_restricciones': [11778], 'carrera_mm': 0.0, 'altura_resorte_mm': 104.0928724822804, 'masa_carga_kg': 3.0, 'necesita_actualizacion': False}
+Gripper_GrupoA_Abierto.iam {'componentes': 59, 'restricciones': 27, 'salud_restricciones': [11778], 'carrera_mm': 12.000000000000002, 'altura_resorte_mm': 92.09287248228037, 'masa_carga_kg': 3.0, 'necesita_actualizacion': False}
+
+ETAPA cad_19_material_carga.py
+MATERIAL Acero DENSIDAD 7.85
+MASA 3.0 VOLUMEN_CM3 383.14176245212377
+ASSET_FISICO Acero
+PROPIEDADES [('structural_Density', '7850.0')]
+
+ETAPA cad_19_material_carga.py
+MATERIAL Acero_Carga_GrupoA_7_83 DENSIDAD_G_CM3 7.83 MASA_KG 3.0000000000001292 MASA_SOBRESCRITA False
+
+ETAPA cad_18_auditoria_entrega.py
+Gripper_GrupoA.iam {'componentes': 59, 'restricciones': 27, 'salud_restricciones': [11778], 'carrera_mm': 0.0, 'altura_resorte_mm': 104.0928724822804, 'masa_carga_kg': 3.0000000000001292, 'densidad_carga_g_cm3': 7.83, 'masa_carga_sobrescrita': False, 'necesita_actualizacion': False}
+Gripper_GrupoA_Abierto.iam {'componentes': 59, 'restricciones': 27, 'salud_restricciones': [11778], 'carrera_mm': 12.000000000000002, 'altura_resorte_mm': 92.09287248228037, 'masa_carga_kg': 3.0000000000001292, 'densidad_carga_g_cm3': 7.83, 'masa_carga_sobrescrita': False, 'necesita_actualizacion': False}
+
+ETAPA compacto_01_estructura.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\compacto_01_estructura.py", line 1, in <module>
+    exec(compile(open(__file__.replace('compacto_01_estructura.py','compacto_common.py'),encoding='utf-8').read(),'compacto_common.py','exec'))
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, in <module>
+  File "compacto_common.py", line 1, in <module>
+  File "cad_common.py", line 1, i
+... (truncated at 6000 chars)
+
+ETAPA compacto_01_estructura.py
+Soporte_Compacto_6061 solidos 1 masa 0.4108 sketch status [51713, 51713, 51713, 51713, 51713, 51713, 51713, 51713, 51714, 51714, 51714, 51714, 51713, 51713, 51713, 51713, 51713, 51713, 51713, 51714, 51713, 51713]
+Tapa_Brida_Compacta solidos 1 masa 0.0572 sketch status [51714, 51713]
+Reten_Guia_PosY solidos 1 masa 0.0114 sketch status [51713, 51713, 51713]
+Reten_Guia_NegY solidos 1 masa 0.0114 sketch status [51713, 51713, 51713]
+Guia_Resorte_Corta solidos 1 masa 0.0328 sketch status [51714]
+Arandela_Precarga_Compacta solidos 1 masa 0.0893 sketch status [51714]
+
+ETAPA compacto_02_mordazas.py
+Mordaza_Aluminio_6061 solidos 1 masa 0.2228 sketch status [51713, 51713, 51714, 51713, 51713, 51713, 51713]
+Zapata_Contacto_Acero solidos 1 masa 0.0432 sketch status [51713, 51714, 51714, 51713]
+Lengueta_Acero solidos 1 masa 0.0191 sketch status [51713, 51713, 51713, 51713]
+
+ETAPA compacto_03_accionamiento.py
+Cono_Bloqueo_Compacto solidos 1 masa 0.1839 sketch status [51713]
+Cono_Desbloqueo_Compacto solidos 1 masa 0.0749 sketch status [51713]
+Tirante_M8_Compacto solidos 1 masa 0.0468 sketch status [51714, 51713]
+Tuerca_Apoyo_Cono_M8 solidos 1 masa 0.0158 sketch status [51714, 51713, 51714]
+Contratuerca_M8 solidos 1 masa 0.0035 sketch status [51713, 51714]
+Acople_M12_M8_Compacto solidos 1 masa 0.0369 sketch status [51714, 51714]
+Tope_Apertura_6mm solidos 1 masa 0.0608 sketch status [51714]
+Resorte_Compacto_Cerrado solidos 1 masa 0.2847 sketch status [51713]
+Resorte_Compacto_Abierto solidos 1 masa 0.2847 sketch status [51713]
+
+ETAPA compacto_04_neumatica.py
+AEVUZ_50_25_Cuerpo_Compacto solidos 1 masa 0.588 sketch status [51713, 51714, 51714, 51713, 51713]
+AEVUZ_50_25_Vastago_Compacto solidos 1 masa 0.152 sketch status [51714, 51714, 51714]
+Racor_Codo_G1_8_6 solidos 1 masa 0.0169 sketch status [51713, 51713, 51713, 51713, 51713, 51713]
+Manguera_PU_6x4 solidos 1 masa 0.001 sketch status [51714, 51713]
+Carga_GrupoA solidos 1 masa 3.0 sketch status [51714]
+
+ETAPA compacto_05_tornillos.py
+Tornillo_M3x25 solidos 1 masa 0.0019 sketch status [51714, 51714, 51713]
+Tornillo_M4x12 solidos 1 masa 0.0023 sketch status [51714, 51714, 51713]
+Tornillo_M4x16 solidos 1 masa 0.0027 sketch status [51714, 51714, 51713]
+Tornillo_M5x30 solidos 1 masa 0.0066 sketch status [51714, 51714, 51713]
+Tornillo_M8x85 solidos 1 masa 0.0409 sketch status [51714, 51714, 51713]
+Tuerca_M5 solidos 1 masa 0.0013 sketch status [51713, 51714]
+Tuerca_M8 solidos 1 masa 0.0056 sketch status [51713, 51714]
+
+ETAPA compacto_06_ensamble.py
+ENSAMBLE_COMPACTO 59 RESTRICCIONES 45 MASA 2.9235623873536833
+
+ETAPA compacto_07_validar.py
+CARRERA 0 INTERFERENCIAS [{"pieza1": "Tirante_M8", "pieza2": "Contratuerca_apoyo", "volumen_mm3": 55.794685527757295}, {"pieza1": "Tirante_M8", "pieza2": "Tuerca_apoyo_diafragma", "volumen_mm3": 100.43043394996299}, {"pieza1": "T_Festo_25_25", "pieza2": "N_Festo_25_25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Festo_25_-25", "pieza2": "N_Festo_25_-25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Festo_-25_25", "pieza2": "N_Festo_-25_25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Festo_-25_-25", "pieza2": "N_Festo_-25_-25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Brida_0_-32", "pieza2": "N_Brida_0_-32", "volumen_mm3": 20.451768174870363}, {"pieza1": "T_Brida_-32_0", "pieza2": "N_Brida_-32_0", "volumen_mm3": 20.45176817487035}, {"pieza1": "T_Brida_0_32", "pieza2": "N_Brida_0_32", "volumen_mm3": 20.451768174870363}, {"pieza1": "T_Brida_32_0", "pieza2": "N_Brida_32_0", "volumen_mm3": 20.45176817487035}, {"pieza1": "T_Zapata_1_20", "pieza2": "Zapata_acero_derecho", "volumen_mm3": 15.186963786134138}, {"pieza1": "T_Zapata_1_-20", "pieza2": "Zapata_acero_derecho", "volumen_mm3": 15.166446153308026}, {"pieza1": "T_Lengueta_1_6", "pieza2": "Lengueta_acero_derecho", "volumen_mm3": 24.080307689764677}, {"pieza1": "T_Lengueta_1_-6", "pieza2": "Lengueta_acero_derecho", "volumen_mm3": 24.080307689764684}, {"pieza1": "T_Zapata_-1_20", "pieza2": "Zapata_acero_izquierdo", "volumen_mm3": 15.186964256033349}, {"pieza1": "T_Zapata_-1_20", "pieza2": "Dedo_aluminio_izquierdo", "volumen_mm3": 2.1955156944050143}, {"pieza1": "T_Zapata_-1_-20", "pieza2": "Zapata_acero_izquierdo", "volumen_mm3": 15.174532163013184}, {"pieza1": "T_Zapata_-1_-20", "pieza2": "Dedo_aluminio_izquierdo", "volumen_mm3": 2.195515694405012}, {"pieza1": "T_Lengueta_-1_6", "pieza2": "Lengueta_acero_izquierdo", "volumen_mm3": 24.08030768976467}, {"pieza1": "T_Lengueta_-1_-6", "pieza2": "Lengueta_acero_izquierdo", "volumen_mm3": 24.08030768976467}, {"pieza1": "Carga_GrupoA", "pieza2": "T_Zapata_1_20", "volumen_mm3": 0.01917524505905982}, {"pieza1": "Carga_GrupoA", "pieza2": "T_Zapata_1_-20", "volumen_mm3": 0.0191752450590598}, {"pieza1": "Carga_GrupoA", "pieza2": "T_Zapata_-1_20", "volumen_mm3": 0.019174738114721483}, {"pieza1": "Carga_GrupoA", "pieza2": "T_Zapata_-1_-20", "volumen_mm3": 0.019174738114721514}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_0_-32", "volumen_mm3": 9.306536077489879}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_-32_0", "volumen_mm3": 9.3065360774899}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_0_32", "volumen_mm3": 9.306536077489879}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_32_0", "volumen_mm3": 9.3065360774899}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_46_32.7", "volumen_mm3": 12.95906969605733}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_46_-32.7", "volumen_mm3": 12.95906969605733}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_34_32.7", "volumen_mm3": 12.959069696057302}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_34_-32.7", "volumen_mm3": 12.959069696057302}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_-34_32.7", "volumen_mm3": 12.959069696057302}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_-34_-32.7", "volumen_mm3": 12.95906969605733}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_-46_32.7", "volumen_mm3": 12.95906969605733}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_-46_-32.7", "volumen_mm3": 12.95906969605733}, {"pieza1": "Dedo_aluminio_derecho", "pieza2": "T_Zapata_1_20", "volumen_mm3": 2.1873842872535594}, {"pieza1": "Dedo_aluminio_derecho", "pieza2": "T_Zapata_1_-20", "volumen_mm3": 2.1876204328192768}]
+CARRERA 1.5 INTERFERENCIAS [{"pieza1": "Tirante_M8", "pieza2": "Contratuerca_apoyo", "volumen_mm3": 55.794685527757295}, {"pieza1": "Tirante_M8", "pieza2": "Tuerca_apoyo_diafragma", "volumen_mm3": 100.43043394996299}, {"pieza1": "T_Festo_25_25", "pieza2": "N_Festo_25_25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Festo_25_-25", "pieza2": "N_Festo_25_-25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Festo_-25_25", "pieza2": "N_Festo_-25_25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Festo_-25_-25", "pieza2": "N_Festo_-25_-25", "volumen_mm3": 90.66636398260557}, {"pieza1": "T_Brida_0_-32", "pieza2": "N_Brida_0_-32", "volumen_mm3": 20.451768174870363}, {"pieza1": "T_Brida_-32_0", "pieza2": "N_Brida_-32_0", "volumen_mm3": 20.45176817487035}, {"pieza1": "T_Brida_0_32", "pieza2": "N_Brida_0_32", "volumen_mm3": 20.451768174870363}, {"pieza1": "T_Brida_32_0", "pieza2": "N_Brida_32_0", "volumen_mm3": 20.45176817487035}, {"pieza1": "T_Zapata_1_20", "pieza2": "Zapata_acero_derecho", "volumen_mm3": 15.18696378613417}, {"pieza1": "T_Zapata_1_-20", "pieza2": "Zapata_acero_derecho", "volumen_mm3": 15.166446153307797}, {"pieza1": "T_Lengueta_1_6", "pieza2": "Lengueta_acero_derecho", "volumen_mm3": 24.080307689764677}, {"pieza1": "T_Lengueta_1_-6", "pieza2": "Lengueta_acero_derecho", "volumen_mm3": 24.080307689764684}, {"pieza1": "T_Zapata_-1_20", "pieza2": "Zapata_acero_izquierdo", "volumen_mm3": 15.186964256033397}, {"pieza1": "T_Zapata_-1_20", "pieza2": "Dedo_aluminio_izquierdo", "volumen_mm3": 2.195515694405011}, {"pieza1": "T_Zapata_-1_-20", "pieza2": "Zapata_acero_izquierdo", "volumen_mm3": 15.174532163013101}, {"pieza1": "T_Zapata_-1_-20", "pieza2": "Dedo_aluminio_izquierdo", "volumen_mm3": 2.195515694405011}, {"pieza1": "T_Lengueta_-1_6", "pieza2": "Lengueta_acero_izquierdo", "volumen_mm3": 24.08030768976467}, {"pieza1": "T_Lengueta_-1_-6", "pieza2": "Lengueta_acero_izquierdo", "volumen_mm3": 24.08030768976467}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_0_-32", "volumen_mm3": 9.306536077489879}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_-32_0", "volumen_mm3": 9.3065360774899}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_0_32", "volumen_mm3": 9.306536077489879}, {"pieza1": "Festo_cuerpo", "pieza2": "T_Brida_32_0", "volumen_mm3": 9.3065360774899}, {"pieza1": "Soporte_Aluminio", "pieza2": "T_Guia_46_32.7"
+... (truncated at 6000 chars)
+
+ETAPA compacto_08_ajustes.py
+Tornillo_M4x14 solidos 1 masa 0.0025 sketch status [51714, 51714, 51713]
+Tornillo_M5x25 solidos 1 masa 0.0058 sketch status [51714, 51714, 51713]
+Arandela_M4 solidos 1 masa 0.0003 sketch status [51714]
+Mordaza_Aluminio_6061 solidos 1 masa 0.223 sketch status [51713, 51713, 51714, 51713, 51713, 51713, 51713]
+Zapata_Contacto_Acero solidos 1 masa 0.0432 sketch status [51713, 51714, 51714, 51713]
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\compacto_08_ajustes.py", line 23, in <module>
+    pathsk=cd.Sketches.Item('sk_Recorrido_manguera');profile=cd.Sketches.Item('sk_Tubo_6x4')
+                                                             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<COMObject <unknown>>", line 2, in Item
+pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147024809), None)
+
+ETAPA compacto_08b_terminar.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\compacto_08b_terminar.py", line 11, in <module>
+    path=cd.Features.CreateSpecifiedPath(curves)
+  File "<COMObject <unknown>>", line 2, in CreateSpecifiedPath
+pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147024809), None)
+
+ETAPA compacto_inspect_tubo.py
+LINE 1 -4.4 16.32 -4.4 21.7
+LINE 2 -4.4 21.7 -8.5 24.1
+ARC 1 -6.8 24.1 -4.4 21.7 -6.8 21.7
+
+ETAPA compacto_08b_terminar.py
+TRAMOS_MANGUERA 3
+Manguera_PU_6x4 solidos 1 masa 0.002 sketch status [51714, 51713]
+AJUSTES_COMPLETADOS
+
+ETAPA compacto_09_verificacion.py
+Arandela_Precarga_Compacta solidos 1 masa 0.0307 sketch status [51714]
+Tope_Apertura_6mm solidos 1 masa 0.0209 sketch status [51714]
+Acople_M12_M8_Compacto solidos 1 masa 0.0127 sketch status [51714, 51714]
+CARRERA 0 CHOQUES [] SOLAPES_ROSCAS 26
+CARRERA 1.5 CHOQUES [] SOLAPES_ROSCAS 26
+CARRERA 3 CHOQUES [] SOLAPES_ROSCAS 26
+CARRERA 4.5 CHOQUES [] SOLAPES_ROSCAS 26
+CARRERA 6 CHOQUES [] SOLAPES_ROSCAS 26
+MASA_COMPACTO 2.7996013292978423 CARGA 7.83
+
+ETAPA compacto_10_animacion.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\compacto_10_animacion.py", line 35
+    m=o.Transformation;m.Cell(3,4)=z/10;o.Transformation=m
+                       ^^^^^^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+
+ETAPA compacto_10_animacion.py
+Mesa_Demostracion solidos 1 masa 0.4914 sketch status [51713]
+ANIMACION 79 fotogramas; escena nativa guardada
+
+ETAPA compacto_11_exportar.py
+EXPORTADOS STEP, abierto, montaje Eje Z {'interferencias_montaje_eje': 0, 'desplazamiento_eje_Z_mm': 226.2}
+
+ETAPA compacto_12_auditar.py
+AUDITORIA_OK 45 restricciones sanas; 30 referencias resueltas; carga 3.0000000000001292 kg
+
+ETAPA planos_probe.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_probe.py", line 9, in <module>
+    d,audit=build_document(app,config);print(json.dumps(audit,ensure_ascii=False))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\inventor_sheets.py", line 68, in build_document
+    note(sh,m+3,H-m-4,s['code']+'  '+s['title'],3.5,True)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\inventor_sheets.py", line 20, in note
+    return sh.DrawingNotes.GeneralNotes.AddFitted(p2(x,y),xml)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "<COMObject <unknown>>", line 2, in AddFitted
+pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147024809), None)
+
+ETAPA planos_notes_probe.py
+TEMPLATE C:\Users\Public\Documents\Autodesk\Inventor 2027\Templates\es-ES\Standard.dwg STYLE Texto alternativo (GOST) FONT Arial SIZE 0.31700000166893005
+OK 0 Nota simple
+FALLO 1 (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147024809), None)
+FALLO 2 (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147024809), None)
+
+ETAPA planos_probe.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_probe.py", line 9, in <module>
+    d,audit=build_document(app,config);print(json.dumps(audit,ensure_ascii=False))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\inventor_sheets.py", line 100, in build_document
+    v=sh.DrawingViews.AddBaseView(model,p2(*spec['position_mm']),spec['scale'],10763,spec.get('style',32258),'',camera(spec),opts)
+                                                                                                                ~~~~~~^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\inventor_sheets.py", line 34, in camera
+    c.Eye=tg.CreatePoint(*eye);c.Target=tg.CreatePoint(*target);c.UpVector=tg.CreateUnitVector(*up);c.Perspective=False
+                                                                                                    ^^^^^^^^^^^^^
+  File "C:\Users\kobac\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\client\dynamic.py", line 677, in __setattr__
+    self._oleobj_.Invoke(entry.dispid, 0, invoke_type, 0, value)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147467259), None)
+
+ETAPA planos_probe.py
+{"source": "Inventor 2027 - revisión compacta", "sheets": [{"code": "PR-01", "paper_mm": [297.0, 297.0], "views": [{"id": "Frente", "scale": 0.4, "bounds_mm": [32.77999996, 119.53021772634, 81.22000004, 230.46978227366], "dimensions": [{"axis": "x", "model_mm": 121.1}, {"axis": "y", "model_mm": 304.71673380489995}], "section": false}, {"id": "AA", "scale": 0.4, "bounds_mm": [121.24999998, 117.10821772633999, 172.75000002, 228.04778227366], "dimensions": [], "section": true}], "dimensions": 2}], "status": "PRELIMINAR"}
+
+ETAPA planos_derivados.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_derivados.py", line 22
+    if name.startswith('T_Guia_'):return((-85 if name.split('_')[2].startswith('-')else85),(-45 if name.endswith('_-32.7')else45),85)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: expected 'else' after 'if' expression
+
+ETAPA planos_derivados.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_derivados.py", line 40, in <module>
+    oc.BOMStructure=51970
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\client\dynamic.py", line 677, in __setattr__
+    self._oleobj_.Invoke(entry.dispid, 0, invoke_type, 0, value)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.com_error: (-2147352567, 'Exception occurred.', (0, None, None, None, 0, -2147024809), None)
+
+ETAPA planos_derivados.py
+DERIVADOS 3 DEFINICIONES 29 MAESTROS SIN CAMBIOS
+
+ETAPA planos_construir.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_construir.py", line 7, in <module>
+    config=json.loads((O/name).read_text(encoding='utf-8'));doc,audit=build_document(app,config)
+                                                                      ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\inventor_sheets.py", line 109, in build_document
+    raise ValueError(f"View outside content: {s['code']} {spec['id']} {bounds}")
+ValueError: View outside content: GA-01 Planta [26.724999950000004, 59.812499949999996, 87.27500004999999, 124.18750005]
+
+ETAPA planos_construir.py
+libro_conjunto.json HOJAS 7 COTAS 2
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_construir.py", line 7, in <module>
+    config=json.loads((O/name).read_text(encoding='utf-8'));doc,audit=build_document(app,config)
+                                                                      ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\inventor_sheets.py", line 109, in build_document
+    raise ValueError(f"View outside content: {s['code']} {spec['id']} {bounds}")
+ValueError: View outside content: GP-01 Isométrica [114.59514867762377, 62.54701124975239, 179.40485132237623, 161.4529887502476]
+
+ETAPA planos_construir.py
+CONSERVADO C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Planos\Gripper_GrupoA_Conjunto_A4.idw
+libro_piezas.json HOJAS 16 COTAS 63
+
+ETAPA planos_revisar.py
+REVISADO 7 HOJAS libro_conjunto.json
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_revisar.py", line 31, in <module>
+    q=r['reserved_mm'];assert not(min(reserve[2],q[2])>max(reserve[0],q[0])and min(reserve[3],q[3])>max(reserve[1],q[1])),(s['code'],spec['id'],'cruce',r['id'])
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('GP-01', 'Isométrica', 'cruce', 'Perfil izquierdo')
+
+ETAPA planos_revisar.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_revisar.py", line 27, in <module>
+    add_envelope_dimensions(app,sh,v,spec.get('dimensions',[]))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\drawing_dimensions.py", line 35, in add_envelope_dimensions
+    assert abs(d.ModelValue*v.Scale-span)<1e-4,'ModelValue disagrees with projected geometry'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ModelValue disagrees with projected geometry
+
+ETAPA planos_revisar.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_revisar.py", line 27, in <module>
+    add_envelope_dimensions(app,sh,v,spec.get('dimensions',[]))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\drawing_dimensions.py", line 36, in add_envelope_dimensions
+    assert abs(d.ModelValue*v.Scale-span)<1e-4,f'ModelValue disagrees: {v.Name} {axis} expected_mm={span/v.Scale*10}, actual_mm={d.ModelValue*10}, scale={v.Scale}'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ModelValue disagrees: Alzado y expected_mm=307.71673380490006, actual_mm=304.7167338048999, scale=0.4
+
+ETAPA planos_enum_intent.py
+ATTR <PyTYPEATTR object at 0x000002439B64C7E0>
+
+ETAPA planos_enum_intent.py
+CVARS 20
+('kStartPointIntent',) PyVARDESC(memid=1073741824, value=57857, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kEndPointIntent',) PyVARDESC(memid=1073741825, value=57858, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kMidPointIntent',) PyVARDESC(memid=1073741826, value=57859, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kCenterPointIntent',) PyVARDESC(memid=1073741827, value=57860, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kCircularLeftPointIntent',) PyVARDESC(memid=1073741828, value=57861, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kCircularRightPointIntent',) PyVARDESC(memid=1073741829, value=57862, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kCircularTopPointIntent',) PyVARDESC(memid=1073741830, value=57863, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kCircularBottomPointIntent',) PyVARDESC(memid=1073741831, value=57864, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kAxisStartPointIntent',) PyVARDESC(memid=1073741832, value=57865, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kAxisMidPointIntent',) PyVARDESC(memid=1073741833, value=57866, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kAxisEndPointIntent',) PyVARDESC(memid=1073741834, value=57867, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kPlanarFaceCenterPointIntent',) PyVARDESC(memid=1073741835, value=57868, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kTopLeftPointIntent',) PyVARDESC(memid=1073741836, value=57869, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kTopMiddlePointIntent',) PyVARDESC(memid=1073741837, value=57870, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kTopRightPointIntent',) PyVARDESC(memid=1073741838, value=57871, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kBottomLeftPointIntent',) PyVARDESC(memid=1073741839, value=57872, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kBottomMiddlePointIntent',) PyVARDESC(memid=1073741840, value=57873, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kBottomRightPointIntent',) PyVARDESC(memid=1073741841, value=57874, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kLeftMiddlePointIntent',) PyVARDESC(memid=1073741842, value=57875, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+('kRightMiddlePointIntent',) PyVARDESC(memid=1073741843, value=57876, elemdescVar=(22, 0, None), wVarFlags=0, varkind=2)
+
+ETAPA planos_revisar.py
+REVISADO 7 HOJAS libro_conjunto.json
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_revisar.py", line 27, in <module>
+    add_envelope_dimensions(app,sh,v,spec.get('dimensions',[]))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\drawing_dimensions.py", line 37, in add_envelope_dimensions
+    assert abs(d.ModelValue*v.Scale-span)<1e-4,f'ModelValue disagrees: {v.Name} {axis} expected_mm={span/v.Scale*10}, actual_mm={d.ModelValue*10}, scale={v.Scale}'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ModelValue disagrees: Alzado x expected_mm=75.99999999999999, actual_mm=238.7610416728242, scale=0.5
+
+ETAPA planos_revisar.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_revisar.py", line 30, in <module>
+    add_envelope_dimensions(app,sh,v,spec.get('dimensions',[]))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\drawing_dimensions.py", line 47, in add_envelope_dimensions
+    assert abs(d.ModelValue*v.Scale-span)<1e-4,f'ModelValue disagrees: {v.Name} {axis} expected_mm={span/v.Scale*10}, actual_mm={d.ModelValue*10}, scale={v.Scale}'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ModelValue disagrees: Planta x expected_mm=7.000933500986619, actual_mm=29.99970833862143, scale=0.5
+
+ETAPA planos_terminar.py
+ERROR:
+Traceback (most recent call last):
+  File "<mcp>", line 3, in <module>
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\Parte 7 - Gripper\Calculos\generador\planos_terminar.py", line 15, in <module>
+    add_envelope_dimensions(app,sh,sh.DrawingViews.Item(1),['x','y'])
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kobac\OneDrive\Escritorio\Facultad\Mecanismos y elementos de maquinas\Trabajo Practico Integrador-20261110T200320Z-1-001\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\drawing_dimensions.py", line 36, in add_envelope_dimensions
+    if abs(span-expected)>.01:raise ValueError('Analytical endpoints do not span the visible envelope; use explicit functional dimensions for splines: '+v.Name)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Analytical endpoints do not span the visible envelope; use explicit functional dimensions for splines: Alzado
+
+ETAPA planos_terminar.py
+PIEZAS_FINALIZADAS 16 COTAS 52
+
+ETAPA planos_probar_formatos_nativos.py
+FORMATOS_NATIVOS_OK [([420.0, 297.0], [{'axis': 'x', 'model_mm': 51.49999999999999}, {'axis': 'y', 'model_mm': 38.999999999999986}]), ([230.0, 330.0], [{'axis': 'x', 'model_mm': 51.49999999999999}, {'axis': 'y', 'model_mm': 38.999999999999986}])]

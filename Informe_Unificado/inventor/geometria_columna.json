@@ -1,0 +1,16 @@
+{
+  "diametro_exterior_tubo_mm": 203,
+  "diametro_interior_tubo_mm": 183,
+  "largo_tubo_mm": 217,
+  "cateto_cordon_mm": 6,
+  "espesor_fundacion_mm": 15,
+  "diametro_paso_fundacion_mm": 100,
+  "espesor_D1_mm": 25,
+  "diametro_brida_D1_mm": 300,
+  "radio_pernos_D1_mm": 130,
+  "espesor_D2_mm": 13,
+  "diametro_brida_D2_mm": 270,
+  "radio_pernos_D2_mm": 120,
+  "diametro_paso_perno_mm": 11,
+  "cantidad_pernos": 6
+}

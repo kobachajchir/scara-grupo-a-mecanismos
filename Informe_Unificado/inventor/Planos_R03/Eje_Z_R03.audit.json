@@ -1,0 +1,141 @@
+{
+  "source": "Envolventes de catalogo THK",
+  "sheets": [
+    {
+      "code": "Z-00",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.29,
+          "bounds_mm": [
+            62.659999971,
+            73.24999997100001,
+            89.340000029,
+            174.750000029
+          ],
+          "reserved_mm": [
+            53.659999971,
+            67.24999997100001,
+            90.340000029,
+            183.750000029
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 350.00000000000006
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.29,
+          "bounds_mm": [
+            207.659999971,
+            79.25404005303152,
+            234.34000002900004,
+            168.74595994696847
+          ],
+          "reserved_mm": [
+            206.659999971,
+            73.25404005303152,
+            235.34000002900004,
+            169.74595994696847
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam"
+        }
+      ],
+      "dimensions": 1
+    },
+    {
+      "code": "Z-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Z-01 Eje",
+          "scale": 0.22,
+          "bounds_mm": [
+            47.249999978000005,
+            85.499999978,
+            52.750000021999995,
+            162.500000022
+          ],
+          "reserved_mm": [
+            38.249999978000005,
+            79.499999978,
+            53.750000021999995,
+            171.500000022
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 350.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-01_BNS2525_Eje_simplificado.ipt"
+        },
+        {
+          "id": "Z-02 Tuerca husillo",
+          "scale": 0.5,
+          "bounds_mm": [
+            121.99999995,
+            107.74999995,
+            168.00000005,
+            140.25000005
+          ],
+          "reserved_mm": [
+            112.99999995,
+            101.74999995,
+            169.00000005,
+            149.25000005
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 65.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-02_BNS2525_Tuerca_husillo_envolvente.ipt"
+        },
+        {
+          "id": "Z-03 Tuerca estriada",
+          "scale": 0.5,
+          "bounds_mm": [
+            220.49999995000002,
+            106.24999994999999,
+            259.50000005,
+            141.75000005
+          ],
+          "reserved_mm": [
+            211.49999995000002,
+            100.24999994999999,
+            260.50000005,
+            150.75000005
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 71.00000000000001
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-03_BNS2525_Tuerca_estriada_envolvente.ipt"
+        }
+      ],
+      "dimensions": 3
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

@@ -1,0 +1,25 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Temporary office files
+~$*
+Thumbs.db
+Desktop.ini
+
+# Local agent configuration and credentials
+.claude/settings.local.json
+.mcp.local.json
+.claude.json
+*.pem
+*.pfx
+*.p12
+*.key
+node_modules/

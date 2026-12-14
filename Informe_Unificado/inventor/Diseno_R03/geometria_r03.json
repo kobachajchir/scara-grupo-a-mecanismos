@@ -1,0 +1,92 @@
+{
+  "eslabones": [
+    {
+      "file": "BR-01_Eslabon1",
+      "desc": "Eslabon 1, Al 7075-T6",
+      "length": 475,
+      "width": 150,
+      "height": 40,
+      "mass": 7.885,
+      "left": 46,
+      "right": 38.5,
+      "corner": 25,
+      "seats": [
+        [
+          0,
+          37,
+          62,
+          18
+        ],
+        [
+          475,
+          22,
+          47,
+          14
+        ]
+      ],
+      "ruta": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-01_Eslabon1_R03.ipt",
+      "material": "Aluminio 7075",
+      "volumen_mm3": 2846588.3627345287,
+      "masa_kg": 7.885049764774645,
+      "alivio": [
+        61.0,
+        421.5,
+        120.0,
+        8.727
+      ]
+    },
+    {
+      "file": "BR-02_Eslabon2",
+      "desc": "Eslabon 2, Al 7075-T6",
+      "length": 275,
+      "width": 125,
+      "height": 33,
+      "mass": 3.1625,
+      "left": 38.5,
+      "right": 51,
+      "corner": 25,
+      "seats": [
+        [
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          275,
+          62,
+          72,
+          12
+        ]
+      ],
+      "ruta": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BR-02_Eslabon2_R03.ipt",
+      "material": "Aluminio 7075",
+      "volumen_mm3": 1141698.494074039,
+      "masa_kg": 3.162504828585088,
+      "alivio": [
+        53.5,
+        209.0,
+        95.0,
+        15.084
+      ]
+    }
+  ],
+  "buje": {
+    "ruta": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BM-01_Buje_Motor_R03.ipt",
+    "pilot": 114.3,
+    "D_out": 150.0,
+    "pared_radial": 17.85,
+    "flange_D": 280.0,
+    "flange_t": 22.0,
+    "h_total": 60.0,
+    "pcd_motor": 200.0,
+    "d_motor": 13.5,
+    "pcd_mount": 230.0,
+    "d_mount": 11.0,
+    "borde_motor": 33.25,
+    "borde_fijacion": 19.5,
+    "volumen_mm3": 1385379.9996189391,
+    "masa_Al6061_kg": 3.7405259989711355
+  },
+  "motor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\MOT-REF_Motor_clase180_R03.ipt"
+}

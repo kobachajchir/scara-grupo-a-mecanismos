@@ -1,0 +1,30 @@
+{
+  "camara": "Lado del vástago, debajo del pistón",
+  "color": "Azul = presurizada; sin azul = descargada",
+  "holgura_visual_mm": 0.02,
+  "radio_exterior_mm": 24.97,
+  "radio_interior_mm": 8.05,
+  "posiciones": [
+    {
+      "carrera_mm": 0.0,
+      "z_inferior_mm": 139.22,
+      "z_superior_mm": 161.68,
+      "volumen_mm3": 39421.854641219536
+    },
+    {
+      "carrera_mm": 3.0,
+      "z_inferior_mm": 139.22,
+      "z_superior_mm": 164.68,
+      "volumen_mm3": 44687.463008256884
+    },
+    {
+      "carrera_mm": 6.0,
+      "z_inferior_mm": 139.22,
+      "z_superior_mm": 167.68,
+      "volumen_mm3": 49953.07137529424
+    }
+  ],
+  "maestros_sin_cambios": true,
+  "fuente_festo": "https://ftp.festo.com/public/PNEUMATIC/SOFTWARE_SERVICE/DataSheet/EN_GB/157285.pdf",
+  "nota": "Volumen auxiliar explicativo de gas; no representa una pieza ni una simulación de llenado o presión."
+}

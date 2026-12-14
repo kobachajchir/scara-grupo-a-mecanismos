@@ -1,0 +1,20 @@
+\section{Síntesis de resultados}
+{\begin{longtable}{@{}p{.07\linewidth}p{.25\linewidth}p{.43\linewidth}p{.17\linewidth}@{}}\toprule\textbf{Etapa}&\textbf{Elemento}&\textbf{Resultado}&\textbf{Estado}\\\midrule\endhead\bottomrule\endfoot
+1&Cargas&$M_{z,e}=<<Mz|1>>$, $M_v=<<Mv|1>>$, $M_{f,b}=<<Mb|1>>\Nm$; $F_R=<<Frv|1>>$, $F_h=<<Fh|1>>$, $F_z=<<Fz|1>>\Nw$&Base de cálculo\\
+2&Cordón inferior&$\sigma'_w=<<VMw|2>>\MPa$; $n_{ZAC}=<<nZ45|1>>$; fatiga $<<nfw45|1>>$&Verifica\\
+2&Tubo / agujeros D1&$n=<<nt|1>>$ / $<<nag|0>>$&Verifica\\
+3&Juntas D1 / D2&$P_a=<<jPa1|0>>\kgf\pm30\,\%$; deslizamiento $<<jndsn1|2>>/<<jndsn2|2>>$ (mínimo); $n_{est}=<<jneDx1|1>>/<<jneDx2|1>>$ y $n_{fat}=<<jnfDx1|1>>/<<jnfDx2|1>>$ (máximo)&Verifica\\
+4&32007X (A1)&$L_{h10}=<<LhA|0>>\si{h}$; $FS=<<FSA|1>>$&Verifica\\
+4&7204B (A2) con correa&$L_{h10}=<<LhBn|0>>\si{h}$ nominal; $FS=<<FSBc|2>>$ emergencia&No verifica\\
+5&Planetario 6:1&Contacto: $<<nHspe|2>>$ con 28 mm; $<<gear_nH_trial|2>>$ con 40 mm y reparto uniforme&Reparto por cerrar\\
+5&Chavetas&$n=<<nska|2>>$ / $<<nskb|2>>$&Verifica\\
+5&Correa L (A2)&normal $<<ncn|2>>$; emergencia $<<nce|2>>$&\textbf{No verifica}\\
+6&Eje Z: BNS 2525&momento $n=<<nM25|2>>$ (masa concentrada); $<<nMgr|2>>$ (tramo móvil)&No verifica\\
+6&Eslabones&$n=<<esl1_n|0>>$ / $<<esl2_n|0>>$; aporte vertical de los brazos $<<esl_flecha_z|2>>\mm$&Fluencia sí; rigidez no\\
+6&Flechas totales, cota&$\delta_{XY}=<<esl_flecha_xy_cota|2>>$; $\delta_Z=<<esl_flecha_z_cota|2>>\mm$&\textbf{No verifica}\\
+6&Frecuencias&$<<fXY1|1>>$ / $<<fZ|1>>\si{Hz}$ ($\ge25$)&\textbf{No verifica}\\
+7&Gripper: agarre&$N_{\text{mín}}=<<Nmin|0>>\Nw$; $S_g=<<Sreal|2>>$&No verifica\\
+7&Gripper: apertura&$<<preq|2>>$ de 7 bar&Verifica\\
+7&Masa del gripper&Gripper $<<mgr|2>>$ kg; con eje Z $<<mZG|2>>$ kg&\textbf{No cumple} (ver \ref{s:masa})\\
+\end{longtable}}
+\textbf{Conclusión.} El planetario corregido está integrado en el montaje de estudio. La transmisión L, el rodamiento A2, la rigidez del brazo y el momento admisible del BNS 2525 quedan fuera de los objetivos. El gripper conserva su diseño, excede la masa de referencia y queda por debajo del coeficiente de agarre requerido. Una revisión del gripper cambia la masa de punta, las inercias y las cargas que se usaron para dimensionar el conjunto.

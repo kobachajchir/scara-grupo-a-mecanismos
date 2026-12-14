@@ -1,0 +1,148 @@
+\section{Etapa 7: Gripper}
+\textbf{Principio.} Dos mordazas enfrentadas, como en el corte de la Guía N.º~7, cerradas por un resorte y abiertas por un cilindro de simple efecto que tira. El resorte aplica el cierre cuando se pierde el aire. En el frenado revisado, la reserva de agarre calculada es inferior a la meta.
+
+\subsection{Nomenclatura y datos de la etapa}
+Los números en color son la referencia que se usa en todo el informe: los de nomenclatura (por ejemplo \textsuperscript{\color{nref}\scriptsize[7.1]}) van al Anexo A, los de datos (D) al Anexo B y los de fórmulas (F) al Anexo C.
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+7.0 & $D_c$ & diámetro de la carga & mm\\
+7.1 & $h_c$ & altura de la carga & mm\\
+7.2 & $a_{h}$ & aceleración horizontal de la carga & m/s$^2$\\
+7.3 & $F_{h,g},F_{v,g},F_g$ & fuerzas horizontal, vertical y resultante sobre la carga & N\\
+7.4 & $\mu_g,S_g$ & rozamiento zapata--carga y seguridad de agarre & --\\
+7.5 & $N_{req},N_{\text{mín}}$ & normal requerida y mínima disponible por mordaza & N\\
+7.6 & $F_r$ & precarga del resorte (posición cerrada) & N\\
+7.7 & $\beta_c$ & semiángulo del cono & $^\circ$\\
+7.8 & $\mu_c,\varphi_c$ & rozamiento del cono y su ángulo & --; $^\circ$\\
+7.9 & $R_c,N_n,f_c$ & fuerza cono--lengüeta: total, normal y de roce & N\\
+7.10 & $N_h,V_c$ & componentes horizontal y vertical de $R_c$ & N\\
+7.11 & $k_r$ & rigidez del resorte & N/mm\\
+7.12 & $s_c,\Delta r$ & carrera axial y apertura radial & mm\\
+7.13 & $F_{r,\text{máx}}$ & fuerza máxima del resorte con tolerancias & N\\
+7.14 & $A_{an}$ & área anular del cilindro & mm$^2$\\
+7.15 & $F_{ret}$ & fuerza del resorte interno del cilindro & N\\
+7.16 & $p_{req}$ & presión de apertura requerida & bar\\
+7.17 & $\eta_p$ & rendimiento neumático & --\\
+7.18 & $N_g$ & pérdida de apriete por roce de la guía & N\\
+\end{longtable}}{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+D7.1 & Carga / diámetro / densidad & 3 kg / 87,5 mm / 7,83 g/cm$^3$ & Guía 7, p.~1, Gr.~A\\
+D7.2 & Cilindro & FESTO AEVUZ-50-25-A-P-A & Guía 7, p.~1, Gr.~A\\
+D7.3 & Zona de agarre & $h_c/3$ superior & Guía 7, p.~1, Gr.~A\\
+D7.4 & Rozamiento zapata--carga $\mu_g$ (acero seco) & 0,15 & Clase 7, p.~17 (Tabla 8-5)\\
+D7.5 & Seguridad de agarre $S_g$ & 2 & Decisión del grupo\\
+D7.6 & Semiángulo del cono $\beta_c$ & 12° & Medido en el CAD\\
+D7.7 & Rozamiento cono lubricado $\mu_c$ & 0,10 & Decisión del grupo\\
+D7.8 & Resorte 1L51090: $L_0$; $k_r$ & 89 mm; 56,6 N/mm $\pm10\,\%$ & Bordignon, serie 1L, ref.~1L51090\\
+D7.9 & Precarga objetivo $F_r$ & 640 N $\pm1\,\%$ & Decisión del grupo\\
+D7.10 & Carrera $s_c$ (tope; máxima) & 6; 6,1 mm & Medido en el CAD\\
+D7.11 & Fuerza publicada a 6 bar & 999 N & Festo AEVU/AEVUZ (2018/05), p.~37\\
+D7.12 & Resorte interno $F_{ret}$ (curva 2, 0--25 mm) & 60 a 45 N & Festo AEVU/AEVUZ (2018/05), p.~37\\
+D7.13 & Émbolo / vástago & 50 / 16 mm & Festo AEVU/AEVUZ (2018/05), p.~37\\
+D7.14 & Masa: 0 mm + 10 mm de carrera & 0,560 + 0,072 kg & Festo AEVU/AEVUZ (2018/05), p.~37\\
+D7.15 & Presión disponible & 7 bar & Decisión del grupo\\
+D7.16 & Rendimiento neumático $\eta_p$ & 0,95 & Decisión del grupo\\
+\end{longtable}}
+\begin{hip}\begin{itemize}\item Modelo adoptado: \texttt{Gripper\_1\_millon\_Refuerzo\_Experimental} con resorte comercial Bordignon 1L51090.
+\item Aceleración vertical $a_z=4\si{m/s^2}$, la misma de la Etapa 6. Se informa también el resultado con 10.
+\item Se toma el peor caso simultáneo: brazo extendido, velocidades máximas y frenado de emergencia.
+\item No se acredita como ayuda al agarre la fuerza del resorte interno del cilindro.
+\item El cono es simétrico y reparte $F_r$ por igual entre las dos lengüetas; se desprecia el peso de las piezas móviles.\end{itemize}\end{hip}
+
+\subsection{Funcionamiento}
+\begin{enumerate}\item \textbf{Cerrado (sin aire).} El resorte, comprimido entre el asiento fijo y la arandela móvil, empuja la arandela hacia abajo y tira del tirante M8. El \emph{cono de bloqueo} baja y su cavidad cónica empuja las lengüetas hacia el eje: las mordazas aprietan.
+\item \textbf{Apertura.} Entra aire en la cámara del lado del vástago: el pistón sube, vence al resorte y levanta los dos conos. El \emph{cono de desbloqueo} empuja las lengüetas hacia afuera.
+\item \textbf{Cierre.} Se descarga el aire y el resorte vuelve a cerrar.\end{enumerate}
+\begin{figure}[H]\centering
+\includegraphics[width=.44\linewidth]{../../inventor/Figuras_R01/gripper_1m_AA_cerrado_R01}\hfill
+\includegraphics[width=.44\linewidth]{../../inventor/Figuras_R01/gripper_1m_AA_abierto_R01}
+\caption{Corte A--A extraído de Inventor. Cerrado a 0 mm y abierto a 6 mm de carrera. El resorte se representa por su envolvente.}\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=.50\linewidth]{../../inventor/Figuras_R01/gripper_1m_BB_horizontal_R01}
+\caption{Corte horizontal B--B a $z=110$ mm, a la altura de los conos y las lengüetas. Véase lámina GR-00 para la posición de la línea de corte.}\end{figure}
+
+\subsection{A) Fuerza de sujeción}
+\begin{formula}{F7.1}{Altura de la carga}{Física / Estática general \textit{[Conocimiento propio]}}{{\color{nref}Símbolos: \hyperlink{N7.1}{7.1}}}
+\formlin{}{h_c=\dfrac{4\,m_c}{\rho\,\pi\,D_c^2}}
+\end{formula}
+Datos\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.1}{D7.1}]}: $h_c$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.1}{7.1}]}$=\dfrac{4\cdot3000}{7{,}83\cdot\pi\cdot8{,}75^2}=6{,}37\si{cm}=63{,}72\mm$; zona de agarre\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.3}{D7.3}]} $h_c/3=21{,}24\mm$.
+\begin{formula}{F7.2}{Fuerzas sobre la carga}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N1.1}{1.1}, \hyperlink{N1.6}{1.6}, \hyperlink{N1.8}{1.8}, \hyperlink{N1.10}{1.10}, \hyperlink{N1.26}{1.26}, \hyperlink{N6.1}{6.1}, \hyperlink{N7.3}{7.3}}}
+\formlin{a)}{a_h=\sqrt{(\omega_1^2L_1+\omega_2^2L_2)^2+\left[\alpha_e(L_1+L_2)\right]^2}}
+\formlin{b)}{F_{h,g}=m_c\,a_h}
+\formlin{c)}{F_{v,g}=m_c(g+a_z)}
+\formlin{d)}{F_g=\sqrt{F_{h,g}^2+F_{v,g}^2}}
+\end{formula}
+
+\autofit{\begin{aligned}a_h\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.2}{7.2}]}}&=\sqrt{(5{,}061^2\cdot0{,}475+10{,}559^2\cdot0{,}275)^2+(49{,}74\cdot0{,}75)^2}=\sqrt{42{,}83^2+37{,}31^2}=56{,}80\si{m/s^2}\\[5pt]F_{h,g}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.3}{7.3}]}}&=3\cdot56{,}80=170{,}40\Nw\qquad F_{v,g}=3(9{,}81+4)=41{,}43\Nw\qquad F_g=\mathbf{175{,}36}\Nw\end{aligned}}{\begin{aligned}a_h\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.2}{7.2}]}}&=\sqrt{(5{,}061^2\cdot0{,}475+10{,}559^2\cdot0{,}275)^2+(49{,}74\cdot0{,}75)^2}=\sqrt{42{,}83^2+37{,}31^2}=56{,}80\si{m/s^2}\\[5pt]F_{h,g}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.3}{7.3}]}}&=3\cdot56{,}80=170{,}40\Nw\\[5pt]F_{v,g}&=3(9{,}81+4)=41{,}43\Nw\\[5pt]F_g&=\mathbf{175{,}36}\Nw\end{aligned}}{\begin{aligned}a_h\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.2}{7.2}]}}&=\sqrt{(5{,}061^2\cdot0{,}475+10{,}559^2\cdot0{,}275)^2+(49{,}74\cdot0{,}75)^2}\\[5pt]&=\sqrt{42{,}83^2+37{,}31^2}\\[5pt]&=56{,}80\si{m/s^2}\\[5pt]F_{h,g}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.3}{7.3}]}}&=3\cdot56{,}80\\[5pt]&=170{,}40\Nw\\[5pt]F_{v,g}&=3(9{,}81+4)\\[5pt]&=41{,}43\Nw\\[5pt]F_g&=\mathbf{175{,}36}\Nw\end{aligned}}
+
+\begin{formula}{F7.3}{Normal requerida por mordaza (dos mordazas, dos caras de fricción)}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N7.4}{7.4}, \hyperlink{N7.5}{7.5}}}
+\formlin{}{N_{req}=\dfrac{S_g\,F_g}{2\,\mu_g}}
+\end{formula}
+Datos: $\mu_g=0{,}15$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.4}{D7.4}]}, $S_g=2$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.5}{D7.5}]}. \quad $N_{req}$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.5}{7.5}]}$=\dfrac{2\cdot175{,}36}{2\cdot0{,}15}=\mathbf{1169{,}1}\Nw$ por mordaza (con $a_z=10$: 1203{,}1 N).
+\fig{f73_triangulo}{1.0}{a) Triángulo de fuerzas en una lengüeta. b) Diagrama de cuerpo libre de la carga, medidas en mm.}
+
+\subsection{B) Cómo la fuerza del resorte se convierte en apriete}
+\textbf{Cono de bloqueo.} Sobre él actúan el resorte ($F_r$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.6}{7.6}]}, hacia abajo) y las dos lengüetas. El contacto está inclinado $\beta_c$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.7}{7.7}]} respecto del eje, y como el cono tiende a bajar, el roce inclina la reacción un ángulo $\varphi_c$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.8}{7.8}]} más. Por simetría las componentes horizontales se equilibran entre sí y las verticales equilibran a $F_r$.
+\begin{formula}{F7.4}{Equilibrio vertical del cono de bloqueo}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N7.6}{7.6}, \hyperlink{N7.7}{7.7}, \hyperlink{N7.8}{7.8}}}
+\formlin{a)}{\varphi_c=\arctan\mu_c}
+\formlin{b)}{2\,R_c\operatorname{sen}(\beta_c+\varphi_c)=F_r}
+\end{formula}
+Datos: $F_r=640\Nw$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.9}{D7.9}]}, $\beta_c=12^\circ$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.6}{D7.6}]}, $\mu_c=0{,}10$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.7}{D7.7}]}. $\varphi_c=\arctan0{,}10=5{,}711^\circ$; $\beta_c+\varphi_c=17{,}711^\circ$.
+
+\autofit{R_c\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.9}{7.9}]}}=\dfrac{640}{2\operatorname{sen}17{,}711^\circ}=\mathbf{1051{,}9}\Nw}{\begin{aligned}R_c\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.9}{7.9}]}}&=\dfrac{640}{2\operatorname{sen}17{,}711^\circ}=\mathbf{1051{,}9}\Nw\end{aligned}}{\begin{aligned}R_c\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.9}{7.9}]}}&=\dfrac{640}{2\operatorname{sen}17{,}711^\circ}\\[5pt]&=\mathbf{1051{,}9}\Nw\end{aligned}}
+
+\begin{formula}{F7.5}{Descomposición de la fuerza del resorte}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N7.6}{7.6}, \hyperlink{N7.7}{7.7}, \hyperlink{N7.8}{7.8}, \hyperlink{N7.9}{7.9}, \hyperlink{N7.10}{7.10}}}
+\formlin{a)}{N_n=R_c\cos\varphi_c}
+\formlin{b)}{f_c=\mu_cN_n}
+\formlin{c)}{V_c=\dfrac{F_r}{2}}
+\formlin{d)}{N_h=R_c\cos(\beta_c+\varphi_c)=\dfrac{F_r}{2\tan(\beta_c+\varphi_c)}}
+\end{formula}
+
+\autofit{\begin{aligned}N_n&=1051{,}9\cos5{,}71^\circ=1046{,}7\Nw&f_c&=0{,}10\cdot1046{,}7=104{,}7\Nw\\[5pt]V_c\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.10}{7.10}]}}&=640/2=\mathbf{320}\Nw&N_h&=\dfrac{640}{2\tan17{,}711^\circ}=\mathbf{1002{,}1}\Nw\end{aligned}}{\begin{aligned}N_n&=1051{,}9\cos5{,}71^\circ=1046{,}7\Nw\\[5pt]f_c&=0{,}10\cdot1046{,}7=104{,}7\Nw\\[5pt]V_c\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.10}{7.10}]}}&=640/2=\mathbf{320}\Nw\\[5pt]N_h&=\dfrac{640}{2\tan17{,}711^\circ}=\mathbf{1002{,}1}\Nw\end{aligned}}{\begin{aligned}N_n&=1051{,}9\cos5{,}71^\circ\\[5pt]&=1046{,}7\Nw\\[5pt]f_c&=0{,}10\cdot1046{,}7\\[5pt]&=104{,}7\Nw\\[5pt]V_c\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.10}{7.10}]}}&=640/2\\[5pt]&=\mathbf{320}\Nw\\[5pt]N_h&=\dfrac{640}{2\tan17{,}711^\circ}\\[5pt]&=\mathbf{1002{,}1}\Nw\end{aligned}}
+
+\textbf{Lectura.} Cada lengüeta recibe media fuerza del resorte en vertical (320 N, que toma la guía) y \textbf{1002 N en horizontal}, que es el apriete: la cuña amplifica 3{,}13 veces. Sin roce serían $640/(2\tan12^\circ)=1505\Nw$; el roce deja el 66{,}6\,\%. Como $\beta_c=12^\circ>\varphi_c=5{,}71^\circ$, el cono \textbf{no es autotrabante}: lo que retiene la pieza es el resorte.
+\fig{f72_fuerzas}{1.0}{Fuerzas de cierre sobre la lengüeta derecha y cotas nominales de la cuña, anotadas sobre el corte A--A de Inventor. $N_h$ y $V_c$ son componentes calculadas antes de descontar el roce de la guía.}
+\textbf{Roce de la guía.} La componente vertical $V_c$ apoya la lengüeta contra la guía de la mordaza, y ese roce resta apriete:
+\begin{formula}{F7.9}{Apriete que se pierde por el roce de la guía de la mordaza}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N7.8}{7.8}, \hyperlink{N7.18}{7.18}}}
+\formlin{}{N_g=\mu_c\,V_c}
+\end{formula}
+
+\autofit{\begin{aligned}\dfrac{0{,}99\cdot640}{2\tan17{,}711^\circ}&=992{,}0\Nw&N_g\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.18}{7.18}]}}&=0{,}10\cdot\dfrac{0{,}99\cdot640}{2}=31{,}7\Nw\\[5pt]N_{\text{mín}}&=992{,}0-31{,}7=\mathbf{960{,}4}\Nw&S_g\text{ real}&=\dfrac{2\cdot0{,}15\cdot960{,}4}{175{,}36}=\mathbf{1{,}64}\end{aligned}}{\begin{aligned}\dfrac{0{,}99\cdot640}{2\tan17{,}711^\circ}&=992{,}0\Nw\\[5pt]N_g\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.18}{7.18}]}}&=0{,}10\cdot\dfrac{0{,}99\cdot640}{2}=31{,}7\Nw\\[5pt]N_{\text{mín}}&=992{,}0-31{,}7=\mathbf{960{,}4}\Nw\\[5pt]S_g\text{ real}&=\dfrac{2\cdot0{,}15\cdot960{,}4}{175{,}36}=\mathbf{1{,}64}\end{aligned}}{\begin{aligned}\dfrac{0{,}99\cdot640}{2\tan17{,}711^\circ}&=992{,}0\Nw\\[5pt]N_g\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.18}{7.18}]}}&=0{,}10\cdot\dfrac{0{,}99\cdot640}{2}\\[5pt]&=31{,}7\Nw\\[5pt]N_{\text{mín}}&=992{,}0-31{,}7\\[5pt]&=\mathbf{960{,}4}\Nw\\[5pt]S_g\text{ real}&=\dfrac{2\cdot0{,}15\cdot960{,}4}{175{,}36}\\[5pt]&=\mathbf{1{,}64}\end{aligned}}
+
+$960{,}4\Nw < 1169{,}1\Nw$. Falta reserva de agarre para $S_g=2$. Con $a_z=10\si{m/s^2}$, resulta $S_g=1{,}60$.
+
+\subsection{Resorte}
+\begin{formula}{F7.6}{Ley de Hooke del resorte y máximo con tolerancias}{Clase 5, pp.~12--13 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N7.6}{7.6}, \hyperlink{N7.11}{7.11}, \hyperlink{N7.13}{7.13}}}
+\formlin{a)}{x_1=\dfrac{F_r}{k_r}}
+\formlin{b)}{F=F_r+k_r\,s_c}
+\formlin{c)}{F_{r,\text{máx}}=1{,}01\,F_r+1{,}1\,k_r\,s_{c,\text{máx}}}
+\end{formula}
+Datos: $k_r$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.11}{7.11}]}$=56{,}6\si{N/mm}$, $L_0=89\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.8}{D7.8}]}; carrera 6 mm\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.10}{D7.10}]}.
+
+\autofit{\begin{aligned}x_1&=640/56{,}6=11{,}31\mm\ (L=77{,}69)&x_2&=17{,}31\mm\ (L=71{,}69)&F&=640+56{,}6\cdot6=979{,}6\Nw\\[5pt]F_{r,\text{máx}}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.13}{7.13}]}}&=1{,}01\cdot640+1{,}1\cdot56{,}6\cdot6{,}1=\mathbf{1026{,}2}\Nw&\dfrac{x_2}{L_0}&=19{,}4\,\%<35\,\%\end{aligned}}{\begin{aligned}x_1&=640/56{,}6=11{,}31\mm\ (L=77{,}69)\\[5pt]x_2&=17{,}31\mm\ (L=71{,}69)\\[5pt]F&=640+56{,}6\cdot6=979{,}6\Nw\\[5pt]F_{r,\text{máx}}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.13}{7.13}]}}&=1{,}01\cdot640+1{,}1\cdot56{,}6\cdot6{,}1=\mathbf{1026{,}2}\Nw\\[5pt]\dfrac{x_2}{L_0}&=19{,}4\,\%<35\,\%\end{aligned}}{\begin{aligned}x_1&=640/56{,}6\\[5pt]&=11{,}31\mm\ (L\\[5pt]&=77{,}69)\\[5pt]x_2&=17{,}31\mm\ (L\\[5pt]&=71{,}69)\\[5pt]F&=640+56{,}6\cdot6\\[5pt]&=979{,}6\Nw\\[5pt]F_{r,\text{máx}}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.13}{7.13}]}}&=1{,}01\cdot640+1{,}1\cdot56{,}6\cdot6{,}1\\[5pt]&=\mathbf{1026{,}2}\Nw\\[5pt]\dfrac{x_2}{L_0}&=19{,}4\,\%<35\,\%\end{aligned}}
+
+El fabricante identifica 35\,\% como deflexión para larga duración y 50\,\% como máximo de trabajo. Para el 1L51090 publica alojamiento de 50 mm, guía de 25 mm, longitud libre de 89 mm y rigidez de 56,6 N/mm. El valor de 640 N es un objetivo de ajuste que debe medirse en montaje.
+\begin{formula}{F7.7}{Apertura por mordaza}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N7.12}{7.12}}}
+\formlin{}{\Delta r=s_c\tan\beta_c}
+\end{formula}
+$\Delta r$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.12}{7.12}]}$=6\tan12^\circ=1{,}275\mm$ por mordaza.
+
+\subsection{C) Presión de apertura}
+\begin{formula}{F7.8}{Presión de apertura}{Física / Estática general \textit{[Conocimiento propio]}}{{\color{nref}Símbolos: \hyperlink{N7.13}{7.13}, \hyperlink{N7.14}{7.14}, \hyperlink{N7.15}{7.15}, \hyperlink{N7.16}{7.16}, \hyperlink{N7.17}{7.17}}}
+\formlin{a)}{A_{an}=\dfrac{\pi(D_{em}^2-d_{v}^2)}{4}}
+\formlin{b)}{p_{req}=\dfrac{F_{r,\text{máx}}+F_{ret}}{\eta_p\,A_{an}}}
+\end{formula}
+Datos: $\varnothing50/16\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.13}{D7.13}]}, $F_{ret}$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.15}{7.15}]}$=60\Nw$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.12}{D7.12}]}, $\eta_p=0{,}95$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.16}{D7.16}]}.
+
+\autofit{A_{an}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.14}{7.14}]}}=\dfrac\pi4(50^2-16^2)=1762{,}4\si{mm^2}\qquad p_{req}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.16}{7.16}]}}=\dfrac{1026{,}2+60}{0{,}95\cdot1762{,}4}=0{,}6487\MPa=\mathbf{6{,}49\si{bar}}<7\si{bar}}{\begin{aligned}A_{an}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.14}{7.14}]}}&=\dfrac\pi4(50^2-16^2)=1762{,}4\si{mm^2}\\[5pt]p_{req}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.16}{7.16}]}}&=\dfrac{1026{,}2+60}{0{,}95\cdot1762{,}4}=0{,}6487\MPa=\mathbf{6{,}49\si{bar}}<7\si{bar}\end{aligned}}{\begin{aligned}A_{an}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.14}{7.14}]}}&=\dfrac\pi4(50^2-16^2)\\[5pt]&=1762{,}4\si{mm^2}\\[5pt]p_{req}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N7.16}{7.16}]}}&=\dfrac{1026{,}2+60}{0{,}95\cdot1762{,}4}\\[5pt]&=0{,}6487\MPa\\[5pt]&=\mathbf{6{,}49\si{bar}}<7\si{bar}\end{aligned}}
+
+\textbf{Coherencia con el catálogo.} $0{,}6\MPa\cdot1762{,}4\si{mm^2}=1057{,}5\Nw$ y Festo publica 999 N a 6 bar\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.11}{D7.11}]}. La diferencia, 58{,}5 N, coincide con el resorte interno de la curva\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.12}{D7.12}]}: los 999 N ya lo tienen descontado, por lo que se usa el área real y se resta $F_{ret}$ una sola vez. Margen hasta los 7 bar: 0{,}51 bar.
+\begin{noverif}\textbf{Resultado.} Con la precarga objetivo de 640 N, $S_g=1{,}64$ y la apertura requiere 6{,}49 bar. Para recuperar $S_g=2$ sólo mediante precarga se necesitarían 779 N y 7{,}33 bar. El límite de apertura a 7 bar admite hasta 725 N con las mismas hipótesis. La versión documentada necesita revisar la geometría de la cuña, la interfaz de fricción o el actuador para cerrar los dos requisitos.\end{noverif}
+
+\subsection{Masa del gripper: por qué no cumple y qué hay que recalcular}\label{s:masa}
+Masas obtenidas de los volúmenes del modelo 3D ($\rho_{al}=2{,}70$; $\rho_{ac}=7{,}85\si{g/cm^3}$):
+\begin{table}[H]\centering\caption{Masa de eje Z + gripper.}\begin{tabular}{lrl}\toprule Componente&Masa [kg]&Origen\\\midrule Piezas de aluminio&$1{,}268$&$469{,}6\si{cm^3}$ del CAD\\Piezas de acero y tornillería&$0{,}835$&$106{,}4\si{cm^3}$ del CAD\\Cilindro AEVUZ-50-25&$0{,}740$&Festo: $0{,}560+2{,}5\cdot0{,}072$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D7.14}{D7.14}]}\\Racor y manguera&$0{,}019$&lista de masas del modelo\\Resorte 1L51090&$\approx0{,}40$&\textbf{estimado}, el CAD sólo tiene la envolvente\\\textbf{Gripper}&$\mathbf{3{,}26}$&\\THK BNS 2525&$2{,}66$&catálogo, sin motores\\\midrule\textbf{Eje Z + gripper}&$\mathbf{5{,}92}$&dato de la guía: 2 kg (exceso 3{,}92 kg)\\\bottomrule\end{tabular}\end{table}
+\textbf{Justificación.} El exceso es constructivo. El cilindro impuesto por la guía pesa 0,74 kg. El resorte debe dar 640 N en 11 mm y seguir por debajo del 35\,\% de compresión, lo que obliga a un $\varnothing50$ de 89 mm. Las zapatas, conos y lengüetas tienen que ser de acero porque trabajan por contacto y roce. Todo lo demás ya es aluminio. Los 2 kg de la tabla son una estimación previa al diseño y no contemplan además el husillo estriado.
+
+\textbf{Efecto sobre el brazo.} El caso de 2 kg de la guía arroja $F_R=533{,}7\Nw$ y $M_{t,A2}=63{,}6\Nm$. La estimación constructiva lleva estos valores a 765{,}2 N y 102{,}6 N·m. El mismo cambio se propaga a las Etapas 1 a 6. La masa del resorte se estima a falta de su modelo real. El peso de los motores se excluyó por decisión del grupo.
+\begin{inventor}Completar la correlación entre mordaza y lengüeta con el contacto real, fatiga del tirante y sus uniones, y ensayos de la precarga y de la presión en el puerto. La geometría 1L51090 queda identificada en las láminas GR-00 a GR-04.\end{inventor}

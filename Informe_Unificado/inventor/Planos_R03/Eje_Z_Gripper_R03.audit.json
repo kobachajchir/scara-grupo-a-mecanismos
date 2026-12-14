@@ -1,0 +1,87 @@
+{
+  "source": "Montaje documental R01 + gripper R03",
+  "sheets": [
+    {
+      "code": "Z-10",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.15,
+          "bounds_mm": [
+            60.4,
+            72.6070816473775,
+            79.6,
+            169.3929183526225
+          ],
+          "reserved_mm": [
+            51.4,
+            61.6070816473775,
+            80.6,
+            178.3929183526225
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 128.0
+            },
+            {
+              "axis": "y",
+              "model_mm": 645.2389112683001
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\Z-10_Subconjunto_EjeZ_Gripper_R03.iam"
+        },
+        {
+          "id": "Perfil",
+          "scale": 0.15,
+          "bounds_mm": [
+            130.174999985,
+            72.58458164737749,
+            149.825000015,
+            169.4154183526225
+          ],
+          "reserved_mm": [
+            129.174999985,
+            61.58458164737749,
+            150.825000015,
+            178.4154183526225
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 131.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\Z-10_Subconjunto_EjeZ_Gripper_R03.iam"
+        },
+        {
+          "id": "Isometrica",
+          "scale": 0.12,
+          "bounds_mm": [
+            221.52083022932078,
+            85.82587337457097,
+            238.47916977067922,
+            156.174126625429
+          ],
+          "reserved_mm": [
+            220.52083022932078,
+            79.82587337457097,
+            239.47916977067922,
+            157.174126625429
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\Z-10_Subconjunto_EjeZ_Gripper_R03.iam"
+        }
+      ],
+      "dimensions": 3
+    }
+  ],
+  "status": "ESTUDIO - COTAS FUNCIONALES Y AJUSTES"
+}

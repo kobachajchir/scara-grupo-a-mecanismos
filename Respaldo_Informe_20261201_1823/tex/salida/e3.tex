@@ -1,0 +1,196 @@
+\section{Etapa 3: Juntas atornilladas D1 y D2}
+\textbf{Objetivo.} Desarrollar los incisos a) a l) de la Guía N.º~3 y fijar una precarga que soporte los momentos. Unidades: kgf y mm.
+
+\subsection{Nomenclatura y datos de la etapa}
+Los números en color son la referencia que se usa en todo el informe: los de nomenclatura (por ejemplo \textsuperscript{\color{nref}\scriptsize[3.1]}) van al Anexo A, los de datos (D) al Anexo B y los de fórmulas (F) al Anexo C.
+{\begin{longtable}{@{}>{\color{nref}\bfseries}p{0.06\linewidth}>{\raggedright\arraybackslash}p{0.235\linewidth}>{\raggedright\arraybackslash}p{0.455\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Símbolo} & \textbf{Significado} & \textbf{Unidad}\\\midrule\endhead\bottomrule\endfoot
+3.1 & $d_e,d_m,p_r$ & diámetros exterior y medio, y paso de la rosca & mm\\
+3.2 & $\psi$ & ángulo de hélice de la rosca & $^\circ$\\
+3.3 & $\alpha_r$ & semiángulo del filete de rosca & $^\circ$\\
+3.4 & $\alpha_k$ & ángulo del cono de presión & $^\circ$\\
+3.5 & $L,t_x$ & longitud de agarre y altura de cada cono & mm\\
+3.6 & $S$ & diámetro de apoyo de la cabeza & mm\\
+3.7 & $A_T$ & área resistente del tornillo & mm$^2$\\
+3.8 & $E_T,E_{pl}$ & módulos elásticos de tornillo y placas & kgf/mm$^2$\\
+3.9 & $K_T,K_x,K_P,K_S$ & rigideces: tornillo, un cono, placas y sistema & kgf/mm\\
+3.10 & $r$ & relación de deformación de la junta & --\\
+3.11 & $W$ & carga externa por tornillo & kgf\\
+3.12 & $P_i,P_{req},P_a$ & precarga mínima por $W$, requerida por fricción y adoptada & kgf\\
+3.13 & $W_T,W_P,W_s$ & cargas absorbidas por tornillo y placas, y de separación & kgf\\
+3.14 & $P_T,P_P$ & fuerza en el tornillo y residual en placas & kgf\\
+3.15 & $\delta_T,\delta_P,\delta,\delta_S$ & deformaciones de tornillo, placas, sistema y separación & mm\\
+3.16 & $\mu$ & coeficiente de rozamiento de la junta y rosca & --\\
+3.17 & $x$ & coeficiente de seguridad a la separación & --\\
+3.18 & $F_{r(i)},F_{r(P)},M_{r(i)}$ & rozamiento por precarga, por residual y su momento & kgf; kgf·mm\\
+3.19 & $M_{t(AP)},M_{t(C)},M_{t(T)}$ & momentos de apriete, de cabeza y total & kgf·mm\\
+3.20 & $\sigma_r,\sigma_f,S_p$ & rotura, fluencia y prueba del tornillo & kgf/mm$^2$\\
+3.21 & $\sigma'_e,\sigma_e$ & límite de fatiga del material y de diseño & kgf/mm$^2$\\
+3.22 & $\sigma_a,\sigma_m$ & tensiones alternante y media & kgf/mm$^2$\\
+3.23 & $K_a\dots K_e,K_f$ & factores de fatiga y de concentración & --\\
+3.24 & $n_{est},n_{fat}$ & coeficientes de seguridad estático y a fatiga & --\\
+3.25 & $\sigma_{a(adm)},\sigma_{m(adm)},\sigma_{adm}$ & tensiones admisibles a la fatiga (Soderberg) & kgf/mm$^2$\\
+\end{longtable}}{\begin{longtable}{@{}>{\color{dref}\bfseries}p{0.075\linewidth}>{\raggedright\arraybackslash}p{0.335\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.26\linewidth}@{}}
+\toprule \normalcolor\bfseries N.º & \textbf{Dato} & \textbf{Valor} & \textbf{Fuente}\\\midrule\endhead\bottomrule\endfoot
+D3.1 & Tornillo D1 & M10$\times$1,5 cl.~12.9 ISO 8765 & Guía 3, p.~4, Gr.~A\\
+D3.2 & Tornillo D2 & M10$\times$1,5 cl.~8.8 DIN 912 & Guía 3, p.~4, Gr.~A\\
+D3.3 & Espesores $L_1,L_2,L_3,L_4$ & 17; 13; 15; 25 mm & Guía 3, p.~4, Gr.~A\\
+D3.4 & Material de placas & SAE 1045 & Guía 3, p.~4, Gr.~A\\
+D3.5 & Temperatura / confiabilidad / proceso & 100 °C / 99,9 \% / laminado & Guía N.º 3, p.~4 (enunciado)\\
+D3.6 & Arandela DIN 126, $L_{ar}$ & 2 mm & DIN 126-11 (arandela M10)\\
+D3.7 & Módulo SAE 1045 (placas y cl.~8.8) & 19\,500 kgf/mm$^2$ & Clase 7, pp.~23--24\\
+D3.8 & Módulo acero aleado (cl.~12.9) & 20\,500 kgf/mm$^2$ & Clase 7, pp.~23--24\\
+D3.9 & $\sigma_r,\sigma_f,S_p$ clase 12.9 & 1220; 1100; 970 MPa & Clase 7, p.~26 (Tabla 8-11)\\
+D3.10 & $\sigma_r,\sigma_f,S_p$ clase 8.8 & 800; 640; 580 MPa & ISO 898-1 (M10 $<$ M16)\\
+D3.11 & Rozamiento $\mu$ acero seco (mínimo) & 0,15 & Clase 7, p.~17 (Tabla 8-5)\\
+D3.12 & Apoyo de cabeza $S$ (D1; D2) & 17 mm; 16 mm & Clase 7, pp.~20--21 (DIN 960 / DIN 912)\\
+D3.13 & Altura de cabeza DIN 912 & 10 mm & Clase 7, pp.~20--21 (DIN 960 / DIN 912)\\
+D3.14 & $K_f$ rosca laminada / filete de cabeza & 3,0 / 2,3 & Clase 7, p.~16 (Tabla 8-16)\\
+D3.15 & Área resistente M10 & 58 mm$^2$ & Shigley 9.ª ed., Tabla 8-1\\
+\end{longtable}}
+\begin{hip}\begin{itemize}
+\item \textbf{Agarre D1:} $L=L_4+L_3+L_{ar}=25+15+2=42\mm$. \textbf{Agarre D2:} la cabeza Allen va embutida (Guía N.º~3, p.~3), por lo que agarra $L_b=L_1-k=17-10=7\mm$ y no los 17 mm: $L=7+13+2=22\mm$.
+\item Arandela y placas del mismo módulo, por lo que alcanzan dos conos iguales de altura $t_x=L/2$ (Clase 7, p.~10).
+\item La columna R01 tiene pasos D1 sin cajeado. En D2 el cajeado de 10 mm corresponde a la brida de la caja planetaria de 17 mm.
+
+\item La Tabla 8-16 llega a la clase 10.9; para 12.9 se usa su valor más alto ($K_f=3{,}0$ rosca laminada; $2{,}3$ filete).
+\item Como el dibujo de D1 no muestra tuerca, se asume rosca en la placa de fundación al final del agarre. A confirmar con la cátedra.
+\end{itemize}\end{hip}
+\fig{f31_juntas}{1.0}{Esquema de las juntas, con medidas en mm, y conos de presión.}
+
+\subsection{Cargas sobre cada tornillo}
+El reparto elástico se deduce por equilibrio de un grupo simétrico de seis fijaciones de igual rigidez. Con tracción positiva, $\sum W_i=-F_z$, $\sum y_i W_i=M_x$ y $-\sum x_i W_i=M_y$. Por simetría, $\sum x_i^2=\sum y_i^2=N_bR^2/2$ y $\sum x_i=\sum y_i=\sum x_iy_i=0$. El procedimiento de cargas en grupos de fijaciones de NASA RP-1228 se aplica a esta geometría en \textcolor{fref}{(\protect\hyperlink{F2.9}{F2.9})} y \textcolor{fref}{(\protect\hyperlink{F2.10}{F2.10})}.
+
+$\vec F_R$ actúa en el eje del brazo, 59 mm sobre D2 y 314 mm sobre D1 (Etapa 1). Además de cortar, \textbf{tracciona unos tornillos y descarga otros}: por eso su momento se suma al del peso en las dos juntas. Resultan $(M_x,M_y)=(-276{,}89,-155{,}08)\Nm$ en D1 y $(-134{,}55,-21{,}61)\Nm$ en D2. La misma fuerza entra como corte $\vec F_R/N_b$. En el FEM de conjunto se aplica una sola vez, reducida al plano D2. La rigidez de la unión fija qué parte de $W_i$ aumenta la tensión del tornillo y qué parte descarga el apriete de las placas.
+
+\begin{table}[H]\centering\caption{Cargas por posición. $W>0$ equivale a separación y $W<0$ a compresión.}\begin{tabular}{rrrrr}\toprule
+Perno & $W_{D1}$ [N] & $|\vec V_{D1}|$ [N] & $W_{D2}$ [N] & $|\vec V_{D2}|$ [N]\\\midrule
+1 & 365{,}0 & 571{,}7 & 27{,}4 & 610{,}6\\
+2 & -448{,}7 & 595{,}2 & -326{,}3 & 634{,}5\\
+3 & -846{,}3 & 516{,}2 & -386{,}3 & 554{,}4\\
+4 & -430{,}3 & 388{,}9 & -92{,}7 & 427{,}3\\
+5 & 383{,}4 & 351{,}9 & 261{,}0 & 391{,}0\\
+6 & 781{,}0 & 460{,}0 & 321{,}0 & 498{,}0\\
+\bottomrule\end{tabular}\end{table}
+
+\autofit{W_{D1,\max}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.11}{3.11}]}}=79{,}644\kgf\qquad W_{D2,\max}=32{,}738\kgf}{\begin{aligned}W_{D1,\max}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.11}{3.11}]}}&=79{,}644\kgf\\[5pt]W_{D2,\max}&=32{,}738\kgf\end{aligned}}{\begin{aligned}W_{D1,\max}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.11}{3.11}]}}&=79{,}644\kgf\\[5pt]W_{D2,\max}&=32{,}738\kgf\end{aligned}}
+
+\subsection{Geometría de la rosca}
+\begin{formula}{F3.1}{Geometría de rosca}{Clase 7, p.~3 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.1}{3.1}}}
+\formlin{a)}{d_m=d_e-\dfrac{3\sqrt3}{8}\,p_r}
+\formlin{b)}{\tan\psi=\dfrac{p_r}{\pi\,d_m}}
+\end{formula}
+
+\autofit{d_m\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.1}{3.1}]}}=10-\dfrac{3\sqrt3}{8}\cdot1{,}5=9{,}0257\mm\qquad\psi\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.2}{3.2}]}}=\arctan\dfrac{1{,}5}{\pi\cdot9{,}0257}=3{,}028^\circ=0{,}05285\si{rad}}{\begin{aligned}d_m\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.1}{3.1}]}}&=10-\dfrac{3\sqrt3}{8}\cdot1{,}5=9{,}0257\mm\\[5pt]\psi\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.2}{3.2}]}}&=\arctan\dfrac{1{,}5}{\pi\cdot9{,}0257}=3{,}028^\circ=0{,}05285\si{rad}\end{aligned}}{\begin{aligned}d_m\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.1}{3.1}]}}&=10-\dfrac{3\sqrt3}{8}\cdot1{,}5\\[5pt]&=9{,}0257\mm\\[5pt]\psi\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.2}{3.2}]}}&=\arctan\dfrac{1{,}5}{\pi\cdot9{,}0257}\\[5pt]&=3{,}028^\circ\\[5pt]&=0{,}05285\si{rad}\end{aligned}}
+
+\begin{formula}{F3.13}{Condición de irreversibilidad}{Clase 7, p.~5 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.16}{3.16}}}
+\formlin{}{\dfrac{\mu}{\cos\alpha_r}>\tan\psi}
+\end{formula}
+$0{,}15/\cos30^\circ=0{,}1732>\tan\psi=0{,}0529$: el tornillo es irreversible y no se afloja solo.
+
+\subsection{a) Rigideces}
+\begin{formula}{F3.2}{Rigidez de las placas; dos conos iguales de altura $t_x=L/2$}{Clase 7, pp.~7--10 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.1}{3.1}, \hyperlink{N3.5}{3.5}, \hyperlink{N3.6}{3.6}, \hyperlink{N3.8}{3.8}, \hyperlink{N3.9}{3.9}}}
+\formlin{a)}{K_x=\dfrac{\pi E_{pl}\,d_e\tan\alpha_k}{\ln\left[\dfrac{(2t_x\tan\alpha_k+S-d_e)(S+d_e)}{(2t_x\tan\alpha_k+S+d_e)(S-d_e)}\right]}}
+\formlin{b)}{K_P=\dfrac{K_x}{2}}
+\end{formula}
+Datos: $E_{pl}=19\,500\si{kgf/mm^2}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.7}{D3.7}]}, $d_e=10\mm$, $\alpha_k$\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.4}{3.4}]}$=30^\circ$ (Clase 7, p.~7), $S=17$ y $16\mm$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.12}{D3.12}]}.
+
+\autofit{\begin{aligned}\text{D1: }K_x&=\dfrac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\dfrac{(2\cdot21\tan30^\circ+17-10)(17+10)}{(2\cdot21\tan30^\circ+17+10)(17-10)}\right]}=413\,570\si{kgf/mm}&K_P&=206\,785\si{kgf/mm}\\[5pt]\text{D2: }K_x&=\dfrac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\dfrac{(2\cdot11\tan30^\circ+16-10)(16+10)}{(2\cdot11\tan30^\circ+16+10)(16-10)}\right]}=478\,563\si{kgf/mm}&K_P&=239\,282\si{kgf/mm}\end{aligned}}{\begin{aligned}\text{D1: }K_x&=\dfrac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\dfrac{(2\cdot21\tan30^\circ+17-10)(17+10)}{(2\cdot21\tan30^\circ+17+10)(17-10)}\right]}=413\,570\si{kgf/mm}\\[5pt]K_P&=206\,785\si{kgf/mm}\\[5pt]\text{D2: }K_x&=\dfrac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\dfrac{(2\cdot11\tan30^\circ+16-10)(16+10)}{(2\cdot11\tan30^\circ+16+10)(16-10)}\right]}=478\,563\si{kgf/mm}\\[5pt]K_P&=239\,282\si{kgf/mm}\end{aligned}}{\begin{aligned}\text{D1: }K_x&=\dfrac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\dfrac{(2\cdot21\tan30^\circ+17-10)(17+10)}{(2\cdot21\tan30^\circ+17+10)(17-10)}\right]}\\[5pt]&=413\,570\si{kgf/mm}\\[5pt]K_P&=206\,785\si{kgf/mm}\\[5pt]\text{D2: }K_x&=\dfrac{\pi\cdot19\,500\cdot10\cdot\tan30^\circ}{\ln\left[\dfrac{(2\cdot11\tan30^\circ+16-10)(16+10)}{(2\cdot11\tan30^\circ+16+10)(16-10)}\right]}\\[5pt]&=478\,563\si{kgf/mm}\\[5pt]K_P&=239\,282\si{kgf/mm}\end{aligned}}
+
+\begin{formula}{F3.3}{Rigidez del tornillo y del sistema}{Clase 7, pp.~7--10 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.5}{3.5}, \hyperlink{N3.7}{3.7}, \hyperlink{N3.9}{3.9}}}
+\formlin{a)}{K_T=\dfrac{A_T\,E_T}{L}}
+\formlin{b)}{K_S=K_T+K_P}
+\end{formula}
+Datos: $A_T=58\si{mm^2}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.15}{D3.15}]}; $E_T=20\,500$ (12.9)\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.8}{D3.8}]} y $19\,500\si{kgf/mm^2}$ (8.8)\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.7}{D3.7}]}.
+
+\autofit{\begin{aligned}\text{D1: }K_T&=\dfrac{58\cdot20\,500}{42}=28\,310&K_S&=28\,310+206\,785=235\,094\si{kgf/mm}\\[5pt]\text{D2: }K_T&=\dfrac{58\cdot19\,500}{22}=51\,409&K_S&=51\,409+239\,282=290\,691\si{kgf/mm}\end{aligned}}{\begin{aligned}\text{D1: }K_T&=\dfrac{58\cdot20\,500}{42}=28\,310\\[5pt]K_S&=28\,310+206\,785=235\,094\si{kgf/mm}\\[5pt]\text{D2: }K_T&=\dfrac{58\cdot19\,500}{22}=51\,409\\[5pt]K_S&=51\,409+239\,282=290\,691\si{kgf/mm}\end{aligned}}{\begin{aligned}\text{D1: }K_T&=\dfrac{58\cdot20\,500}{42}\\[5pt]&=28\,310\\[5pt]K_S&=28\,310+206\,785\\[5pt]&=235\,094\si{kgf/mm}\\[5pt]\text{D2: }K_T&=\dfrac{58\cdot19\,500}{22}\\[5pt]&=51\,409\\[5pt]K_S&=51\,409+239\,282\\[5pt]&=290\,691\si{kgf/mm}\end{aligned}}
+
+
+\subsection{b) y c) Precarga mínima por $W$ y reparto}
+\begin{formula}{F3.4}{Precarga y reparto de carga ($P_k$ es $P_i$ o $P_a$)}{Clase 7, pp.~12--13 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.9}{3.9}, \hyperlink{N3.10}{3.10}, \hyperlink{N3.11}{3.11}, \hyperlink{N3.12}{3.12}, \hyperlink{N3.13}{3.13}, \hyperlink{N3.14}{3.14}, \hyperlink{N3.17}{3.17}}}
+\formlin{a)}{r=\dfrac{K_T}{K_P}}
+\formlin{b)}{P_i=W\left(x+\dfrac{1}{1+r}\right)}
+\formlin{c)}{W_T=W\,\dfrac{r}{1+r}}
+\formlin{d)}{W_P=\dfrac{W}{1+r}}
+\formlin{e)}{P_T=P_k+W_T}
+\formlin{f)}{P_P=P_k-W_P}
+\formlin{g)}{W_s=P_k(1+r)}
+\end{formula}
+Dato: $x=0{,}3$ (fijación mecánica; Clase 7, p.~13).
+
+\autofit{\begin{aligned}\text{D1: }r&=\dfrac{28\,310}{206\,785}=0{,}1369&P_i&=79{,}644\left(0{,}3+\dfrac{1}{1{+}0{,}1369}\right)=93{,}947\kgf&W_T&=9{,}591&W_P&=70{,}054\\[5pt]\text{D2: }r&=\dfrac{51\,409}{239\,282}=0{,}2148&P_i&=32{,}738\left(0{,}3+\dfrac{1}{1{+}0{,}2148}\right)=36{,}770\kgf&W_T&=5{,}790&W_P&=26{,}948\end{aligned}}{\begin{aligned}\text{D1: }r&=\dfrac{28\,310}{206\,785}=0{,}1369\\[5pt]P_i&=79{,}644\left(0{,}3+\dfrac{1}{1{+}0{,}1369}\right)=93{,}947\kgf\\[5pt]W_T&=9{,}591\\[5pt]W_P&=70{,}054\\[5pt]\text{D2: }r&=\dfrac{51\,409}{239\,282}=0{,}2148\\[5pt]P_i&=32{,}738\left(0{,}3+\dfrac{1}{1{+}0{,}2148}\right)=36{,}770\kgf\\[5pt]W_T&=5{,}790\\[5pt]W_P&=26{,}948\end{aligned}}{\begin{aligned}\text{D1: }r&=\dfrac{28\,310}{206\,785}\\[5pt]&=0{,}1369\\[5pt]P_i&=79{,}644\left(0{,}3+\dfrac{1}{1{+}0{,}1369}\right)\\[5pt]&=93{,}947\kgf\\[5pt]W_T&=9{,}591\\[5pt]W_P&=70{,}054\\[5pt]\text{D2: }r&=\dfrac{51\,409}{239\,282}\\[5pt]&=0{,}2148\\[5pt]P_i&=32{,}738\left(0{,}3+\dfrac{1}{1{+}0{,}2148}\right)\\[5pt]&=36{,}770\kgf\\[5pt]W_T&=5{,}790\\[5pt]W_P&=26{,}948\end{aligned}}
+
+
+\subsection{Ajuste de la precarga por los momentos}
+Clase 7, pp.~12--13, da $P_i=W(x+1/(1+r))$, con $x=0{,}3$, $r=K_T/K_P$ y $W_P=W/(1+r)$. Cada término del reparto tiene unidades de fuerza. Con $C=K_T/(K_T+K_P)$, se usa como cota conservadora de compresión residual $P_a-(1-C)\max(W_i,0)$. La condición local compara $\mu$ por esa compresión con el corte del mismo perno.
+\begin{formula}{F3.7}{Precarga nominal para evitar descarga y deslizamiento de las placas}{Equilibrio / derivación propia \textit{[Desarrollo propio]}}{{\color{nref}Símbolos: \hyperlink{N3.10}{3.10}, \hyperlink{N3.12}{3.12}, \hyperlink{N3.16}{3.16}}}
+\formlin{}{P_{req}=\max\left[P_i,\ \max_j\left(\dfrac{|\vec V_j|}{\mu}+\dfrac{\max(W_j,0)}{1+r}\right)\right]}
+\end{formula}
+
+\autofit{\begin{aligned}P_{req,D1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.12}{3.12}]}}&=421{,}4\kgf\quad\text{(perno 1)}\\[5pt]P_{req,D2}&=431{,}3\kgf\quad\text{(perno 2)}\end{aligned}}{\begin{aligned}P_{req,D1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.12}{3.12}]}}&=421{,}4\kgf\\[5pt]\text{(perno 1)}\\[5pt]P_{req,D2}&=431{,}3\kgf\\[5pt]\text{(perno 2)}\end{aligned}}{\begin{aligned}P_{req,D1}\text{\textsuperscript{\color{nref}\scriptsize[\protect\hyperlink{N3.12}{3.12}]}}&=421{,}4\kgf\\[5pt]\text{(perno 1)}\\[5pt]P_{req,D2}&=431{,}3\kgf\\[5pt]\text{(perno 2)}\end{aligned}}
+
+Se adopta $P_a=500\kgf$ por tornillo (4\,903 N) y $\mu=0{,}15$. Los factores de deslizamiento son 1{,}20 (D1) y 1{,}16 (D2). Para cualquier orientación de este mismo estado respecto de los pernos, la cota que combina los máximos de corte y separación es 477{,}6 kgf en D1 y 463{,}3 kgf en D2. Se mantienen como supuestos el contacto sin apertura apreciable, el rozamiento y el control de precarga en montaje. Para un estudio de contacto, aplicar primero la precarga y luego el estado de cargas de la Etapa 1.
+
+\fig{f32_diagrama}{1.0}{Diagrama carga--deformación de las dos juntas con la precarga adoptada.}
+
+\subsection{d) a h) Deformaciones, rozamiento y momentos de apriete}
+\begin{formula}{F3.5}{Deformaciones}{Clase 7, p.~14 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.9}{3.9}, \hyperlink{N3.11}{3.11}, \hyperlink{N3.13}{3.13}, \hyperlink{N3.15}{3.15}}}
+\formlin{a)}{\delta_T=\dfrac{P_k}{K_T}}
+\formlin{b)}{\delta_P=\dfrac{P_k}{K_P}}
+\formlin{c)}{\delta=\dfrac{W}{K_S}}
+\formlin{d)}{\delta_S=\dfrac{W_s}{K_S}}
+\end{formula}
+\begin{formula}{F3.6}{Rozamiento entre bridas}{Clase 7, p.~14 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N2.11}{2.11}, \hyperlink{N3.14}{3.14}, \hyperlink{N3.18}{3.18}}}
+\formlin{a)}{F_{r(i)}=P_k\,\mu N_b}
+\formlin{b)}{F_{r(P)}=P_P\,\mu N_b}
+\formlin{c)}{M_{r(i)}=F_{r(i)}R_{bc}}
+\end{formula}
+\begin{formula}{F3.8}{Momento de apriete de rosca}{Clase 7, p.~5 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.2}{3.2}, \hyperlink{N3.16}{3.16}, \hyperlink{N3.19}{3.19}}}
+\formlin{}{M_{t(AP)}=\dfrac{P_k\,d_m}{2}\cdot\dfrac{\cos\alpha_r\operatorname{sen}\psi+\mu\cos\psi}{\cos\alpha_r\cos\psi-\mu\operatorname{sen}\psi}}
+\end{formula}
+
+\autofit{\dfrac{\cos30^\circ\operatorname{sen}3{,}03^\circ+0{,}15\cos3{,}03^\circ}{\cos30^\circ\cos3{,}03^\circ-0{,}15\operatorname{sen}3{,}03^\circ}=0{,}2282\qquad M_{t(AP)}(P_a)=\dfrac{500\cdot9{,}0257}{2}\cdot0{,}2282=514{,}9\si{kgf\,mm}}{\begin{aligned}\dfrac{\cos30^\circ\operatorname{sen}3{,}03^\circ+0{,}15\cos3{,}03^\circ}{\cos30^\circ\cos3{,}03^\circ-0{,}15\operatorname{sen}3{,}03^\circ}&=0{,}2282\\[5pt]M_{t(AP)}(P_a)&=\dfrac{500\cdot9{,}0257}{2}\cdot0{,}2282=514{,}9\si{kgf\,mm}\end{aligned}}{\begin{aligned}\dfrac{\cos30^\circ\operatorname{sen}3{,}03^\circ+0{,}15\cos3{,}03^\circ}{\cos30^\circ\cos3{,}03^\circ-0{,}15\operatorname{sen}3{,}03^\circ}&=0{,}2282\\[5pt]M_{t(AP)}(P_a)&=\dfrac{500\cdot9{,}0257}{2}\cdot0{,}2282\\[5pt]&=514{,}9\si{kgf\,mm}\end{aligned}}
+
+\begin{formula}{F3.9}{Momento de cabeza y total}{Clase 7, p.~6 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.1}{3.1}, \hyperlink{N3.6}{3.6}, \hyperlink{N3.19}{3.19}}}
+\formlin{a)}{r_{ce}=\dfrac S2}
+\formlin{b)}{r_{ci}=\dfrac{d_e}{2}}
+\formlin{c)}{M_{t(C)}=\dfrac23\,\mu P_k\,\dfrac{r_{ce}^3-r_{ci}^3}{r_{ce}^2-r_{ci}^2}}
+\formlin{d)}{M_{t(T)}=M_{t(AP)}+M_{t(C)}}
+\end{formula}
+
+\autofit{\text{D1: }M_{t(C)}=0{,}15\cdot500\cdot\dfrac{2}{3}\cdot\dfrac{8{,}5^3-5^3}{8{,}5^2-5^2}=0{,}15\cdot500\cdot6{,}901=517{,}6\si{kgf\,mm}\quad M_{t(T)}=1032{,}5\si{kgf\,mm}=\mathbf{10{,}13}\Nm}{\begin{aligned}\text{D1: }M_{t(C)}&=0{,}15\cdot500\cdot\dfrac{2}{3}\cdot\dfrac{8{,}5^3-5^3}{8{,}5^2-5^2}=0{,}15\cdot500\cdot6{,}901=517{,}6\si{kgf\,mm}\\[5pt]M_{t(T)}&=1032{,}5\si{kgf\,mm}=\mathbf{10{,}13}\Nm\end{aligned}}{\begin{aligned}\text{D1: }M_{t(C)}&=0{,}15\cdot500\cdot\dfrac{2}{3}\cdot\dfrac{8{,}5^3-5^3}{8{,}5^2-5^2}\\[5pt]&=0{,}15\cdot500\cdot6{,}901\\[5pt]&=517{,}6\si{kgf\,mm}\\[5pt]M_{t(T)}&=1032{,}5\si{kgf\,mm}\\[5pt]&=\mathbf{10{,}13}\Nm\end{aligned}}
+
+
+\autofit{\text{D2: }M_{t(C)}=0{,}15\cdot500\cdot\dfrac{2}{3}\cdot\dfrac{8^3-5^3}{8^2-5^2}=0{,}15\cdot500\cdot6{,}615=496{,}2\si{kgf\,mm}\quad M_{t(T)}=1011{,}1\si{kgf\,mm}=\mathbf{9{,}92}\Nm}{\begin{aligned}\text{D2: }M_{t(C)}&=0{,}15\cdot500\cdot\dfrac{2}{3}\cdot\dfrac{8^3-5^3}{8^2-5^2}=0{,}15\cdot500\cdot6{,}615=496{,}2\si{kgf\,mm}\\[5pt]M_{t(T)}&=1011{,}1\si{kgf\,mm}=\mathbf{9{,}92}\Nm\end{aligned}}{\begin{aligned}\text{D2: }M_{t(C)}&=0{,}15\cdot500\cdot\dfrac{2}{3}\cdot\dfrac{8^3-5^3}{8^2-5^2}\\[5pt]&=0{,}15\cdot500\cdot6{,}615\\[5pt]&=496{,}2\si{kgf\,mm}\\[5pt]M_{t(T)}&=1011{,}1\si{kgf\,mm}\\[5pt]&=\mathbf{9{,}92}\Nm\end{aligned}}
+
+\subsection{i) a l) Fatiga y coeficientes de seguridad}
+\begin{formula}{F3.10}{Límite de fatiga}{Clase 3, pp.~16--19 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.21}{3.21}}}
+\formlin{a)}{\sigma'_e=0{,}5\,\sigma_r}
+\formlin{b)}{\sigma_e=K_aK_bK_cK_dK_e\,\sigma'_e}
+\formlin{c)}{K_a=4{,}51\,\sigma_r[\mathrm{MPa}]^{-0{,}265}}
+\end{formula}
+Datos: $K_b=1$ y $K_c=0{,}85$ (axial), $K_d=1{,}020$ a 100~°C\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.5}{D3.5}]} (Tabla 6-4), $K_e=0{,}753$ para 99,9\,\%; $\sigma_r=124{,}4$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.9}{D3.9}]} y $81{,}6\si{kgf/mm^2}$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.10}{D3.10}]}.
+
+\autofit{\begin{aligned}\text{D1: }K_a&=4{,}51\cdot1220^{-0{,}265}=0{,}6859&\sigma'_e&=62{,}20&\sigma_e&=0{,}6859\cdot1\cdot0{,}85\cdot1{,}020\cdot0{,}753\cdot62{,}20=27{,}86\si{kgf/mm^2}\\[5pt]\text{D2: }K_a&=4{,}51\cdot800^{-0{,}265}=0{,}7671&\sigma'_e&=40{,}79&\sigma_e&=20{,}43\si{kgf/mm^2}\end{aligned}}{\begin{aligned}\text{D1: }K_a&=4{,}51\cdot1220^{-0{,}265}=0{,}6859\\[5pt]\sigma'_e&=62{,}20\\[5pt]\sigma_e&=0{,}6859\cdot1\cdot0{,}85\cdot1{,}020\cdot0{,}753\cdot62{,}20=27{,}86\si{kgf/mm^2}\\[5pt]\text{D2: }K_a&=4{,}51\cdot800^{-0{,}265}=0{,}7671\\[5pt]\sigma'_e&=40{,}79\\[5pt]\sigma_e&=20{,}43\si{kgf/mm^2}\end{aligned}}{\begin{aligned}\text{D1: }K_a&=4{,}51\cdot1220^{-0{,}265}\\[5pt]&=0{,}6859\\[5pt]\sigma'_e&=62{,}20\\[5pt]\sigma_e&=0{,}6859\cdot1\cdot0{,}85\cdot1{,}020\cdot0{,}753\cdot62{,}20\\[5pt]&=27{,}86\si{kgf/mm^2}\\[5pt]\text{D2: }K_a&=4{,}51\cdot800^{-0{,}265}\\[5pt]&=0{,}7671\\[5pt]\sigma'_e&=40{,}79\\[5pt]\sigma_e&=20{,}43\si{kgf/mm^2}\end{aligned}}
+
+\begin{formula}{F3.11}{Tensiones alternante y media ($F$ entre $P_k$ y $P_T$)}{Clase 3, pp.~11 y 15 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.7}{3.7}, \hyperlink{N3.13}{3.13}, \hyperlink{N3.22}{3.22}}}
+\formlin{a)}{\sigma_a=\dfrac{W_T}{2A_T}}
+\formlin{b)}{\sigma_m=\dfrac{P_k+W_T/2}{A_T}}
+\end{formula}
+\begin{formula}{F3.12}{Tensión admisible de Soderberg con $n=1$}{Clase 3, pp.~11 y 15 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.20}{3.20}, \hyperlink{N3.21}{3.21}, \hyperlink{N3.22}{3.22}, \hyperlink{N3.23}{3.23}, \hyperlink{N3.25}{3.25}}}
+\formlin{a)}{\sigma_{a(adm)}=\dfrac{\sigma_e}{1+\dfrac{\sigma_e}{\sigma_f}\dfrac{\sigma_m}{\sigma_a}\dfrac{1}{K_f}}}
+\formlin{b)}{\sigma_{m(adm)}=\dfrac{\sigma_f}{1+\dfrac{\sigma_f}{\sigma_e}\dfrac{\sigma_a}{\sigma_m}K_f}}
+\formlin{c)}{\sigma_{adm}=\sigma_{a(adm)}+\sigma_{m(adm)}}
+\end{formula}
+\begin{formula}{F3.14}{Coeficientes de seguridad estático y a fatiga}{Clase 3, pp.~11 y 15 \textit{[Cátedra]}}{{\color{nref}Símbolos: \hyperlink{N3.14}{3.14}, \hyperlink{N3.20}{3.20}, \hyperlink{N3.22}{3.22}, \hyperlink{N3.24}{3.24}, \hyperlink{N3.25}{3.25}}}
+\formlin{a)}{n_{est}=\dfrac{S_p\,A_T}{P_T}}
+\formlin{b)}{n_{fat}=\dfrac{\sigma_{adm}}{\sigma_a+\sigma_m}}
+\end{formula}
+Desarrollo para D1, rosca ($K_f=3{,}0$\textsuperscript{\color{dref}\scriptsize[\protect\hyperlink{D3.14}{D3.14}]}) con $P_a$:
+
+\autofit{\begin{aligned}\sigma_a&=\dfrac{9{,}591}{2\cdot58}=0{,}0827\si{kgf/mm^2}&\sigma_m&=\dfrac{500+9{,}591/2}{58}=8{,}703\si{kgf/mm^2}\\[5pt]\sigma_{a(adm)}&=2{,}87\si{kgf/mm^2}&\sigma_{m(adm)}&=100{,}62\si{kgf/mm^2}\\[5pt]\sigma_{adm}&=103{,}49\si{kgf/mm^2}&n_{fat}&=\dfrac{103{,}49}{0{,}0827+8{,}703}=11{,}78\\[5pt]n_{est}&=\dfrac{98{,}9\cdot58}{509{,}6}=11{,}26\end{aligned}}{\begin{aligned}\sigma_a&=\dfrac{9{,}591}{2\cdot58}=0{,}0827\si{kgf/mm^2}\\[5pt]\sigma_m&=\dfrac{500+9{,}591/2}{58}=8{,}703\si{kgf/mm^2}\\[5pt]\sigma_{a(adm)}&=2{,}87\si{kgf/mm^2}\\[5pt]\sigma_{m(adm)}&=100{,}62\si{kgf/mm^2}\\[5pt]\sigma_{adm}&=103{,}49\si{kgf/mm^2}\\[5pt]n_{fat}&=\dfrac{103{,}49}{0{,}0827+8{,}703}=11{,}78\\[5pt]n_{est}&=\dfrac{98{,}9\cdot58}{509{,}6}=11{,}26\end{aligned}}{\begin{aligned}\sigma_a&=\dfrac{9{,}591}{2\cdot58}\\[5pt]&=0{,}0827\si{kgf/mm^2}\\[5pt]\sigma_m&=\dfrac{500+9{,}591/2}{58}\\[5pt]&=8{,}703\si{kgf/mm^2}\\[5pt]\sigma_{a(adm)}&=2{,}87\si{kgf/mm^2}\\[5pt]\sigma_{m(adm)}&=100{,}62\si{kgf/mm^2}\\[5pt]\sigma_{adm}&=103{,}49\si{kgf/mm^2}\\[5pt]n_{fat}&=\dfrac{103{,}49}{0{,}0827+8{,}703}\\[5pt]&=11{,}78\\[5pt]n_{est}&=\dfrac{98{,}9\cdot58}{509{,}6}\\[5pt]&=11{,}26\end{aligned}}
+
+
+\begin{table}[H]\centering\caption{Resultados de las juntas con la precarga mínima y con la adoptada.}\begin{tabular}{llrrrr}\toprule&&\multicolumn{2}{c}{D1 (12.9)}&\multicolumn{2}{c}{D2 (8.8)}\\\cmidrule(lr){3-4}\cmidrule(lr){5-6}Magnitud&Unidad&$P_i$&$P_a$&$P_i$&$P_a$\\\midrule
+Precarga&kgf&$93{,}95$&$500$&$36{,}77$&$500$\\$P_T$&kgf&$103{,}54$&$509{,}59$&$42{,}56$&$505{,}79$\\$P_P$&kgf&$23{,}89$&$429{,}95$&$9{,}82$&$473{,}05$\\$W_s$&kgf&$106{,}81$&$568{,}45$&$44{,}67$&$607{,}42$\\$\delta_T$&µm&$3{,}319$&$17{,}662$&$0{,}715$&$9{,}726$\\$\delta_P$&µm&$0{,}454$&$2{,}418$&$0{,}154$&$2{,}090$\\$\delta$&µm&$0{,}339$&$0{,}339$&$0{,}113$&$0{,}113$\\$\delta_S$&µm&$0{,}454$&$2{,}418$&$0{,}154$&$2{,}090$\\$F_{r(i)}$&kgf&$84{,}55$&$450{,}00$&$33{,}09$&$450{,}00$\\$F_{r(P)}$&kgf&$21{,}50$&$386{,}95$&$8{,}84$&$425{,}75$\\$M_{r(i)}$&kgf·mm&$10\,992$&$58\,500$&$3971$&$54\,000$\\$M_{t(AP)}$&kgf·mm&$96{,}7$&$514{,}9$&$37{,}9$&$514{,}9$\\$M_{t(C)}$&kgf·mm&$97{,}3$&$517{,}6$&$36{,}5$&$496{,}2$\\$M_{t(T)}$&kgf·mm&$194{,}0$&$1032{,}5$&$74{,}4$&$1011{,}1$\\$\sigma_{adm}$ rosca&kgf/mm$^2$&$80{,}99$&$103{,}49$&$46{,}81$&$62{,}92$\\$\sigma_{adm}$ filete&kgf/mm$^2$&$86{,}01$&$105{,}35$&$49{,}61$&$63{,}44$\\\textbf{$n_{est}$}&--&$55{,}4$&$\mathbf{11{,}26}$&$80{,}6$&$\mathbf{6{,}78}$\\\textbf{$n_{fat}$ rosca}&--&$45{,}4$&$\mathbf{11{,}78}$&$63{,}8$&$\mathbf{7{,}21}$\\$n_{fat}$ filete&--&$48{,}2$&$11{,}99$&$67{,}6$&$7{,}28$\\\bottomrule\end{tabular}\end{table}
+\begin{verif}\textbf{Resultado.} Con $P_a=500\kgf$ y un apriete de unos 10~N·m, ambas juntas transmiten $M_{z,e}$ y $F_R$ por fricción y verifican a estática y fatiga.\end{verif}

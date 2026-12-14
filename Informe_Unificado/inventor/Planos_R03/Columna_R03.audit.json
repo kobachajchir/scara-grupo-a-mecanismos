@@ -1,0 +1,257 @@
+{
+  "source": "Columna R01 de Ø203. Guía 3",
+  "sheets": [
+    {
+      "code": "CL-00",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.25,
+          "bounds_mm": [
+            17.249999974999977,
+            90.24999997500001,
+            104.75000002500002,
+            157.75000002500002
+          ],
+          "reserved_mm": [
+            8.249999974999977,
+            84.24999997500001,
+            105.75000002500002,
+            166.75000002500002
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 270.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-00_Columna_GrupoA.iam"
+        },
+        {
+          "id": "A",
+          "scale": 0.25,
+          "bounds_mm": [
+            111.25,
+            90.24999997500001,
+            198.75,
+            157.75000002500002
+          ],
+          "reserved_mm": [
+            110.25,
+            84.24999997500001,
+            199.75,
+            158.75000002500002
+          ],
+          "dimensions": [],
+          "section": true,
+          "section_of": "Alzado",
+          "section_align": false
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.16,
+          "bounds_mm": [
+            209.1671842540025,
+            88.71872286674216,
+            278.83281574599744,
+            155.28127713325784
+          ],
+          "reserved_mm": [
+            208.1671842540025,
+            82.71872286674216,
+            279.83281574599744,
+            156.28127713325784
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-00_Columna_GrupoA.iam"
+        }
+      ],
+      "dimensions": 1
+    },
+    {
+      "code": "CL-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "CL-01 Tubo",
+          "scale": 0.25,
+          "bounds_mm": [
+            21.624999974999998,
+            94.87499997499998,
+            72.375000025,
+            149.125000025
+          ],
+          "reserved_mm": [
+            12.624999974999998,
+            83.87499997499998,
+            73.375000025,
+            158.125000025
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 203.00000000000006
+            },
+            {
+              "axis": "y",
+              "model_mm": 217.00000000000003
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-01_Tubo.ipt"
+        },
+        {
+          "id": "CL-02 Brida D1",
+          "scale": 0.22,
+          "bounds_mm": [
+            111.99999997799999,
+            89.999999978,
+            178.000000022,
+            156.00000002200002
+          ],
+          "reserved_mm": [
+            110.99999997799999,
+            78.999999978,
+            179.000000022,
+            171.52895401024819
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 300.0
+            },
+            {
+              "id": "paso_central",
+              "kind": "diameter",
+              "model_mm": 183.0
+            },
+            {
+              "id": "taladro",
+              "kind": "diameter",
+              "model_mm": 11.000000000000014
+            },
+            {
+              "id": "centros_opuestos",
+              "kind": "horizontal",
+              "model_mm": 259.99999999999994
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-02_Brida_D1.ipt"
+        },
+        {
+          "id": "CL-03 Brida D2",
+          "scale": 0.22,
+          "bounds_mm": [
+            210.29999997800002,
+            93.299999978,
+            269.700000022,
+            152.700000022
+          ],
+          "reserved_mm": [
+            209.29999997800002,
+            82.299999978,
+            270.700000022,
+            171.52895401024819
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 270.0
+            },
+            {
+              "id": "paso_central",
+              "kind": "diameter",
+              "model_mm": 183.0
+            },
+            {
+              "id": "taladro",
+              "kind": "diameter",
+              "model_mm": 11.000000000000014
+            },
+            {
+              "id": "centros_opuestos",
+              "kind": "horizontal",
+              "model_mm": 240.00000000000003
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-03_Brida_D2.ipt"
+        }
+      ],
+      "dimensions": 10
+    },
+    {
+      "code": "CL-02",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "CL-04 Fundación",
+          "scale": 0.25,
+          "bounds_mm": [
+            48.24999997499997,
+            81.249999975,
+            135.75000002500002,
+            168.75000002500002
+          ],
+          "reserved_mm": [
+            39.24999997499997,
+            70.249999975,
+            136.75000002500002,
+            177.75000002500002
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 350.0000000000001
+            },
+            {
+              "axis": "y",
+              "model_mm": 350.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-04_Fundacion.ipt"
+        },
+        {
+          "id": "CL-05 Cordon",
+          "scale": 0.33,
+          "bounds_mm": [
+            178.52499996699999,
+            89.52499996699999,
+            249.47500003300001,
+            160.47500003300001
+          ],
+          "reserved_mm": [
+            177.52499996699999,
+            78.52499996699999,
+            250.47500003300001,
+            169.47500003300001
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 215.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-05_Cordon.ipt"
+        }
+      ],
+      "dimensions": 3
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

@@ -1,0 +1,30 @@
+{
+  "pieza": "Brida_D1",
+  "h_mm": 4.0,
+  "tetraedros": 16516,
+  "gdl_P2": 84945,
+  "E_MPa": 191230.0,
+  "poisson": 0.29,
+  "area_cargada_mm2": 3993.018416940729,
+  "F_N": [
+    -523.4075335844913,
+    558.2113811362808,
+    -29396.36406132463
+  ],
+  "reaccion_N": [
+    523.407533584487,
+    -558.2113811362888,
+    29396.364061324624
+  ],
+  "residuo_relativo": 1.1381112499659976e-08,
+  "desplazamiento_max_mm": 0.001452154107696829,
+  "desplazamiento_medio_en_carga_mm": [
+    -1.0295651385193288e-05,
+    1.0134186485899766e-05,
+    -0.0005854147653921769
+  ],
+  "von_mises_pico_gauss_MPa": 22.716296742227374,
+  "von_mises_media_region_MPa": 0.9355275044562152,
+  "von_mises_p95_region_MPa": 15.358587859976064,
+  "elementos_region": 16516
+}

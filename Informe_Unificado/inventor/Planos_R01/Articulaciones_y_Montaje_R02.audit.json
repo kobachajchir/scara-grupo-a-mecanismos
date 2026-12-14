@@ -1,0 +1,283 @@
+{
+  "source": "Geometría nativa y envolventes de catálogo",
+  "sheets": [
+    {
+      "code": "SC-00",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.108,
+          "bounds_mm": [
+            22.593999994599994,
+            89.30999998920001,
+            129.4060000054,
+            168.6900000108
+          ],
+          "reserved_mm": [
+            21.593999994599994,
+            83.30999998920001,
+            130.4060000054,
+            169.6900000108
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R02_Montaje_Con_Planetario.iam"
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.108,
+          "bounds_mm": [
+            166.04702508140315,
+            96.49763667465601,
+            269.95297491859685,
+            161.502363325344
+          ],
+          "reserved_mm": [
+            165.04702508140315,
+            90.49763667465601,
+            270.95297491859685,
+            162.502363325344
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\SCARA_R02_Montaje_Con_Planetario.iam"
+        }
+      ],
+      "dimensions": 0
+    },
+    {
+      "code": "SC-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "A1 nominal",
+          "scale": 0.59,
+          "bounds_mm": [
+            40.609999941,
+            79.74999994100001,
+            65.390000059,
+            168.250000059
+          ],
+          "reserved_mm": [
+            31.609999940999998,
+            68.74999994100001,
+            66.390000059,
+            177.250000059
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 42.0
+            },
+            {
+              "axis": "y",
+              "model_mm": 149.99999999999997
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A1_Eje_Estudio.ipt"
+        },
+        {
+          "id": "A2 nominal",
+          "scale": 0.73,
+          "bounds_mm": [
+            133.874999927,
+            100.27499992700001,
+            152.12500007300002,
+            147.725000073
+          ],
+          "reserved_mm": [
+            124.874999927,
+            89.27499992700001,
+            153.12500007300002,
+            156.725000073
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 24.999999999999993
+            },
+            {
+              "axis": "y",
+              "model_mm": 65.00000000000001
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2_Perno_Estudio.ipt"
+        },
+        {
+          "id": "A2 Ø35 propuesto",
+          "scale": 0.56,
+          "bounds_mm": [
+            223.199999944,
+            85.07999994400001,
+            242.80000005600002,
+            162.92000005600002
+          ],
+          "reserved_mm": [
+            214.199999944,
+            74.07999994400001,
+            243.80000005600002,
+            171.92000005600002
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 35.000000000000014
+            },
+            {
+              "axis": "y",
+              "model_mm": 139.00000000000006
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2-02_Eje35_Estudio.ipt"
+        }
+      ],
+      "dimensions": 6
+    },
+    {
+      "code": "SC-02",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "FAG 32007X",
+          "scale": 0.83,
+          "bounds_mm": [
+            32.269999917,
+            97.269999917,
+            83.730000083,
+            148.730000083
+          ],
+          "reserved_mm": [
+            31.269999917,
+            86.269999917,
+            84.730000083,
+            157.730000083
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 62.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\FAG_32007X_Envolvente.ipt"
+        },
+        {
+          "id": "FAG 7204B",
+          "scale": 0.91,
+          "bounds_mm": [
+            121.614999909,
+            101.614999909,
+            164.385000091,
+            144.385000091
+          ],
+          "reserved_mm": [
+            120.614999909,
+            90.614999909,
+            165.385000091,
+            153.385000091
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 47.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\FAG_7204B_Envolvente.ipt"
+        },
+        {
+          "id": "SKF 7307 BECBP",
+          "scale": 0.77,
+          "bounds_mm": [
+            198.19999992299998,
+            92.19999992300001,
+            259.800000077,
+            153.80000007700002
+          ],
+          "reserved_mm": [
+            197.19999992299998,
+            81.19999992300001,
+            260.800000077,
+            162.80000007700002
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 79.99999999999999
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\SKF_7307_BECBP_Envolvente.ipt"
+        }
+      ],
+      "dimensions": 3
+    },
+    {
+      "code": "SC-03",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Alzado BNS 2525",
+          "scale": 0.29,
+          "bounds_mm": [
+            62.659999971,
+            73.24999997100001,
+            89.340000029,
+            174.750000029
+          ],
+          "reserved_mm": [
+            53.659999971,
+            67.24999997100001,
+            90.340000029,
+            183.750000029
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 350.00000000000006
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam"
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.29,
+          "bounds_mm": [
+            207.659999971,
+            79.25404005303152,
+            234.34000002900004,
+            168.74595994696847
+          ],
+          "reserved_mm": [
+            206.659999971,
+            73.25404005303152,
+            235.34000002900004,
+            169.74595994696847
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\Z-00_BNS2525_Referencia.iam"
+        }
+      ],
+      "dimensions": 1
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

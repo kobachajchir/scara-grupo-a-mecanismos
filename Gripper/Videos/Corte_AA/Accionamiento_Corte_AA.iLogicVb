@@ -1,0 +1,98 @@
+Dim s As Double = Math.Max(0,Math.Min(6,Carrera_Apertura))
+Carrera_Apertura = s
+Parameter("Resorte_compresion","Carrera_Resorte") = s
+Dim a As Double = s*Math.Tan(12*Math.PI/180)
+For Each o As Inventor.ComponentOccurrence In ThisDoc.Document.ComponentDefinition.Occurrences
+ Dim mt As Inventor.Matrix = o.Transformation
+ Select Case o.Name
+Case "Dedo_aluminio_derecho"
+ mt.Cell(1,4) = 0.000000000000 + (1)*a/10
+ mt.Cell(3,4) = 0.000000000000
+Case "Dedo_aluminio_izquierdo"
+ mt.Cell(1,4) = 0.000000000000 + (-1)*a/10
+ mt.Cell(3,4) = 0.000000000000
+Case "Zapata_acero_derecho"
+ mt.Cell(1,4) = 0.000000000000 + (1)*a/10
+ mt.Cell(3,4) = 0.000000000000
+Case "Zapata_acero_izquierdo"
+ mt.Cell(1,4) = 0.000000000000 + (-1)*a/10
+ mt.Cell(3,4) = 0.000000000000
+Case "Lengueta_acero_derecho"
+ mt.Cell(1,4) = 0.000000000000 + (1)*a/10
+ mt.Cell(3,4) = 0.000000000000
+Case "Lengueta_acero_izquierdo"
+ mt.Cell(1,4) = 0.000000000000 + (-1)*a/10
+ mt.Cell(3,4) = 0.000000000000
+Case "Cono_bloqueo"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Cono_desbloqueo"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Tirante_M8"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Tuerca_apoyo_diafragma"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Contratuerca_apoyo"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Arandela_movil"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Acople"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Festo_vastago"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "Resorte_compresion"
+ mt.Cell(1,4) = 0.000000000000
+ mt.Cell(3,4) = 0.000000000000 + s/10
+Case "T_Lengueta_-1_-6"
+ mt.Cell(1,4) = -3.000000000000 + (-1)*a/10
+ mt.Cell(3,4) = 6.120000000000
+Case "T_Lengueta_-1_6"
+ mt.Cell(1,4) = -3.000000000000 + (-1)*a/10
+ mt.Cell(3,4) = 6.120000000000
+Case "T_Zapata_-1_-20"
+ mt.Cell(1,4) = -5.655000000000 + (-1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+Case "T_Zapata_-1_20"
+ mt.Cell(1,4) = -5.655000000000 + (-1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+Case "T_Lengueta_1_-6"
+ mt.Cell(1,4) = 3.000000000000 + (1)*a/10
+ mt.Cell(3,4) = 6.120000000000
+Case "T_Lengueta_1_6"
+ mt.Cell(1,4) = 3.000000000000 + (1)*a/10
+ mt.Cell(3,4) = 6.120000000000
+Case "T_Zapata_1_-20"
+ mt.Cell(1,4) = 5.655000000000 + (1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+Case "T_Zapata_1_20"
+ mt.Cell(1,4) = 5.655000000000 + (1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+Case "W_Zapata_-1_-15"
+ mt.Cell(1,4) = -5.575000000000 + (-1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+Case "W_Zapata_-1_15"
+ mt.Cell(1,4) = -5.575000000000 + (-1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+Case "W_Zapata_1_-15"
+ mt.Cell(1,4) = 5.575000000000 + (1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+Case "W_Zapata_1_15"
+ mt.Cell(1,4) = 5.575000000000 + (1)*a/10
+ mt.Cell(3,4) = -1.061945563415
+ Case Else
+  Continue For
+ End Select
+ o.Transformation = mt
+Next
+InventorVb.DocumentUpdate()
+
+Parameter("Aire_camara_vastago", "Carrera_Aire") = Carrera_Apertura
+Component.Visible("Aire_camara_vastago") = (Aire_Presurizado > 0.5)
+InventorVb.DocumentUpdate()

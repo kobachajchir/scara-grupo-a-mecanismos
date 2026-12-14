@@ -1,0 +1,17 @@
+Dim s As Double = Carrera_Apertura
+If s < 0 Or s > 6 Then
+ Carrera_Apertura = Math.Max(0, Math.Min(6, s))
+ s = Carrera_Apertura
+End If
+Parameter("Resorte_compresion", "Carrera_Resorte") = s
+Dim a As Double = s * Math.Tan(12*Math.PI/180)
+For Each o As Inventor.ComponentOccurrence In ThisDoc.Document.ComponentDefinition.Occurrences
+ If o.Name.StartsWith("T_Lengueta_") Or o.Name.StartsWith("T_Zapata_") Or o.Name.StartsWith("W_Zapata_") Then
+  Dim mt As Inventor.Matrix = o.Transformation
+  Dim sg As Double = If(o.Name.Contains("_-1_"), -1, 1)
+  Dim bx As Double = If(o.Name.StartsWith("T_Lengueta_"),30,If(o.Name.StartsWith("W_Zapata_"),55.75,56.55))
+  mt.Cell(1,4) = sg*(bx+a)/10
+  o.Transformation = mt
+ End If
+Next
+InventorVb.DocumentUpdate()

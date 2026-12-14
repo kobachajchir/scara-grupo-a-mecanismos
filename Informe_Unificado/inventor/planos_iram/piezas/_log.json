@@ -1,0 +1,1238 @@
+{
+ "CL-01": {
+  "codigo": "CL-01",
+  "escala": "1:5",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 2,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   2,
+   0,
+   0
+  ],
+  "n_cotas": 2
+ },
+ "CL-02": {
+  "codigo": "CL-02",
+  "escala": "1:5",
+  "cotas": {
+   "alzado": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 4,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "CL-03": {
+  "codigo": "CL-03",
+  "escala": "1:2,5",
+  "cotas": {
+   "alzado": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 4,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "CL-04": {
+  "codigo": "CL-04",
+  "escala": "1:5",
+  "cotas": {
+   "alzado": {
+    "diam": 2,
+    "radio": 1,
+    "ord_h": 6,
+    "ord_v": 4,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "PG-03": {
+  "codigo": "PG-03",
+  "escala": "1:2",
+  "superpos": [
+   0,
+   1,
+   0
+  ],
+  "cotas": {
+   "frente": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "corte": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  }
+ },
+ "PG-04": {
+  "codigo": "PG-04",
+  "escala": "1:1",
+  "superpos": [
+   1,
+   1,
+   0
+  ],
+  "cotas": {
+   "frente": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "corte": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  }
+ },
+ "PG-05": {
+  "codigo": "PG-05",
+  "escala": "1:2,5",
+  "superpos": [
+   1,
+   0,
+   0
+  ],
+  "cotas": {
+   "frente": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "corte": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  }
+ },
+ "PG-06": {
+  "codigo": "PG-06",
+  "escala": "1:2",
+  "cotas": {
+   "alzado": {
+    "diam": 4,
+    "radio": 0,
+    "ord_h": 4,
+    "ord_v": 2,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   4,
+   0,
+   0
+  ],
+  "n_cotas": 4
+ },
+ "PG-07": {
+  "codigo": "PG-07",
+  "escala": "1:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 2,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   2,
+   1,
+   0
+  ],
+  "n_cotas": 2
+ },
+ "PG-08": {
+  "codigo": "PG-08",
+  "escala": "1:5",
+  "cotas": {
+   "alzado": {
+    "diam": 4,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 4,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 3,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 3,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   4,
+   1,
+   0
+  ],
+  "n_cotas": 4
+ },
+ "PG-09": {
+  "codigo": "PG-09",
+  "escala": "1:2",
+  "cotas": {
+   "alzado": {
+    "diam": 5,
+    "radio": 0,
+    "ord_h": 4,
+    "ord_v": 2,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 3,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 3,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   5,
+   0,
+   0
+  ],
+  "n_cotas": 5
+ },
+ "PG-10": {
+  "codigo": "PG-10",
+  "escala": "1:2",
+  "cotas": {
+   "alzado": {
+    "diam": 4,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 4,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   4,
+   1,
+   0
+  ],
+  "n_cotas": 4
+ },
+ "PG-11": {
+  "codigo": "PG-11",
+  "escala": "1:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 2,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   2,
+   0,
+   0
+  ],
+  "n_cotas": 2
+ },
+ "BR-01": {
+  "codigo": "BR-01",
+  "escala": "1:5",
+  "cotas": {
+   "alzado": {
+    "diam": 4,
+    "radio": 1,
+    "ord_h": 3,
+    "ord_v": 2,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   5,
+   0,
+   0
+  ],
+  "n_cotas": 5
+ },
+ "BR-02": {
+  "codigo": "BR-02",
+  "escala": "1:2,5",
+  "cotas": {
+   "alzado": {
+    "diam": 3,
+    "radio": 1,
+    "ord_h": 2,
+    "ord_v": 3,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   4,
+   0,
+   0
+  ],
+  "n_cotas": 4
+ },
+ "BR-03": {
+  "codigo": "BR-03",
+  "escala": "1:2",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 4,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   2,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "BR-04": {
+  "codigo": "BR-04",
+  "escala": "1:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 4,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 2,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   2,
+   0,
+   0
+  ],
+  "n_cotas": 2
+ },
+ "BM-01": {
+  "codigo": "BM-01",
+  "escala": "1:5",
+  "cotas": {
+   "alzado": {
+    "diam": 5,
+    "radio": 0,
+    "ord_h": 4,
+    "ord_v": 4,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 3,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 3,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   5,
+   0,
+   0
+  ],
+  "n_cotas": 5
+ },
+ "GR-01": {
+  "codigo": "GR-01",
+  "escala": "1:2",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 3,
+    "ord_v": 3,
+    "err": []
+   },
+   "planta": {
+    "diam": 9,
+    "radio": 1,
+    "ord_h": 3,
+    "ord_v": 4,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 2,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   10,
+   1,
+   0
+  ],
+  "n_cotas": 10
+ },
+ "GR-02": {
+  "codigo": "GR-02",
+  "escala": "1:1",
+  "cotas": {
+   "alzado": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 2,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "GR-03": {
+  "codigo": "GR-03",
+  "escala": "1:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 3,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 3,
+    "err": []
+   },
+   "lateral": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "GR-04": {
+  "codigo": "GR-04",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 2,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   2,
+   0,
+   0
+  ],
+  "n_cotas": 2
+ },
+ "GR-05": {
+  "codigo": "GR-05",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 2,
+    "err": []
+   },
+   "planta": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   1,
+   0,
+   0
+  ],
+  "n_cotas": 1
+ },
+ "GR-06": {
+  "codigo": "GR-06",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   1,
+   1,
+   0
+  ],
+  "n_cotas": 1
+ },
+ "GR-07": {
+  "codigo": "GR-07",
+  "escala": "1:2",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 3,
+    "ord_v": 3,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 1,
+    "ord_h": 1,
+    "ord_v": 3,
+    "err": []
+   },
+   "lateral": {
+    "diam": 1,
+    "radio": 1,
+    "ord_h": 0,
+    "ord_v": 4,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "GR-08": {
+  "codigo": "GR-08",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 2,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "GR-09": {
+  "codigo": "GR-09",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 1,
+    "radio": 2,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "GR-10": {
+  "codigo": "GR-10",
+  "escala": "1:1",
+  "cotas": {
+   "alzado": {
+    "diam": 5,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   5,
+   1,
+   0
+  ],
+  "n_cotas": 5
+ },
+ "GR-11": {
+  "codigo": "GR-11",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 6,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   6,
+   0,
+   0
+  ],
+  "n_cotas": 6
+ },
+ "GR-12": {
+  "codigo": "GR-12",
+  "escala": "1:1",
+  "cotas": {
+   "alzado": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 3,
+    "ord_v": 1,
+    "err": []
+   },
+   "planta": {
+    "diam": 1,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   1,
+   0,
+   0
+  ],
+  "n_cotas": 1
+ },
+ "GR-13": {
+  "codigo": "GR-13",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 2,
+    "radio": 0,
+    "ord_h": 2,
+    "ord_v": 0,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 2,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 5,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   2,
+   0,
+   0
+  ],
+  "n_cotas": 2
+ },
+ "GR-14": {
+  "codigo": "GR-14",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ },
+ "GR-15": {
+  "codigo": "GR-15",
+  "escala": "2:1",
+  "cotas": {
+   "alzado": {
+    "diam": 3,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 0,
+    "err": []
+   },
+   "planta": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 1,
+    "ord_v": 1,
+    "err": []
+   },
+   "lateral": {
+    "diam": 0,
+    "radio": 0,
+    "ord_h": 0,
+    "ord_v": 1,
+    "err": []
+   }
+  },
+  "ejes": {
+   "alzado": true,
+   "planta": true,
+   "lateral": true
+  },
+  "superpos": [
+   3,
+   0,
+   0
+  ],
+  "n_cotas": 3
+ }
+}

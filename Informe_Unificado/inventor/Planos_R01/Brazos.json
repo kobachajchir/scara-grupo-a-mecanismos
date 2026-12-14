@@ -1,0 +1,119 @@
+{
+  "project": "SCARA / Brazo",
+  "date": "01/12/2026",
+  "source": "Eslabones de estudio BR-01 y BR-02",
+  "revision": "R01",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Brazos.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R01\\Brazos.pdf",
+  "sheets": [
+    {
+      "code": "BR-01",
+      "title": "Eslabones 1 y 2",
+      "views": [
+        {
+          "id": "BR-01 Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-01_Eslabon1.ipt",
+          "position_mm": [
+            82,
+            140
+          ],
+          "scale": 0.2,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "BR-01 Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-01_Eslabon1.ipt",
+          "position_mm": [
+            82,
+            77
+          ],
+          "scale": 0.2,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "BR-02 Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-02_Eslabon2.ipt",
+          "position_mm": [
+            224,
+            140
+          ],
+          "scale": 0.2,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "id": "BR-02 Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-02_Eslabon2.ipt",
+          "position_mm": [
+            224,
+            77
+          ],
+          "scale": 0.2,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        }
+      ],
+      "notes": [
+        "BR-01: 475 entre ejes, asientos Ø62 x 18 y Ø47 x 14, pasos Ø37 y Ø22.",
+        "BR-02: 275 entre ejes, paso Ø20 y asiento Ø72 x 12 con paso Ø62. Al 7075-T6."
+      ]
+    }
+  ]
+}

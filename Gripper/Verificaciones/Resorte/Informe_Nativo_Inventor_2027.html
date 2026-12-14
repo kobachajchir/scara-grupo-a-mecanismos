@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)file:///C:/Users/kobac/AppData/Local/Temp/DA/COMPRESS.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Generador de componentes de muelles de compresión</title>
+
+<style>
+body,p,table,th,td,h1,h2,h3,h4,h5{font-weight: normal; font-size: 10pt; font-family: Tahoma, Arial, Helvetica, sans-serif}
+body{color: #000000; background-color: #ffffff}
+h1{font-weight: bold; font-size: 145%; margin-bottom: 1em}
+h2{font-weight: bold; font-size: 130%; margin-bottom: 0.6em}
+h3{font-weight: bold; font-size: 120%; margin-bottom: 0.5em}
+h4{font-weight: bold; font-size: 110%; margin-bottom: 0.5em}
+h5{font-weight: bold; font-size: 100%; margin-bottom: 0.5em}
+p{margin: 0.5em 0em 0.3em 0em; line-height: 100%}
+blockquote{margin: 0em 0em 0em 1em; font-size: 100%; line-height: 100%; direction: ltr}
+.ta{border: dodgerblue 1px solid; border-collapse: collapse; background-color: #d9e6ff}
+.ta td,.ta th{border: dodgerblue 1px solid; padding: 2pt; valign: top}
+.ta0{border: 0px; margin-top: -4px; margin-bottom: -4px}
+.ta0 td{border: 0px; valign: top}
+.collapsed{background: url("data:image/gif;base64,R0lGODlhCQAJAIAAAAAAAP///yH5BAEAAAEALAAAAAAJAAkAAAIRhI+hG7bwoJINIktzjizeUwAAOw==") left center no-repeat; display: block; padding: 0 0 0 14px; cursor: pointer}
+.expanded{background: url("data:image/gif;base64,R0lGODlhCQAJAIAAAAAAAP///yH5BAEAAAEALAAAAAAJAAkAAAIQhI+hG8brXgPzTHllfKiDAgA7") left center no-repeat; display: block; padding: 0 0 0 14px; cursor: pointer}
+</style>
+<script type="text/javascript">
+var toggle = function(e) {
+	var elem = e.target;
+	var elemNext = elem.nextElementSibling;
+	if (elemNext){
+		var st = elemNext.style;
+		if (st)
+			if (st.display == "none"){
+				elem.className = "expanded";
+				st.removeProperty("display");
+			}else{
+				elem.className = "collapsed";
+				st.display = "none";
+			}
+	}
+}
+window.onload = function() {
+	var elems = document.getElementsByClassName("expanded");
+	for(var i = 0; i < elems.length; i++) {
+		var elem = elems[i]
+		elem.onclick = toggle;
+		var elemNext = elem.nextElementSibling;
+		if (elemNext){
+			var st = elemNext.style;
+			if (st)
+				st.removeProperty("display");
+		}
+	}
+	elems = document.getElementsByClassName("collapsed");
+	for(var i = 0; i < elems.length; i++) {
+		var elem = elems[i]
+		elem.onclick = toggle;
+		var elemNext = elem.nextElementSibling;
+		if (elemNext){
+			var st = elemNext.style;
+			if (st)
+				st.display = "none";
+		}
+	}
+}</script>
+</head>
+<body>
+<h1>Generador de componentes de muelles de compresión (Versión: 2027 (Build 310192000, 192))</h1>
+<p>11/11/2026</p>
+<hr>
+<h3 class="collapsed">Información de proyecto (iProperties)</h3>
+<blockquote style="display: none;">
+	<h5 class="collapsed">Resumen</h5>
+	<blockquote style="display: none;">
+	<table class="ta">
+		<tbody><tr>
+		<td>Título</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Asunto</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Autor</td>
+		<td>kobac</td>
+		</tr>
+		<tr>
+		<td>Supervisor</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Empresa</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Categoría</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Palabras clave</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Comentarios</td>
+		<td></td>
+		</tr>
+	</tbody></table>
+	</blockquote>
+	<h5 class="collapsed">Proyecto</h5>
+	<blockquote style="display: none;">
+	<table class="ta">
+		<tbody><tr>
+		<td>Nº de pieza</td>
+		<td>Comprobacion_Resorte</td>
+		</tr>
+		<tr>
+		<td>Nº de almacenamiento</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Descripción</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Nº de revisión</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Proyecto</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Diseñador</td>
+		<td>kobac</td>
+		</tr>
+		<tr>
+		<td>Ingeniero</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Responsible</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Centro de costes</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Coste estimado</td>
+		<td>$ 0,00</td>
+		</tr>
+		<tr>
+		<td>Fecha de creación</td>
+		<td>11/11/2026</td>
+		</tr>
+		<tr>
+		<td>Proveedor</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Vínculo web</td>
+		<td></td>
+		</tr>
+	</tbody></table>
+	</blockquote>
+	<h5 class="collapsed">Estado</h5>
+	<blockquote style="display: none;">
+	<table class="ta">
+		<tbody><tr>
+		<td>Estado</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Estado del diseño</td>
+		<td>1</td>
+		</tr>
+		<tr>
+		<td>Guardado por última vez por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Comprobado por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Aprobado en ingeniería por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Fecha de aprobación en ingeniería</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Nombre del tipo de pieza</td>
+		<td>Assembly</td>
+		</tr>
+		<tr>
+		<td>Aprobado en fabricación por</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Fecha de aprobación en fabricación</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Norma</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Fabricante</td>
+		<td></td>
+		</tr>
+		<tr>
+		<td>Organismo de normalización</td>
+		<td></td>
+		</tr>
+	</tbody></table>
+	</blockquote>
+</blockquote>
+<h3 class="expanded">Guía</h3>
+<blockquote>
+<table class="ta">
+
+ <tbody><tr>
+  <td>Carga de fatiga</td>
+  <td>Muelle granallado</td>
+ </tr>
+ <tr>
+  <td>Cálculo de resistencia del muelle</td>
+  <td>Cálculo de comprobación del muelle</td>
+ </tr>
+ <tr>
+  <td>Método de corrección de la curvatura de tensión</td>
+  <td>Corrección de Wahl</td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Carga del muelle</h3>
+<blockquote>
+<table class="ta">
+ <tbody><tr>
+  <td>Carga mín.</td>
+  <td>F<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">1</span></td>
+  <td align="middle"><font color="magenta">618,082 N</font></td>
+ </tr>
+ <tr>
+  <td>Carga máx.</td>
+  <td>F<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">8</span></td>
+  <td align="middle"><font color="magenta">836,228 N</font></td>
+ </tr>
+ <tr>
+  <td>Carga de trabajo</td>
+  <td>F</td>
+  <td align="middle"><font color="magenta">836,228 N</font></td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Cotas del muelle</h3>
+<blockquote>
+<table class="ta">
+ <tbody><tr>
+  <td>Longitud del muelle suelto</td>
+  <td>L<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">0</span></td>
+  <td align="middle"><font color="magenta">62,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Diámetro de conductor</td>
+  <td>d</td>
+  <td align="middle"><font color="magenta">7,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Separación de muelle libre</td>
+  <td>t</td>
+  <td align="middle"><font color="black">16,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Diámetro de muelle exterior</td>
+  <td>D<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">1</span></td>
+  <td align="middle"><font color="magenta">67,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Diámetro de muelle medio</td>
+  <td>D</td>
+  <td align="middle"><font color="black">60,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Diámetro de muelle interior</td>
+  <td>D<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">2</span></td>
+  <td align="middle"><font color="black">53,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Índice del muelle</td>
+  <td>c</td>
+  <td align="middle"><font color="black">8,571 su</font></td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Bobinas del muelle</h3>
+<blockquote>
+<table class="ta">
+ <tbody><tr>
+  <td>Bobinas activas</td>
+  <td>n</td>
+  <td align="middle" colspan="3"><font color="magenta">3,000 su</font></td>
+ </tr>
+ <tr>
+  <td>Dirección de bobina</td>
+  <td align="middle" colspan="4">derecha</td>
+ </tr>
+ <tr>
+  <td align="middle" colspan="5">Extremos de muelle</td>
+ </tr>
+ <tr>
+  <td align="middle">Parám.</td>
+  <td align="middle" colspan="2">Inicio</td>
+  <td align="middle" colspan="2">Fin</td>
+ </tr>
+ <tr>
+  <td>Bobinas finales cerradas</td>
+  <td>n<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">z1</span></td>
+  <td align="middle"><font color="magenta">1,000 su</font></td>
+  <td>n<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">z2</span></td>
+  <td align="middle"><font color="magenta">1,000 su</font></td>
+ </tr>
+ <tr>
+  <td>Bobinas de transición</td>
+  <td>n<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">t1</span></td>
+  <td align="middle"><font color="magenta">0,500 su</font></td>
+  <td>n<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">t2</span></td>
+  <td align="middle"><font color="magenta">0,500 su</font></td>
+ </tr>
+ <tr>
+  <td>Bobinas fijas</td>
+  <td>z<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">o1</span></td>
+  <td align="middle"><font color="magenta">0,500 su</font></td>
+  <td>z<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">o2</span></td>
+  <td align="middle"><font color="magenta">0,500 su</font></td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Cotas del ensamblaje</h3>
+<blockquote>
+<table class="ta">
+ <tbody><tr>
+  <td>Longitud mín. de carga</td>
+  <td>L<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">1</span></td>
+  <td align="middle"><font color="black">45,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Longitud máx. de carga</td>
+  <td>L<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">8</span></td>
+  <td align="middle"><font color="black">39,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Recorrido útil</td>
+  <td>H</td>
+  <td align="middle"><font color="black">6,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Long. de carga de trabajo</td>
+  <td>L<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">w</span></td>
+  <td align="middle"><font color="black">39,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Longitud instalada</td>
+  <td>L</td>
+  <td align="middle"><font color="black">45,000 mm</font></td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Material del muelle</h3>
+<blockquote>
+<table class="ta">
+ <tbody><tr>
+  <td colspan="3"><font color="magenta">User material</font></td>
+ </tr>
+ <tr>
+  <td>Tensión de tracción máxima</td>
+  <td>σ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">ult</span></td>
+  <td aligh="middle"><font color="magenta">1624,964 MPa</font></td>
+ </tr>
+ <tr>
+  <td>Tensión de torsión admitida</td>
+  <td>τ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">A</span></td>
+  <td align="middle"><font color="magenta">812,482 MPa</font></td>
+ </tr>
+ <tr>
+  <td>Módulo de elasticidad en corte</td>
+  <td>G</td>
+  <td align="middle"><font color="magenta">78500,000 MPa</font></td>
+ </tr>
+ <tr>
+  <td>Densidad</td>
+  <td>ρ</td>
+  <td align="middle"><font color="magenta">7850 kg/m^3</font></td>
+ </tr>
+ <tr>
+  <td>Factor de utilización del material del muelle</td>
+  <td>us</td>
+  <td align="middle"><font color="magenta">0,900 su</font></td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Carga de fatiga</h3>
+<blockquote>
+<table class="ta">
+ <tbody><tr>
+  <td>Vida útil de muelle en miles de flexiones</td>
+  <td>N</td>
+  <td align="middle"><font color="magenta">100,000 su</font></td>
+ </tr>
+ <tr>
+  <td>Coef. de seguridad</td>
+  <td>k<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">f</span></td>
+  <td align="middle"><font color="magenta">1,200 su</font></td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Diagrama de trabajo</h3>
+<blockquote>
+<img src="file:///C:/Users/kobac/AppData/Local/Temp/DA/Compress_WorkingDiagram.png">
+</blockquote>
+<h3 class="expanded">Resultados</h3>
+<blockquote>
+<table class="ta">
+ <tbody><tr>
+  <td>Espacio entre bobinas del muelle libre</td>
+  <td>a</td>
+  <td align="middle"><font color="black">9,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Separación de muelle libre</td>
+  <td>t</td>
+  <td align="middle"><font color="black">16,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Factor de concentración de tensión</td>
+  <td>K<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">w</span></td>
+  <td align="middle"><font color="black">1,171 su</font></td>
+ </tr>
+ <tr>
+  <td>Constante de muelle</td>
+  <td>k</td>
+  <td align="middle"><font color="black">36,358 N/mm</font></td>
+ </tr>
+ <tr>
+  <td>Flexión del muelle de carga mín.</td>
+  <td>s<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">1</span></td>
+  <td align="middle"><font color="black">17,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Flexión total del muelle</td>
+  <td>s<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">8</span></td>
+  <td align="middle"><font color="black">23,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Flexión límite del muelle</td>
+  <td>s<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">9</span></td>
+  <td align="middle"><font color="black">27,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Longitud límite de prueba del muelle</td>
+  <td>L<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">minf</span></td>
+  <td align="middle"><font color="black">38,600 mm</font></td>
+ </tr>
+ <tr>
+  <td>Longitud límite teórica del muelle</td>
+  <td>L<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">9</span></td>
+  <td align="middle"><font color="black">35,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Fuerza límite del muelle</td>
+  <td>F<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">9</span></td>
+  <td align="middle"><font color="black">981,659 N</font></td>
+ </tr>
+ <tr>
+  <td>Resistencia en corte</td>
+  <td>τ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">e</span></td>
+  <td align="middle"><font color="black">812,482 MPa</font></td>
+ </tr>
+ <tr>
+  <td>Tensión de carga mín.</td>
+  <td>τ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">1</span></td>
+  <td align="middle"><font color="black">322,350 MPa</font></td>
+ </tr>
+ <tr>
+  <td>Tensión de carga máx.</td>
+  <td>τ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">8</span></td>
+  <td align="middle"><font color="black">436,121 MPa</font></td>
+ </tr>
+ <tr>
+  <td>Tensión de longitud comprimida</td>
+  <td>τ<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">9</span></td>
+  <td align="middle"><font color="black">511,968 MPa</font></td>
+ </tr>
+ <tr>
+  <td>Velocidad crítica del muelle</td>
+  <td>v</td>
+  <td align="middle"><font color="black">2,161 mps</font></td>
+ </tr>
+ <tr>
+  <td>Frecuencia natural de oscilación del muelle</td>
+  <td>f</td>
+  <td align="middle"><font color="black">230,664 Hz</font></td>
+ </tr>
+ <tr>
+  <td>Energía de deformación</td>
+  <td>W<span style="FONT-SIZE: smaller; VERTICAL-ALIGN: sub">8</span></td>
+  <td align="middle"><font color="black">9,617 J</font></td>
+ </tr>
+ <tr>
+  <td>Longitud del conductor</td>
+  <td>l</td>
+  <td align="middle"><font color="black">960,000 mm</font></td>
+ </tr>
+ <tr>
+  <td>Masa del muelle</td>
+  <td>m</td>
+  <td align="middle"><font color="black">0,290 kg</font></td>
+ </tr> <tr>
+  <td colspan="2">Resultado de comprobación del muelle</td>
+  <td align="center"><b><font color="green">Positivo</font></b></td>
+ </tr>
+</tbody></table>
+</blockquote>
+<h3 class="expanded">Resumen de mensajes</h3>
+<blockquote>
+<table class="ta">
+<tbody><tr><td><p><font color="blue">13:50:18 Cálculo: La separación del muelle libre t está fuera del rango recomendado (0,3 * D &lt;= t &lt;= 0,6 * D).</font></p><p><font color="blue">13:50:18 : El cálculo indica la compatibilidad del diseño.</font></p></td></tr>
+</tbody></table>
+</blockquote>
+
+</body></html>

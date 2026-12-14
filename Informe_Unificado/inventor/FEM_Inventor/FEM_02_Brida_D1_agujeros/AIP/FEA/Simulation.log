@@ -1,0 +1,45 @@
+﻿El estudio Agujeros D1 corte ha empezado: 1/12/2026, 17:11:43
+Número de configuraciones: 1
+Malla por defecto: 116179 elementos, 184727 nodos
+Tiempo de solución 8
+Tasa de convergencia: 3%
+El problema ha convergido 
+El estudio        Worst Jacobian ratio :  2.45  on element 30825 ha terminado: 1/12/2026, 17:12:17
+Tiempo total 0:00:34
+
+El estudio Agujeros D1 corte ha empezado: 1/12/2026, 17:14:11
+Número de configuraciones: 1
+Malla por defecto: 545860 elementos, 830288 nodos
+Tiempo de solución 35.1
+Tasa de convergencia: 18%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  2.13  on element 108693 ha terminado: 1/12/2026, 17:17:17
+Tiempo total 0:03:06
+
+El estudio Agujeros D1 precarga ha empezado: 1/12/2026, 17:23:24
+Número de configuraciones: 1
+Malla por defecto: 138934 elementos, 220207 nodos
+Tiempo de solución 8.7
+Tasa de convergencia: 27%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  2.45  on element 36044 ha terminado: 1/12/2026, 17:24:10
+Tiempo total 0:00:46
+
+El estudio Agujeros D1 precarga ha empezado: 1/12/2026, 18:15:41
+Número de configuraciones: 1
+Malla por defecto: 138934 elementos, 220207 nodos
+Tiempo de solución 9.1
+Tasa de convergencia: 27%
+Se ha alcanzado el número total de refinados h 
+El estudio Agujeros D1 precarga ha terminado: 1/12/2026, 18:15:53
+Tiempo total 0:00:12
+
+El estudio Agujeros D1 precarga ha empezado: 1/12/2026, 19:24:04
+Número de configuraciones: 1
+Malla por defecto: 138934 elementos, 220207 nodos
+Tiempo de solución 9.3
+Tasa de convergencia: 27%
+Se ha alcanzado el número total de refinados h 
+El estudio Agujeros D1 precarga ha terminado: 1/12/2026, 19:24:15
+Tiempo total 0:00:11
+

@@ -1,0 +1,452 @@
+[
+  {
+    "archivo": "Eje_z.ipt",
+    "bytes": 103936,
+    "sha256": "29541152016f16d3340a706b770a9c4f53ed52d93a7ac87c26b847029106e2c1"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/Calculo_Gripper_GrupoA.xlsx",
+    "bytes": 26643,
+    "sha256": "b2f8bf7a4283de94def7284f14f95ee420e412b33ceef7e6de22c27a4d0660aa"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/actualizar_planilla_compacto.mjs",
+    "bytes": 3576,
+    "sha256": "661afa18eb8b6bc178407da1b9ef05dfffc5f819d35e6783b45e20f72b1d9eef"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/cad_common.py",
+    "bytes": 7181,
+    "sha256": "4df30a5e50e8124f0288f25a9f2ee7e7166420b8f6e2a10181053e5b9c82fa62"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/calculo_final_cad.py",
+    "bytes": 4458,
+    "sha256": "65be7b6ed696d5d10b89014a46e53958082f3b81adffa85d351c979019152942"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_01_estructura.py",
+    "bytes": 2072,
+    "sha256": "599a66984705b4b2a4ff431b66eae27e06b8c208635ec067a8de271e35bee080"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_02_mordazas.py",
+    "bytes": 2296,
+    "sha256": "7f87d7af6d3d1108e6205ba211ce6ef0c8ffb2330fe709287aa6e0920bb7b18d"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_03_accionamiento.py",
+    "bytes": 2638,
+    "sha256": "78eadfe0223e381e0569d7b08d38d9da41d344b9545ba0b375f64cf914f43625"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_04_neumatica.py",
+    "bytes": 2862,
+    "sha256": "894ae1ed12f867a0beeb853abd1908756d054cbef3878136e4d63a0975ad5cab"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_05_tornillos.py",
+    "bytes": 1093,
+    "sha256": "0400c541e58b80ad17f51af8f81f2d5413c84db38d8b8dab5b890715812d0ba3"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_06_ensamble.py",
+    "bytes": 6605,
+    "sha256": "52dee3da1483c7ce7c445e160e803621e7dd8439be20dbb9c671bb8d9a170766"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_07_validar.py",
+    "bytes": 1531,
+    "sha256": "84c1c0cb715cc69842511c130cef58fb3894d3cf8d67a3eb2c6ac4f46883524b"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_08_ajustes.py",
+    "bytes": 3290,
+    "sha256": "201c6f4c7e468dfb63d07447e314c4bf9cf075f2bcaf51db17ccb1453f109040"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_08b_terminar.py",
+    "bytes": 1248,
+    "sha256": "f9da97a3356c964af7ac247e298e2cfc56be7a8f9c5f78efd87c635ecd312fa3"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_09_verificacion.py",
+    "bytes": 3174,
+    "sha256": "daf93fcd154b737671e69342edcaa24a5bdc0f1ee7d98100850fef57307b9943"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_10_animacion.py",
+    "bytes": 4802,
+    "sha256": "0d256a08213983042d80b50a235b446f86309f3a7a64fda73cd3d4869c1601bb"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_11_exportar.py",
+    "bytes": 2521,
+    "sha256": "c79156bca2587887adcd6748e16a9203ceb33a94634113cb70bc015a2d6538ee"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_12_auditar.py",
+    "bytes": 1412,
+    "sha256": "068ce064f09d961f9e506cf15894f7d77e816e67d6b67f21d7f81386d45d8c4b"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_common.py",
+    "bytes": 719,
+    "sha256": "3a2ab54f9cd97bb06868e99c67143edeab83467daaf610b3388e410adc61ed76"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/compacto_inspect_tubo.py",
+    "bytes": 729,
+    "sha256": "c20ebd978c5a94dfc235e02e275828933b866d388afe7232eef2cc614b9c296a"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/componer_animacion.py",
+    "bytes": 1033,
+    "sha256": "8f1ec964ff816c8cece8e27cb8973ce1a3bbf87605824b50777ef4d6690af4f0"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/empaquetar_compacto.py",
+    "bytes": 2767,
+    "sha256": "d9dae8deaf74fd1af038088ddc2913662ea17757eeeb046f60070a1711c78ed9"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/memoria_compacto.py",
+    "bytes": 12964,
+    "sha256": "d6cabb7a6fb74366e81d410bfca835ef27939ada3e2769712cc2a1d054144c5a"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/memoria_final.py",
+    "bytes": 21368,
+    "sha256": "1c8e7be8ef0335c220e4113216bda78e19dde08734cf8d64cee1ff36bd8aee3d"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/modelar_mcp.py",
+    "bytes": 1465,
+    "sha256": "632e749b40f4658f56bbfcbb66f73df13bd72cf30fc0bbe20496a5f96a3ce94c"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/parametros_cad.json",
+    "bytes": 556,
+    "sha256": "041ec4e0978ae3b9d58cf42abfa21627999bc0c2100a8ae60be557b5b2d93aeb"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/parametros_compacto.json",
+    "bytes": 510,
+    "sha256": "70ac0a67625a468085bf5bc4cb55d03e376935c9e0b12296a44ba80822ccce32"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/generador/ubicaciones_planilla.json",
+    "bytes": 4158,
+    "sha256": "4f67d5a4608ff9fe0c1dff48865c6bf7a61b1f9d581c639a0e0dcbf696330b12"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/Resultados_Compacto_GrupoA.json",
+    "bytes": 2815,
+    "sha256": "dac902ac2aedaf2f7bdd37b47dbb91c0da659fb49987353e8b55e7f7d3bc7167"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Calculos/Resultados_Finales_CAD_GrupoA.json",
+    "bytes": 2788,
+    "sha256": "b1bdd790f89011404468cac0941ffcde44d716a21739cf07e25bd89578d34a4d"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/CONTEXTO_Handoff.md",
+    "bytes": 16165,
+    "sha256": "9556110821a23d5dd92bbaf9358e263ddc934a9aef30b893c469333cbd1469a4"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Memoria de Calculo/Memoria_Calculo_Gripper_GrupoA_Compacto.pdf",
+    "bytes": 2796248,
+    "sha256": "a1bd9578a7855b40f689875ad2d3a5cb7e18e9f8b73441e997167462493cae36"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Animacion_Agarre_GrupoA.iam",
+    "bytes": 603136,
+    "sha256": "5e530bc2ef40bb34e426606fb5582c141a2f1a1b6e89fbfb98d3b4509ce25435"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Acople_M12_M8_Compacto.ipt",
+    "bytes": 349184,
+    "sha256": "f6d5df81ddcb3eb50a554a967c47d49dc20f8a7bc8897974e08822b1871d61fc"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/AEVUZ_50_25_Cuerpo_Compacto.ipt",
+    "bytes": 196608,
+    "sha256": "f42a71ba943412e4b90cec93d338de4e21f2c45712ac06860870a7db46656d21"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/AEVUZ_50_25_Vastago_Compacto.ipt",
+    "bytes": 304128,
+    "sha256": "27cfb5ffe663538d6f38eaa09033d7567ff651e33e7d833664e5507b5b96d8a7"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Animacion/Animacion_Agarre_GrupoA.gif",
+    "bytes": 15557625,
+    "sha256": "d689affb2c8a7a2b73696d7ecae59dc7a74d8ebf9bd28c7608c8feddbe5fe67f"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Animacion/timeline.json",
+    "bytes": 18404,
+    "sha256": "5e141cf064b558470e2e171f58bca4c173a50ca4532341c7f08aa97d59f140e6"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Arandela_M4.ipt",
+    "bytes": 220672,
+    "sha256": "6d88a5588ca4351343f4102e5cc0a83c5ee2764d153107066868a4273ae5d101"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Arandela_Precarga_Compacta.ipt",
+    "bytes": 318464,
+    "sha256": "902ef61e72601ea128a924b8f2b543f8dc4c6e5298f35560566f1f383a283641"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Auditoria_Final_Compacto.json",
+    "bytes": 12416,
+    "sha256": "29cf6d13cf095c62ee78f91adaef6cc559d72999f39ff70657c2aa02f2229514"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Capturas/Compacto_Corte_Abierto.png",
+    "bytes": 732252,
+    "sha256": "5c20e88cb2bc4b783f122070526f918de604b7db6b48f37398aa9f083ab6505d"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Capturas/Compacto_Corte_Cerrado.png",
+    "bytes": 733633,
+    "sha256": "397410e6179fee52651f2d3580fc48cce4ea742ae91606f284c89c859e254b11"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Capturas/Compacto_Frontal.png",
+    "bytes": 440054,
+    "sha256": "df6f9490135dd7b17096066ff82f1878133521cc5aaa9aea06e57c9e25550c64"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Capturas/Compacto_Isometrica.png",
+    "bytes": 443054,
+    "sha256": "57e2553546bedd0dad518afd631db0e96b48f38e9368e10b50b5dd1f69833480"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Capturas/Compacto_Lateral.png",
+    "bytes": 444353,
+    "sha256": "f62aa58c053d22ed5b6a7ea5f9dd930c361589c178a34097f3e30e03b9560756"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Carga_GrupoA.ipt",
+    "bytes": 396800,
+    "sha256": "3b66c692f291ec17513fc9421ba9308618a3eed046eeecbbfd177f632999f945"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Cono_Bloqueo_Compacto.ipt",
+    "bytes": 355840,
+    "sha256": "94c64c0ee791f2404b51476d5e85cd6e9529b8aae9652cf15521035ada9066e9"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Cono_Desbloqueo_Compacto.ipt",
+    "bytes": 347648,
+    "sha256": "7c3e231571b27611afe18782c8edcbfba72585e193438d51bce20e13ce5b3868"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Contratuerca_M8.ipt",
+    "bytes": 264704,
+    "sha256": "604c24ffe6d077736e42c26aa4887dfdf62d8037745b3311b30bf1590b846ca5"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Guia_Resorte_Corta.ipt",
+    "bytes": 180224,
+    "sha256": "7a8ce64facbfea184d17f39decbe1a81b179c097d5df9c872a007a1743ff6d64"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/interferencias_iniciales.json",
+    "bytes": 22398,
+    "sha256": "1a8cdce5f4d097b807cfed0f3532b4d3e8e3bf8c45af87541c1fc4a81d28ca87"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/LEEME_Compacto.md",
+    "bytes": 3885,
+    "sha256": "3dbaa6e6f2968cf9147c85292c1d044d7fa6f0d4ae940cd8d80ed2c90b3869b3"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Lengueta_Acero.ipt",
+    "bytes": 327168,
+    "sha256": "9a9e7c7dbee60bcaa681e9d02a8abf4562af8ea83c442d8d11daa5d5b0611b39"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Lista_Piezas_y_Masas.json",
+    "bytes": 23292,
+    "sha256": "b22994acb314fc6ad74b248db8901d5b68283e7ab1677694e4bb3b56bbc0e05c"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Manguera_PU_6x4.ipt",
+    "bytes": 292352,
+    "sha256": "da28cd50105a0e1eefc7c6034bb629b086bb898b196faf33ffde612259e9b9e3"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Mesa_Demostracion.ipt",
+    "bytes": 168448,
+    "sha256": "184f78b00e2b3043af2906627346155a889bebb2fd6dde76f5cd226f036fcfae"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Mordaza_Aluminio_6061.ipt",
+    "bytes": 230400,
+    "sha256": "8cb972850dc7ee7dcf07278e89d01d4b1e689356f6cc86fc3526c9bf941999ae"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Movimiento_Compacto.iLogicVb",
+    "bytes": 765,
+    "sha256": "935887bbb38624536f1400540f65db07028209f645092dca84345a17f69fecbd"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Racor_Codo_G1_8_6.ipt",
+    "bytes": 329728,
+    "sha256": "ab7fc712f40bc9de54afaf526f38ffa9337241a7ea7591bd7d1d4f16988c2792"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Resorte_Compacto_Abierto.ipt",
+    "bytes": 485888,
+    "sha256": "42510dd9dbce06d07f1877722245c3aafa5aaa38aa081eff9b8bbf0ea3645c96"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Resorte_Compacto_Cerrado.ipt",
+    "bytes": 409600,
+    "sha256": "6824a9db11accaad43dbcc69478751e97571666c1ea3f1a32f65e7e6218176b1"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Reten_Guia_NegY.ipt",
+    "bytes": 193024,
+    "sha256": "6e71966e8ee2e2cc9fe9384ce6464fa90ed1feae44d6f3558f4d15683af6d744"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Reten_Guia_PosY.ipt",
+    "bytes": 186368,
+    "sha256": "6d6353fe1fec32bbb23163fa314d89e88d23810a79c62cc4a5109f1e9e078312"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Soporte_Compacto_6061.ipt",
+    "bytes": 420352,
+    "sha256": "adb4a6661e5be69aed53b82e63c6eeffe4f1b4a98a015c7c0ca5164528e97dbf"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tapa_Brida_Compacta.ipt",
+    "bytes": 202752,
+    "sha256": "4ff98e113c01517b664037b19193c4f8912dc293733541d63298d2726633d158"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tirante_M8_Compacto.ipt",
+    "bytes": 254464,
+    "sha256": "b510b5b30cbc341697f731e8f39bc1b4de05330f6b918acf845142451f60bd59"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tope_Apertura_6mm.ipt",
+    "bytes": 356864,
+    "sha256": "2ce5a3f254b974feaab4e3c8c647cd6e78e938c9124873db00f5f429cd7ef6d6"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tornillo_M3x25.ipt",
+    "bytes": 252416,
+    "sha256": "e973763ca9e7e58a2ee89c256195fad5545d02064cd76b1ea0bd10f6014610f7"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tornillo_M4x12.ipt",
+    "bytes": 265216,
+    "sha256": "66a186bd7153d1a661b7c446647cabf90991aa78c19c7dc65baf596c164c2f4c"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tornillo_M4x14.ipt",
+    "bytes": 264704,
+    "sha256": "edcc804b2ca6344216fa0ceafc67a0a1295154bb59cb7a7cc138530d683258f0"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tornillo_M4x16.ipt",
+    "bytes": 263680,
+    "sha256": "6f29dff5ded21707dea7a07bb15bf2dbdd8e4f543ea2bf37948be581db5bc373"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tornillo_M5x25.ipt",
+    "bytes": 273920,
+    "sha256": "343cec420a40dd63379e8d1243560cd100c02729427c32f59b2d5bf245140188"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tornillo_M5x30.ipt",
+    "bytes": 272384,
+    "sha256": "5a58af79fae86aa6696d74b36d660b86b040af7f701212aba31977728d7b3f43"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tornillo_M8x85.ipt",
+    "bytes": 266240,
+    "sha256": "85465288dd9c0d51dd536a30ad8421db2ea1e1a50c15940943535f828eda0600"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tuerca_Apoyo_Cono_M8.ipt",
+    "bytes": 305664,
+    "sha256": "fd0a18180060c33732daf00a04a4f250e5e85f091be0bd3b401b4d7a395aba2c"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tuerca_M5.ipt",
+    "bytes": 239616,
+    "sha256": "961646194b1c05c4f0c9e20507ff95f15e507adae5af25f3ad94e866fc548acb"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Tuerca_M8.ipt",
+    "bytes": 277504,
+    "sha256": "dadb97b792d51a24d3a1130e820c8a7228946352f1ece1c8f01e3002a61b995e"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Verificacion_Compacto.json",
+    "bytes": 835,
+    "sha256": "c796c91e61fcc805c54aa6d42bb80505c6fceff24fa0fbc5d8d7c4e4250cbe8e"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/verificacion_geometrica.json",
+    "bytes": 20436,
+    "sha256": "fa111aea6342b7629c758cb7e3b57cbf007f9ce7ab63fc60266e983087bbdd28"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Verificacion_Montaje_Eje.json",
+    "bytes": 76,
+    "sha256": "51303f1ef4e435f1c58f4dd39e64c123d2fa1ec3af20cc2c46adfcc2a8de138c"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Compacto/Zapata_Contacto_Acero.ipt",
+    "bytes": 331776,
+    "sha256": "8a3b262eda9786e9291225066f02a334fc3bb747a525f39db61f3134e8c42271"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Gripper_GrupoA_Compacto.iam",
+    "bytes": 670720,
+    "sha256": "21d925606201e7292dad9b67c24910e8d672f76f06d29485416a428d6ebd68d0"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Gripper_GrupoA_Compacto.step",
+    "bytes": 620202,
+    "sha256": "fa3f1e8f4dcd7d242b14afd4f442fc395e3e70034d6779b67c079663b3ab5e35"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Gripper_GrupoA_Compacto_Abierto.iam",
+    "bytes": 672256,
+    "sha256": "7affb3ed6d04e29e45abd186d1a4f5884d2b772f5fecdc50ef6af537e5dc3063"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/LEEME_Gripper.md",
+    "bytes": 5625,
+    "sha256": "e0bfb9c92409f3ed918000aa103a708aea9f6fff9e6ae13d5c84cbfe99f2b706"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Lista_Piezas_y_Masas.json",
+    "bytes": 21618,
+    "sha256": "81f2103788a1d114c0f1a485ba77dd1fffd4bb3de9d0f11d2957955d60513229"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/Montaje_Compacto_Eje_Z.iam",
+    "bytes": 681472,
+    "sha256": "77182dbebb142fe59b93ac58dd09c40978f9f6659780278ad49dee02cec68e8d"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/Modelo 3D/verificacion_movimiento.json",
+    "bytes": 662,
+    "sha256": "d436f8d0cab86c11763ae1da05a47584d7a9239411db44a7ff869baf07429f6c"
+  },
+  {
+    "archivo": "Parte 7 - Gripper/PLAN_Gripper.md",
+    "bytes": 16815,
+    "sha256": "0692cf9a68bd67f90f41fdbaf4b28793c56b8649a234ae110e4507eca50edede"
+  }
+]

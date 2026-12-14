@@ -1,0 +1,92 @@
+[
+  {
+    "carrera_mm": 0,
+    "pares": [
+      {
+        "a": "Cono_desbloqueo",
+        "b": "Tuerca_apoyo_diafragma",
+        "volumen_cm3": 0.3970840477385012
+      },
+      {
+        "a": "Lengueta_acero_izquierdo",
+        "b": "T_Lengueta_-1_6",
+        "volumen_cm3": 0.02408030768976467
+      },
+      {
+        "a": "Lengueta_acero_izquierdo",
+        "b": "T_Lengueta_-1_-6",
+        "volumen_cm3": 0.02408030768976467
+      },
+      {
+        "a": "Lengueta_acero_derecho",
+        "b": "T_Lengueta_1_6",
+        "volumen_cm3": 0.024080307689764678
+      },
+      {
+        "a": "Lengueta_acero_derecho",
+        "b": "T_Lengueta_1_-6",
+        "volumen_cm3": 0.024080307689764685
+      }
+    ]
+  },
+  {
+    "carrera_mm": 3,
+    "pares": [
+      {
+        "a": "Cono_desbloqueo",
+        "b": "Tuerca_apoyo_diafragma",
+        "volumen_cm3": 0.3970840477385012
+      },
+      {
+        "a": "Lengueta_acero_izquierdo",
+        "b": "T_Lengueta_-1_6",
+        "volumen_cm3": 0.02408030768976467
+      },
+      {
+        "a": "Lengueta_acero_izquierdo",
+        "b": "T_Lengueta_-1_-6",
+        "volumen_cm3": 0.02408030768976467
+      },
+      {
+        "a": "Lengueta_acero_derecho",
+        "b": "T_Lengueta_1_6",
+        "volumen_cm3": 0.024080307689764678
+      },
+      {
+        "a": "Lengueta_acero_derecho",
+        "b": "T_Lengueta_1_-6",
+        "volumen_cm3": 0.024080307689764685
+      }
+    ]
+  },
+  {
+    "carrera_mm": 6,
+    "pares": [
+      {
+        "a": "Cono_desbloqueo",
+        "b": "Tuerca_apoyo_diafragma",
+        "volumen_cm3": 0.3970840477385007
+      },
+      {
+        "a": "Lengueta_acero_izquierdo",
+        "b": "T_Lengueta_-1_6",
+        "volumen_cm3": 0.02408030768976467
+      },
+      {
+        "a": "Lengueta_acero_izquierdo",
+        "b": "T_Lengueta_-1_-6",
+        "volumen_cm3": 0.02408030768976467
+      },
+      {
+        "a": "Lengueta_acero_derecho",
+        "b": "T_Lengueta_1_6",
+        "volumen_cm3": 0.024080307689764678
+      },
+      {
+        "a": "Lengueta_acero_derecho",
+        "b": "T_Lengueta_1_-6",
+        "volumen_cm3": 0.024080307689764685
+      }
+    ]
+  }
+]

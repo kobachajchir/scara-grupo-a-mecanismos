@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "Bash(python -c ' *)",
+      "Bash(grep -oE 'class=\\\\\\\\\"[a-z0-9 -]+\\\\\\\\\"' toolu_01Dic84TZUKrnje3NJtMyfm8.json)",
+      "Bash(grep -oE 'label.{0,40}12px.{200}' toolu_01Dic84TZUKrnje3NJtMyfm8.json)",
+      "mcp__visualize__show_widget"
+    ]
+  }
+}

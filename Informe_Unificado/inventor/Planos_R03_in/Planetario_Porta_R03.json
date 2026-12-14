@@ -1,0 +1,166 @@
+{
+  "project": "SCARA / Planetario y porta",
+  "date": "02/12/2026",
+  "source": "Geometria nativa de Design Accelerator",
+  "revision": "R03",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R03\\Planetario_Porta_R03.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R03\\Planetario_Porta_R03.pdf",
+  "sheets": [
+    {
+      "code": "PG-00",
+      "title": "Conjunto planetario 6:1",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam",
+          "position_mm": [
+            74,
+            138
+          ],
+          "scale": 0.5,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam",
+          "position_mm": [
+            80,
+            78
+          ],
+          "scale": 0.3,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": []
+        },
+        {
+          "id": "Isometrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam",
+          "position_mm": [
+            225,
+            118
+          ],
+          "scale": 0.51,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Modulo 2; entrecentro 39; 3 planetas a 120 gr; solar z=13, planeta z=26, corona z=65.",
+        "Verificacion de engranajes en Inventor (AGMA 2001-D04): ver informe, Etapa 5 I."
+      ]
+    },
+    {
+      "code": "PG-06",
+      "title": "Porta planetas y pernos",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-06_Porta_Planetas_R02.ipt",
+          "position_mm": [
+            70,
+            125
+          ],
+          "scale": 0.68,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Perno",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-07_Perno_Planeta_R02.ipt",
+          "position_mm": [
+            195,
+            124
+          ],
+          "scale": 1.05,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isometrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-06_Porta_Planetas_R02.ipt",
+          "position_mm": [
+            255,
+            110
+          ],
+          "scale": 0.4,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Porta derivado del componente de origen. 3 pernos lisos 15 nominales, SAE 4140 LC.",
+        "Ajustes y retencion axial por definir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "Gripper_GrupoA.iam": {
+    "componentes": 59,
+    "restricciones": 27,
+    "salud_restricciones": [
+      11778
+    ],
+    "carrera_mm": 0.0,
+    "altura_resorte_mm": 104.0928724822804,
+    "masa_carga_kg": 3.0000000000001292,
+    "densidad_carga_g_cm3": 7.83,
+    "masa_carga_sobrescrita": false,
+    "necesita_actualizacion": false
+  },
+  "Gripper_GrupoA_Abierto.iam": {
+    "componentes": 59,
+    "restricciones": 27,
+    "salud_restricciones": [
+      11778
+    ],
+    "carrera_mm": 12.000000000000002,
+    "altura_resorte_mm": 92.09287248228037,
+    "masa_carga_kg": 3.0000000000001292,
+    "densidad_carga_g_cm3": 7.83,
+    "masa_carga_sobrescrita": false,
+    "necesita_actualizacion": false
+  }
+}

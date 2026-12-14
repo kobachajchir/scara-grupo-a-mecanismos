@@ -1,0 +1,713 @@
+[
+  {
+    "fase": "Inicio: pinza normalmente cerrada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 700,
+    "archivo": "frame_000.png"
+  },
+  {
+    "fase": "Entrada de aire: abre la pinza",
+    "carrera_mm": 0.08443690967977756,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_001.png"
+  },
+  {
+    "fase": "Entrada de aire: abre la pinza",
+    "carrera_mm": 0.4511590234367059,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_002.png"
+  },
+  {
+    "fase": "Entrada de aire: abre la pinza",
+    "carrera_mm": 1.7315114325477028,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_003.png"
+  },
+  {
+    "fase": "Entrada de aire: abre la pinza",
+    "carrera_mm": 4.7665877748119705,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_004.png"
+  },
+  {
+    "fase": "Entrada de aire: abre la pinza",
+    "carrera_mm": 5.6324580754418,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_005.png"
+  },
+  {
+    "fase": "Entrada de aire: abre la pinza",
+    "carrera_mm": 5.928119340500794,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_006.png"
+  },
+  {
+    "fase": "Entrada de aire: abre la pinza",
+    "carrera_mm": 5.999999999999936,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_007.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 74.72350177760347,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_008.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 73.75316350453028,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_009.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 71.75769952608292,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_010.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 68.06743384850432,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_011.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 60.9559270774717,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_012.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 43.979607687546554,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_013.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 20.68793810793136,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_014.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 10.662900348676558,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_015.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 5.5863192302084315,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_016.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 2.697812513523502,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_017.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 1.0589247436115414,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_018.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 0.23824885682743968,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_019.png"
+  },
+  {
+    "fase": "Descenso alrededor de la carga",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 7.958078640513122e-13,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_020.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 5.937196667462692,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_021.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 5.682667570973572,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_022.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 4.972743245353572,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_023.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 2.4241757376877553,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_024.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 0.7878864420146021,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_025.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 0.26230860012293356,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_026.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 0.0536569652840182,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_027.png"
+  },
+  {
+    "fase": "Escape de aire: el resorte aprieta",
+    "carrera_mm": 6.394884621840902e-14,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 500,
+    "archivo": "frame_028.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 0.15284219791181528,
+    "altura_carga_mm": 0.15284219791181528,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_029.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 0.6981438794794159,
+    "altura_carga_mm": 0.6981438794794159,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_030.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 1.851105835987498,
+    "altura_carga_mm": 1.851105835987498,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_031.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 4.093866959242959,
+    "altura_carga_mm": 4.093866959242959,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_032.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 8.939373533001925,
+    "altura_carga_mm": 8.939373533001925,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_033.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 20.858974863488093,
+    "altura_carga_mm": 20.858974863488093,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_034.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 28.4995209008954,
+    "altura_carga_mm": 28.4995209008954,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_035.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 31.751445412320145,
+    "altura_carga_mm": 31.751445412320145,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_036.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 33.46986649928289,
+    "altura_carga_mm": 33.46986649928289,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_037.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 34.40879178216792,
+    "altura_carga_mm": 34.40879178216792,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_038.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 34.868438748415436,
+    "altura_carga_mm": 34.868438748415436,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_039.png"
+  },
+  {
+    "fase": "Elevacion de la carga sujetada",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 34.99999999999963,
+    "altura_carga_mm": 34.99999999999963,
+    "aire": false,
+    "duracion_ms": 1100,
+    "archivo": "frame_040.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 34.774418052890574,
+    "altura_carga_mm": 34.774418052890574,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_041.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 33.93140636115388,
+    "altura_carga_mm": 33.93140636115388,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_042.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 31.98838172159611,
+    "altura_carga_mm": 31.98838172159611,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_043.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 27.414067332116556,
+    "altura_carga_mm": 27.414067332116556,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_044.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 14.141025136511907,
+    "altura_carga_mm": 14.141025136511907,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_045.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 5.652907618385051,
+    "altura_carga_mm": 5.652907618385051,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_046.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 2.436588338791026,
+    "altura_carga_mm": 2.436588338791026,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_047.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 0.8973266269102709,
+    "altura_carga_mm": 0.8973266269102709,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_048.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 0.1936228907854911,
+    "altura_carga_mm": 0.1936228907854911,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_049.png"
+  },
+  {
+    "fase": "Descenso hasta la mesa",
+    "carrera_mm": 0.0,
+    "altura_pinza_mm": 3.694822225952521e-13,
+    "altura_carga_mm": 3.694822225952521e-13,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_050.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 0.06280333253730794,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_051.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 0.3173324290264282,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_052.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 1.027256754646428,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_053.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 3.5758242623122447,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_054.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 5.212113557985398,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_055.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 5.7376913998770664,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_056.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 5.946343034715982,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_057.png"
+  },
+  {
+    "fase": "Entrada de aire: libera la carga",
+    "carrera_mm": 5.999999999999936,
+    "altura_pinza_mm": 0.0,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 500,
+    "archivo": "frame_058.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 0.2764982223965242,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_059.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 1.2468364954697189,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_060.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 3.2423004739170835,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_061.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 6.932566151495679,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_062.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 14.044072922528297,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_063.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 31.020392312453446,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_064.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 54.31206189206864,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_065.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 64.33709965132344,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_066.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 69.41368076979157,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_067.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 72.3021874864765,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_068.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 73.94107525638846,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_069.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 74.76175114317256,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_070.png"
+  },
+  {
+    "fase": "Retiro de la pinza abierta",
+    "carrera_mm": 6.0,
+    "altura_pinza_mm": 74.9999999999992,
+    "altura_carga_mm": 0.0,
+    "aire": true,
+    "duracion_ms": 85,
+    "archivo": "frame_071.png"
+  },
+  {
+    "fase": "Escape y retorno al inicio",
+    "carrera_mm": 5.915563090320222,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_072.png"
+  },
+  {
+    "fase": "Escape y retorno al inicio",
+    "carrera_mm": 5.5488409765632944,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_073.png"
+  },
+  {
+    "fase": "Escape y retorno al inicio",
+    "carrera_mm": 4.268488567452297,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_074.png"
+  },
+  {
+    "fase": "Escape y retorno al inicio",
+    "carrera_mm": 1.2334122251880295,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_075.png"
+  },
+  {
+    "fase": "Escape y retorno al inicio",
+    "carrera_mm": 0.3675419245581999,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_076.png"
+  },
+  {
+    "fase": "Escape y retorno al inicio",
+    "carrera_mm": 0.07188065949920563,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 85,
+    "archivo": "frame_077.png"
+  },
+  {
+    "fase": "Escape y retorno al inicio",
+    "carrera_mm": 6.394884621840902e-14,
+    "altura_pinza_mm": 75.0,
+    "altura_carga_mm": 0.0,
+    "aire": false,
+    "duracion_ms": 700,
+    "archivo": "frame_078.png"
+  }
+]

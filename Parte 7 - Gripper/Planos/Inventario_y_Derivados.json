@@ -1,0 +1,3002 @@
+{
+  "modelos": {
+    "Carga_Tomada": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Carga_Tomada.iam",
+    "Abierto_Antes_De_Tomar": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Abierto_Antes_De_Tomar.iam",
+    "Despiece_Documental": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Planos\\Derivados\\Despiece_Documental.iam"
+  },
+  "bom": [
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Soporte_Compacto_6061.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.41083322038749803,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        102.0,
+        80.0,
+        171.20000000000002
+      ],
+      "id": "01"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tapa_Brida_Compacta.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.05717664072014479,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        76.0,
+        76.0,
+        5.0
+      ],
+      "id": "02"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Guia_Resorte_Corta.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.03275016093586952,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        51.5,
+        51.5,
+        39.0
+      ],
+      "id": "03"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Cuerpo_Compacto.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.588,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        68.0,
+        68.0,
+        70.50000000000003
+      ],
+      "id": "04"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tope_Apertura_6mm.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.02090886990596776,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        34.0,
+        34.0,
+        17.00000000000001
+      ],
+      "id": "05"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Racor_Codo_G1_8_6.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.016883745529750218,
+      "material": "Acero",
+      "bbox_mm": [
+        13.0,
+        21.500000000000004,
+        16.000000000000014
+      ],
+      "id": "06"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Manguera_PU_6x4.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.0020451600761234286,
+      "material": "Poliuretano_representativo",
+      "bbox_mm": [
+        6.0,
+        43.99999999999999,
+        80.79999999999998
+      ],
+      "id": "07"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_PosY.ipt",
+      "cantidad": 2,
+      "masa_unitaria_kg": 0.011405570412884673,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        37.0,
+        10.200000000000005,
+        18.400000000000006
+      ],
+      "id": "08"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_NegY.ipt",
+      "cantidad": 2,
+      "masa_unitaria_kg": 0.011405570412884683,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        37.0,
+        10.200000000000005,
+        18.400000000000006
+      ],
+      "id": "09"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+      "cantidad": 2,
+      "masa_unitaria_kg": 0.22297542967201128,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        36.75,
+        60.0,
+        94.43891126830002
+      ],
+      "id": "10"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Zapata_Contacto_Acero.ipt",
+      "cantidad": 2,
+      "masa_unitaria_kg": 0.04319482213754491,
+      "material": "Acero",
+      "bbox_mm": [
+        15.905651992857521,
+        60.000000000000014,
+        21.238911268290572
+      ],
+      "id": "11"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+      "cantidad": 2,
+      "masa_unitaria_kg": 0.01914013527411779,
+      "material": "Acero",
+      "bbox_mm": [
+        18.676244356740494,
+        20.0,
+        28.000000000000025
+      ],
+      "id": "12"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Bloqueo_Compacto.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.1839142696475564,
+      "material": "Acero",
+      "bbox_mm": [
+        58.0,
+        58.0,
+        29.000000000000004
+      ],
+      "id": "13"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Desbloqueo_Compacto.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.07494123526330626,
+      "material": "Acero",
+      "bbox_mm": [
+        42.0,
+        42.0,
+        24.000000000000004
+      ],
+      "id": "14"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tirante_M8_Compacto.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.04681030943864919,
+      "material": "Acero",
+      "bbox_mm": [
+        15.011106998930273,
+        13.000000000000004,
+        108.5
+      ],
+      "id": "15"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_Apoyo_Cono_M8.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.015828919506663,
+      "material": "Acero",
+      "bbox_mm": [
+        24.0,
+        24.0,
+        7.200000000000006
+      ],
+      "id": "16"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Contratuerca_M8.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.00345530253995182,
+      "material": "Acero",
+      "bbox_mm": [
+        15.011106998930273,
+        13.000000000000004,
+        4.0000000000000036
+      ],
+      "id": "17"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_Precarga_Compacta.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.030723569780530514,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        70.0,
+        70.0,
+        2.999999999999999
+      ],
+      "id": "18"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Acople_M12_M8_Compacto.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.012699699806578075,
+      "material": "Aluminio 6061",
+      "bbox_mm": [
+        22.0,
+        22.0,
+        16.000000000000032
+      ],
+      "id": "19"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Vastago_Compacto.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.152,
+      "material": "Acero",
+      "bbox_mm": [
+        49.5,
+        49.5,
+        57.499999999999986
+      ],
+      "id": "20"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Resorte_Compacto_Cerrado.ipt",
+      "cantidad": 1,
+      "masa_unitaria_kg": 0.2847257499659266,
+      "material": "Acero",
+      "bbox_mm": [
+        67.0,
+        67.0,
+        45.0
+      ],
+      "id": "21"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+      "cantidad": 8,
+      "masa_unitaria_kg": 0.001882983283168198,
+      "material": "Acero",
+      "bbox_mm": [
+        5.5,
+        5.5,
+        28.0
+      ],
+      "id": "22"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+      "cantidad": 4,
+      "masa_unitaria_kg": 0.0022697963365211037,
+      "material": "Acero",
+      "bbox_mm": [
+        7.0,
+        7.0,
+        16.0
+      ],
+      "id": "23"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+      "cantidad": 4,
+      "masa_unitaria_kg": 0.0024670883551665347,
+      "material": "Acero",
+      "bbox_mm": [
+        7.0,
+        7.0,
+        18.000000000000004
+      ],
+      "id": "24"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+      "cantidad": 4,
+      "masa_unitaria_kg": 0.005808669691619681,
+      "material": "Acero",
+      "bbox_mm": [
+        8.5,
+        8.5,
+        30.0
+      ],
+      "id": "25"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+      "cantidad": 4,
+      "masa_unitaria_kg": 0.001284373473350918,
+      "material": "Acero",
+      "bbox_mm": [
+        9.237604307034013,
+        8.000000000000002,
+        4.0
+      ],
+      "id": "26"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+      "cantidad": 4,
+      "masa_unitaria_kg": 0.04089627584105471,
+      "material": "Acero",
+      "bbox_mm": [
+        13.0,
+        13.0,
+        93.0
+      ],
+      "id": "27"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+      "cantidad": 4,
+      "masa_unitaria_kg": 0.005614866627421702,
+      "material": "Acero",
+      "bbox_mm": [
+        15.011106998930273,
+        13.000000000000004,
+        6.5
+      ],
+      "id": "28"
+    },
+    {
+      "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+      "cantidad": 4,
+      "masa_unitaria_kg": 0.0003083181021381731,
+      "material": "Acero",
+      "bbox_mm": [
+        9.0,
+        9.0,
+        0.8000000000000002
+      ],
+      "id": "29"
+    }
+  ],
+  "movimientos": {
+    "Carga_Tomada": [
+      {
+        "nombre": "Soporte_Aluminio",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Soporte_Compacto_6061.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          140.6
+        ]
+      },
+      {
+        "nombre": "Tapa_brida",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tapa_Brida_Compacta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          228.70000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_resorte",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Guia_Resorte_Corta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          37.5
+        ]
+      },
+      {
+        "nombre": "Festo_cuerpo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Cuerpo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          166.45
+        ]
+      },
+      {
+        "nombre": "Tope_6mm",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tope_Apertura_6mm.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          116.70000000000002
+        ]
+      },
+      {
+        "nombre": "Racor_entrada_aire",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Racor_Codo_G1_8_6.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          -39.75000000000001,
+          155.2
+        ]
+      },
+      {
+        "nombre": "Manguera_entrada_aire",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Manguera_PU_6x4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          -63.00000000000001,
+          203.6
+        ]
+      },
+      {
+        "nombre": "Guia_trasera_derecha",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_PosY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          37.5,
+          30.1,
+          70.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_trasera_izquierda",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_PosY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -37.5,
+          -30.099999999999998,
+          70.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_delantera_derecha",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_NegY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          37.5,
+          -30.1,
+          70.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_delantera_izquierda",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_NegY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -37.49999999999999,
+          30.10000000000001,
+          70.20000000000002
+        ]
+      },
+      {
+        "nombre": "Dedo_aluminio_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          37.375,
+          0.0,
+          25.980544365850005
+        ]
+      },
+      {
+        "nombre": "Dedo_aluminio_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -37.375,
+          4.440892098500626e-15,
+          25.980544365850005
+        ]
+      },
+      {
+        "nombre": "Zapata_acero_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Zapata_Contacto_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          39.79717400357124,
+          0.0,
+          -10.619455634154718
+        ]
+      },
+      {
+        "nombre": "Zapata_acero_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Zapata_Contacto_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -39.79717400357124,
+          4.440892098500626e-15,
+          -10.619455634154718
+        ]
+      },
+      {
+        "nombre": "Lengueta_acero_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          25.661877821629755,
+          0.0,
+          81.20000000000002
+        ]
+      },
+      {
+        "nombre": "Lengueta_acero_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -25.661877821629755,
+          2.220446049250313e-15,
+          81.20000000000002
+        ]
+      },
+      {
+        "nombre": "Cono_bloqueo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Bloqueo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          87.69999999999999
+        ]
+      },
+      {
+        "nombre": "Cono_desbloqueo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Desbloqueo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          85.19999999999999
+        ]
+      },
+      {
+        "nombre": "Tirante_M8",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tirante_M8_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          1.1102230246251565e-15,
+          55.949999999999996
+        ]
+      },
+      {
+        "nombre": "Tuerca_apoyo_diafragma",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_Apoyo_Cono_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          87.60000000000002
+        ]
+      },
+      {
+        "nombre": "Contratuerca_apoyo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Contratuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          1.1102230246251565e-15,
+          82.0
+        ]
+      },
+      {
+        "nombre": "Arandela_movil",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_Precarga_Compacta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          8.5
+        ]
+      },
+      {
+        "nombre": "Acople",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Acople_M12_M8_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          110.19999999999999
+        ]
+      },
+      {
+        "nombre": "Festo_vastago",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Vastago_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          138.95
+        ]
+      },
+      {
+        "nombre": "Resorte_compresion",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Resorte_Compacto_Cerrado.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          32.5
+        ]
+      },
+      {
+        "nombre": "Carga_GrupoA",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Carga_GrupoA.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          -31.858366902464155
+        ]
+      },
+      {
+        "nombre": "T_Guia_-46_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -46.0,
+          -32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-46_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -46.0,
+          32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-34_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -34.0,
+          -32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-34_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -34.0,
+          32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_34_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          34.0,
+          -32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_34_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          34.0,
+          32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_46_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          46.0,
+          -32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_46_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          46.0,
+          32.7,
+          68.4
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_-1_-6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -30.0,
+          -5.999999999999998,
+          65.19999999999999
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_-1_6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -30.0,
+          6.000000000000001,
+          65.19999999999999
+        ]
+      },
+      {
+        "nombre": "T_Zapata_-1_-20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -51.55,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Zapata_-1_20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -51.55,
+          15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_1_-6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          30.0,
+          -5.999999999999998,
+          65.19999999999999
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_1_6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          30.0,
+          6.000000000000001,
+          65.19999999999999
+        ]
+      },
+      {
+        "nombre": "T_Zapata_1_-20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          51.55,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Zapata_1_20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          51.55,
+          15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Brida_32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          32.0,
+          0.0,
+          221.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          32.0,
+          0.0,
+          208.19999999999996
+        ]
+      },
+      {
+        "nombre": "T_Brida_0_32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          32.0,
+          221.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_0_32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -5.551115123125783e-16,
+          32.0,
+          208.19999999999996
+        ]
+      },
+      {
+        "nombre": "T_Brida_-32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -32.0,
+          0.0,
+          221.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_-32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -32.0,
+          0.0,
+          208.19999999999996
+        ]
+      },
+      {
+        "nombre": "T_Brida_0_-32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          -32.0,
+          221.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_0_-32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -5.551115123125783e-16,
+          -32.0,
+          208.19999999999996
+        ]
+      },
+      {
+        "nombre": "T_Festo_-25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -25.0,
+          -25.0,
+          163.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_-25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -25.0,
+          -25.0,
+          121.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_-25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -25.0,
+          25.0,
+          163.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_-25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -25.0,
+          25.0,
+          121.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          25.0,
+          -25.0,
+          163.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          25.0,
+          -25.0,
+          121.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          25.0,
+          25.0,
+          163.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          25.0,
+          25.0,
+          121.95
+        ]
+      },
+      {
+        "nombre": "W_Zapata_-1_-15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -56.150000000000006,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "W_Zapata_-1_15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -56.150000000000006,
+          15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "W_Zapata_1_-15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          56.150000000000006,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "W_Zapata_1_15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          56.150000000000006,
+          15.0,
+          -10.619455634145286
+        ]
+      }
+    ],
+    "Abierto_Antes_De_Tomar": [
+      {
+        "nombre": "Soporte_Aluminio",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Soporte_Compacto_6061.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          215.60000000000002
+        ]
+      },
+      {
+        "nombre": "Tapa_brida",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tapa_Brida_Compacta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          303.7
+        ]
+      },
+      {
+        "nombre": "Guia_resorte",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Guia_Resorte_Corta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          112.5
+        ]
+      },
+      {
+        "nombre": "Festo_cuerpo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Cuerpo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          241.45
+        ]
+      },
+      {
+        "nombre": "Tope_6mm",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tope_Apertura_6mm.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          191.70000000000002
+        ]
+      },
+      {
+        "nombre": "Racor_entrada_aire",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Racor_Codo_G1_8_6.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          -39.75000000000001,
+          230.2
+        ]
+      },
+      {
+        "nombre": "Manguera_entrada_aire",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Manguera_PU_6x4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          -63.00000000000001,
+          278.6
+        ]
+      },
+      {
+        "nombre": "Guia_trasera_derecha",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_PosY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          37.5,
+          30.1,
+          145.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_trasera_izquierda",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_PosY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -37.5,
+          -30.099999999999998,
+          145.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_delantera_derecha",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_NegY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          37.5,
+          -30.1,
+          145.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_delantera_izquierda",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_NegY.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -37.49999999999999,
+          30.10000000000001,
+          145.20000000000002
+        ]
+      },
+      {
+        "nombre": "Dedo_aluminio_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          38.650339370020134,
+          0.0,
+          100.98054436585001
+        ]
+      },
+      {
+        "nombre": "Dedo_aluminio_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -38.650339370020134,
+          4.440892098500626e-15,
+          100.98054436585001
+        ]
+      },
+      {
+        "nombre": "Zapata_acero_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Zapata_Contacto_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          41.07251337359138,
+          0.0,
+          64.38054436584528
+        ]
+      },
+      {
+        "nombre": "Zapata_acero_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Zapata_Contacto_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -41.07251337359138,
+          4.440892098500626e-15,
+          64.38054436584528
+        ]
+      },
+      {
+        "nombre": "Lengueta_acero_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          26.93721719164989,
+          0.0,
+          156.20000000000002
+        ]
+      },
+      {
+        "nombre": "Lengueta_acero_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -26.937217191649886,
+          2.220446049250313e-15,
+          156.20000000000002
+        ]
+      },
+      {
+        "nombre": "Cono_bloqueo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Bloqueo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          168.70000000000002
+        ]
+      },
+      {
+        "nombre": "Cono_desbloqueo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Desbloqueo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          166.20000000000002
+        ]
+      },
+      {
+        "nombre": "Tirante_M8",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tirante_M8_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          1.1102230246251565e-15,
+          136.95
+        ]
+      },
+      {
+        "nombre": "Tuerca_apoyo_diafragma",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_Apoyo_Cono_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          168.6
+        ]
+      },
+      {
+        "nombre": "Contratuerca_apoyo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Contratuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          1.1102230246251565e-15,
+          163.0
+        ]
+      },
+      {
+        "nombre": "Arandela_movil",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_Precarga_Compacta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          89.5
+        ]
+      },
+      {
+        "nombre": "Acople",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Acople_M12_M8_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          191.20000000000002
+        ]
+      },
+      {
+        "nombre": "Festo_vastago",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Vastago_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          219.95
+        ]
+      },
+      {
+        "nombre": "Resorte_compresion",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Resorte_Compacto_Abierto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          110.5
+        ]
+      },
+      {
+        "nombre": "Carga_GrupoA",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Carga_GrupoA.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          -31.858366902464155
+        ]
+      },
+      {
+        "nombre": "T_Guia_-46_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -46.0,
+          -32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-46_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -46.0,
+          32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-34_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -34.0,
+          -32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-34_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -34.0,
+          32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_34_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          34.0,
+          -32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_34_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          34.0,
+          32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_46_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          46.0,
+          -32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_46_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          46.0,
+          32.7,
+          143.4
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_-1_-6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -31.275339370020134,
+          -5.999999999999998,
+          140.2
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_-1_6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -31.275339370020134,
+          6.000000000000001,
+          140.2
+        ]
+      },
+      {
+        "nombre": "T_Zapata_-1_-20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -52.82533937002013,
+          -15.0,
+          64.38054436585472
+        ]
+      },
+      {
+        "nombre": "T_Zapata_-1_20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -52.82533937002013,
+          15.0,
+          64.38054436585472
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_1_-6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          31.275339370020134,
+          -5.999999999999998,
+          140.2
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_1_6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          31.275339370020134,
+          6.000000000000001,
+          140.2
+        ]
+      },
+      {
+        "nombre": "T_Zapata_1_-20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          52.82533937002013,
+          -15.0,
+          64.38054436585472
+        ]
+      },
+      {
+        "nombre": "T_Zapata_1_20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          52.82533937002013,
+          15.0,
+          64.38054436585472
+        ]
+      },
+      {
+        "nombre": "T_Brida_32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          32.0,
+          0.0,
+          296.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          32.0,
+          0.0,
+          283.2
+        ]
+      },
+      {
+        "nombre": "T_Brida_0_32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          32.0,
+          296.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_0_32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -5.551115123125783e-16,
+          32.0,
+          283.2
+        ]
+      },
+      {
+        "nombre": "T_Brida_-32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -32.0,
+          0.0,
+          296.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_-32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -32.0,
+          0.0,
+          283.2
+        ]
+      },
+      {
+        "nombre": "T_Brida_0_-32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          0.0,
+          -32.0,
+          296.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_0_-32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -5.551115123125783e-16,
+          -32.0,
+          283.2
+        ]
+      },
+      {
+        "nombre": "T_Festo_-25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -25.0,
+          -25.0,
+          238.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_-25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -25.0,
+          -25.0,
+          196.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_-25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -25.0,
+          25.0,
+          238.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_-25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -25.0,
+          25.0,
+          196.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          25.0,
+          -25.0,
+          238.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          25.0,
+          -25.0,
+          196.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          25.0,
+          25.0,
+          238.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          25.0,
+          25.0,
+          196.95
+        ]
+      },
+      {
+        "nombre": "W_Zapata_-1_-15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -57.42533937002014,
+          -15.0,
+          64.38054436585472
+        ]
+      },
+      {
+        "nombre": "W_Zapata_-1_15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          -57.42533937002014,
+          15.0,
+          64.38054436585472
+        ]
+      },
+      {
+        "nombre": "W_Zapata_1_-15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          57.42533937002014,
+          -15.0,
+          64.38054436585472
+        ]
+      },
+      {
+        "nombre": "W_Zapata_1_15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          0,
+          0,
+          75
+        ],
+        "centro_mm": [
+          57.42533937002014,
+          15.0,
+          64.38054436585472
+        ]
+      }
+    ],
+    "Despiece_Documental": [
+      {
+        "nombre": "Soporte_Aluminio",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Soporte_Compacto_6061.ipt",
+        "offset_mm": [
+          0,
+          0,
+          0
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          140.6
+        ]
+      },
+      {
+        "nombre": "Tapa_brida",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tapa_Brida_Compacta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          85
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          313.7
+        ]
+      },
+      {
+        "nombre": "Guia_resorte",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Guia_Resorte_Corta.ipt",
+        "offset_mm": [
+          0,
+          80,
+          -15
+        ],
+        "centro_mm": [
+          0.0,
+          80.0,
+          22.5
+        ]
+      },
+      {
+        "nombre": "Festo_cuerpo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Cuerpo_Compacto.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          100
+        ],
+        "centro_mm": [
+          -130.0,
+          0.0,
+          266.45
+        ]
+      },
+      {
+        "nombre": "Tope_6mm",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tope_Apertura_6mm.ipt",
+        "offset_mm": [
+          0,
+          0,
+          120
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          236.70000000000002
+        ]
+      },
+      {
+        "nombre": "Racor_entrada_aire",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Racor_Codo_G1_8_6.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          100
+        ],
+        "centro_mm": [
+          -130.0,
+          -39.75000000000001,
+          255.2
+        ]
+      },
+      {
+        "nombre": "Manguera_entrada_aire",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Manguera_PU_6x4.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          100
+        ],
+        "centro_mm": [
+          -130.0,
+          -63.00000000000001,
+          303.6
+        ]
+      },
+      {
+        "nombre": "Guia_trasera_derecha",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_PosY.ipt",
+        "offset_mm": [
+          85,
+          45,
+          35
+        ],
+        "centro_mm": [
+          122.5,
+          75.1,
+          105.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_trasera_izquierda",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_PosY.ipt",
+        "offset_mm": [
+          -85,
+          45,
+          35
+        ],
+        "centro_mm": [
+          -122.5,
+          14.900000000000004,
+          105.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_delantera_derecha",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_NegY.ipt",
+        "offset_mm": [
+          85,
+          -45,
+          35
+        ],
+        "centro_mm": [
+          122.5,
+          -75.1,
+          105.20000000000002
+        ]
+      },
+      {
+        "nombre": "Guia_delantera_izquierda",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Reten_Guia_NegY.ipt",
+        "offset_mm": [
+          -85,
+          -45,
+          35
+        ],
+        "centro_mm": [
+          -122.5,
+          -14.899999999999991,
+          105.20000000000002
+        ]
+      },
+      {
+        "nombre": "Dedo_aluminio_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+        "offset_mm": [
+          85,
+          0,
+          0
+        ],
+        "centro_mm": [
+          122.375,
+          0.0,
+          25.980544365850005
+        ]
+      },
+      {
+        "nombre": "Dedo_aluminio_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Mordaza_Aluminio_6061.ipt",
+        "offset_mm": [
+          -85,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -122.37499999999999,
+          4.440892098500626e-15,
+          25.980544365850005
+        ]
+      },
+      {
+        "nombre": "Zapata_acero_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Zapata_Contacto_Acero.ipt",
+        "offset_mm": [
+          85,
+          0,
+          0
+        ],
+        "centro_mm": [
+          124.79717400357124,
+          0.0,
+          -10.619455634154718
+        ]
+      },
+      {
+        "nombre": "Zapata_acero_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Zapata_Contacto_Acero.ipt",
+        "offset_mm": [
+          -85,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -124.79717400357124,
+          4.440892098500626e-15,
+          -10.619455634154718
+        ]
+      },
+      {
+        "nombre": "Lengueta_acero_derecho",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+        "offset_mm": [
+          85,
+          0,
+          0
+        ],
+        "centro_mm": [
+          110.66187782162976,
+          0.0,
+          81.20000000000002
+        ]
+      },
+      {
+        "nombre": "Lengueta_acero_izquierdo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Lengueta_Acero.ipt",
+        "offset_mm": [
+          -85,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -110.66187782162976,
+          2.220446049250313e-15,
+          81.20000000000002
+        ]
+      },
+      {
+        "nombre": "Cono_bloqueo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Bloqueo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          50
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          137.7
+        ]
+      },
+      {
+        "nombre": "Cono_desbloqueo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Cono_Desbloqueo_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          10
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          95.19999999999999
+        ]
+      },
+      {
+        "nombre": "Tirante_M8",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tirante_M8_Compacto.ipt",
+        "offset_mm": [
+          110,
+          0,
+          -45
+        ],
+        "centro_mm": [
+          110.0,
+          1.1102230246251565e-15,
+          10.949999999999998
+        ]
+      },
+      {
+        "nombre": "Tuerca_apoyo_diafragma",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_Apoyo_Cono_M8.ipt",
+        "offset_mm": [
+          55,
+          0,
+          15
+        ],
+        "centro_mm": [
+          55.0,
+          0.0,
+          102.60000000000002
+        ]
+      },
+      {
+        "nombre": "Contratuerca_apoyo",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Contratuerca_M8.ipt",
+        "offset_mm": [
+          55,
+          0,
+          0
+        ],
+        "centro_mm": [
+          55.0,
+          1.1102230246251565e-15,
+          82.0
+        ]
+      },
+      {
+        "nombre": "Arandela_movil",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_Precarga_Compacta.ipt",
+        "offset_mm": [
+          0,
+          0,
+          -70
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          -61.5
+        ]
+      },
+      {
+        "nombre": "Acople",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Acople_M12_M8_Compacto.ipt",
+        "offset_mm": [
+          0,
+          0,
+          85
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          195.2
+        ]
+      },
+      {
+        "nombre": "Festo_vastago",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\AEVUZ_50_25_Vastago_Compacto.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          100
+        ],
+        "centro_mm": [
+          -130.0,
+          0.0,
+          238.95000000000005
+        ]
+      },
+      {
+        "nombre": "Resorte_compresion",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Resorte_Compacto_Cerrado.ipt",
+        "offset_mm": [
+          0,
+          0,
+          -30
+        ],
+        "centro_mm": [
+          0.0,
+          0.0,
+          2.5
+        ]
+      },
+      {
+        "nombre": "T_Guia_-46_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          -85,
+          -45,
+          85
+        ],
+        "centro_mm": [
+          -131.0,
+          -77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-46_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          -85,
+          45,
+          85
+        ],
+        "centro_mm": [
+          -131.0,
+          77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-34_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          -85,
+          -45,
+          85
+        ],
+        "centro_mm": [
+          -119.0,
+          -77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_-34_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          -85,
+          45,
+          85
+        ],
+        "centro_mm": [
+          -119.0,
+          77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_34_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          85,
+          -45,
+          85
+        ],
+        "centro_mm": [
+          119.0,
+          -77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_34_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          85,
+          45,
+          85
+        ],
+        "centro_mm": [
+          119.0,
+          77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_46_-32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          85,
+          -45,
+          85
+        ],
+        "centro_mm": [
+          131.0,
+          -77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Guia_46_32.7",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M3x25.ipt",
+        "offset_mm": [
+          85,
+          45,
+          85
+        ],
+        "centro_mm": [
+          131.0,
+          77.69999999999999,
+          153.4
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_-1_-6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          -85,
+          0,
+          -30
+        ],
+        "centro_mm": [
+          -115.0,
+          -5.999999999999998,
+          35.2
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_-1_6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          -85,
+          0,
+          -30
+        ],
+        "centro_mm": [
+          -115.0,
+          6.000000000000001,
+          35.2
+        ]
+      },
+      {
+        "nombre": "T_Zapata_-1_-20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          -115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -166.55,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Zapata_-1_20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          -115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -166.55,
+          15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_1_-6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          85,
+          0,
+          -30
+        ],
+        "centro_mm": [
+          115.0,
+          -5.999999999999998,
+          35.2
+        ]
+      },
+      {
+        "nombre": "T_Lengueta_1_6",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x12.ipt",
+        "offset_mm": [
+          85,
+          0,
+          -30
+        ],
+        "centro_mm": [
+          115.0,
+          6.000000000000001,
+          35.2
+        ]
+      },
+      {
+        "nombre": "T_Zapata_1_-20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          166.55,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Zapata_1_20",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M4x14.ipt",
+        "offset_mm": [
+          115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          166.55,
+          15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "T_Brida_32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          130
+        ],
+        "centro_mm": [
+          32.0,
+          0.0,
+          351.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          60
+        ],
+        "centro_mm": [
+          32.0,
+          0.0,
+          268.2
+        ]
+      },
+      {
+        "nombre": "T_Brida_0_32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          130
+        ],
+        "centro_mm": [
+          0.0,
+          32.0,
+          351.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_0_32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          60
+        ],
+        "centro_mm": [
+          -5.551115123125783e-16,
+          32.0,
+          268.2
+        ]
+      },
+      {
+        "nombre": "T_Brida_-32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          130
+        ],
+        "centro_mm": [
+          -32.0,
+          0.0,
+          351.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_-32_0",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          60
+        ],
+        "centro_mm": [
+          -32.0,
+          0.0,
+          268.2
+        ]
+      },
+      {
+        "nombre": "T_Brida_0_-32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M5x25.ipt",
+        "offset_mm": [
+          0,
+          0,
+          130
+        ],
+        "centro_mm": [
+          0.0,
+          -32.0,
+          351.2
+        ]
+      },
+      {
+        "nombre": "N_Brida_0_-32",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M5.ipt",
+        "offset_mm": [
+          0,
+          0,
+          60
+        ],
+        "centro_mm": [
+          -5.551115123125783e-16,
+          -32.0,
+          268.2
+        ]
+      },
+      {
+        "nombre": "T_Festo_-25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          200
+        ],
+        "centro_mm": [
+          -155.0,
+          -25.0,
+          363.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_-25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          90
+        ],
+        "centro_mm": [
+          -155.0,
+          -25.0,
+          211.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_-25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          200
+        ],
+        "centro_mm": [
+          -155.0,
+          25.0,
+          363.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_-25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          90
+        ],
+        "centro_mm": [
+          -155.0,
+          25.0,
+          211.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          200
+        ],
+        "centro_mm": [
+          -105.0,
+          -25.0,
+          363.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_25_-25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          90
+        ],
+        "centro_mm": [
+          -105.0,
+          -25.0,
+          211.95
+        ]
+      },
+      {
+        "nombre": "T_Festo_25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tornillo_M8x85.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          200
+        ],
+        "centro_mm": [
+          -105.0,
+          25.0,
+          363.2
+        ]
+      },
+      {
+        "nombre": "N_Festo_25_25",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Tuerca_M8.ipt",
+        "offset_mm": [
+          -130,
+          0,
+          90
+        ],
+        "centro_mm": [
+          -105.0,
+          25.0,
+          211.95
+        ]
+      },
+      {
+        "nombre": "W_Zapata_-1_-15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          -115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -171.15000000000003,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "W_Zapata_-1_15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          -115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          -171.15000000000003,
+          15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "W_Zapata_1_-15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          171.15000000000003,
+          -15.0,
+          -10.619455634145286
+        ]
+      },
+      {
+        "nombre": "W_Zapata_1_15",
+        "archivo": "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Compacto\\Arandela_M4.ipt",
+        "offset_mm": [
+          115,
+          0,
+          0
+        ],
+        "centro_mm": [
+          171.15000000000003,
+          15.0,
+          -10.619455634145286
+        ]
+      }
+    ]
+  },
+  "fuentes_sha256": {
+    "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Gripper_GrupoA_Compacto.iam": "21d925606201e7292dad9b67c24910e8d672f76f06d29485416a428d6ebd68d0",
+    "C:\\Users\\kobac\\OneDrive\\Escritorio\\Facultad\\Mecanismos y elementos de maquinas\\Trabajo Practico Integrador-20261110T200320Z-1-001\\Trabajo Practico Integrador\\Parte 7 - Gripper\\Modelo 3D\\Gripper_GrupoA_Compacto_Abierto.iam": "7affb3ed6d04e29e45abd186d1a4f5884d2b772f5fecdc50ef6af537e5dc3063"
+  },
+  "nota": "Derivados documentales, no secuencia validada de desmontaje. Cilindro representado por cuerpo y móvil."
+}

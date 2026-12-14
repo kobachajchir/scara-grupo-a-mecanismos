@@ -1,0 +1,27 @@
+﻿El estudio Análisis modal:1Modal SCARA R03 ha empezado: 2/12/2026, 01:28:17
+Número de configuraciones: 1
+Malla por defecto: 33546 elementos, 64737 nodos
+8 modos de frecuencia calculados
+Tiempo de solución 10
+Se ha alcanzado el número total de refinados h 
+El estudio Análisis modal:1Modal SCARA R03 ha terminado: 2/12/2026, 01:28:28
+Tiempo total 0:00:11
+
+El estudio Análisis modal:1Modal SCARA R03 ha empezado: 2/12/2026, 02:02:25
+Número de configuraciones: 1
+Malla por defecto: 41589 elementos, 78132 nodos
+8 modos de frecuencia calculados
+Tiempo de solución 13
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 2/12/2026, 02:02:45
+Tiempo total 0:00:20
+
+El estudio Análisis modal:1Modal SCARA R03 ha empezado: 2/12/2026, 02:03:14
+Número de configuraciones: 1
+Malla por defecto: 53099 elementos, 95238 nodos
+8 modos de frecuencia calculados
+Tiempo de solución 17
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 2/12/2026, 02:03:39
+Tiempo total 0:00:25
+

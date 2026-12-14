@@ -1,0 +1,378 @@
+{
+  "source": "Pares nativos de Design Accelerator y montaje PG-00",
+  "sheets": [
+    {
+      "code": "PG-00",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.52,
+          "bounds_mm": [
+            35.778959968592005,
+            79.778959968592,
+            112.221040031408,
+            156.22104003140802
+          ],
+          "reserved_mm": [
+            34.778959968592005,
+            73.778959968592,
+            113.221040031408,
+            157.22104003140802
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.51,
+          "bounds_mm": [
+            180.51397996919601,
+            88.79609512069652,
+            255.486020030804,
+            147.20390487930348
+          ],
+          "reserved_mm": [
+            179.51397996919601,
+            82.79609512069652,
+            256.486020030804,
+            148.20390487930348
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-00_Planetario_R02.iam"
+        }
+      ],
+      "dimensions": 0
+    },
+    {
+      "code": "PG-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 1.1,
+          "bounds_mm": [
+            36.98110670366836,
+            109.08964019636748,
+            71.01889329633165,
+            142.9103598036325
+          ],
+          "reserved_mm": [
+            35.98110670366836,
+            103.08964019636748,
+            72.01889329633165,
+            143.9103598036325
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.9,
+          "bounds_mm": [
+            125.07545093936501,
+            87.8999999054945,
+            152.924549060635,
+            158.1000000945055
+          ],
+          "reserved_mm": [
+            116.07545093936501,
+            81.8999999054945,
+            153.924549060635,
+            167.1000000945055
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 78.0000000100122
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt"
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.83,
+          "bounds_mm": [
+            218.16095668831738,
+            88.94805461854233,
+            243.83904331168264,
+            155.05194538145764
+          ],
+          "reserved_mm": [
+            217.16095668831738,
+            82.94805461854233,
+            244.83904331168264,
+            156.05194538145764
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-03_Solar_Eje_R02.ipt"
+        }
+      ],
+      "dimensions": 1
+    },
+    {
+      "code": "PG-02",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            33.61284457449307,
+            95.49999990900002,
+            88.38715542550693,
+            150.500000091
+          ],
+          "reserved_mm": [
+            32.61284457449307,
+            89.49999990900002,
+            89.38715542550693,
+            163.83035716414452
+          ],
+          "dimensions": [
+            {
+              "id": "Paso rodamiento",
+              "kind": "diameter",
+              "model_mm": 27.999999999999993
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.9,
+          "bounds_mm": [
+            125.35156011704376,
+            105.9999999055,
+            174.64843988295624,
+            142.00000009450002
+          ],
+          "reserved_mm": [
+            116.35156011704376,
+            99.9999999055,
+            175.64843988295624,
+            151.00000009450002
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 40.00000001000002
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt"
+        },
+        {
+          "id": "Isométrica",
+          "scale": 0.75,
+          "bounds_mm": [
+            211.42688812497227,
+            99.34126872834298,
+            252.57311187502773,
+            146.65873127165702
+          ],
+          "reserved_mm": [
+            210.42688812497227,
+            93.34126872834298,
+            253.57311187502773,
+            147.65873127165702
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-04_Planeta_R02.ipt"
+        }
+      ],
+      "dimensions": 2
+    },
+    {
+      "code": "PG-03",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.59,
+          "bounds_mm": [
+            26.633819964364,
+            78.633819964364,
+            113.366180035636,
+            165.366180035636
+          ],
+          "reserved_mm": [
+            25.633819964364,
+            67.633819964364,
+            114.366180035636,
+            174.366180035636
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 147.0039999208
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-05_Corona_R02.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            182.2489999698,
+            110.9999999475,
+            255.75100003019998,
+            131.00000005249998
+          ],
+          "reserved_mm": [
+            173.2489999698,
+            104.9999999475,
+            256.7510000302,
+            140.00000005249998
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 40.00000001
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-05_Corona_R02.ipt"
+        }
+      ],
+      "dimensions": 2
+    },
+    {
+      "code": "PG-04",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Porta planetas",
+          "scale": 0.68,
+          "bounds_mm": [
+            66.919999932,
+            81.89999993199999,
+            75.080000068,
+            160.10000006799999
+          ],
+          "reserved_mm": [
+            65.919999932,
+            70.89999993199999,
+            76.080000068,
+            169.10000006799999
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 12.00000000000001
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-06_Porta_Planetas_R02.ipt"
+        },
+        {
+          "id": "Perno de planeta",
+          "scale": 1.05,
+          "bounds_mm": [
+            188.124999895,
+            93.12249988974999,
+            203.87500010500003,
+            148.87750011025
+          ],
+          "reserved_mm": [
+            179.124999895,
+            87.12249988974999,
+            204.87500010500003,
+            157.87750011025
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 53.100000009999995
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-07_Perno_Planeta_R02.ipt"
+        }
+      ],
+      "dimensions": 2
+    },
+    {
+      "code": "PG-05",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Planta",
+          "scale": 0.34,
+          "bounds_mm": [
+            22.099999965999988,
+            76.09999996599998,
+            113.90000003400002,
+            167.900000034
+          ],
+          "reserved_mm": [
+            21.099999965999988,
+            65.09999996599998,
+            114.90000003400002,
+            176.900000034
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 270.00000000000006
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-08_Caja_Centradora_R02.ipt"
+        },
+        {
+          "id": "Alzado",
+          "scale": 0.32,
+          "bounds_mm": [
+            163.79999996799998,
+            105.279999968,
+            250.200000032,
+            142.720000032
+          ],
+          "reserved_mm": [
+            154.79999996799998,
+            99.279999968,
+            251.200000032,
+            151.720000032
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 117.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planetario_R02\\PG-08_Caja_Centradora_R02.ipt"
+        }
+      ],
+      "dimensions": 2
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

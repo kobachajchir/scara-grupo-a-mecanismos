@@ -1,0 +1,30 @@
+{
+  "pieza": "Arandela",
+  "h_mm": 3.0,
+  "tetraedros": 3395,
+  "gdl_P2": 19263,
+  "E_MPa": 210000.0,
+  "poisson": 0.3,
+  "area_cargada_mm2": 1455.4051833055305,
+  "F_N": [
+    0.0,
+    0.0,
+    -1026.186
+  ],
+  "reaccion_N": [
+    2.5623947408348613e-12,
+    -2.16426876420428e-12,
+    1026.1859999999308
+  ],
+  "residuo_relativo": 4.1212472031766365e-12,
+  "desplazamiento_max_mm": 0.005448555490062644,
+  "desplazamiento_medio_en_carga_mm": [
+    5.559017563158894e-06,
+    -1.0600123781476122e-05,
+    -0.0035647350742994037
+  ],
+  "von_mises_pico_gauss_MPa": 28.17898273412971,
+  "von_mises_media_region_MPa": 5.389296665281282,
+  "von_mises_p95_region_MPa": 11.22284167988137,
+  "elementos_region": 2783
+}

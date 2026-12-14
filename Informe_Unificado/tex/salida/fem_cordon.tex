@@ -1,0 +1,22 @@
+\paragraph{Contraste con elementos finitos (Inventor).} En la garganta, la tensión media $\sqrt{\sigma^2+3\tau^2}$ máxima da entre 3{,}22 y 3{,}39$\MPa$ según el método de promediado, frente a $3{,}52\MPa$ del cálculo: la diferencia es de $-8{,}8\,\%$ a $-3{,}8\,\%$. En el tubo, a media altura, $1{,}64$ contra $1{,}65\MPa$ ($-0{,}8\,\%$). El detalle del modelo sigue a continuación.
+
+Análisis de tensión de Autodesk Inventor Professional 2027.2: estático, lineal, tetraedros de 10 nodos. Material con $E=191\,230\MPa$ y $\nu=0{,}29$ (Clase 7). Los apoyos son ideales y no hay contacto ni fatiga en el modelo. Capturas en escala de deformación real.
+
+\paragraph{Verificación por elementos finitos (Inventor): modelo y resultados.}
+
+\textbf{Modelo.} Brida D1, tubo $\varnothing203/183$, filetes de 6 mm y brida D2 en un solo cuerpo. Una holgura de 0,2 mm bajo el tubo obliga a que toda la carga pase por el filete, igual que la hipótesis de Clase 6. \textbf{Cargas} reducidas a la cara superior ($z=270\mm$; $\vec F_R$ viene del eje del brazo, 59 mm más arriba): $\vec F=(-523{,}41;\,558{,}21;\,-195{,}87)\,\mathrm N$ y $\vec M=(-134{,}55;\,-21{,}61;\,368{,}15)\,\mathrm{N\,m}$. \textbf{Apoyo:} cara inferior de la brida fija ($z=15\mm$). \textbf{Malla:} tamaño medio 15 mm, factor de crecimiento 1,5 y control local en el filete y en la cara de la raíz.
+
+\begin{table}[H]\centering\setlength{\tabcolsep}{4pt}\caption{Reacciones en el apoyo del modelo (cara inferior de la brida D1, $z=15\mm$). El vuelco del peso y el de $\vec F_R$ se componen: no se restan. Leídas con la malla de 0,8 mm.}\begin{tabular}{lrrrrrr}\toprule &$R_x$ [N]&$R_y$ [N]&$R_z$ [N]&$M_x$ [N·m]&$M_y$ [N·m]&$M_z$ [N·m]\\\midrule Inventor&$523{,}4$&$-558{,}2$&$195{,}9$&$276{,}9$&$155{,}1$&$-368{,}2$\\Equilibrio a mano&$523{,}4$&$-558{,}2$&$195{,}9$&$276{,}9$&$155{,}1$&$-368{,}2$\\\bottomrule\end{tabular}\end{table}
+
+\begin{table}[H]\centering\setlength{\tabcolsep}{4pt}\caption{Convergencia. La media se estabiliza; el pico de la raíz crece sin límite porque es un vértice entrante (singularidad) y no se usa.}\begin{tabular}{lrrrr}\toprule Malla local&Nodos&Elementos&Media en garganta [MPa]&Pico [MPa]\\\midrule 2 mm&$188\,270$&$122\,200$&$3{,}19$&$17{,}6$\\1 mm&$321\,143$&$214\,119$&$3{,}19$&$21{,}3$\\0,8 mm, raíz refinada&$946\,487$&$648\,991$&$3{,}22$&$30{,}2$\\\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[!htb]\centering\includegraphics[width=.49\linewidth]{../../inventor/FEM_Inventor/Capturas/F1_cordon_general_malla_r.jpg}\hfill\includegraphics[width=.49\linewidth]{../../inventor/FEM_Inventor/Capturas/F1_cordon_detalle_malla_r.jpg}\caption{Cordón: Von Mises con la malla de 0,8 mm. Escala limitada a 3 MPa para que se vea la distribución.}\end{figure}
+
+\begin{figure}[!htb]\centering\includegraphics[width=.50\linewidth]{../../inventor/FEM_Inventor/Capturas/G1_corte_garganta.png}\caption{Corte del cordón reconstruido con los resultados nodales de Inventor. La garganta va de la raíz al medio de la cara.}\end{figure}
+
+\textbf{Promedio en la garganta.} Inventor no linealiza tensiones, así que se leyeron los resultados nodales y se usaron dos métodos: a)~integrar las tensiones sobre la garganta; b)~sumar las fuerzas nodales que la cruzan. El primero recupera $5{,}7\,\%$ menos de momento que el aplicado y el segundo $2{,}8\,\%$ más: acotan el valor por debajo y por encima.
+
+\begin{table}[H]\centering\setlength{\tabcolsep}{4pt}\caption{Desviación del valor máximo. La meta de la cátedra es $\le10\,\%$.}\begin{tabular}{lrrr}\toprule &[MPa]&a) integración ($3{,}22$)&b) f. nodales ($3{,}39$)\\\midrule Cálculo, línea media&$3{,}23$&$-0{,}5\,\%$&$+4{,}9\,\%$\\Cálculo, fibra externa&$3{,}29$&$-2{,}3\,\%$&$+3{,}0\,\%$\\$\sigma'_w$ de la Etapa 2&$3{,}52$&$-8{,}8\,\%$&$-3{,}8\,\%$\\\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[!htb]\centering\includegraphics[width=.66\linewidth]{../../inventor/FEM_Inventor/Capturas/G2_garganta_por_angulo.png}\caption{Tensión en la garganta alrededor del cordón. Los máximos coinciden; punto a punto la diferencia cuadrática media es de 12{,}6\,\%, porque el cálculo reparte el corte parejo y el filete también lo toma en dirección radial (0{,}66 contra 0{,}28 MPa).}\end{figure}
+

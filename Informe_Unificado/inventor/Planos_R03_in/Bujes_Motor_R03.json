@@ -1,0 +1,169 @@
+{
+  "project": "SCARA / Buje de motor",
+  "date": "02/12/2026",
+  "source": "Diseno R03 en milimetros",
+  "revision": "R03",
+  "author": "Grupo A",
+  "projection": "Primer diedro",
+  "status": "ESTUDIO - COTAS NOMINALES",
+  "page": {
+    "format": "A4",
+    "orientation": "landscape",
+    "margin_mm": 8,
+    "footer_mm": 30,
+    "notes_mm": 13
+  },
+  "idw": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R03\\Bujes_Motor_R03.idw",
+  "pdf": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Planos_R03\\Bujes_Motor_R03.pdf",
+  "sheets": [
+    {
+      "code": "BM-01",
+      "title": "Buje de alojamiento del motor",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BM-01_Buje_Motor_R03.ipt",
+          "position_mm": [
+            55,
+            125
+          ],
+          "scale": 0.3,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BM-01_Buje_Motor_R03.ipt",
+          "position_mm": [
+            165,
+            125
+          ],
+          "scale": 0.3,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isometrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\BM-01_Buje_Motor_R03.ipt",
+          "position_mm": [
+            252,
+            125
+          ],
+          "scale": 0.17,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Al 6061-T6. Centraje 114,3; cuello 150 (pared radial 17,85 > 15); brida 280 x 22; h 60. 4 x 13,5 en c. 200; 6 x 11 en c. 230.",
+        "Motor generico de catalogo, brida 180: dimensiones hipotesis a reemplazar por la hoja de datos."
+      ]
+    },
+    {
+      "code": "MOT-REF",
+      "title": "Envolvente del motor de referencia",
+      "views": [
+        {
+          "id": "Planta",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\MOT-REF_Motor_clase180_R03.ipt",
+          "position_mm": [
+            60,
+            125
+          ],
+          "scale": 0.4,
+          "eye": [
+            0,
+            0,
+            100
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "dimensions": [
+            "x"
+          ]
+        },
+        {
+          "id": "Alzado",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\MOT-REF_Motor_clase180_R03.ipt",
+          "position_mm": [
+            160,
+            125
+          ],
+          "scale": 0.4,
+          "eye": [
+            0,
+            -100,
+            0
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [
+            "y"
+          ]
+        },
+        {
+          "id": "Isometrica",
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Diseno_R03\\MOT-REF_Motor_clase180_R03.ipt",
+          "position_mm": [
+            252,
+            125
+          ],
+          "scale": 0.2,
+          "eye": [
+            50,
+            -100,
+            70
+          ],
+          "up": [
+            0,
+            0,
+            1
+          ],
+          "dimensions": [],
+          "style": 32259
+        }
+      ],
+      "notes": [
+        "Brida 180 x 180 x 22; centraje 114,3 x 12; cuerpo 85 x 160. Hipotesis de referencia."
+      ]
+    }
+  ]
+}

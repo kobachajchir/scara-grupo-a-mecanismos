@@ -1,0 +1,23 @@
+{
+  "D_carga": 87.5,
+  "h_carga": 63.7167338048717,
+  "h_agarre": 21.23891126829057,
+  "R_contacto": 43.75,
+  "arco_contacto": 86.5836151865427,
+  "b_mordaza": 60,
+  "e_mordaza": 12,
+  "L_brazo": 83.81945563414529,
+  "beta": 12,
+  "carrera_vastago": 6,
+  "apertura_radial": 1.2753393700201325,
+  "d_alambre": 7,
+  "D_resorte": 60,
+  "De_resorte": 67,
+  "Na_resorte": 3,
+  "nt_resorte": 5,
+  "L0_resorte": 62,
+  "L1_resorte": 45,
+  "L2_resorte": 39,
+  "Ls_resorte": 35,
+  "d_tornillo": 8
+}

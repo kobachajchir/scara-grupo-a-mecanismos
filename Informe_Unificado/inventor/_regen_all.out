@@ -1,0 +1,30 @@
+_regen_all.py:7: SyntaxWarning: invalid escape sequence '\{'
+  if os.path.exists(f"{D}\{n}{e}"): os.remove(f"{D}\{n}{e}")
+_regen_all.py:7: SyntaxWarning: invalid escape sequence '\{'
+  if os.path.exists(f"{D}\{n}{e}"): os.remove(f"{D}\{n}{e}")
+Eslabones_R03: 1 hojas
+Traceback (most recent call last):
+  File "D:\ProyectoMecanismos\Trabajo Practico Integrador\Informe_Unificado\inventor\crear_planos_r03.py", line 87, in <module>
+    print_book(name, *args)
+  File "D:\ProyectoMecanismos\Trabajo Practico Integrador\Informe_Unificado\inventor\crear_planos_r03.py", line 42, in print_book
+    drawing, audit = build_document(app, config)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ProyectoMecanismos\Trabajo Practico Integrador\.agents\skills\fusion-technical-sheets\scripts\inventor_sheets.py", line 160, in build_document
+    if min(reserved[2],q[2])>max(reserved[0],q[0]) and min(reserved[3],q[3])>max(reserved[1],q[1]):raise ValueError('Overlapping view/dimension boxes: '+s['code']+' '+spec['id']+' / '+previous['id'])
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Overlapping view/dimension boxes: BM-01 / MOT-REF MOT Alzado / MOT Planta
+Planetario_Porta_R03: 1 hojas
+Traceback (most recent call last):
+  File "D:\ProyectoMecanismos\Trabajo Practico Integrador\Informe_Unificado\inventor\run_inv.py", line 12, in <module>
+    runpy.run_path(sys.argv[1], init_globals={"app": app, "tg": tg}, run_name="__main__")
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "_regen_all.py", line 8, in <module>
+    runpy.run_path(r"D:\ProyectoMecanismos\Trabajo Practico Integrador\Informe_Unificado\inventor\crear_planos_r03.py", init_globals={"app":app,"tg":tg}, run_name="__main__")
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\ProyectoMecanismos\Trabajo Practico Integrador\Informe_Unificado\inventor\crear_planos_r03.py", line 93, in <module>
+    raise RuntimeError("\n".join(errors))
+RuntimeError: Bujes_Motor_R03: Overlapping view/dimension boxes: BM-01 / MOT-REF MOT Alzado / MOT Planta

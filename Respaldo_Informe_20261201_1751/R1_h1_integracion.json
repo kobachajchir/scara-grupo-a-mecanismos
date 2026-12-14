@@ -1,0 +1,8 @@
+{
+ "nota": "Salida de garganta.py con la malla de 1 mm (corrida 16:54, luego reemplazada por la de 0,8 mm)",
+ "nodos": 321143,
+ "elementos": 214119,
+ "fem_equivalente": 3.0512,
+ "ana_equivalente": 3.0661,
+ "vm_pico_global": 19.5289
+}

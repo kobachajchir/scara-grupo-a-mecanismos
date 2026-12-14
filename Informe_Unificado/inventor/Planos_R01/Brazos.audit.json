@@ -1,0 +1,120 @@
+{
+  "source": "Eslabones de estudio BR-01 y BR-02",
+  "sheets": [
+    {
+      "code": "BR-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "BR-01 Planta",
+          "scale": 0.2,
+          "bounds_mm": [
+            26.049999999999986,
+            125.0,
+            137.95,
+            155.0
+          ],
+          "reserved_mm": [
+            17.049999999999986,
+            114.0,
+            138.95,
+            164.0
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 559.5
+            },
+            {
+              "axis": "y",
+              "model_mm": 150.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-01_Eslabon1.ipt"
+        },
+        {
+          "id": "BR-01 Alzado",
+          "scale": 0.2,
+          "bounds_mm": [
+            26.049999999999986,
+            73.0,
+            137.95,
+            81.0
+          ],
+          "reserved_mm": [
+            17.049999999999986,
+            67.0,
+            138.95,
+            90.0
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 39.99999999999999
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-01_Eslabon1.ipt"
+        },
+        {
+          "id": "BR-02 Planta",
+          "scale": 0.2,
+          "bounds_mm": [
+            187.54999999999998,
+            127.5,
+            260.45,
+            152.5
+          ],
+          "reserved_mm": [
+            178.54999999999998,
+            116.5,
+            261.45,
+            161.5
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 364.49999999999994
+            },
+            {
+              "axis": "y",
+              "model_mm": 125.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-02_Eslabon2.ipt"
+        },
+        {
+          "id": "BR-02 Alzado",
+          "scale": 0.2,
+          "bounds_mm": [
+            187.54999999999998,
+            73.7,
+            260.45,
+            80.30000000000001
+          ],
+          "reserved_mm": [
+            178.54999999999998,
+            67.7,
+            261.45,
+            89.30000000000001
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 33.00000000000005
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-02_Eslabon2.ipt"
+        }
+      ],
+      "dimensions": 6
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

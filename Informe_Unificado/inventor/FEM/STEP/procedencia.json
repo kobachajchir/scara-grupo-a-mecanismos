@@ -1,0 +1,62 @@
+{
+  "Columna": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-00_Columna_GrupoA.iam",
+    "sha256": "9c74bc0de0c550a7fe5341165ee71f858f83c3b14c504011186445542a3e2fe0",
+    "step": "Columna.step",
+    "volumen_mm3": 4508405.158696608
+  },
+  "Brida_D1": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Columna_R01\\CL-02_Brida_D1.ipt",
+    "sha256": "5e1a98fff1ee406cdc4a3c1e6429ce64ce4445b41739902d7bfa6c429582209d",
+    "step": "Brida_D1.step",
+    "volumen_mm3": 1095335.9136281374
+  },
+  "Eslabon1": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-01_Eslabon1.ipt",
+    "sha256": "f2be6af784be1397c4f65eecf7101dc0a466d34139d1da930c4aaf5ac4c8a84b",
+    "step": "Eslabon1.step",
+    "volumen_mm3": 2846577.8743079486
+  },
+  "Eslabon2": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Brazo_R01\\BR-02_Eslabon2.ipt",
+    "sha256": "9df837007b84c1a7cdab022aabe1875f804917becfaa18f50786bd2531ab2e03",
+    "step": "Eslabon2.step",
+    "volumen_mm3": 1141696.0764543551
+  },
+  "Mordaza": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Mordaza_1L51090_Refuerzo.ipt",
+    "sha256": "d09d64e7c94fd745f15bd6fa8dfa4d1ba3136e01fb10818f45a69ae2715bbf37",
+    "step": "Mordaza.step",
+    "volumen_mm3": 119959.97079447714
+  },
+  "Lengueta": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Lengueta_Acero.ipt",
+    "sha256": "ca7862023eb73e6a7713c3fa7d015e8418fdb1d6acefcda223bb720d02d9e75e",
+    "step": "Lengueta.step",
+    "volumen_mm3": 4039.2854725980173
+  },
+  "Arandela": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Arandela_1L51090_Refuerzo.ipt",
+    "sha256": "18cbc3d068f458c25b372175d48c21cbf5f8559a99f98a20ca24d02b0c42a2df",
+    "step": "Arandela.step",
+    "volumen_mm3": 11972.860930243514
+  },
+  "Tirante": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tirante_1L51090.ipt",
+    "sha256": "76038312fddf267a5ab706f142fa1e980c808ef9a2ffb6c2135f159a961bd419",
+    "step": "Tirante.step",
+    "volumen_mm3": 7269.7809509379185
+  },
+  "Eje_A1": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A1_Eje_Estudio.ipt",
+    "sha256": "cdc7ad910404c44f77fc8d8b5a506b321859ad5dfc01d7ffbb58a36807349a98",
+    "step": "Eje_A1.step",
+    "volumen_mm3": 148163.7927285955
+  },
+  "Perno_A2": {
+    "inventor": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Informe_Unificado\\inventor\\Montaje_R01\\A2_Perno_Estudio.ipt",
+    "sha256": "90244dc21fbf4a3f74f7469095f632ebf96c37a5b5a78d0ba0b49e7118515ab5",
+    "step": "Perno_A2.step",
+    "volumen_mm3": 26958.791958616257
+  }
+}

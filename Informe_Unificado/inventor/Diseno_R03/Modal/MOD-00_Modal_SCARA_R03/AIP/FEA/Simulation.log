@@ -1,0 +1,18 @@
+﻿El estudio Estatico emergencia R03 ha empezado: 6/12/2026, 19:56:41
+Número de configuraciones: 1
+Malla por defecto: 23681 elementos, 46885 nodos
+Tiempo de solución 2.1
+Tasa de convergencia: 50%
+Se ha alcanzado el número total de refinados h 
+El estudio        Worst Jacobian ratio :  1  on element 1 ha terminado: 6/12/2026, 19:56:48
+Tiempo total 0:00:07
+
+El estudio Estatico emergencia R03 ha empezado: 6/12/2026, 20:00:24
+Número de configuraciones: 1
+Malla por defecto: 23681 elementos, 46885 nodos
+Tiempo de solución 1.8
+Tasa de convergencia: 50%
+Se ha alcanzado el número total de refinados h 
+El estudio Estatico emergencia R03 ha terminado: 6/12/2026, 20:00:26
+Tiempo total 0:00:02
+

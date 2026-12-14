@@ -1,0 +1,842 @@
+{
+  "source": "Etapa 7. Gripper 1L51090 reforzado",
+  "sheets": [
+    {
+      "code": "GR-00",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "Alzado",
+          "scale": 0.25,
+          "bounds_mm": [
+            34.99999999999999,
+            83.49513607896249,
+            67.0,
+            160.5048639210375
+          ],
+          "reserved_mm": [
+            26.0,
+            58.45045755058527,
+            68.0,
+            161.5048639210375
+          ],
+          "dimensions": [],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Gripper_1_millon_Refuerzo_Experimental.iam"
+        },
+        {
+          "id": "A",
+          "scale": 0.25,
+          "bounds_mm": [
+            114.9062499875,
+            83.49513607896249,
+            147.09375001249998,
+            160.5048639210375
+          ],
+          "reserved_mm": [
+            113.9062499875,
+            77.49513607896249,
+            148.09375001249998,
+            161.5048639210375
+          ],
+          "dimensions": [],
+          "section": true,
+          "section_of": "Alzado",
+          "section_align": false
+        },
+        {
+          "id": "B",
+          "scale": 0.5,
+          "bounds_mm": [
+            205.5,
+            97.0,
+            256.5,
+            137.0
+          ],
+          "reserved_mm": [
+            204.5,
+            91.0,
+            257.5,
+            138.0
+          ],
+          "dimensions": [],
+          "section": true,
+          "section_of": "Alzado",
+          "section_axis": "horizontal",
+          "section_through_mm": [
+            0,
+            0,
+            110
+          ],
+          "section_depth_mm": 10,
+          "section_align": false
+        }
+      ],
+      "dimensions": 0
+    },
+    {
+      "code": "GR-01",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "GR-01-1 planta",
+          "scale": 0.25,
+          "bounds_mm": [
+            47.375,
+            148.5,
+            58.625,
+            163.5
+          ],
+          "reserved_mm": [
+            46.375,
+            137.5,
+            59.625,
+            172.5
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 45.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Mordaza_1L51090_Refuerzo.ipt"
+        },
+        {
+          "id": "GR-01-1 alzado",
+          "scale": 0.25,
+          "bounds_mm": [
+            47.375,
+            78.4451360914625,
+            58.625,
+            109.5548639085375
+          ],
+          "reserved_mm": [
+            38.375,
+            72.4451360914625,
+            59.625,
+            118.5548639085375
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 124.43891126829999
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Mordaza_1L51090_Refuerzo.ipt"
+        },
+        {
+          "id": "GR-01-2 planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            113.02358695178562,
+            140.99999995,
+            120.97641304821437,
+            171.00000004999998
+          ],
+          "reserved_mm": [
+            112.02358695178562,
+            129.99999995,
+            121.97641304821437,
+            180.00000004999998
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 15.905651992857486
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Zapata_Contacto_Acero.ipt"
+        },
+        {
+          "id": "GR-01-2 alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            113.02358697678562,
+            88.69027213292736,
+            120.97641302321436,
+            99.30972786707265
+          ],
+          "reserved_mm": [
+            104.02358697678562,
+            82.69027213292736,
+            121.97641302321436,
+            108.30972786707265
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 21.23891126829058
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Zapata_Contacto_Acero.ipt"
+        },
+        {
+          "id": "GR-01-3 planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            169.66187782162976,
+            146.0,
+            192.33812217837027,
+            166.0
+          ],
+          "reserved_mm": [
+            168.66187782162976,
+            135.0,
+            193.33812217837027,
+            175.0
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 22.67624435674051
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Lengueta_Acero.ipt"
+        },
+        {
+          "id": "GR-01-3 alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            169.66187782162976,
+            79.99999995000002,
+            192.33812217837027,
+            108.00000005
+          ],
+          "reserved_mm": [
+            160.66187782162976,
+            73.99999995000002,
+            193.33812217837027,
+            117.00000005
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 27.99999999999999
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Lengueta_Acero.ipt"
+        },
+        {
+          "id": "GR-01-4 planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            232.99999995000002,
+            142.99999995000002,
+            259.00000005000004,
+            169.00000004999998
+          ],
+          "reserved_mm": [
+            231.99999995000002,
+            131.99999995000002,
+            260.00000005000004,
+            178.00000004999998
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 52.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Arandela_1L51090_Refuerzo.ipt"
+        },
+        {
+          "id": "GR-01-4 alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            232.99999995000002,
+            92.49999994999999,
+            259.00000005000004,
+            95.50000005000001
+          ],
+          "reserved_mm": [
+            223.99999995000002,
+            86.49999994999999,
+            260.00000005000004,
+            104.50000005000001
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 6.000000000000014
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Arandela_1L51090_Refuerzo.ipt"
+        }
+      ],
+      "dimensions": 8
+    },
+    {
+      "code": "GR-02",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "GR-02-1 planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            38.49999995,
+            141.49999995,
+            67.50000005,
+            170.50000005
+          ],
+          "reserved_mm": [
+            37.49999995,
+            130.49999995,
+            68.50000005,
+            179.50000005
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 58.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Bloqueo_Compacto.ipt"
+        },
+        {
+          "id": "GR-02-1 alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            38.49999995,
+            86.74999995,
+            67.50000005,
+            101.25000005000001
+          ],
+          "reserved_mm": [
+            29.499999950000003,
+            80.74999995,
+            68.50000005,
+            110.25000005000001
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 28.999999999999986
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Bloqueo_Compacto.ipt"
+        },
+        {
+          "id": "GR-02-2 planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            99.99999989999999,
+            138.9999999,
+            134.0000001,
+            173.00000009999997
+          ],
+          "reserved_mm": [
+            98.99999989999999,
+            127.9999999,
+            135.0000001,
+            182.00000009999997
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 34.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Desbloqueo_Compacto.ipt"
+        },
+        {
+          "id": "GR-02-2 alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            99.99999989999999,
+            81.9999999,
+            134.0000001,
+            106.00000010000001
+          ],
+          "reserved_mm": [
+            90.99999989999999,
+            75.9999999,
+            135.0000001,
+            115.00000010000001
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 24.000000000000004
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Cono_Desbloqueo_Compacto.ipt"
+        },
+        {
+          "id": "GR-02-3 planta",
+          "scale": 0.25,
+          "bounds_mm": [
+            179.12361162513375,
+            154.375,
+            182.87638837486628,
+            157.625
+          ],
+          "reserved_mm": [
+            178.12361162513375,
+            143.375,
+            183.87638837486628,
+            166.625
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 15.011106998930188
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tirante_1L51090.ipt"
+        },
+        {
+          "id": "GR-02-3 alzado",
+          "scale": 0.25,
+          "bounds_mm": [
+            179.12361162513375,
+            76.63842754933745,
+            182.87638837486628,
+            111.36157245066255
+          ],
+          "reserved_mm": [
+            170.12361162513375,
+            70.63842754933745,
+            183.87638837486628,
+            120.36157245066255
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 138.89257950530038
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tirante_1L51090.ipt"
+        },
+        {
+          "id": "GR-02-4 planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            233.14999995,
+            143.14999995,
+            258.85000005,
+            168.85000004999998
+          ],
+          "reserved_mm": [
+            232.14999995,
+            132.14999995,
+            259.85000005,
+            177.85000004999998
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 51.4
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Guia_1L51090.ipt"
+        },
+        {
+          "id": "GR-02-4 alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            233.14999995,
+            77.24999995,
+            258.85000005,
+            110.75000005
+          ],
+          "reserved_mm": [
+            224.14999995,
+            71.24999995,
+            259.85000005,
+            119.75000005
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 67.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Guia_1L51090.ipt"
+        }
+      ],
+      "dimensions": 8
+    },
+    {
+      "code": "GR-03",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "GR-03-1 planta",
+          "scale": 0.25,
+          "bounds_mm": [
+            40.25,
+            146.0,
+            65.75,
+            166.0
+          ],
+          "reserved_mm": [
+            39.25,
+            135.0,
+            66.75,
+            175.0
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 101.99999999999996
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Soporte_Compacto_6061.ipt"
+        },
+        {
+          "id": "GR-03-1 alzado",
+          "scale": 0.25,
+          "bounds_mm": [
+            40.25,
+            72.59999998750001,
+            65.75,
+            115.4000000125
+          ],
+          "reserved_mm": [
+            31.25,
+            66.59999998750001,
+            66.75,
+            124.4000000125
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 171.20000000000005
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Soporte_Compacto_6061.ipt"
+        },
+        {
+          "id": "GR-03-2 planta",
+          "scale": 0.5,
+          "bounds_mm": [
+            97.99999995,
+            136.99999995,
+            136.00000004999998,
+            175.00000005
+          ],
+          "reserved_mm": [
+            96.99999995,
+            125.99999994999999,
+            137.00000004999998,
+            184.00000005
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 75.99999999999999
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tapa_Brida_Compacta.ipt"
+        },
+        {
+          "id": "GR-03-2 alzado",
+          "scale": 0.5,
+          "bounds_mm": [
+            97.99999995,
+            92.74999995,
+            136.00000004999998,
+            95.25000005000001
+          ],
+          "reserved_mm": [
+            88.99999995,
+            86.74999995,
+            137.00000004999998,
+            104.25000005000001
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 5.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tapa_Brida_Compacta.ipt"
+        },
+        {
+          "id": "GR-03-3 planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            162.5,
+            150.9,
+            199.50000000000003,
+            161.1
+          ],
+          "reserved_mm": [
+            161.5,
+            139.9,
+            200.50000000000003,
+            170.1
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 37.00000000000003
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_PosY.ipt"
+        },
+        {
+          "id": "GR-03-3 alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            162.5,
+            84.80000000000001,
+            199.50000000000003,
+            103.2
+          ],
+          "reserved_mm": [
+            153.5,
+            78.80000000000001,
+            200.50000000000003,
+            112.2
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 18.4
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_PosY.ipt"
+        },
+        {
+          "id": "GR-03-4 planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            227.5,
+            150.9,
+            264.5,
+            161.1
+          ],
+          "reserved_mm": [
+            226.5,
+            139.9,
+            265.5,
+            170.1
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 37.00000000000003
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_NegY.ipt"
+        },
+        {
+          "id": "GR-03-4 alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            227.5,
+            84.80000000000001,
+            264.5,
+            103.2
+          ],
+          "reserved_mm": [
+            218.5,
+            78.80000000000001,
+            265.5,
+            112.2
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 18.4
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Reten_Guia_NegY.ipt"
+        }
+      ],
+      "dimensions": 8
+    },
+    {
+      "code": "GR-04",
+      "paper_mm": [
+        297.0,
+        210.0
+      ],
+      "views": [
+        {
+          "id": "GR-04-1 planta",
+          "scale": 2.0,
+          "bounds_mm": [
+            39.9999998,
+            133.9999998,
+            84.0000002,
+            178.0000002
+          ],
+          "reserved_mm": [
+            38.9999998,
+            122.99999980000001,
+            85.0000002,
+            187.0000002
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 22.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Acople_M12_M8_Compacto.ipt"
+        },
+        {
+          "id": "GR-04-1 alzado",
+          "scale": 2.0,
+          "bounds_mm": [
+            39.9999998,
+            77.99999980000001,
+            84.0000002,
+            110.0000002
+          ],
+          "reserved_mm": [
+            30.999999799999998,
+            71.99999980000001,
+            85.0000002,
+            119.0000002
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 15.999999999999996
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Acople_M12_M8_Compacto.ipt"
+        },
+        {
+          "id": "GR-04-2 planta",
+          "scale": 2.0,
+          "bounds_mm": [
+            127.99999980000001,
+            135.9999998,
+            168.0000002,
+            176.0000002
+          ],
+          "reserved_mm": [
+            126.99999980000001,
+            124.99999980000001,
+            169.0000002,
+            185.0000002
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 20.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tuerca_Apoyo_Cono_M8.ipt"
+        },
+        {
+          "id": "GR-04-2 alzado",
+          "scale": 2.0,
+          "bounds_mm": [
+            127.99999980000001,
+            86.79999989999999,
+            168.0000002,
+            101.20000010000001
+          ],
+          "reserved_mm": [
+            118.99999980000001,
+            80.79999989999999,
+            169.0000002,
+            110.20000010000001
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 7.200000000000006
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tuerca_Apoyo_Cono_M8.ipt"
+        },
+        {
+          "id": "GR-04-3 planta",
+          "scale": 1.0,
+          "bounds_mm": [
+            213.9999999,
+            138.9999999,
+            248.00000010000002,
+            173.00000009999997
+          ],
+          "reserved_mm": [
+            212.9999999,
+            127.9999999,
+            249.00000010000002,
+            182.00000009999997
+          ],
+          "dimensions": [
+            {
+              "axis": "x",
+              "model_mm": 34.0
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tope_Apertura_6mm.ipt"
+        },
+        {
+          "id": "GR-04-3 alzado",
+          "scale": 1.0,
+          "bounds_mm": [
+            213.9999999,
+            85.4999999,
+            248.00000010000002,
+            102.50000010000001
+          ],
+          "reserved_mm": [
+            204.9999999,
+            79.4999999,
+            249.00000010000002,
+            111.50000010000001
+          ],
+          "dimensions": [
+            {
+              "axis": "y",
+              "model_mm": 16.999999999999993
+            }
+          ],
+          "section": false,
+          "model": "D:\\ProyectoMecanismos\\Trabajo Practico Integrador\\Gripper\\Gripper_1M\\Modelo_3D\\Tope_Apertura_6mm.ipt"
+        }
+      ],
+      "dimensions": 6
+    }
+  ],
+  "status": "ESTUDIO - COTAS NOMINALES"
+}

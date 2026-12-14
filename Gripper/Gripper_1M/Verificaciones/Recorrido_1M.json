@@ -1,0 +1,282 @@
+[
+  {
+    "carrera_mm": 0,
+    "traslaciones_mm": {
+      "Dedo_aluminio_derecho": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "Dedo_aluminio_izquierdo": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "Zapata_acero_derecho": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Zapata_acero_izquierdo": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "Tirante_M8": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "Resorte_compresion": [
+        0.0,
+        0.0,
+        30.0
+      ],
+      "Carga_GrupoA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "carrera_mm": 1,
+    "traslaciones_mm": {
+      "Dedo_aluminio_derecho": [
+        0.21255656167002215,
+        0.0,
+        30.0
+      ],
+      "Dedo_aluminio_izquierdo": [
+        -0.21255656167002215,
+        0.0,
+        30.0
+      ],
+      "Zapata_acero_derecho": [
+        0.21255656167002215,
+        0.0,
+        0.0
+      ],
+      "Zapata_acero_izquierdo": [
+        -0.21255656167002215,
+        0.0,
+        0.0
+      ],
+      "Tirante_M8": [
+        0.0,
+        0.0,
+        31.0
+      ],
+      "Resorte_compresion": [
+        0.0,
+        0.0,
+        31.0
+      ],
+      "Carga_GrupoA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "carrera_mm": 2,
+    "traslaciones_mm": {
+      "Dedo_aluminio_derecho": [
+        0.4251131233400443,
+        0.0,
+        30.0
+      ],
+      "Dedo_aluminio_izquierdo": [
+        -0.4251131233400443,
+        0.0,
+        30.0
+      ],
+      "Zapata_acero_derecho": [
+        0.4251131233400443,
+        0.0,
+        0.0
+      ],
+      "Zapata_acero_izquierdo": [
+        -0.4251131233400443,
+        0.0,
+        0.0
+      ],
+      "Tirante_M8": [
+        0.0,
+        0.0,
+        32.0
+      ],
+      "Resorte_compresion": [
+        0.0,
+        0.0,
+        32.0
+      ],
+      "Carga_GrupoA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "carrera_mm": 3,
+    "traslaciones_mm": {
+      "Dedo_aluminio_derecho": [
+        0.6376696850100665,
+        0.0,
+        30.0
+      ],
+      "Dedo_aluminio_izquierdo": [
+        -0.6376696850100665,
+        0.0,
+        30.0
+      ],
+      "Zapata_acero_derecho": [
+        0.6376696850100665,
+        0.0,
+        0.0
+      ],
+      "Zapata_acero_izquierdo": [
+        -0.6376696850100665,
+        0.0,
+        0.0
+      ],
+      "Tirante_M8": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "Resorte_compresion": [
+        0.0,
+        0.0,
+        33.0
+      ],
+      "Carga_GrupoA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "carrera_mm": 4,
+    "traslaciones_mm": {
+      "Dedo_aluminio_derecho": [
+        0.8502262466800886,
+        0.0,
+        30.0
+      ],
+      "Dedo_aluminio_izquierdo": [
+        -0.8502262466800886,
+        0.0,
+        30.0
+      ],
+      "Zapata_acero_derecho": [
+        0.8502262466800886,
+        0.0,
+        0.0
+      ],
+      "Zapata_acero_izquierdo": [
+        -0.8502262466800886,
+        0.0,
+        0.0
+      ],
+      "Tirante_M8": [
+        0.0,
+        0.0,
+        34.0
+      ],
+      "Resorte_compresion": [
+        0.0,
+        0.0,
+        34.0
+      ],
+      "Carga_GrupoA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "carrera_mm": 5,
+    "traslaciones_mm": {
+      "Dedo_aluminio_derecho": [
+        1.0627828083501107,
+        0.0,
+        30.0
+      ],
+      "Dedo_aluminio_izquierdo": [
+        -1.0627828083501107,
+        0.0,
+        30.0
+      ],
+      "Zapata_acero_derecho": [
+        1.0627828083501107,
+        0.0,
+        0.0
+      ],
+      "Zapata_acero_izquierdo": [
+        -1.0627828083501107,
+        0.0,
+        0.0
+      ],
+      "Tirante_M8": [
+        0.0,
+        0.0,
+        35.0
+      ],
+      "Resorte_compresion": [
+        0.0,
+        0.0,
+        35.0
+      ],
+      "Carga_GrupoA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "carrera_mm": 6,
+    "traslaciones_mm": {
+      "Dedo_aluminio_derecho": [
+        1.275339370020133,
+        0.0,
+        30.0
+      ],
+      "Dedo_aluminio_izquierdo": [
+        -1.275339370020133,
+        0.0,
+        30.0
+      ],
+      "Zapata_acero_derecho": [
+        1.275339370020133,
+        0.0,
+        0.0
+      ],
+      "Zapata_acero_izquierdo": [
+        -1.275339370020133,
+        0.0,
+        0.0
+      ],
+      "Tirante_M8": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "Resorte_compresion": [
+        0.0,
+        0.0,
+        36.0
+      ],
+      "Carga_GrupoA": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+]
